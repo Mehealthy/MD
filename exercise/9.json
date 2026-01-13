@@ -1,0 +1,6449 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 1601,
+        "mark": "Q01601",
+        "name": "GM/T0005《随机性检测规范》中规定的显著性水平是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0.1\nB: 0.01\nC: 0.001\nD: 0.0001",
+        "answer": "B",
+        "categoryId": 41,
+        "category": "GM-T0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 5513,
+            "name": "0.1",
+            "isAnswer": 0
+          },
+          {
+            "id": 5514,
+            "name": "0.01",
+            "isAnswer": 1
+          },
+          {
+            "id": 5515,
+            "name": "0.001",
+            "isAnswer": 0
+          },
+          {
+            "id": 5516,
+            "name": "0.0001",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1602,
+        "mark": "Q01602",
+        "name": "GM/T0005《随机性检测规范》中，“线性复杂度检测”中计算线性复杂度，通常采用以下哪种算法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Miller-Rabin算法\nB: Berlekamp-Massey算法\nC: 最小二乘法\nD: 中国剩余定理",
+        "answer": "B",
+        "categoryId": 41,
+        "category": "GM-T0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 5517,
+            "name": "Miller-Rabin算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5518,
+            "name": "Berlekamp-Massey算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5519,
+            "name": "最小二乘法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5520,
+            "name": "中国剩余定理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1603,
+        "mark": "Q01603",
+        "name": "在随机数发生器后处理方法中，并非冯·诺依曼后处理方法特点的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对随机数生成模央输出的数字化噪声序列分组,每相邻的两位为一组,对每个分组进行判断,如果是\"00’和\"11’则丢弃,如果是\"01’则输出\"1’,如果是“10’则输出“0’.冯诺依曼校正器适用于 1出现概率固定，且输出的随机数序列是不相关的随机数生成模块。采用这种后处理方法需要保证随机数生成的速率。",
+        "options": "A: 输入序列是统计独立的\nB: 输出速率是稳定的\nC: 输入序列会被压缩输出\nD: 输入序列是不均衡的",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5521,
+            "name": "输入序列是统计独立的",
+            "isAnswer": 0
+          },
+          {
+            "id": 5522,
+            "name": "输出速率是稳定的",
+            "isAnswer": 1
+          },
+          {
+            "id": 5523,
+            "name": "输入序列会被压缩输出",
+            "isAnswer": 0
+          },
+          {
+            "id": 5524,
+            "name": "输入序列是不均衡的",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1604,
+        "mark": "Q01604",
+        "name": "GM/T0005《随机性检测规范》中，关于检测原理以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "0005-2112《随机数检测规范》A5.14.1Maurer通用统计检测待检测是否可被无损压缩；;B“重叠子序列检测”检测待检序列中m位可重叠子序列的每一种模式的个数是否接近。对随机序列来说,位可重叠子序列的每一种模式出现的概率应该均等；C“扑克检测”长度为m的子序列有2”种。以此长度划分待检序列,检测子序列的个数是否接近；D“矩阵秩检测”由待检序列的给定长度子序列构造矩阵，检测所构造矩阵行或列之间的线性独立性。",
+        "options": "A: “Maurer通用统计检测”用于检测待检序列能否被无损压缩，如果待检序列能被显著地压缩，那么就认为该序列是不随机的\nB: “重叠子序列检测”通过比较m位可重叠子序列模式的频数和 m+1位可重叠子序列模式的频数来检测其随机性\nC: “扑克检测”用于检测待检序列中m位非重叠子序列的每一种模式的个数是否接近\nD: “矩阵秩检测”用于检测待检序列中给定长度的子序列之间的线性独立性",
+        "answer": "ACD",
+        "categoryId": 41,
+        "category": "GM-T0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 5525,
+            "name": "“Maurer通用统计检测”用于检测待检序列能否被无损压缩，如果待检序列能被显著地压缩，那么就认为该序列是不随机的",
+            "isAnswer": 1
+          },
+          {
+            "id": 5526,
+            "name": "“重叠子序列检测”通过比较m位可重叠子序列模式的频数和 m+1位可重叠子序列模式的频数来检测其随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5527,
+            "name": "“扑克检测”用于检测待检序列中m位非重叠子序列的每一种模式的个数是否接近",
+            "isAnswer": 1
+          },
+          {
+            "id": 5528,
+            "name": "“矩阵秩检测”用于检测待检序列中给定长度的子序列之间的线性独立性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1605,
+        "mark": "Q01605",
+        "name": "根据GM/T0005《随机性检测规范》，若指定样本数量是1000，以下通过测试的组是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "当样本数量为1000个时，如果通过的样本个数不小于 981，则随机数发生器通过此项检测，否则未通过此项检测",
+        "options": "A: 通过样本数量是970\nB: 通过样本数量是975\nC: 通过样本数量是981\nD: 通过样本数量是985",
+        "answer": "CD",
+        "categoryId": 41,
+        "category": "GM-T0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 5529,
+            "name": "通过样本数量是970",
+            "isAnswer": 0
+          },
+          {
+            "id": 5530,
+            "name": "通过样本数量是975",
+            "isAnswer": 0
+          },
+          {
+            "id": 5531,
+            "name": "通过样本数量是981",
+            "isAnswer": 1
+          },
+          {
+            "id": 5532,
+            "name": "通过样本数量是985",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1606,
+        "mark": "Q01606",
+        "name": "以下会用到随机数的场景有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 生成初始化向量（IV）\nB: 生成对称密钥\nC: 生成密钥对\nD: 生成nonce",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5533,
+            "name": "生成初始化向量（IV）",
+            "isAnswer": 1
+          },
+          {
+            "id": 5534,
+            "name": "生成对称密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5535,
+            "name": "生成密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 5536,
+            "name": "生成nonce",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1607,
+        "mark": "Q01607",
+        "name": "GM/T0005《随机性检测规范》中，“块内频数检测”用于检测待检序列中0和1的个数是否相近。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "块内频数检测原理：m位子序列1的个数是否接近m/2；单比特频数检测原理：检测待检序列中0和1的个数是否接近。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 41,
+        "category": "GM-T0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 5537,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5538,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1608,
+        "mark": "Q01608",
+        "name": "GM/T0005《随机性检测规范》中，“离散傅立叶检测”用于检测待检序列进行傅立叶变换后得到不正常的峰值个数是否超过了允许值。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 41,
+        "category": "GM-T0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 5539,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5540,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1609,
+        "mark": "Q01609",
+        "name": "对称加密算法和密码杂凑算法具有混淆和扩散的特性，数据经过其处理后，将呈现非常良好的随机特性，因此很多时候，它们可以单独使用以产生真随机数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5541,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5542,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1610,
+        "mark": "Q01610",
+        "name": "伪随机数生成器产生的序列不一定具备不可预测性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5543,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5544,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1611,
+        "mark": "Q01611",
+        "name": "随机数一定是不可预测的，所以由随机数发生器产生的随机数不会出现连续多个'0'的情况。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5545,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5546,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1612,
+        "mark": "Q01612",
+        "name": "SM2签名算法用到的随机数不可泄露，但可以重复使用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5547,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5548,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1613,
+        "mark": "Q01613",
+        "name": "随机数发生器输出的必须是熵源产生的直接结果，不能经过后处理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "熵源是软件随机数发生器随机性的来源,为了保障软件随机数发生器的可靠性，建议随机性来源不少于３种",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5549,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5550,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1614,
+        "mark": "Q01614",
+        "name": "软件密码模块（或混合密码模块的软件部件）中的随机数发生器部件，可以单独作为软件密码模块，也可以作为软件密码模块（或混合密码模块的软件部分）的一部分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5551,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5552,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1615,
+        "mark": "Q01615",
+        "name": "下列需要由双方或多方共同提供信息建立起共享会话密钥的协议是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥建立(交换、分配)协议: 在两个通信实体之间建立共享密钥 认证的密钥建立(交换、分配)协议: 在互证身份的基础上,两个通信实体建立共享密钥；",
+        "options": "A: 密钥建立协议\nB: 密钥传输协议\nC: 密钥共享协议\nD: 密钥协商协议",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5553,
+            "name": "密钥建立协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5554,
+            "name": "密钥传输协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5555,
+            "name": "密钥共享协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5556,
+            "name": "密钥协商协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1616,
+        "mark": "Q01616",
+        "name": "以下密钥建立方式，如果长期密钥泄露，将会导致之前协商的会话密钥也被泄露的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "Diffie-Hellman:一种确保共享KEY安全穿越不安全网络的方法;MQV是在DH协议的基础上，在交互过程中使用了双方的公钥信息，只有拥有相应私钥的用户才能计算出与对方相同的会话密钥。该协议使用椭圆曲线加法群作为基本的计算群。",
+        "options": "A: DH协议\nB: MQV协议\nC: ECDH协议\nD: 数字信封技术",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5557,
+            "name": "DH协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 5558,
+            "name": "MQV协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5559,
+            "name": "ECDH协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5560,
+            "name": "数字信封技术",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1617,
+        "mark": "Q01617",
+        "name": "如果有6个成员组成的团体希望互相通信，那么在点到点的对称密钥分发结构中，需要人工分发密钥加密密钥（KEK）的数量为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "非对称密钥系统所需的密钥数=人数*2\n对称算法 所需的密钥数=人数*（人数-1）/2",
+        "options": "A: 18\nB: 3\nC: 15\nD: 18",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5561,
+            "name": "18",
+            "isAnswer": 0
+          },
+          {
+            "id": 5562,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 5563,
+            "name": "15",
+            "isAnswer": 1
+          },
+          {
+            "id": 5564,
+            "name": "18",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1618,
+        "mark": "Q01618",
+        "name": "如果有6个成员组成的团体希望互相通信，那么在在基于密钥中心的对称密钥分发结构中，需要人工分发KEK的数量为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对称密钥的分发的两种结构：点对点结构、基于密钥中心\n为解决点对点结构中大量KEK分发困难的问题，在密钥加密密钥分发结构中引入了密钥中心，这就是第二类结构。在这类结构中，每个通信方和密钥中心共享一个人工分发的KEK，但是通信方之间无共享的KEK。因此，对于一个由n个成员组成的团体，人工分发的K数量仅为n。",
+        "options": "A: 5\nB: 8\nC: 6\nD: 15",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5565,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 5566,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 5567,
+            "name": "6",
+            "isAnswer": 1
+          },
+          {
+            "id": 5568,
+            "name": "15",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1619,
+        "mark": "Q01619",
+        "name": "在密钥分发场景中，常见做法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 人工传递\nB: 知识拆分\nC: 通过密钥加密密钥（KEK）加密传输\nD: 数字信封",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5569,
+            "name": "人工传递",
+            "isAnswer": 1
+          },
+          {
+            "id": 5570,
+            "name": "知识拆分",
+            "isAnswer": 1
+          },
+          {
+            "id": 5571,
+            "name": "通过密钥加密密钥（KEK）加密传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 5572,
+            "name": "数字信封",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1620,
+        "mark": "Q01620",
+        "name": "以下哪些密码系统的参数应该与密钥一样进行保护（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4加密过程中的轮密钥\nB: 密码算法中随机数发生器的内部状态\nC: 椭圆曲线密码体制所使用的域的参数\nD: SM2密钥交换临时产生的随机数",
+        "answer": "ABD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5573,
+            "name": "SM4加密过程中的轮密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5574,
+            "name": "密码算法中随机数发生器的内部状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 5575,
+            "name": "椭圆曲线密码体制所使用的域的参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 5576,
+            "name": "SM2密钥交换临时产生的随机数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1621,
+        "mark": "Q01621",
+        "name": "RC4是一个典型的基于非线性数组变换的序列密码。为了保证安全的强度，要求至少使用64位密钥，以防止穷举搜索攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "没有任何的分析对于密钥长度达到128位的RC4有效",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5577,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5578,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1622,
+        "mark": "Q01622",
+        "name": "签名私钥和加密私钥都应及时进行归档。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "不同用途的密钥对密钥的要求互不相同。比如，加密密钥对可能会将其私钥归档以解密历史数据，而签名密钥对的私钥在其生命周期结束时应当立即销毁;如果一个密钥对同时用作加密和签名，将会产生矛盾。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5579,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5580,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1623,
+        "mark": "Q01623",
+        "name": "密钥分散是上级的密钥与本级的特征相结合形成本级的密钥，其基本思想是用密钥来保护密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5581,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5582,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1624,
+        "mark": "Q01624",
+        "name": "有中心的密钥分发模式中，会话密钥可以由（）生成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 通信发起方\nB: 认证服务器\nC: 代理服务器\nD: 密钥分发中心KDC",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5583,
+            "name": "通信发起方",
+            "isAnswer": 1
+          },
+          {
+            "id": 5584,
+            "name": "认证服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 5585,
+            "name": "代理服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 5586,
+            "name": "密钥分发中心KDC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1625,
+        "mark": "Q01625",
+        "name": "以点对点密钥分发协议为例，在一个有n个用户的系统中，需要保存n(n-1)个密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "应该是n(n-1)/2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5587,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5588,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1626,
+        "mark": "Q01626",
+        "name": "假设某公司的董事会想保护产品的配方，该公司总裁应该能够在需要时拿到配方，但在紧急的情况下，12位董事会成员中的任意7位也可以揭开配方。在密码学上，解决这类问题的技术称为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥托管技术\nB: 门限密钥协商技术\nC: 密钥分发技术\nD: 门限秘密共享技术",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5589,
+            "name": "密钥托管技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 5590,
+            "name": "门限密钥协商技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 5591,
+            "name": "密钥分发技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 5592,
+            "name": "门限秘密共享技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1627,
+        "mark": "Q01627",
+        "name": "密钥管理负责从初始产生到最终销毁的整个过程，通常包括密钥的生成、（）、分发、使用、备份与恢复、更新、撤销和销毁等内容。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥管理负责密钥从产生到最终销毁的整个过程,包括密钥的生成、存储、分发、使用、备份/恢复、更新、撤销和销毁等。 ",
+        "options": "A: 交换\nB: 存储\nC: 延续\nD: 删除",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5593,
+            "name": "交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 5594,
+            "name": "存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 5595,
+            "name": "延续",
+            "isAnswer": 0
+          },
+          {
+            "id": 5596,
+            "name": "删除",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1628,
+        "mark": "Q01628",
+        "name": "通过密钥生成器生成的密钥要确保它的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可重复性\nB: 不可重复性\nC: 不可预测性\nD: 抗抵赖性",
+        "answer": "BC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5597,
+            "name": "可重复性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5598,
+            "name": "不可重复性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5599,
+            "name": "不可预测性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5600,
+            "name": "抗抵赖性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1629,
+        "mark": "Q01629",
+        "name": "下面关于密钥管理的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非对称密钥中的公钥不需要机密性保护，但应该考虑完整性保护\nB: 密钥分发包括人工方式和在线方式\nC: 密钥管理技术可包括：对称密钥管理和非对称密钥管理\nD: 密钥安全性应综合密钥空间、密钥使用时长等因素",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5601,
+            "name": "非对称密钥中的公钥不需要机密性保护，但应该考虑完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 5602,
+            "name": "密钥分发包括人工方式和在线方式",
+            "isAnswer": 1
+          },
+          {
+            "id": 5603,
+            "name": "密钥管理技术可包括：对称密钥管理和非对称密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 5604,
+            "name": "密钥安全性应综合密钥空间、密钥使用时长等因素",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1630,
+        "mark": "Q01630",
+        "name": "以下关于密钥派生的说法正确的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "口令派生一般多个人参与，一般作为根密钥或者区域密钥存在，不会做会话密钥。常见的用HMAC算法派生。CMAC算法一般用于消息认证码，对于密钥派生未查询到相关论文。口令派生这种密钥派生方式不推荐使用,尤其不能用于网络通信数据的保护,仅在某些特定环境(如加密存储设备)中使用，排除B密钥派生算法简单分为两种：。从一个密钥派生出一个或多个新的密钥:HKDF(HMAC-basedkeyderivation),基于HMAC的密钥派生算法；。从一个密码派生出一个或多个密钥:PBKDF2、Bcrypt、Scrypt、Argjon2",
+        "options": "A: 从口令派生密钥可用于加密存储设备\nB: 从口令派生密钥可用于网络通信数据保护\nC: 可以基于HMAC算法实现\nD: 可以基于CMAC算法实现",
+        "answer": "AC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5605,
+            "name": "从口令派生密钥可用于加密存储设备",
+            "isAnswer": 1
+          },
+          {
+            "id": 5606,
+            "name": "从口令派生密钥可用于网络通信数据保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 5607,
+            "name": "可以基于HMAC算法实现",
+            "isAnswer": 1
+          },
+          {
+            "id": 5608,
+            "name": "可以基于CMAC算法实现",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1631,
+        "mark": "Q01631",
+        "name": "密钥管理就是在授权各方之间实现密钥关系的建立和维护的一整套技术和程序，只要密钥管理策略是安全的，那么就不会发生密钥泄露等问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5609,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5610,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1632,
+        "mark": "Q01632",
+        "name": "现代密码体制要求密码算法是可以公开评估的，整个密码系统的安全性并不取决对密码算法的保密或者是对密码设备等保护，决定整个密码体制安全性的因素是密钥的保密性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5611,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5612,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1633,
+        "mark": "Q01633",
+        "name": "密钥管理遵循“木桶”原理，即密钥的安全性是由密钥整个阶段中安全性最低的阶段决定的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5613,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5614,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1634,
+        "mark": "Q01634",
+        "name": "信息系统中的密钥在其生命周期内涉及到生成、存储、导入和导出、分发、使用、备份和恢复、公开、销毁等环节。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5615,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5616,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1635,
+        "mark": "Q01635",
+        "name": "并非所有的密钥都需要存储，一些临时密钥或一次一密的密钥在使用完就要进行销毁。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5617,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5618,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1636,
+        "mark": "Q01636",
+        "name": "任何密钥的使用都应遵循密钥的生存周期,绝不能超期使用,这是因为密钥使用时间越长,重复几率越大，外泄可能性越大，被破译的危险性就越大。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5619,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5620,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1637,
+        "mark": "Q01637",
+        "name": "会话密钥可由通信双方协商得到，也可由密钥分发中心分配。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5621,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5622,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1638,
+        "mark": "Q01638",
+        "name": "按照是否需要第三方可信机构来分,秘密密钥分发分为无中心的密钥分发和有中心的密钥分发两种方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5623,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5624,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1639,
+        "mark": "Q01639",
+        "name": "密钥协商的目的是通信双方在网络中通过交换信息生成一个双方共享的会话密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥协商目的是通信双方在网络中通过交换信息来生成一个双方共享的会话密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5625,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5626,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1640,
+        "mark": "Q01640",
+        "name": "密钥管理最小权利策略是指分配给用户进行某一事物处理所需的最小的密钥集合。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥管理的原则\n(1)明确密钥管理的策略和机制: 策略是密管理系统的高级指导，而机制是实现和执行策略的具体技术与方法\n(2)全面安全原则:必须在密钥的产生、存储、分发、装入、使用、备份、更换和销毁等全过程中对密钥采取妥善的安全管理(3)最小权利原则: 指只分配给用户进行某一事务处理所需的最小的密钥集合。\n(4)责任分离原则: 指一个钥应当专职一种功能，不要让一个密钥兼任几种功能(5)密销分级原则:指对于一个大的系统，所需要的密钥的种类和数量都很多，根据密钥的职责和重要性，把密钥划分为几个级别。(6)密更换原则: 指密必须按时更换。否则，即使采用很强的密码算法，只要攻击者截获足够多的密文，密钥被破译的可能性就非常大。\n(7)密钥应有足够的长度: 密码安全的一个必要条件密有足够的长度\n(8)密体制不同，密钥管理也不相同:传统密码体制与公开密密码体制是性质不同的两种密码，因此在密钥管理方面有很大的不司。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5627,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5628,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1641,
+        "mark": "Q01641",
+        "name": "在密码算法强度足够大的情况下，密钥可以不用更新。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5629,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5630,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1642,
+        "mark": "Q01642",
+        "name": "GM/Z4001《密码术语》中，密钥全生命周期包括（）等。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥产生\nB: 密钥存储\nC: 密钥更新\nD: 密钥分量",
+        "answer": "ABC",
+        "categoryId": 42,
+        "category": "GM-Z4001《密码术语》",
+        "optionsList": [
+          {
+            "id": 5631,
+            "name": "密钥产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 5632,
+            "name": "密钥存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 5633,
+            "name": "密钥更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 5634,
+            "name": "密钥分量",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1643,
+        "mark": "Q01643",
+        "name": "数字签名使用密码杂凑函数预先处理消息，可以（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字签名是使用私钥对签名数据进行加密，所以签名数据越短签名速度越快",
+        "options": "A: 防范伪造攻击\nB: 提高签名的计算速度\nC: 缩小待签名消息的长度\nD: 提高签名验证的速度",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5635,
+            "name": "防范伪造攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5636,
+            "name": "提高签名的计算速度",
+            "isAnswer": 1
+          },
+          {
+            "id": 5637,
+            "name": "缩小待签名消息的长度",
+            "isAnswer": 1
+          },
+          {
+            "id": 5638,
+            "name": "提高签名验证的速度",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1644,
+        "mark": "Q01644",
+        "name": "签名者无法知道所签消息的具体内容，即使后来签名者见到这个签名时，也不能确定当时签名的行为，这种签名称为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 代理签名\nB: 群签名\nC: 多重签名\nD: 盲签名",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5639,
+            "name": "代理签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5640,
+            "name": "群签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5641,
+            "name": "多重签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5642,
+            "name": "盲签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1645,
+        "mark": "Q01645",
+        "name": "一个数字签名体制包含的内容，说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 包含加密和解密两个方面\nB: 包含加密和认证两个方面\nC: 包含签名和验证签名两个方面\nD: 包含认证和身份识别两个方面",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5643,
+            "name": "包含加密和解密两个方面",
+            "isAnswer": 0
+          },
+          {
+            "id": 5644,
+            "name": "包含加密和认证两个方面",
+            "isAnswer": 0
+          },
+          {
+            "id": 5645,
+            "name": "包含签名和验证签名两个方面",
+            "isAnswer": 1
+          },
+          {
+            "id": 5646,
+            "name": "包含认证和身份识别两个方面",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1646,
+        "mark": "Q01646",
+        "name": "关于数字签名，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名是在所传输的数据后附加上一段和传输数据毫无关系的数字信息\nB: 数字签名能够解决数据的加密传输，即安全传输问题\nC: 数字签名一般采用对称加密机制\nD: 数字签名能够解决篡改、伪造等安全性问题",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5647,
+            "name": "数字签名是在所传输的数据后附加上一段和传输数据毫无关系的数字信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 5648,
+            "name": "数字签名能够解决数据的加密传输，即安全传输问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5649,
+            "name": "数字签名一般采用对称加密机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 5650,
+            "name": "数字签名能够解决篡改、伪造等安全性问题",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1647,
+        "mark": "Q01647",
+        "name": "下面对于数字签名的描述不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名是可信的\nB: 数字签名是不可抵赖的\nC: 数字签名是可伪造的\nD: 数字签名是不可伪造的",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5651,
+            "name": "数字签名是可信的",
+            "isAnswer": 0
+          },
+          {
+            "id": 5652,
+            "name": "数字签名是不可抵赖的",
+            "isAnswer": 0
+          },
+          {
+            "id": 5653,
+            "name": "数字签名是可伪造的",
+            "isAnswer": 1
+          },
+          {
+            "id": 5654,
+            "name": "数字签名是不可伪造的",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1648,
+        "mark": "Q01648",
+        "name": "下面的说法中错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称密码系统的加密密钥和解密密钥相同\nB: PKI系统的加密密钥和解密密钥不同\nC: 数字签名之前要先对消息或报文做摘要\nD: 数字签名系统一定具有数据加密功能",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5655,
+            "name": "对称密码系统的加密密钥和解密密钥相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 5656,
+            "name": "PKI系统的加密密钥和解密密钥不同",
+            "isAnswer": 0
+          },
+          {
+            "id": 5657,
+            "name": "数字签名之前要先对消息或报文做摘要",
+            "isAnswer": 0
+          },
+          {
+            "id": 5658,
+            "name": "数字签名系统一定具有数据加密功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1649,
+        "mark": "Q01649",
+        "name": "下面有关盲签名说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "盲签名允许消息者先将消息盲化，而后让签名者对盲化的消息进行签名，最后消息拥有者对签字除去盲因子，得到签名者关于原消息的签名。盲签名就是接收者在不让签名者获取所签署消息具体内容的情况下所采取的一种特殊的数字签名技术，它除了满足一般的数字签名条件外，还必须满足下面的两条性质：\n1. 签名者对其所签署的消息是不可见的，即签名者不知道他所签署消息的具体内容。\n2. 签名消息不可追踪，即当签名消息被公布后，签名者无法知道这是他哪次的签署的。",
+        "options": "A: 消息的内容对签名者是不可见的\nB: 在签名被公开后，签名消息一定可追踪\nC: 消息的盲化处理由消息拥有者完成\nD: 满足不可否认性",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5659,
+            "name": "消息的内容对签名者是不可见的",
+            "isAnswer": 0
+          },
+          {
+            "id": 5660,
+            "name": "在签名被公开后，签名消息一定可追踪",
+            "isAnswer": 1
+          },
+          {
+            "id": 5661,
+            "name": "消息的盲化处理由消息拥有者完成",
+            "isAnswer": 0
+          },
+          {
+            "id": 5662,
+            "name": "满足不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1650,
+        "mark": "Q01650",
+        "name": "下面有关群签名说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "群签名有如下几个特点:\n1、只有群中成员能够代表群体签名(群特性);\n2、接收者可以用公钥验证群签名 (验证简单性)\n3、接收者不能知道由群体中哪个成员所签(无条件匿名保护) ;\n4、发生争议时，群体中的成员或可信赖机构可以识别签名者 (可追查性)。",
+        "options": "A: 只有群成员能代表这个群组对消息签名\nB: 验证者可以确认数字签名来自于该群组\nC: 验证者能够确认数字签名是哪个成员所签\nD: 借助于可信机构可以识别出签名是哪个签名人所为",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5663,
+            "name": "只有群成员能代表这个群组对消息签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5664,
+            "name": "验证者可以确认数字签名来自于该群组",
+            "isAnswer": 0
+          },
+          {
+            "id": 5665,
+            "name": "验证者能够确认数字签名是哪个成员所签",
+            "isAnswer": 1
+          },
+          {
+            "id": 5666,
+            "name": "借助于可信机构可以识别出签名是哪个签名人所为",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1651,
+        "mark": "Q01651",
+        "name": "与RSA算法相比，DSS（数字签名标准）不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名\nB: 鉴别机制\nC: 加密机制\nD: 数据完整性",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5667,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5668,
+            "name": "鉴别机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 5669,
+            "name": "加密机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 5670,
+            "name": "数据完整性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1652,
+        "mark": "Q01652",
+        "name": "签名者把他的签名权授给某个人，这个人代表原始签名者进行签名，这种签名称为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "代理签名就是指在一个代理签名方案中，一个被指定的代理签名者可以代表原始签名者生成有效的签名。",
+        "options": "A: 代理签名\nB: 群签名\nC: 多重签名\nD: 盲签名",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5671,
+            "name": "代理签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5672,
+            "name": "群签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5673,
+            "name": "多重签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5674,
+            "name": "盲签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1653,
+        "mark": "Q01653",
+        "name": "关于消息认证，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可以验证消息来源\nB: 可以验证消息的完整性\nC: 可以验证消息的真实性\nD: 可以加密消息",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5675,
+            "name": "可以验证消息来源",
+            "isAnswer": 1
+          },
+          {
+            "id": 5676,
+            "name": "可以验证消息的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5677,
+            "name": "可以验证消息的真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5678,
+            "name": "可以加密消息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1654,
+        "mark": "Q01654",
+        "name": "环签名(ringsignature)是一种（）方案，是一种简化的群签名,环签名中只有环成员没有管理者,不需要环成员间的合作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "环签名(ring signature)是一种数字签名方案，最初由Rivest等人提出，环签名是一种简化的群签名,环签名中只有环成员没有管理者,不需要环成员间的合作。",
+        "options": "A: 加密\nB: 数字签名\nC: 数字认证\nD: 秘密共享",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5679,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5680,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5681,
+            "name": "数字认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 5682,
+            "name": "秘密共享",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1655,
+        "mark": "Q01655",
+        "name": "可以构造环签名的我国标准算法是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5683,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 5684,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 5685,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 5686,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1656,
+        "mark": "Q01656",
+        "name": "GB/T17903《信息技术安全技术抗抵赖》提供的抗抵赖机制可用于如下阶段的抗抵赖（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《信息技术 安全技术 抗抵赖 第1部分：概述》\n规定了抗抵赖机制的一般模型，可作为本系列标准其他几部分中规定的使用密码技术的抗抵赖机制的一般模型。GB/T 17903提供的抗抵赖机制可用于1）数据生成；2）证据传输、存储和检索；3）证据验证阶段饿的抗抵赖。",
+        "options": "A: 证据生成\nB: 证据传输、存储和检索\nC: 证据验证\nD: 争议仲裁",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5687,
+            "name": "证据生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5688,
+            "name": "证据传输、存储和检索",
+            "isAnswer": 1
+          },
+          {
+            "id": 5689,
+            "name": "证据验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5690,
+            "name": "争议仲裁",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1657,
+        "mark": "Q01657",
+        "name": "关于SM9数字签名算法以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于椭圆曲线双线性对实现\nB: 签名之前需要对待签消息进行压缩\nC: 使用主私钥对待签消息进行签名\nD: 可通过签名者标识和其他信息对签名进行验证",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5691,
+            "name": "基于椭圆曲线双线性对实现",
+            "isAnswer": 0
+          },
+          {
+            "id": 5692,
+            "name": "签名之前需要对待签消息进行压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 5693,
+            "name": "使用主私钥对待签消息进行签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5694,
+            "name": "可通过签名者标识和其他信息对签名进行验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1658,
+        "mark": "Q01658",
+        "name": "签名者无法知道所签消息的具体内容，即使后来签名者见到这个签名时，也不能确定当时签名的行为，这种签名称为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 代理签名\nB: 群签名\nC: 多重签名\nD: 盲签名",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5695,
+            "name": "代理签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5696,
+            "name": "群签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5697,
+            "name": "多重签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5698,
+            "name": "盲签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1659,
+        "mark": "Q01659",
+        "name": "下列方法通常用来实现抗抵赖性的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密\nB: 数字签名\nC: 时间戳\nD: 哈希值",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5699,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5700,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5701,
+            "name": "时间戳",
+            "isAnswer": 0
+          },
+          {
+            "id": 5702,
+            "name": "哈希值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1660,
+        "mark": "Q01660",
+        "name": "下列不属于数字签名所能实现的安全保证的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 保密通信\nB: 防抵赖\nC: 防冒充\nD: 防伪造",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5703,
+            "name": "保密通信",
+            "isAnswer": 1
+          },
+          {
+            "id": 5704,
+            "name": "防抵赖",
+            "isAnswer": 0
+          },
+          {
+            "id": 5705,
+            "name": "防冒充",
+            "isAnswer": 0
+          },
+          {
+            "id": 5706,
+            "name": "防伪造",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1661,
+        "mark": "Q01661",
+        "name": "完整的数字签名过程包括（）过程。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密\nB: 解密\nC: 签名\nD: 验证",
+        "answer": "CD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5707,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5708,
+            "name": "解密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5709,
+            "name": "签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5710,
+            "name": "验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1662,
+        "mark": "Q01662",
+        "name": "现代密码学中很多应用包含散列运算，下面应用中包含散列运算的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 消息机密性\nB: 消息完整性\nC: 消息认证码\nD: 数字签名",
+        "answer": "BCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5711,
+            "name": "消息机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5712,
+            "name": "消息完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5713,
+            "name": "消息认证码",
+            "isAnswer": 1
+          },
+          {
+            "id": 5714,
+            "name": "数字签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1663,
+        "mark": "Q01663",
+        "name": "盲签名与普通签名相比，其显著特点为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "盲签名是指签名人员虽然对某个消息签了名,但他并不知道所签消息的具体内容,也就是说对签名人而言,消息被盲化处理过。盲签名的消息，签名者无法跟踪签名。",
+        "options": "A: 签名者是用自己的公钥进行签名\nB: 签名者不知道所签署的数据内容\nC: 签名者先签名，然后再加密自己的签名，从而达到隐藏签名的目的\nD: 在签名被接收者泄露后，签名者不能跟踪签名",
+        "answer": "BD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5715,
+            "name": "签名者是用自己的公钥进行签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5716,
+            "name": "签名者不知道所签署的数据内容",
+            "isAnswer": 1
+          },
+          {
+            "id": 5717,
+            "name": "签名者先签名，然后再加密自己的签名，从而达到隐藏签名的目的",
+            "isAnswer": 0
+          },
+          {
+            "id": 5718,
+            "name": "在签名被接收者泄露后，签名者不能跟踪签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1664,
+        "mark": "Q01664",
+        "name": "数字签名应该具有的特征有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "签名无机密性要求。",
+        "options": "A: 不可伪造\nB: 不可泄露\nC: 不可改变\nD: 不可否认",
+        "answer": "ACD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5719,
+            "name": "不可伪造",
+            "isAnswer": 1
+          },
+          {
+            "id": 5720,
+            "name": "不可泄露",
+            "isAnswer": 0
+          },
+          {
+            "id": 5721,
+            "name": "不可改变",
+            "isAnswer": 1
+          },
+          {
+            "id": 5722,
+            "name": "不可否认",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1665,
+        "mark": "Q01665",
+        "name": "下列方法可用于消息认证是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "单纯的杂凑函数无法实现认证功能。",
+        "options": "A: 消息认证码（MAC）\nB: 数字签名\nC: 杂凑函数\nD: 信息隐藏",
+        "answer": "AB",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5723,
+            "name": "消息认证码（MAC）",
+            "isAnswer": 1
+          },
+          {
+            "id": 5724,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5725,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 5726,
+            "name": "信息隐藏",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1666,
+        "mark": "Q01666",
+        "name": "根据仲裁的参与情况可将数字签名分为两种类型：真实签名和仲裁签名。仲裁签名在实现的过程中一直需要仲裁的参与，也就是说在签名算法的实现过程中需要利用仲裁的“可信性”作为算法的一部分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "分为两种：直接数字签名和基于仲裁的数字签名。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5727,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5728,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1667,
+        "mark": "Q01667",
+        "name": "消息认证码（MAC）具有认证功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5729,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5730,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1668,
+        "mark": "Q01668",
+        "name": "群签名中任意群成员可代表整个群组对消息签名。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "群签名有如下几个特点:\n1、只有群中成员能够代表群体签名(群特性);\n2、接收者可以用公钥验证群签名 (验证简单性)\n3、接收者不能知道由群体中哪个成员所签(无条件匿名保护) ;\n4、发生争议时，群体中的成员或可信赖机构可以识别签名者 (可追查性)。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5731,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5732,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1669,
+        "mark": "Q01669",
+        "name": "下列哪些是公钥基础设施PKI的常见部件（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "常见的没有KDC",
+        "options": "A: CA中心\nB: 证书库\nC: 证书撤销管理系统\nD: 密钥分发中心KDC",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5733,
+            "name": "CA中心",
+            "isAnswer": 1
+          },
+          {
+            "id": 5734,
+            "name": "证书库",
+            "isAnswer": 1
+          },
+          {
+            "id": 5735,
+            "name": "证书撤销管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 5736,
+            "name": "密钥分发中心KDC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1670,
+        "mark": "Q01670",
+        "name": "以下哪些是数字证书的构成要素（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书颁发者\nB: 密钥用法\nC: 签发时间\nD: 私钥",
+        "answer": "AB",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5737,
+            "name": "证书颁发者",
+            "isAnswer": 1
+          },
+          {
+            "id": 5738,
+            "name": "密钥用法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5739,
+            "name": "签发时间",
+            "isAnswer": 0
+          },
+          {
+            "id": 5740,
+            "name": "私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1671,
+        "mark": "Q01671",
+        "name": "我国双证书体系中包括签名证书和加密证书，依据GM/T0015《基于SM2密码算法的数字证书格式规范》，其中加密证书可用于（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "加密证书不能用于签名。",
+        "options": "A: 数据加密\nB: 密钥加密\nC: 数字签名\nD: 密钥协商",
+        "answer": "ABD",
+        "categoryId": 43,
+        "category": "GM-T0015《基于SM2密码算法的数字证书格式规范》",
+        "optionsList": [
+          {
+            "id": 5741,
+            "name": "数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 5742,
+            "name": "密钥加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 5743,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5744,
+            "name": "密钥协商",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1672,
+        "mark": "Q01672",
+        "name": "下列关于数字证书和公钥基础设施PKI的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书是CA机构将用户的公钥进行加密之后的产物\nB: 要确认证书中所包含的公钥是否合法，需要得到CA机构的公钥\nC: 世界上颁发的所有证书，沿着CA机构的层级关系都能够找到唯一的根CA\nD: 用户发现自己的私钥泄露之后，需要联系CA机构申请证书撤销",
+        "answer": "BD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5745,
+            "name": "证书是CA机构将用户的公钥进行加密之后的产物",
+            "isAnswer": 0
+          },
+          {
+            "id": 5746,
+            "name": "要确认证书中所包含的公钥是否合法，需要得到CA机构的公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5747,
+            "name": "世界上颁发的所有证书，沿着CA机构的层级关系都能够找到唯一的根CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 5748,
+            "name": "用户发现自己的私钥泄露之后，需要联系CA机构申请证书撤销",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1673,
+        "mark": "Q01673",
+        "name": "PKI体系所使用数字证书的格式标准是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA\nB: PGP\nC: X.509\nD: ECC",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5749,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 5750,
+            "name": "PGP",
+            "isAnswer": 0
+          },
+          {
+            "id": 5751,
+            "name": "X.509",
+            "isAnswer": 1
+          },
+          {
+            "id": 5752,
+            "name": "ECC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1674,
+        "mark": "Q01674",
+        "name": "PKI是（）的简称。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Private KeyInfrastructure\nB: Public KeyInfrastructure\nC: Public Key Institute\nD: Private Key Institute",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5753,
+            "name": "Private KeyInfrastructure",
+            "isAnswer": 0
+          },
+          {
+            "id": 5754,
+            "name": "Public KeyInfrastructure",
+            "isAnswer": 1
+          },
+          {
+            "id": 5755,
+            "name": "Public Key Institute",
+            "isAnswer": 0
+          },
+          {
+            "id": 5756,
+            "name": "Private Key Institute",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1675,
+        "mark": "Q01675",
+        "name": "证书的生命周期包括以下哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书申请\nB: 证书生成\nC: 证书存储\nD: 证书撤销",
+        "answer": "ABD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5757,
+            "name": "证书申请",
+            "isAnswer": 1
+          },
+          {
+            "id": 5758,
+            "name": "证书生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5759,
+            "name": "证书存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 5760,
+            "name": "证书撤销",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1676,
+        "mark": "Q01676",
+        "name": "从密钥用途上来分，数字证书可以分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "我国实行双证书PKI体系",
+        "options": "A: 加密证书\nB: 个人证书\nC: 签名证书\nD: 公共证书",
+        "answer": "AC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5761,
+            "name": "加密证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 5762,
+            "name": "个人证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 5763,
+            "name": "签名证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 5764,
+            "name": "公共证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1677,
+        "mark": "Q01677",
+        "name": "数字证书的申请方式有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "0034-5.2.2.1证书申请C、D为捏造的干扰项",
+        "options": "A: 在线申请\nB: 离线申请\nC: 普通申请\nD: 贵宾申请",
+        "answer": "AB",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5765,
+            "name": "在线申请",
+            "isAnswer": 1
+          },
+          {
+            "id": 5766,
+            "name": "离线申请",
+            "isAnswer": 1
+          },
+          {
+            "id": 5767,
+            "name": "普通申请",
+            "isAnswer": 0
+          },
+          {
+            "id": 5768,
+            "name": "贵宾申请",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1678,
+        "mark": "Q01678",
+        "name": "我国PKI的部件主要包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 签发证书的证书机构CA\nB: 登记证书的注册机构RA\nC: 存储和发布证书的电子目录\nD: 密钥管理系统KM",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5769,
+            "name": "签发证书的证书机构CA",
+            "isAnswer": 1
+          },
+          {
+            "id": 5770,
+            "name": "登记证书的注册机构RA",
+            "isAnswer": 1
+          },
+          {
+            "id": 5771,
+            "name": "存储和发布证书的电子目录",
+            "isAnswer": 1
+          },
+          {
+            "id": 5772,
+            "name": "密钥管理系统KM",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1679,
+        "mark": "Q01679",
+        "name": "下面哪个格式描述了证书请求语法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "PKCS#1:定义RSA公开密钥算法加密和签名机制，主要用于组织PKCS#7中所描述的数字签名和数字信封[22.\nPKCS#3:定义Diffie-Hellman密铜交换协议[23]。\nPKCS#5:描述一种利用从口令派生出来的安全密钥加密字符串的方法。使用MD2或MD5 从口令中派生密钥，并采用DES-CBC模加密。主要用于加密从一个计算机传送到另一个计算机的私人密钥，不能用于加密消息[24]。PKCS#6: 描述了公钥证书的标准语法，主要描述X.509证书的扩展格式[25]。PKCS#7:定义一种通用的消息语法，包括数字签名和加密等用于增强的加密机制，PKCS#7与PEM兼容，所以不需其他密码操作，就可以将加密的消息转换成PEM消息[26]。\nPKCS#8: 描述私有密钥信息格式，该信息包括公开密钥算法的私有密钥以及可选的属性集等[27]。\nPKCS#9:定义一些用于PKCS#6证书扩展、PKCS#7数字签名和PKCS#8私钥加密信息的属性类型[28]。\nPKCS#10: 描述证书请求语法[291。\nPKCS#11: 称为Cyptoki，定义了一套独立于技术的程序设计接口，用于智能卡和PCMCIA卡之类的加密设备1301.\nPKCS#12: 描述个人信息交换语法标准。描述了将用户公钥、私钥、证书和其他相关信息打包的语法[311。\nPKCS#13: 圆曲线密码体制标准[321.\nPKCS#14: 伪随机数生成标准。\nPKCS#15: 密码令牌信息格式标准[33].",
+        "options": "A: PKCS#7\nB: PKCS#8\nC: PKCS#9\nD: PKCS#10",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5773,
+            "name": "PKCS#7",
+            "isAnswer": 0
+          },
+          {
+            "id": 5774,
+            "name": "PKCS#8",
+            "isAnswer": 0
+          },
+          {
+            "id": 5775,
+            "name": "PKCS#9",
+            "isAnswer": 0
+          },
+          {
+            "id": 5776,
+            "name": "PKCS#10",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1680,
+        "mark": "Q01680",
+        "name": "以下关于GM/T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》描述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "0034\n5.2.3.3用于数据加密的密钥对由密钥管理中心产生并负责安全管理",
+        "options": "A: 证书申请和下载可以采用在线或离线两种方式\nB: 用户签名密钥对和加密密钥对均由用户自己产生\nC: 用户的数字证书由 CA签发，根CA的数字证书由根CA自己签发，下级CA的数字证书由上级CA签发\nD: 证书状态查询系统所提供的服务可以采用CRL查询或在线证书状态查询两种方式",
+        "answer": "B",
+        "categoryId": 35,
+        "category": "GM-T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5777,
+            "name": "证书申请和下载可以采用在线或离线两种方式",
+            "isAnswer": 0
+          },
+          {
+            "id": 5778,
+            "name": "用户签名密钥对和加密密钥对均由用户自己产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 5779,
+            "name": "用户的数字证书由 CA签发，根CA的数字证书由根CA自己签发，下级CA的数字证书由上级CA签发",
+            "isAnswer": 0
+          },
+          {
+            "id": 5780,
+            "name": "证书状态查询系统所提供的服务可以采用CRL查询或在线证书状态查询两种方式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1681,
+        "mark": "Q01681",
+        "name": "以下哪项不是CA的服务功能（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 提供加密私钥管理\nB: 用户证书签发\nC: 用户证书撤销\nD: 用户证书查询",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5781,
+            "name": "提供加密私钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 5782,
+            "name": "用户证书签发",
+            "isAnswer": 0
+          },
+          {
+            "id": 5783,
+            "name": "用户证书撤销",
+            "isAnswer": 0
+          },
+          {
+            "id": 5784,
+            "name": "用户证书查询",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1682,
+        "mark": "Q01682",
+        "name": "X.509签名证书中，signatureAlgorithm域包含了该证书对应私钥签名时所使用的的密码算法标识符。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5785,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5786,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1683,
+        "mark": "Q01683",
+        "name": "公钥密码体制中，其他人可以用公钥进行（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密和验证签名\nB: 解密\nC: 签名\nD: 以上均不对",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5787,
+            "name": "加密和验证签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5788,
+            "name": "解密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5789,
+            "name": "签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5790,
+            "name": "以上均不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1684,
+        "mark": "Q01684",
+        "name": "X.509数字证书格式中包含的元素有①证书版本②证书序列号③签名算法标识④证书有效期⑤证书颁发者⑥证书主体名⑦主体公钥信息和⑧（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 主体的解密密钥\nB: 证书序列号摘要\nC: 密钥交换协议\nD: 签名值",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5791,
+            "name": "主体的解密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5792,
+            "name": "证书序列号摘要",
+            "isAnswer": 0
+          },
+          {
+            "id": 5793,
+            "name": "密钥交换协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5794,
+            "name": "签名值",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1685,
+        "mark": "Q01685",
+        "name": "数字证书由CA机构签发，用（）来验证证书。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 私钥\nB: 公钥\nC: SRA\nD: 序列号",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5795,
+            "name": "私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5796,
+            "name": "公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5797,
+            "name": "SRA",
+            "isAnswer": 0
+          },
+          {
+            "id": 5798,
+            "name": "序列号",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1686,
+        "mark": "Q01686",
+        "name": "在PKI系统中，由（）绑定用户的身份信息和公钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 发送方\nB: CA机构\nC: 接收方\nD: 不需要",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5799,
+            "name": "发送方",
+            "isAnswer": 0
+          },
+          {
+            "id": 5800,
+            "name": "CA机构",
+            "isAnswer": 1
+          },
+          {
+            "id": 5801,
+            "name": "接收方",
+            "isAnswer": 0
+          },
+          {
+            "id": 5802,
+            "name": "不需要",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1687,
+        "mark": "Q01687",
+        "name": "CA用()签名数字证书。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 用户的公钥\nB: 用户的私钥\nC: 自己的公钥\nD: 自己的私钥",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5803,
+            "name": "用户的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5804,
+            "name": "用户的私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5805,
+            "name": "自己的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5806,
+            "name": "自己的私钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1688,
+        "mark": "Q01688",
+        "name": "数字证书的基本内容包括()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户标识\nB: 用户公钥\nC: 用户私钥\nD: CA签名",
+        "answer": "ABD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5807,
+            "name": "用户标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 5808,
+            "name": "用户公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5809,
+            "name": "用户私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5810,
+            "name": "CA签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1689,
+        "mark": "Q01689",
+        "name": "密钥管理包括哪些内容()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥产生\nB: 密钥备份\nC: 密钥恢复\nD: 密钥更新",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5811,
+            "name": "密钥产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 5812,
+            "name": "密钥备份",
+            "isAnswer": 1
+          },
+          {
+            "id": 5813,
+            "name": "密钥恢复",
+            "isAnswer": 1
+          },
+          {
+            "id": 5814,
+            "name": "密钥更新",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1690,
+        "mark": "Q01690",
+        "name": "以下关于PKI的叙述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PKI是利用公钥理论和技术建立的提供安全服务的基础设施\nB: CA是证书的签发机构，也是PKI的核心\nC: PKI的基础技术包括加密、数字签名、数据完整性机制、数字信封、双重数字签名等\nD: RA主要进行用户的注册和审核",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5815,
+            "name": "PKI是利用公钥理论和技术建立的提供安全服务的基础设施",
+            "isAnswer": 1
+          },
+          {
+            "id": 5816,
+            "name": "CA是证书的签发机构，也是PKI的核心",
+            "isAnswer": 1
+          },
+          {
+            "id": 5817,
+            "name": "PKI的基础技术包括加密、数字签名、数据完整性机制、数字信封、双重数字签名等",
+            "isAnswer": 1
+          },
+          {
+            "id": 5818,
+            "name": "RA主要进行用户的注册和审核",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1691,
+        "mark": "Q01691",
+        "name": "PKI的基本组成包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CA\nB: KM\nC: RA\nD: 密钥分发中心",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5819,
+            "name": "CA",
+            "isAnswer": 1
+          },
+          {
+            "id": 5820,
+            "name": "KM",
+            "isAnswer": 1
+          },
+          {
+            "id": 5821,
+            "name": "RA",
+            "isAnswer": 1
+          },
+          {
+            "id": 5822,
+            "name": "密钥分发中心",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1692,
+        "mark": "Q01692",
+        "name": "PKCS#1描述了RSA加密和解密的方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5823,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5824,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1693,
+        "mark": "Q01693",
+        "name": "GM/T0015《基于SM2密码算法的数字证书格式规范》中，对于双证书，标准的证书扩展域的（）一定为关键项。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A.3 标准的扩展域结构，keyUsage 密钥用法 双证书标记为关键，单证书标记为非关键",
+        "options": "A: 密钥用法keyUsage\nB: 主体密钥标识符subjectKeyIdentifier\nC: 扩展密钥用途extKeyUsage\nD: 认证机构authority",
+        "answer": "A",
+        "categoryId": 43,
+        "category": "GM-T0015《基于SM2密码算法的数字证书格式规范》",
+        "optionsList": [
+          {
+            "id": 5825,
+            "name": "密钥用法keyUsage",
+            "isAnswer": 1
+          },
+          {
+            "id": 5826,
+            "name": "主体密钥标识符subjectKeyIdentifier",
+            "isAnswer": 0
+          },
+          {
+            "id": 5827,
+            "name": "扩展密钥用途extKeyUsage",
+            "isAnswer": 0
+          },
+          {
+            "id": 5828,
+            "name": "认证机构authority",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1694,
+        "mark": "Q01694",
+        "name": "GM/T0015《基于SM2密码算法的数字证书格式规范》中，关于证书扩展项说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字证书允许定义标准扩展项和专用扩展项。每个证书中的扩展可以定义成关键性的和非关键性的。一个扩展含有三部分,它们分别是扩展类型、扩展关键度和扩展项值。扩展关键度(extensioncriticality)告诉一个证书的使用者是否可以忽略某一扩展类型，证书的应用系统如果不能识别关键的扩展时，必须拒幽接受该证书，如果不能识别非关健的扩展，则可以忽略该扩展项的信息。",
+        "options": "A: 扩展项包括两部 分：扩展关键度和扩展项值\nB: 采用关键性的扩展项可能导致在通用的应用中无法使用证书\nC: 颁发机构密钥标识符 authorityKeyIdentifier也可用作CRL扩展\nD: 如果不能识别关键的扩展时，应拒绝接受该证书",
+        "answer": "A",
+        "categoryId": 43,
+        "category": "GM-T0015《基于SM2密码算法的数字证书格式规范》",
+        "optionsList": [
+          {
+            "id": 5829,
+            "name": "扩展项包括两部 分：扩展关键度和扩展项值",
+            "isAnswer": 1
+          },
+          {
+            "id": 5830,
+            "name": "采用关键性的扩展项可能导致在通用的应用中无法使用证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 5831,
+            "name": "颁发机构密钥标识符 authorityKeyIdentifier也可用作CRL扩展",
+            "isAnswer": 0
+          },
+          {
+            "id": 5832,
+            "name": "如果不能识别关键的扩展时，应拒绝接受该证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1695,
+        "mark": "Q01695",
+        "name": "GM/T0015《基于SM2密码算法的数字证书格式规范》标准中ASN.1采用了（）编码。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: DER\nB: OER\nC: PER\nD: XER",
+        "answer": "A",
+        "categoryId": 43,
+        "category": "GM-T0015《基于SM2密码算法的数字证书格式规范》",
+        "optionsList": [
+          {
+            "id": 5833,
+            "name": "DER",
+            "isAnswer": 1
+          },
+          {
+            "id": 5834,
+            "name": "OER",
+            "isAnswer": 0
+          },
+          {
+            "id": 5835,
+            "name": "PER",
+            "isAnswer": 0
+          },
+          {
+            "id": 5836,
+            "name": "XER",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1696,
+        "mark": "Q01696",
+        "name": "GM/T0015《基于SM2密码算法的数字证书格式规范》中，CA在2049年之前应将有效期时间编码为UTCTime类型。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 43,
+        "category": "GM-T0015《基于SM2密码算法的数字证书格式规范》",
+        "optionsList": [
+          {
+            "id": 5837,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5838,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1697,
+        "mark": "Q01697",
+        "name": "GM/T0015《基于SM2密码算法的数字证书格式规范》中，CA应确保使用大于20个8位字节的证书序列号。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.2.3.2 序列号 serial number\n本项是CA分配给每个证书的一个正整数，一个CA签发的每张证书的序列号必须是唯一的（这样，通过颁发者的名字和序列号就可以唯一地确定一张证书），CA必须保证序列号是非负整数。序列号可以是长整数，证书用户必须能够处理长达 20个8位字节的序列号值。CA必须确保不使用大于20个8位字节的序列号。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 43,
+        "category": "GM-T0015《基于SM2密码算法的数字证书格式规范》",
+        "optionsList": [
+          {
+            "id": 5839,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5840,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1698,
+        "mark": "Q01698",
+        "name": "下列选项中是CA证书的组成部分的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书序列号（唯一的）\nB: 证书持有者名称\nC: 证书颁发者名称\nD: 证书有效期",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5841,
+            "name": "证书序列号（唯一的）",
+            "isAnswer": 1
+          },
+          {
+            "id": 5842,
+            "name": "证书持有者名称",
+            "isAnswer": 1
+          },
+          {
+            "id": 5843,
+            "name": "证书颁发者名称",
+            "isAnswer": 1
+          },
+          {
+            "id": 5844,
+            "name": "证书有效期",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1699,
+        "mark": "Q01699",
+        "name": "公钥证书主要用于确保公钥及其与用户绑定关系的安全。公钥证书的持证主体可以是人、设备、组织机构或其它主体。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5845,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5846,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1700,
+        "mark": "Q01700",
+        "name": "在GM/Z4001《密码术语》中，公钥基础设施（PKI）可用于提供机密性、完整性、真实性及抗抵赖等安全服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 42,
+        "category": "GM-Z4001《密码术语》",
+        "optionsList": [
+          {
+            "id": 5847,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5848,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1701,
+        "mark": "Q01701",
+        "name": "用户可以通过公钥证书来相互交换自己的公钥，不需要每次都联系CA机构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5849,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5850,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1702,
+        "mark": "Q01702",
+        "name": "防止他人对传输的文件进行破坏，以及确定发信人的身份需要采取的密码技术手段是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名\nB: 加密技术\nC: 生物识别\nD: 实体鉴别",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5851,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5852,
+            "name": "加密技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 5853,
+            "name": "生物识别",
+            "isAnswer": 0
+          },
+          {
+            "id": 5854,
+            "name": "实体鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1703,
+        "mark": "Q01703",
+        "name": "下面属于身份鉴别的主要方法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "大白书P88  1.7.3真实性实现",
+        "options": "A: 基于口令\nB: 基于硬件Token\nC: 基于生物特征\nD: 访问控制",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5855,
+            "name": "基于口令",
+            "isAnswer": 1
+          },
+          {
+            "id": 5856,
+            "name": "基于硬件Token",
+            "isAnswer": 1
+          },
+          {
+            "id": 5857,
+            "name": "基于生物特征",
+            "isAnswer": 1
+          },
+          {
+            "id": 5858,
+            "name": "访问控制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1704,
+        "mark": "Q01704",
+        "name": "多因素鉴别的因子可以包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 口令\nB: 令牌\nC: 指纹\nD: 手势",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5859,
+            "name": "口令",
+            "isAnswer": 1
+          },
+          {
+            "id": 5860,
+            "name": "令牌",
+            "isAnswer": 1
+          },
+          {
+            "id": 5861,
+            "name": "指纹",
+            "isAnswer": 1
+          },
+          {
+            "id": 5862,
+            "name": "手势",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1705,
+        "mark": "Q01705",
+        "name": "JWT（JsonWebToken）常用于各类身份鉴别与授权应用场景中，仅支持对称密码算法实现Token的生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "Token:head.payload.signature  签名",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5863,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5864,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1706,
+        "mark": "Q01706",
+        "name": "下面有关数字签名描述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 通过待签名消息、签名值和公钥完成签名验证\nB: 发送者事后不能抵赖对报文的签名\nC: 接收者不能伪造签名\nD: 能够保证待签名消息的机密性",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5865,
+            "name": "通过待签名消息、签名值和公钥完成签名验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 5866,
+            "name": "发送者事后不能抵赖对报文的签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5867,
+            "name": "接收者不能伪造签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5868,
+            "name": "能够保证待签名消息的机密性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1707,
+        "mark": "Q01707",
+        "name": "对用户的身份鉴别基本方法可以分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "大白书P88  1.7.3真实性实现",
+        "options": "A: 基于虹膜的身份鉴别\nB: 基于秘密信息的身份鉴别\nC: 基于指纹的身份鉴别\nD: 基于人脸的身份鉴别",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5869,
+            "name": "基于虹膜的身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 5870,
+            "name": "基于秘密信息的身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 5871,
+            "name": "基于指纹的身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 5872,
+            "name": "基于人脸的身份鉴别",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1708,
+        "mark": "Q01708",
+        "name": "身份鉴别是指确认一个人的身份信息。身份鉴别可通过（）实现。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "大白书P88  1.7.3真实性实现",
+        "options": "A: 用户知道什么\nB: 用户的指纹特征\nC: 用户拥有什么\nD: 用户的虹膜特征",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5873,
+            "name": "用户知道什么",
+            "isAnswer": 1
+          },
+          {
+            "id": 5874,
+            "name": "用户的指纹特征",
+            "isAnswer": 1
+          },
+          {
+            "id": 5875,
+            "name": "用户拥有什么",
+            "isAnswer": 1
+          },
+          {
+            "id": 5876,
+            "name": "用户的虹膜特征",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1709,
+        "mark": "Q01709",
+        "name": "数字证书采用公钥密码体制，每个用户都可以设定公钥，其公钥用于用于解密和签名。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "公钥用于加密和验签",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5877,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5878,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1710,
+        "mark": "Q01710",
+        "name": "数字证书中一般由证书拥有者对其公钥进行签名。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "一般由证书颁发者对证书拥有者的公钥进行签名",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5879,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5880,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1711,
+        "mark": "Q01711",
+        "name": "身份认证的作用是对用户的身份进行鉴别，能保护网络信息系统中的数据和服务不被未授权的用户访问。身份认证技术包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户名+口令\nB: 动态令牌\nC: 生物特征认证\nD: 数字签名技术",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5881,
+            "name": "用户名+口令",
+            "isAnswer": 1
+          },
+          {
+            "id": 5882,
+            "name": "动态令牌",
+            "isAnswer": 1
+          },
+          {
+            "id": 5883,
+            "name": "生物特征认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5884,
+            "name": "数字签名技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1712,
+        "mark": "Q01712",
+        "name": "智能密码钥匙中用于签名和签名验证的密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设备认证密钥\nB: 用户密钥\nC: 会话密钥\nD: 对称密钥",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5885,
+            "name": "设备认证密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5886,
+            "name": "用户密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5887,
+            "name": "会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5888,
+            "name": "对称密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1713,
+        "mark": "Q01713",
+        "name": "在GM/T0027《智能密码钥匙技术规范》中规定了智能密码钥匙的功能要求、硬件要求等，还规定了哪些要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "规定了智能密码钥匙的功能要求、硬件要求、软件要求、性能要求、安全要求、环境适应性要求和可靠性要求。",
+        "options": "A: 软件要求\nB: 性能要求\nC: 环境适应性要求\nD: 可靠性要求",
+        "answer": "ABCD",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5889,
+            "name": "软件要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 5890,
+            "name": "性能要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 5891,
+            "name": "环境适应性要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 5892,
+            "name": "可靠性要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1714,
+        "mark": "Q01714",
+        "name": "在GM/T0027《智能密码钥匙技术规范》中，功能要求中的初始化要求包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.1初始化  智能密码钥匙的初始化包括出厂初始化和应用初始化。",
+        "options": "A: 出厂初始化\nB: 设备初始化\nC: 应用初始化\nD: 个人化数据初始化",
+        "answer": "AC",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5893,
+            "name": "出厂初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 5894,
+            "name": "设备初始化",
+            "isAnswer": 0
+          },
+          {
+            "id": 5895,
+            "name": "应用初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 5896,
+            "name": "个人化数据初始化",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1715,
+        "mark": "Q01715",
+        "name": "在GM/T0027《智能密码钥匙技术规范》的密码运算功能要求中，分组密码算法的工作模式至少应包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 电子密码本（ECB）\nB: 密码分组链接（CBC）\nC: 输出反馈（OFB）\nD: 密文反馈（CFB）",
+        "answer": "AB",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5897,
+            "name": "电子密码本（ECB）",
+            "isAnswer": 1
+          },
+          {
+            "id": 5898,
+            "name": "密码分组链接（CBC）",
+            "isAnswer": 1
+          },
+          {
+            "id": 5899,
+            "name": "输出反馈（OFB）",
+            "isAnswer": 0
+          },
+          {
+            "id": 5900,
+            "name": "密文反馈（CFB）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1716,
+        "mark": "Q01716",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙必须至少支持三种密钥，分别是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备认证密钥\nB: 用户密钥\nC: 会话密钥\nD: 密钥加密密钥",
+        "answer": "ABC",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5901,
+            "name": "设备认证密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5902,
+            "name": "用户密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5903,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5904,
+            "name": "密钥加密密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1717,
+        "mark": "Q01717",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙的硬件要求包括哪些方面（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "6硬件要求包括6.1接口、6.2芯片和6.3线路传输。",
+        "options": "A: 接口\nB: 芯片\nC: 线路传输\nD: 密钥安全",
+        "answer": "ABC",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5905,
+            "name": "接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 5906,
+            "name": "芯片",
+            "isAnswer": 1
+          },
+          {
+            "id": 5907,
+            "name": "线路传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 5908,
+            "name": "密钥安全",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1718,
+        "mark": "Q01718",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，在管理终端和智能密码钥匙之间传输的所有口令和密钥有什么要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 均应加密传输\nB: 传输过程中能够防范重放攻击\nC: 可以明文传输\nD: 必须保证不可否认性",
+        "answer": "AB",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5909,
+            "name": "均应加密传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 5910,
+            "name": "传输过程中能够防范重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5911,
+            "name": "可以明文传输",
+            "isAnswer": 0
+          },
+          {
+            "id": 5912,
+            "name": "必须保证不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1719,
+        "mark": "Q01719",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙要能够具备抵抗的攻击包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 能量分析攻击\nB: 电磁分析攻击\nC: 时间分析攻击\nD: 错误注入攻击",
+        "answer": "ABCD",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5913,
+            "name": "能量分析攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5914,
+            "name": "电磁分析攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5915,
+            "name": "时间分析攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5916,
+            "name": "错误注入攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1720,
+        "mark": "Q01720",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙在哪些功能需要支持掉电保护（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥生成\nB: 密码运算\nC: 文件读写\nD: 口令验证和修改",
+        "answer": "ABCD",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5917,
+            "name": "密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5918,
+            "name": "密码运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 5919,
+            "name": "文件读写",
+            "isAnswer": 1
+          },
+          {
+            "id": 5920,
+            "name": "口令验证和修改",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1721,
+        "mark": "Q01721",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙的安全要求包括设备软件安全防护等，还有哪些部分的安全要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "9安全要求",
+        "options": "A: 密码算法\nB: 密钥管理\nC: 多应用安全\nD: 线路传输安全",
+        "answer": "ABCD",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5921,
+            "name": "密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5922,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 5923,
+            "name": "多应用安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 5924,
+            "name": "线路传输安全",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1722,
+        "mark": "Q01722",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙的硬件接口只能是USB接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "智能密码钥匙的硬件接口至少支持但不限于下列接口中的一个：USB、SD、Dock、Lightning、Bluetooth、NFC、音码、ISO 7816、ISO 14443或其他接口。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5925,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5926,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1723,
+        "mark": "Q01723",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙在设备发行时，必须对设备认证密钥进行修改。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5927,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5928,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1724,
+        "mark": "Q01724",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙的所有私钥都应在密码钥匙内部生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "签名私钥应能在智能密钥钥匙内部生成，且不能以任何形式输出；加密私钥必须以密文方式导出，且不能导出。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5929,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5930,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1725,
+        "mark": "Q01725",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙的加密私钥既可以导入也可以导出。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "加密私钥必须以密文方式导出，且不能导出。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5931,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5932,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1726,
+        "mark": "Q01726",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，下列算法中，不是智能密码钥匙必须支持的是（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "智能密钥钥匙应至少具备公钥密码算法、分组密码算法和杂凑算法。",
+        "options": "A: 公钥密码算法\nB: 流密码算法\nC: 分组密码算法\nD: 杂凑算法",
+        "answer": "B",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5933,
+            "name": "公钥密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5934,
+            "name": "流密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5935,
+            "name": "分组密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5936,
+            "name": "杂凑算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1727,
+        "mark": "Q01727",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，下列哪个不是智能密码钥匙应用初始化阶段进行的操作（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "C是出厂初始化的操作",
+        "options": "A: 设置管理员口令\nB: 设置用户口令\nC: 对设备认证密钥进行初始化\nD: 设置应用中容器个数",
+        "answer": "C",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5937,
+            "name": "设置管理员口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 5938,
+            "name": "设置用户口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 5939,
+            "name": "对设备认证密钥进行初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 5940,
+            "name": "设置应用中容器个数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1728,
+        "mark": "Q01728",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，智能密码钥匙必须支持的公钥密码算法是（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA1024\nB: RSA2048\nC: SM2\nD: SM3",
+        "answer": "C",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5941,
+            "name": "RSA1024",
+            "isAnswer": 0
+          },
+          {
+            "id": 5942,
+            "name": "RSA2048",
+            "isAnswer": 0
+          },
+          {
+            "id": 5943,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 5944,
+            "name": "SM3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1729,
+        "mark": "Q01729",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，以下哪个不是智能密码钥匙必须支持的密钥类型（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设备认证密钥\nB: 用户密钥\nC: 会话密钥\nD: AES密钥",
+        "answer": "D",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5945,
+            "name": "设备认证密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5946,
+            "name": "用户密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5947,
+            "name": "会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5948,
+            "name": "AES密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1730,
+        "mark": "Q01730",
+        "name": "根据GM/T0027《智能密码钥匙技术规范》，在管理终端和智能密码钥匙之间传输的所有口令和密钥均应加密传输，并保证在传输过程中能够防范重放攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 44,
+        "category": "GM-T0027《智能密码钥匙技术规范》",
+        "optionsList": [
+          {
+            "id": 5949,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5950,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1731,
+        "mark": "Q01731",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，容器中存放的加密密钥用于保护哪种密钥（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "容器中存放的加密密钥对用于保护会话密钥",
+        "options": "A: 解密私钥\nB: 验签公钥\nC: 加密公钥\nD: 会话密钥",
+        "answer": "D",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5951,
+            "name": "解密私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5952,
+            "name": "验签公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5953,
+            "name": "加密公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5954,
+            "name": "会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1732,
+        "mark": "Q01732",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，设备出厂阶段，应执行哪种操作（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "8.1设备使用阶段  的出厂阶段：设备出厂时，预置设备认证密钥，在此阶段除修改设备认证密钥及创建应用操作外，禁止其他操作。",
+        "options": "A: 预置SM2签名预处理信息\nB: 预置加密密钥对\nC: 预置会话密钥\nD: 预置设备认证密钥",
+        "answer": "D",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5955,
+            "name": "预置SM2签名预处理信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 5956,
+            "name": "预置加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 5957,
+            "name": "预置会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5958,
+            "name": "预置设备认证密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1733,
+        "mark": "Q01733",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，PIN码长度至少为几个字节（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "PIN码长度不少于6个字节",
+        "options": "A: 4\nB: 6\nC: 8\nD: 10",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5959,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 5960,
+            "name": "6",
+            "isAnswer": 1
+          },
+          {
+            "id": 5961,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 5962,
+            "name": "10",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1734,
+        "mark": "Q01734",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，以下哪种密钥可以以明文形式出现在设备之外（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 解密私钥\nB: 加密公钥\nC: 签名私钥\nD: 会话密钥",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5963,
+            "name": "解密私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5964,
+            "name": "加密公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5965,
+            "name": "签名私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5966,
+            "name": "会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1735,
+        "mark": "Q01735",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，应用管理不包含以下哪个接口函数（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "应用管理主要完成应用的创建、枚举、删除、打开、关闭等操作。",
+        "options": "A: 应用枚举\nB: 应用删除\nC: 应用关闭\nD: 取得创建应用的权限",
+        "answer": "D",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5967,
+            "name": "应用枚举",
+            "isAnswer": 0
+          },
+          {
+            "id": 5968,
+            "name": "应用删除",
+            "isAnswer": 0
+          },
+          {
+            "id": 5969,
+            "name": "应用关闭",
+            "isAnswer": 0
+          },
+          {
+            "id": 5970,
+            "name": "取得创建应用的权限",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1736,
+        "mark": "Q01736",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，以下陈述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "应用由管理员PIN、用户PIN、文件和容器组成，可以存在多个文件和多个容器。",
+        "options": "A: 容器可以包含多个应用\nB: 应用可以包含多个容器\nC: 容器可以包含多个文件\nD: 应用之间可以互相依赖",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5971,
+            "name": "容器可以包含多个应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 5972,
+            "name": "应用可以包含多个容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 5973,
+            "name": "容器可以包含多个文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 5974,
+            "name": "应用之间可以互相依赖",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1737,
+        "mark": "Q01737",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，以下陈述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 智能密码钥匙中的应用之间应相互独立\nB: 智能密码钥匙可拥有多个设备认证密钥\nC: 容器中应包含设备认证密钥\nD: 应用中应包含设备认证密钥",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5975,
+            "name": "智能密码钥匙中的应用之间应相互独立",
+            "isAnswer": 1
+          },
+          {
+            "id": 5976,
+            "name": "智能密码钥匙可拥有多个设备认证密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5977,
+            "name": "容器中应包含设备认证密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5978,
+            "name": "应用中应包含设备认证密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1738,
+        "mark": "Q01738",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，应用由以下哪些组件构成（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "应用由管理员PIN、用户PIN、文件和容器组成，可以存在多个文件和多个容器。",
+        "options": "A: 管理员PIN\nB: 用户PIN\nC: 文件\nD: 容器",
+        "answer": "ABCD",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5979,
+            "name": "管理员PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 5980,
+            "name": "用户PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 5981,
+            "name": "文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 5982,
+            "name": "容器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1739,
+        "mark": "Q01739",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，容器中存放了哪些敏感信息（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "容器中存放加密密钥对、签名密钥对和会话密钥。",
+        "options": "A: 加密密钥对\nB: 签名密钥对\nC: 会话密钥\nD: 随机数发生器状态",
+        "answer": "ABC",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5983,
+            "name": "加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 5984,
+            "name": "签名密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 5985,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5986,
+            "name": "随机数发生器状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1740,
+        "mark": "Q01740",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，文件管理函数包括如下哪些功能（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "文件管理函数用以满足用户扩展开发的需要，包括创建文件、删除文件、枚举文件、获取文件信息、文件读写等操作。",
+        "options": "A: 创建文件\nB: 删除文件\nC: 枚举文件\nD: 获取文件信息",
+        "answer": "ABCD",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5987,
+            "name": "创建文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 5988,
+            "name": "删除文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 5989,
+            "name": "枚举文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 5990,
+            "name": "获取文件信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1741,
+        "mark": "Q01741",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，计算多组数据消息鉴别码的操作包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SKF_MacInit：消息鉴别码运算初始化\nSKF_Mac：单组数据消息鉴别码运算SKF_MacUpdate：多组数据消息鉴别码运算\nSKF_MacFinal：结束消息鉴别码运算\nSKF_DigestFinal：结束密码杂凑",
+        "options": "A: SKF_MacInit\nB: SKF_MacUpdate\nC: SKF_MacFinal\nD: SKF_DigestFinal",
+        "answer": "ABC",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5991,
+            "name": "SKF_MacInit",
+            "isAnswer": 1
+          },
+          {
+            "id": 5992,
+            "name": "SKF_MacUpdate",
+            "isAnswer": 1
+          },
+          {
+            "id": 5993,
+            "name": "SKF_MacFinal",
+            "isAnswer": 1
+          },
+          {
+            "id": 5994,
+            "name": "SKF_DigestFinal",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1742,
+        "mark": "Q01742",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，个人身份识别码包括哪些类型（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 管理员PIN\nB: 用户PIN\nC: 设备验证密钥\nD: 报文鉴别码MAC",
+        "answer": "AB",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5995,
+            "name": "管理员PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 5996,
+            "name": "用户PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 5997,
+            "name": "设备验证密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5998,
+            "name": "报文鉴别码MAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1743,
+        "mark": "Q01743",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，规定的权限包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "权限分为设备权限、用户权限和管理员权限。",
+        "options": "A: 设备权限\nB: 用户权限\nC: 管理员权限\nD: 日志权限",
+        "answer": "ABC",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 5999,
+            "name": "设备权限",
+            "isAnswer": 1
+          },
+          {
+            "id": 6000,
+            "name": "用户权限",
+            "isAnswer": 1
+          },
+          {
+            "id": 6001,
+            "name": "管理员权限",
+            "isAnswer": 1
+          },
+          {
+            "id": 6002,
+            "name": "日志权限",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1744,
+        "mark": "Q01744",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，正确的陈述包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 管理员PIN码验证通过后，获得管理员权限，管理员权限只作用于其所在的应用\nB: 用户PIN码验证通过后，获得用户权限，用户权限只作用于其所在的应用\nC: 通过设备认证后获得设备权限\nD: 一个应用中可以包含多个容器",
+        "answer": "ABCD",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6003,
+            "name": "管理员PIN码验证通过后，获得管理员权限，管理员权限只作用于其所在的应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 6004,
+            "name": "用户PIN码验证通过后，获得用户权限，用户权限只作用于其所在的应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 6005,
+            "name": "通过设备认证后获得设备权限",
+            "isAnswer": 1
+          },
+          {
+            "id": 6006,
+            "name": "一个应用中可以包含多个容器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1745,
+        "mark": "Q01745",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，一个设备中存在唯一一个设备认证密钥和唯一一个应用",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "一个设备中存在设备认证密钥和多个应用，应用之间相互独立。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6007,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6008,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1746,
+        "mark": "Q01746",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，加密密钥对由外部产生并安全导入。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6009,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6010,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1747,
+        "mark": "Q01747",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，会话密钥可以由外部产生并安全导入。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6011,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6012,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1748,
+        "mark": "Q01748",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，签名密钥对应由内部产生，而加密密钥对应由外部产生并安全导入。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6013,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6014,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1749,
+        "mark": "Q01749",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，其支持的接口函数类型包括设备管理、访问控制、应用管理、文件管理、容器管理和密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "接口函数按照用途分为设备管理、访问控制、应用管理、文件管理、容器管理和密码服务。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6015,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6016,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1750,
+        "mark": "Q01750",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，加密密钥对保护结构中对称算法标识所确定的加密模式为ECB模式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "6.4.10  ECC加密密钥对保护结构  对称算法标识所确定的加密模式必须为ECB模式",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6017,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6018,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1751,
+        "mark": "Q01751",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，支持的设备权限类型包括管理员权限和用户权限。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "权限分为设备权限、用户权限和管理员权限。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6019,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6020,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1752,
+        "mark": "Q01752",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中定义了智能密码钥匙的开发接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "本标准适用于智能密码钥匙产品的研制、使用和检测。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6021,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6022,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1753,
+        "mark": "Q01753",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，设备密钥用于应用程序对智能密码钥匙身份的认证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "用户密钥",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6023,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6024,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1754,
+        "mark": "Q01754",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，验证管理员PIN成功后，可以进行哪些操作（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "设备权限：仅用于创建应用、删除应用和修改设备认证密钥；\n用户权限：创建和删除容器、容器内私钥的使用、用户PIN码的修改\n管理员权限：用户PIN码的解锁、管理员PIN码的修改",
+        "options": "A: 删除应用文件\nB: 删除会话密钥\nC: 修改用户PIN\nD: 修改管理员PIN",
+        "answer": "D",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6025,
+            "name": "删除应用文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 6026,
+            "name": "删除会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6027,
+            "name": "修改用户PIN",
+            "isAnswer": 0
+          },
+          {
+            "id": 6028,
+            "name": "修改管理员PIN",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1755,
+        "mark": "Q01755",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，验证用户PIN成功后，可以进行以下操作（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 修改设备密钥\nB: 修改管理员PIN\nC: 修改用户PIN\nD: 初始化设备",
+        "answer": "C",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6029,
+            "name": "修改设备密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6030,
+            "name": "修改管理员PIN",
+            "isAnswer": 0
+          },
+          {
+            "id": 6031,
+            "name": "修改用户PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 6032,
+            "name": "初始化设备",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1756,
+        "mark": "Q01756",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，关于权限使用说法正确的是（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设备权限仅用于创建应用、删除应用和修改设备认证密钥\nB: 创建和删除容器需要管理员权限\nC: 文件的读写权限在使用文件时指定\nD: 容器内私钥的使用需要管理员权限",
+        "answer": "A",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6033,
+            "name": "设备权限仅用于创建应用、删除应用和修改设备认证密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6034,
+            "name": "创建和删除容器需要管理员权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 6035,
+            "name": "文件的读写权限在使用文件时指定",
+            "isAnswer": 0
+          },
+          {
+            "id": 6036,
+            "name": "容器内私钥的使用需要管理员权限",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1757,
+        "mark": "Q01757",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，关于智能密码钥匙中应用的说法正确的是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 一个设备中可以存在多个应用\nB: 不同的应用之间可以共享数据\nC: 应用由管理员PIN、用户PIN、文件和容器组成\nD: 每个应用维护各自的与管理员PIN和用户PIN相关的权限状态",
+        "answer": "ACD",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6037,
+            "name": "一个设备中可以存在多个应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 6038,
+            "name": "不同的应用之间可以共享数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 6039,
+            "name": "应用由管理员PIN、用户PIN、文件和容器组成",
+            "isAnswer": 1
+          },
+          {
+            "id": 6040,
+            "name": "每个应用维护各自的与管理员PIN和用户PIN相关的权限状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1758,
+        "mark": "Q01758",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，关于智能密码钥匙中应用的说法错误的是（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 一个设备中可以存在多个应用\nB: 不同的应用之间可以共享数据\nC: 应用由管理员PIN、用户PIN、文件和容器组成\nD: 每个应用维护各自的与管理员PIN和用户PIN相关的权限状态",
+        "answer": "B",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6041,
+            "name": "一个设备中可以存在多个应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6042,
+            "name": "不同的应用之间可以共享数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6043,
+            "name": "应用由管理员PIN、用户PIN、文件和容器组成",
+            "isAnswer": 0
+          },
+          {
+            "id": 6044,
+            "name": "每个应用维护各自的与管理员PIN和用户PIN相关的权限状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1759,
+        "mark": "Q01759",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，关于设备中的各种密钥的说法正确的是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 签名密钥对由内部产生\nB: 加密密钥对由外部产生并安全导入\nC: 会话密钥可由内部产生或者由外部产生并安全导入\nD: 签名密钥对也可由外部产生并安全导入",
+        "answer": "ABC",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6045,
+            "name": "签名密钥对由内部产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 6046,
+            "name": "加密密钥对由外部产生并安全导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 6047,
+            "name": "会话密钥可由内部产生或者由外部产生并安全导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 6048,
+            "name": "签名密钥对也可由外部产生并安全导入",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1760,
+        "mark": "Q01760",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，关于设备中的各种密钥的说法错误的是（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 签名密钥对由内部产生\nB: 加密密钥对由外部产生并安全导入\nC: 会话密钥可由内部产生或者由外部产生并安全导入\nD: 签名密钥对也可由外部产生并安全导入",
+        "answer": "D",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6049,
+            "name": "签名密钥对由内部产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 6050,
+            "name": "加密密钥对由外部产生并安全导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 6051,
+            "name": "会话密钥可由内部产生或者由外部产生并安全导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 6052,
+            "name": "签名密钥对也可由外部产生并安全导入",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1761,
+        "mark": "Q01761",
+        "name": "在GM/T0016《智能密码钥匙密码应用接口规范》中，关于用户PIN说法正确的是",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户PIN码的解锁需要管理员权限\nB: 用户PIN码具有最大可重试次数\nC: 用户PIN码的修改需要管理员权限\nD: PIN码长度不少于8个字节",
+        "answer": "AB",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6053,
+            "name": "用户PIN码的解锁需要管理员权限",
+            "isAnswer": 1
+          },
+          {
+            "id": 6054,
+            "name": "用户PIN码具有最大可重试次数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6055,
+            "name": "用户PIN码的修改需要管理员权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 6056,
+            "name": "PIN码长度不少于8个字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1762,
+        "mark": "Q01762",
+        "name": "根据GM/T0016《智能密码钥匙密码应用接口规范》，密钥容器存放的逻辑对象包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非对称密钥对\nB: 用户PIN\nC: 会话密钥\nD: 数字证书",
+        "answer": "ACD",
+        "categoryId": 45,
+        "category": "GM-T0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6057,
+            "name": "非对称密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6058,
+            "name": "用户PIN",
+            "isAnswer": 0
+          },
+          {
+            "id": 6059,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6060,
+            "name": "数字证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1763,
+        "mark": "Q01763",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，规定了哪两者之间通讯的数据格式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "智能密钥钥匙应用接口与设备之间的数据交换以APDU的形式进行编码。",
+        "options": "A: 智能密码钥匙应用程序和智能密码钥匙密码应用接口之间\nB: 智  能密码钥匙密码应用接口和设备（智能密码钥匙设备）驱动之间\nC: 智能密码钥匙内部\nD: 智  能密码钥匙和智能密码钥匙驱动程序之间",
+        "answer": "B",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6061,
+            "name": "智能密码钥匙应用程序和智能密码钥匙密码应用接口之间",
+            "isAnswer": 0
+          },
+          {
+            "id": 6062,
+            "name": "智  能密码钥匙密码应用接口和设备（智能密码钥匙设备）驱动之间",
+            "isAnswer": 1
+          },
+          {
+            "id": 6063,
+            "name": "智能密码钥匙内部",
+            "isAnswer": 0
+          },
+          {
+            "id": 6064,
+            "name": "智  能密码钥匙和智能密码钥匙驱动程序之间",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1764,
+        "mark": "Q01764",
+        "name": "GM/T0017《智能密码钥匙密码应用接口数格式规范》适用于哪种产品（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码卡\nB: 签名验签服务器\nC: 智能密码钥匙\nD: 服务器密码机",
+        "answer": "C",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6065,
+            "name": "密码卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 6066,
+            "name": "签名验签服务器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6067,
+            "name": "智能密码钥匙",
+            "isAnswer": 1
+          },
+          {
+            "id": 6068,
+            "name": "服务器密码机",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1765,
+        "mark": "Q01765",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，规定了智能密码钥匙应用接口和设备之间的数据交换以哪种格式进行编码（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: HEX\nB: D ER\nC: APDU\nD: Base64",
+        "answer": "C",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6069,
+            "name": "HEX",
+            "isAnswer": 0
+          },
+          {
+            "id": 6070,
+            "name": "D ER",
+            "isAnswer": 0
+          },
+          {
+            "id": 6071,
+            "name": "APDU",
+            "isAnswer": 1
+          },
+          {
+            "id": 6072,
+            "name": "Base64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1766,
+        "mark": "Q01766",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，APDU的INS字段指的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 需要处理的命令\nB: 发送的数据长度字节数\nC: 期  望的数据长度字节数\nD: 命令头",
+        "answer": "A",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6073,
+            "name": "需要处理的命令",
+            "isAnswer": 1
+          },
+          {
+            "id": 6074,
+            "name": "发送的数据长度字节数",
+            "isAnswer": 0
+          },
+          {
+            "id": 6075,
+            "name": "期  望的数据长度字节数",
+            "isAnswer": 0
+          },
+          {
+            "id": 6076,
+            "name": "命令头",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1767,
+        "mark": "Q01767",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，APDU的Lc字段指的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 需要处理的命令\nB: 发送的数据长度字节数\nC: 期望的数据长度字节数\nD: 命令头",
+        "answer": "B",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6077,
+            "name": "需要处理的命令",
+            "isAnswer": 0
+          },
+          {
+            "id": 6078,
+            "name": "发送的数据长度字节数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6079,
+            "name": "期望的数据长度字节数",
+            "isAnswer": 0
+          },
+          {
+            "id": 6080,
+            "name": "命令头",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1768,
+        "mark": "Q01768",
+        "name": "下列哪个指令类别不属于GM/T0017《智能密码钥匙密码应用接口数格式规范》中规定的指令类别（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "APDU指令包括设备管理指令、访问控制指令、应用管理指令、文件管理指令、容器管理指令和密码服务指令。",
+        "options": "A: 用户管理指令\nB: 密码服务指令\nC: 访问控制指令\nD: 容器管理指令",
+        "answer": "A",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6081,
+            "name": "用户管理指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 6082,
+            "name": "密码服务指令",
+            "isAnswer": 0
+          },
+          {
+            "id": 6083,
+            "name": "访问控制指令",
+            "isAnswer": 0
+          },
+          {
+            "id": 6084,
+            "name": "容器管理指令",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1769,
+        "mark": "Q01769",
+        "name": "下列哪条指令不属于在GM/T0017《智能密码钥匙密码应用接口数格式规范》中规定的访问控制指令（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "访问控制指令包括DevAuth（设备认证）、ChangeDevAuthKey（修改设备认证密钥）、GetPinInfo（获取PIN信息）、ChangePIN（修改PIN）、VerifyPin（校验 PIN）、UnblockPin（解锁 PIN）、ClearSecureState（清除应用安全状态）",
+        "options": "A: DevAuth（设备认证）\nB: VerifyAppSign（验证应用签名）\nC: VerifyPin（校验 PIN）\nD: UnblockPin（解锁 PIN）",
+        "answer": "B",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6085,
+            "name": "DevAuth（设备认证）",
+            "isAnswer": 0
+          },
+          {
+            "id": 6086,
+            "name": "VerifyAppSign（验证应用签名）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6087,
+            "name": "VerifyPin（校验 PIN）",
+            "isAnswer": 0
+          },
+          {
+            "id": 6088,
+            "name": "UnblockPin（解锁 PIN）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1770,
+        "mark": "Q01770",
+        "name": "下列哪条指令不属于GM/T0017《智能密码钥匙密码应用接口数格式规范》的规定的应用管理指令（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "包括创建应用、枚举应用、删除应用、打开应用、关闭应用。",
+        "options": "A: CreateApplication（创建应用）\nB: EnumApplication（枚举应用）\nC: VerifyApplication（验证应用）\nD: CloseApplication（关闭应用）",
+        "answer": "C",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6089,
+            "name": "CreateApplication（创建应用）",
+            "isAnswer": 0
+          },
+          {
+            "id": 6090,
+            "name": "EnumApplication（枚举应用）",
+            "isAnswer": 0
+          },
+          {
+            "id": 6091,
+            "name": "VerifyApplication（验证应用）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6092,
+            "name": "CloseApplication（关闭应用）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1771,
+        "mark": "Q01771",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，规定了应用协议的一个步骤包含哪几个部分（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "应用协议中的一个步骤由发送命令、接收实体处理以及发回响应组成。",
+        "options": "A: 发送命令\nB: 接收实体处理\nC: 发回响应\nD: 设备认证",
+        "answer": "ABC",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6093,
+            "name": "发送命令",
+            "isAnswer": 1
+          },
+          {
+            "id": 6094,
+            "name": "接收实体处理",
+            "isAnswer": 1
+          },
+          {
+            "id": 6095,
+            "name": "发回响应",
+            "isAnswer": 1
+          },
+          {
+            "id": 6096,
+            "name": "设备认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1772,
+        "mark": "Q01772",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，命令报文和响应报文可能出现的情况有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 命令报文无数据，响应报文无数据\nB: 命令报文无数据，响应报文有数据\nC: 命令报文有数据，响应报文无数据\nD: 命令报文有数据，响应报文有数据",
+        "answer": "ABCD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6097,
+            "name": "命令报文无数据，响应报文无数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6098,
+            "name": "命令报文无数据，响应报文有数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6099,
+            "name": "命令报文有数据，响应报文无数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6100,
+            "name": "命令报文有数据，响应报文有数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1773,
+        "mark": "Q01773",
+        "name": "下列哪些指令类别属于GM/T0017《智能密码钥匙密码应用接口数格式规范》中规定的指令类别（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "APDU指令包括设备管理指令、访问控制指令、应用管理指令、文件管理指令、容器管理指令和密码服务指令。",
+        "options": "A: 应用管理\nB: 访问控制指令\nC: 文件管理指令\nD: 用户管理指令",
+        "answer": "ABC",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6101,
+            "name": "应用管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 6102,
+            "name": "访问控制指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 6103,
+            "name": "文件管理指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 6104,
+            "name": "用户管理指令",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1774,
+        "mark": "Q01774",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，GetDevInfo（获取设备信息）指令能够得到下列哪几项数据（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GetDevInfo命令用于获取设备的一些特征信息，包括设备标签、厂商信息、支持的算法等。",
+        "options": "A: 设备标签\nB: 厂商信息\nC: 容器数量\nD: 支持的算法",
+        "answer": "ABD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6105,
+            "name": "设备标签",
+            "isAnswer": 1
+          },
+          {
+            "id": 6106,
+            "name": "厂商信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 6107,
+            "name": "容器数量",
+            "isAnswer": 0
+          },
+          {
+            "id": 6108,
+            "name": "支持的算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1775,
+        "mark": "Q01775",
+        "name": "下列哪些指令是GM/T0017《智能密码钥匙密码应用接口数格式规范》中规定的应用管理指令（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "包括创建应用、枚举应用、删除应用、打开应用、关闭应用。",
+        "options": "A: CreateApplication（创建应用）\nB: EnumApplication（枚举应用）\nC: OpenApplication（打开应用）\nD: CloseApplication（关闭应用）",
+        "answer": "ABCD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6109,
+            "name": "CreateApplication（创建应用）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6110,
+            "name": "EnumApplication（枚举应用）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6111,
+            "name": "OpenApplication（打开应用）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6112,
+            "name": "CloseApplication（关闭应用）",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1776,
+        "mark": "Q01776",
+        "name": "下列哪些指令是GM/T0017《智能密码钥匙密码应用接口数格式规范》中规定的文件管理指令（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "文件管理指令包括创建文件、删除文件、枚举文件、获取文件信息、读文件、写文件。",
+        "options": "A: CreateFile（创建文件）\nB: EnumFiles（枚举文件）\nC: ReadFile（读取文件）\nD: GetFileInfo（获取文件信息）",
+        "answer": "ABCD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6113,
+            "name": "CreateFile（创建文件）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6114,
+            "name": "EnumFiles（枚举文件）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6115,
+            "name": "ReadFile（读取文件）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6116,
+            "name": "GetFileInfo（获取文件信息）",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1777,
+        "mark": "Q01777",
+        "name": "下列哪些指令是GM/T0017《智能密码钥匙密码应用接口数格式规范》中规定的容器管理指令（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "容器管理指令包括创建容器、打开容器、关闭容器、枚举容器、删除容器、获取容器信息、导入数字证书、导出数字证书",
+        "options": "A: CreateContainer（创建容器）\nB: EnumContainer（枚举容器）\nC: AddFile（增加文件）\nD: ImportCertificate（导入数字证书）",
+        "answer": "ABD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6117,
+            "name": "CreateContainer（创建容器）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6118,
+            "name": "EnumContainer（枚举容器）",
+            "isAnswer": 1
+          },
+          {
+            "id": 6119,
+            "name": "AddFile（增加文件）",
+            "isAnswer": 0
+          },
+          {
+            "id": 6120,
+            "name": "ImportCertificate（导入数字证书）",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1778,
+        "mark": "Q01778",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，容器中可能长期保存哪些对象（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密密钥对\nB: 文件\nC: 签名证书\nD: 会话密钥",
+        "answer": "ACD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6121,
+            "name": "加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6122,
+            "name": "文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 6123,
+            "name": "签名证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 6124,
+            "name": "会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1779,
+        "mark": "Q01779",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，命令报文是从密码钥匙发送到接口设备。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6125,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6126,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1780,
+        "mark": "Q01780",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，命令报文必须包含数据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "在命令响应对中，命令报文和响应报文都可以含有数据，有四种情况（无无、无有、有无、有有）。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6127,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6128,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1781,
+        "mark": "Q01781",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，APDU中的INS字段是指需要处理的命令。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6129,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6130,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1782,
+        "mark": "Q01782",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，同一个应用下不同容器可以重名。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6131,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6132,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1783,
+        "mark": "Q01783",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，命令是应用接口向设备发出的一条信息，该信息启动一个操作或请求一个应答。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6133,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6134,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1784,
+        "mark": "Q01784",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数格式规范》中，功能指的是由一个或多个命令实现的处理过程，其操作结果用于完成全部或部分交易。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6135,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6136,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1785,
+        "mark": "Q01785",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数据格式规范》中，文件管理指令包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "文件管理指令包括创建文件、删除文件、枚举文件、获取文件信息、读文件、写文件。",
+        "options": "A: 创建文件\nB: 删除文件\nC: 枚举文件\nD: 文件读写",
+        "answer": "ABCD",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6137,
+            "name": "创建文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6138,
+            "name": "删除文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6139,
+            "name": "枚举文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6140,
+            "name": "文件读写",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1786,
+        "mark": "Q01786",
+        "name": "依据GM/T0017《智能密码钥匙密码应用接口数据格式规范》，以下那个命令不是容器管理指令（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 创建容器\nB: 删除容器\nC: 搜索容器\nD: 枚举容器",
+        "answer": "C",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6141,
+            "name": "创建容器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6142,
+            "name": "删除容器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6143,
+            "name": "搜索容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 6144,
+            "name": "枚举容器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1787,
+        "mark": "Q01787",
+        "name": "在GM/T0017《智能密码钥匙密码应用接口数据格式规范》中，ImportSessionKey命令用于导入密文会话密钥，对会话密钥进行加密操作的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 指定应用指定容器中的签名公钥\nB: 指定应用指定容器中的对称密钥\nC: 指定应用的指定容器中的加密公钥\nD: 指定应用指定容器中的会话密钥",
+        "answer": "C",
+        "categoryId": 46,
+        "category": "GM-T0017《智能密码钥匙密码应用接口数格式规范》",
+        "optionsList": [
+          {
+            "id": 6145,
+            "name": "指定应用指定容器中的签名公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6146,
+            "name": "指定应用指定容器中的对称密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6147,
+            "name": "指定应用的指定容器中的加密公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6148,
+            "name": "指定应用指定容器中的会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1788,
+        "mark": "Q01788",
+        "name": "下述哪个标准中规定了操作智能密码钥匙所用的APDU命令（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0016《智能密码钥匙密码应用接口规范》\nB: GM/T 0017《智能密码钥匙密码应用接口数据格式规范》\nC: GM/T 0018《密码设备应用接口规范》\nD: GM/T 0019《通用密码服务接口规范》",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 6149,
+            "name": "GM/T 0016《智能密码钥匙密码应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6150,
+            "name": "GM/T 0017《智能密码钥匙密码应用接口数据格式规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 6151,
+            "name": "GM/T 0018《密码设备应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6152,
+            "name": "GM/T 0019《通用密码服务接口规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1789,
+        "mark": "Q01789",
+        "name": "智能密码钥匙的用户PIN连续输入错误被锁定后，关于解锁方法，以下那个说法正确（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 可使用正确的用户PIN对其解锁\nB: 可使用其它应用下未锁定的用户PIN对其解锁\nC: 可使用其它应用下的管理员PIN对其解锁\nD: 可使用当前应用下的管理员PIN对其解锁",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 6153,
+            "name": "可使用正确的用户PIN对其解锁",
+            "isAnswer": 0
+          },
+          {
+            "id": 6154,
+            "name": "可使用其它应用下未锁定的用户PIN对其解锁",
+            "isAnswer": 0
+          },
+          {
+            "id": 6155,
+            "name": "可使用其它应用下的管理员PIN对其解锁",
+            "isAnswer": 0
+          },
+          {
+            "id": 6156,
+            "name": "可使用当前应用下的管理员PIN对其解锁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1790,
+        "mark": "Q01790",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，枚举容器检测项的检测目的是验证智能密码钥匙可以（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "枚举容器检测项的检测目的是验证是否能正确枚举指定应用下存在的所有容器。",
+        "options": "A: 枚举出智能密码钥匙中存在的所有容器\nB: 枚举出指定应用下存在的所有容器\nC: 枚举出指定应用下存在的已导入证书的容器\nD: 枚举出指定应用下存在的有签名证书的容器",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6157,
+            "name": "枚举出智能密码钥匙中存在的所有容器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6158,
+            "name": "枚举出指定应用下存在的所有容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 6159,
+            "name": "枚举出指定应用下存在的已导入证书的容器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6160,
+            "name": "枚举出指定应用下存在的有签名证书的容器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1791,
+        "mark": "Q01791",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，解锁PIN检测项的检测目的是验证智能密码钥匙可以（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "验证是否能够正确解锁指定应用已锁定的用户PIN",
+        "options": "A: 解锁指定应用下已锁定的管理员PIN\nB: 解锁指定应用下已锁定的用户PIN\nC: 解锁所有应用下已锁定的用户PIN\nD: 解锁所有应用下已锁定的管理员PIN",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6161,
+            "name": "解锁指定应用下已锁定的管理员PIN",
+            "isAnswer": 0
+          },
+          {
+            "id": 6162,
+            "name": "解锁指定应用下已锁定的用户PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 6163,
+            "name": "解锁所有应用下已锁定的用户PIN",
+            "isAnswer": 0
+          },
+          {
+            "id": 6164,
+            "name": "解锁所有应用下已锁定的管理员PIN",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1792,
+        "mark": "Q01792",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，导入数字证书的检测条件不包括下列哪项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "检测所需的应用和容器已打开，容器内已存在检测签名密钥对和加密密钥对，安全状态已满足",
+        "options": "A: 所需的应用和容器已打开\nB: 容器内已存在所需的密钥对\nC: 安全状态已满足\nD: 已协商会话密钥",
+        "answer": "D",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6165,
+            "name": "所需的应用和容器已打开",
+            "isAnswer": 0
+          },
+          {
+            "id": 6166,
+            "name": "容器内已存在所需的密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6167,
+            "name": "安全状态已满足",
+            "isAnswer": 0
+          },
+          {
+            "id": 6168,
+            "name": "已协商会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1793,
+        "mark": "Q01793",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，SM2验签检测规定验签使用的公钥如何获得（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "7.1.6.12SM2验签检测目的：验证是否能正确用SM2公钥(从外部输入)对数据进行签名验证。",
+        "options": "A: 检测样品内部生成签名密钥对\nB: 检测样品内部生成加密密钥对\nC: 密文导入加密密钥对\nD: 外部输入SM2公钥",
+        "answer": "D",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6169,
+            "name": "检测样品内部生成签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6170,
+            "name": "检测样品内部生成加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6171,
+            "name": "密文导入加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6172,
+            "name": "外部输入SM2公钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1794,
+        "mark": "Q01794",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，SM2生成并导出会话密钥检测，规定会话密钥应如何导出（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "验证是否能正确在指定的容器中生成会话密钥并用外部公钥加密导出。",
+        "options": "A: 明文二进制导出\nB: Base64编码后导出\nC: 外部公钥加密后导出\nD: 对称密钥加密后导出",
+        "answer": "C",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6173,
+            "name": "明文二进制导出",
+            "isAnswer": 0
+          },
+          {
+            "id": 6174,
+            "name": "Base64编码后导出",
+            "isAnswer": 0
+          },
+          {
+            "id": 6175,
+            "name": "外部公钥加密后导出",
+            "isAnswer": 1
+          },
+          {
+            "id": 6176,
+            "name": "对称密钥加密后导出",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1795,
+        "mark": "Q01795",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，要求至少选择多少组参考数据（包括源数据和目标数据）（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1组\nB: 10组\nC: 1000组\nD: 10000组",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6177,
+            "name": "1组",
+            "isAnswer": 0
+          },
+          {
+            "id": 6178,
+            "name": "10组",
+            "isAnswer": 1
+          },
+          {
+            "id": 6179,
+            "name": "1000组",
+            "isAnswer": 0
+          },
+          {
+            "id": 6180,
+            "name": "10000组",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1796,
+        "mark": "Q01796",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，下列哪项检测要求所需的应用已打开（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "检测所需的应用已打开，安全状态已满足。",
+        "options": "A: 设备认证\nB: 获取设备信息\nC: 创建应用\nD: 创建容器",
+        "answer": "D",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6181,
+            "name": "设备认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 6182,
+            "name": "获取设备信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 6183,
+            "name": "创建应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6184,
+            "name": "创建容器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1797,
+        "mark": "Q01797",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，下列哪项检测要求所需的应用和容器已打开（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "检测所需的应用和容器已打开，安全状态已满足。",
+        "options": "A: 获取设备信息\nB: 生成随机数\nC: 枚举容器\nD: 生成SM2签名密钥对",
+        "answer": "D",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6185,
+            "name": "获取设备信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 6186,
+            "name": "生成随机数",
+            "isAnswer": 0
+          },
+          {
+            "id": 6187,
+            "name": "枚举容器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6188,
+            "name": "生成SM2签名密钥对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1798,
+        "mark": "Q01798",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，生成SM2签名密钥对的检测条件不包括下列哪项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "检测所需的应用和容器已打开，安全状态已满足。",
+        "options": "A: 所需的应用已打开\nB: 所需的容器已打开\nC: 安全状态已满足\nD: 已导入SM2加密密钥对",
+        "answer": "D",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6189,
+            "name": "所需的应用已打开",
+            "isAnswer": 0
+          },
+          {
+            "id": 6190,
+            "name": "所需的容器已打开",
+            "isAnswer": 0
+          },
+          {
+            "id": 6191,
+            "name": "安全状态已满足",
+            "isAnswer": 0
+          },
+          {
+            "id": 6192,
+            "name": "已导入SM2加密密钥对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1799,
+        "mark": "Q01799",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，非对称算法性能检测要求用于检测的数据和密钥由谁来选定（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 送检单位\nB: 检测机构\nC: 用户\nD: 设计师",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6193,
+            "name": "送检单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 6194,
+            "name": "检测机构",
+            "isAnswer": 1
+          },
+          {
+            "id": 6195,
+            "name": "用户",
+            "isAnswer": 0
+          },
+          {
+            "id": 6196,
+            "name": "设计师",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1800,
+        "mark": "Q01800",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，产品的对称算法性能应满足哪个标准中的要求（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0016《智能密码钥匙密码应用接口规范》\nB: GM/T 0017《智能密码钥匙密码应用接口数据格式规范》\nC: GM/T 0027《智能密码钥匙技术规范》\nD: GM/T 0028《密码模块安全技术要求》",
+        "answer": "C",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6197,
+            "name": "GM/T 0016《智能密码钥匙密码应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6198,
+            "name": "GM/T 0017《智能密码钥匙密码应用接口数据格式规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6199,
+            "name": "GM/T 0027《智能密码钥匙技术规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 6200,
+            "name": "GM/T 0028《密码模块安全技术要求》",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

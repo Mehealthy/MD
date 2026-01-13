@@ -1,0 +1,6439 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 1801,
+        "mark": "Q01801",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，性能检测项包括以下哪些内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P4",
+        "options": "A: 文件读写性能\nB: 对称算法性能\nC: 非对称算法性能\nD: 杂凑算法性能",
+        "answer": "ABCD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6201,
+            "name": "文件读写性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6202,
+            "name": "对称算法性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6203,
+            "name": "非对称算法性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6204,
+            "name": "杂凑算法性能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1802,
+        "mark": "Q01802",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，功能检测项不包括以下哪些内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P4",
+        "options": "A: 容器管理\nB: 密码服务\nC: 网络连接\nD: 操作系统配置",
+        "answer": "CD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6205,
+            "name": "容器管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 6206,
+            "name": "密码服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 6207,
+            "name": "网络连接",
+            "isAnswer": 1
+          },
+          {
+            "id": 6208,
+            "name": "操作系统配置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1803,
+        "mark": "Q01803",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，智能密码钥匙“获取PIN信息”功能输出的信息包括以下哪些内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P6",
+        "options": "A: 最大重试次数\nB: 当前剩余重试次数\nC: 当前PIN是否为出厂默认PIN\nD: 用户PIN累计被修改的次数",
+        "answer": "ABC",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6209,
+            "name": "最大重试次数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6210,
+            "name": "当前剩余重试次数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6211,
+            "name": "当前PIN是否为出厂默认PIN",
+            "isAnswer": 1
+          },
+          {
+            "id": 6212,
+            "name": "用户PIN累计被修改的次数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1804,
+        "mark": "Q01804",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，对称加密/解密功能检测要求至少检测哪几种加密模式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P25",
+        "options": "A: ECB模式\nB: CBC模式\nC: CFB模式\nD: CTR模式",
+        "answer": "AB",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6213,
+            "name": "ECB模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 6214,
+            "name": "CBC模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 6215,
+            "name": "CFB模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 6216,
+            "name": "CTR模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1805,
+        "mark": "Q01805",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，下列哪些检测项的检测条件要求所需的应用和容器已打开（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P15、19",
+        "options": "A: 获取设备信息\nB: 取随机数\nC: 导入数字证书\nD: 生成SM2签名密钥对",
+        "answer": "CD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6217,
+            "name": "获取设备信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 6218,
+            "name": "取随机数",
+            "isAnswer": 0
+          },
+          {
+            "id": 6219,
+            "name": "导入数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 6220,
+            "name": "生成SM2签名密钥对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1806,
+        "mark": "Q01806",
+        "name": "智能密码钥匙的“设备认证”是指智能密码钥匙对应用程序的认证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 6221,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6222,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1807,
+        "mark": "Q01807",
+        "name": "智能密码钥匙的安全性应满足GM/T0028《密码模块安全技术要求》，并按照GM/T0039《密码模块安全检测要求》对其安全性进行检测和评估。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P4",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 48,
+        "category": "GM-T0039-2015密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 6223,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6224,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1808,
+        "mark": "Q01808",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，“检测方法”中描述的“检测条件”仅用于参考，不用严格执行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6225,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6226,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1809,
+        "mark": "Q01809",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，单组数据加密检测在发送Encrypt指令前，要先发送EncryptInit指令。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P25",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6227,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6228,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1810,
+        "mark": "Q01810",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，智能密码钥匙中可以存在多个同名的应用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P9",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6229,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6230,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1811,
+        "mark": "Q01811",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，在智能密码钥匙中，证书是按“应用－容器－证书”的层次关系进行管理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6231,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6232,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1812,
+        "mark": "Q01812",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，智能密码钥匙的“导出数字证书”功能，可以输出容器下指定类型的数字证书和公私钥对。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P15",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6233,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6234,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1813,
+        "mark": "Q01813",
+        "name": "在GM/T0048《智能密码钥匙密码检测规范》中，只需要通过正常情况检测，异常情况检测结果不作为通过标准。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P5前两行",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6235,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6236,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1814,
+        "mark": "Q01814",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，以下选项不是文件管理测试包含操作的为（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0048标准原文，P11-12",
+        "options": "A: 创建文件\nB: 删除文件\nC: 枚举文件\nD: 重新打开文件",
+        "answer": "D",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6237,
+            "name": "创建文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 6238,
+            "name": "删除文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 6239,
+            "name": "枚举文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 6240,
+            "name": "重新打开文件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1815,
+        "mark": "Q01815",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，智能密码钥匙功能检测的目的是检测智能密码钥匙实现和运行的正确性。以下选项中属于功能检测项的是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P4",
+        "options": "A: 设备管理\nB: 应用管理\nC: 存储管理\nD: 密码服务",
+        "answer": "ABD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6241,
+            "name": "设备管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 6242,
+            "name": "应用管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 6243,
+            "name": "存储管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 6244,
+            "name": "密码服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1816,
+        "mark": "Q01816",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，智能密码钥匙性能检测的目的是检测智能密码钥匙文件操作和密码算法运算的效率。以下选项中属于性能检测项的是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P4",
+        "options": "A: 文件读写性能\nB: 应用初始化性能\nC: 非对称算法性能\nD: 杂凑算法性能",
+        "answer": "ACD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6245,
+            "name": "文件读写性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6246,
+            "name": "应用初始化性能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6247,
+            "name": "非对称算法性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6248,
+            "name": "杂凑算法性能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1817,
+        "mark": "Q01817",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，以下哪些选项为文件管理测试包含的操作（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P11-12",
+        "options": "A: 创建文件\nB: 删除文件\nC: 枚举文件\nD: 获取文件信息",
+        "answer": "ABCD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6249,
+            "name": "创建文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6250,
+            "name": "删除文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6251,
+            "name": "枚举文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6252,
+            "name": "获取文件信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1818,
+        "mark": "Q01818",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，以下哪些为应用管理测试包含的操作（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P9-10",
+        "options": "A: 下载应用\nB: 枚举应用\nC: 删除应用\nD: 关闭应用",
+        "answer": "BCD",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6253,
+            "name": "下载应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6254,
+            "name": "枚举应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 6255,
+            "name": "删除应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 6256,
+            "name": "关闭应用",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1819,
+        "mark": "Q01819",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，以下哪些为容器管理测试包含的操作（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0048标准原文，P13-15",
+        "options": "A: 创建容器\nB: 删除容器\nC: 打开容器\nD: 填充容器",
+        "answer": "ABC",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6257,
+            "name": "创建容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 6258,
+            "name": "删除容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 6259,
+            "name": "打开容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 6260,
+            "name": "填充容器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1820,
+        "mark": "Q01820",
+        "name": "根据GM/T0048《智能密码钥匙密码检测规范》，智能密码钥匙是实现密码运算、密钥管理功能，提供密码服务的终端密码设备，一般采用USB接口形态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0048标准原文，P3",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 47,
+        "category": "GM-T0048《智能密码钥匙密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6261,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6262,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1821,
+        "mark": "Q01821",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，下列哪项检测不属于安全性检测（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0063标准原文，P5",
+        "options": "A: PIN码安全要求\nB: 加密性能\nC: 设备认证\nD: 随机数安全要求",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6263,
+            "name": "PIN码安全要求",
+            "isAnswer": 0
+          },
+          {
+            "id": 6264,
+            "name": "加密性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6265,
+            "name": "设备认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 6266,
+            "name": "随机数安全要求",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1822,
+        "mark": "Q01822",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，下列哪个操作不需要验证用户PIN码（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0063标准原文，P29",
+        "options": "A: 导入加密密钥对\nB: 导入会话密钥\nC: 生成会话密钥并加密导出会话密钥密文\nD: 生成签名密钥对",
+        "answer": "C",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6267,
+            "name": "导入加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6268,
+            "name": "导入会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6269,
+            "name": "生成会话密钥并加密导出会话密钥密文",
+            "isAnswer": 1
+          },
+          {
+            "id": 6270,
+            "name": "生成签名密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1823,
+        "mark": "Q01823",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，下列哪种密钥并不是永久存储在智能密码钥匙内，插拔后密钥丢失（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设备认证密钥\nB: 加密密钥对\nC: 签名密钥对\nD: 会话密钥",
+        "answer": "D",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6271,
+            "name": "设备认证密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6272,
+            "name": "加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6273,
+            "name": "签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6274,
+            "name": "会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1824,
+        "mark": "Q01824",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，智能密码钥匙内的会话密钥在（）内建立。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0063标准原文，P29",
+        "options": "A: 设备\nB: 容器\nC: 应用\nD: 文件",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6275,
+            "name": "设备",
+            "isAnswer": 0
+          },
+          {
+            "id": 6276,
+            "name": "容器",
+            "isAnswer": 1
+          },
+          {
+            "id": 6277,
+            "name": "应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6278,
+            "name": "文件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1825,
+        "mark": "Q01825",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，下列哪种运算不需要使用加密密钥对（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0063标准原文，P31",
+        "options": "A: ECC导入加密密钥对\nB: 导入会话密钥\nC: ECC计算会话密钥\nD: ECC产生协商数据并计算会话密钥",
+        "answer": "C",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6279,
+            "name": "ECC导入加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6280,
+            "name": "导入会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6281,
+            "name": "ECC计算会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6282,
+            "name": "ECC产生协商数据并计算会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1826,
+        "mark": "Q01826",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，下列哪项权限不属于权限使用范畴（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0063标准原文，P40",
+        "options": "A: 应用权限\nB: 容器权限\nC: 文件权限\nD: 会话密钥权限",
+        "answer": "D",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6283,
+            "name": "应用权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 6284,
+            "name": "容器权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 6285,
+            "name": "文件权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 6286,
+            "name": "会话密钥权限",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1827,
+        "mark": "Q01827",
+        "name": "下列哪几个测试属于GM/T0063《智能密码钥匙应用接口检测规范》的测试范围（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文，P5",
+        "options": "A: 性能检测\nB: 安全性检测\nC: 接口功能检测\nD: 互操作性检测",
+        "answer": "BCD",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6287,
+            "name": "性能检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 6288,
+            "name": "安全性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6289,
+            "name": "接口功能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6290,
+            "name": "互操作性检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1828,
+        "mark": "Q01828",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，应用功能检测包括下列那几个测试项（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文，P5",
+        "options": "A: 证书申请与下载\nB: 证书更新\nC: 数字签名\nD: 数字信封",
+        "answer": "ABCD",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6291,
+            "name": "证书申请与下载",
+            "isAnswer": 1
+          },
+          {
+            "id": 6292,
+            "name": "证书更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 6293,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 6294,
+            "name": "数字信封",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1829,
+        "mark": "Q01829",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，所涉及到的设备、容器、应用、文件和证书的包含关系描述正确的是哪几项（）。（-->表示包含）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文，P1",
+        "options": "A: 设备-->应用-->容器-->证书\nB: 设备-->应用-->文件\nC: 设备-->容器-->应用-->证书\nD: 设备-->容器-->应用-->证书",
+        "answer": "AB",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6295,
+            "name": "设备-->应用-->容器-->证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 6296,
+            "name": "设备-->应用-->文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6297,
+            "name": "设备-->容器-->应用-->证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 6298,
+            "name": "设备-->容器-->应用-->证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1830,
+        "mark": "Q01830",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，数字信封生成需要用到哪些功能接口（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文，P9",
+        "options": "A: 导入会话密钥\nB: 生成并导出会话密钥\nC: 加密\nD: 解密",
+        "answer": "BC",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6299,
+            "name": "导入会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6300,
+            "name": "生成并导出会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6301,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 6302,
+            "name": "解密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1831,
+        "mark": "Q01831",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，关于设备认证密钥描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备认证密钥在设备中是唯一的\nB: 设备认证密钥控制创建应用和删除应用的权限\nC: 设备认证密钥控制创建容器和删除容器的权限\nD: 设备认证密钥锁定后设备不可再使用",
+        "answer": "AB",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6303,
+            "name": "设备认证密钥在设备中是唯一的",
+            "isAnswer": 1
+          },
+          {
+            "id": 6304,
+            "name": "设备认证密钥控制创建应用和删除应用的权限",
+            "isAnswer": 1
+          },
+          {
+            "id": 6305,
+            "name": "设备认证密钥控制创建容器和删除容器的权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 6306,
+            "name": "设备认证密钥锁定后设备不可再使用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1832,
+        "mark": "Q01832",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，可以通过SKF_CloseHandle关闭密码对象句柄接口关闭的句柄有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文",
+        "options": "A: 会话密钥句柄\nB: 密码杂凑对象句柄\nC: 消息鉴别码对象句柄\nD: ECC密钥协商句柄",
+        "answer": "ABCD",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6307,
+            "name": "会话密钥句柄",
+            "isAnswer": 1
+          },
+          {
+            "id": 6308,
+            "name": "密码杂凑对象句柄",
+            "isAnswer": 1
+          },
+          {
+            "id": 6309,
+            "name": "消息鉴别码对象句柄",
+            "isAnswer": 1
+          },
+          {
+            "id": 6310,
+            "name": "ECC密钥协商句柄",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1833,
+        "mark": "Q01833",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，ECC密钥协商过程中，发起方需要调用哪些接口建立会话密钥（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECC生成密钥协商参数并输出\nB: ECC产生密钥协商数据并导出会话密钥\nC: ECC计算会话密钥\nD: ECC签名",
+        "answer": "ABC",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6311,
+            "name": "ECC生成密钥协商参数并输出",
+            "isAnswer": 1
+          },
+          {
+            "id": 6312,
+            "name": "ECC产生密钥协商数据并导出会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6313,
+            "name": "ECC计算会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6314,
+            "name": "ECC签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1834,
+        "mark": "Q01834",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，互操作性测试包括哪些功能（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文，P44",
+        "options": "A: 签名验签互操作\nB: 密钥协商互操作\nC: 数字信封互操作\nD: 密钥备份操作",
+        "answer": "ABC",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6315,
+            "name": "签名验签互操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6316,
+            "name": "密钥协商互操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6317,
+            "name": "数字信封互操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6318,
+            "name": "密钥备份操作",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1835,
+        "mark": "Q01835",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，导入数字证书接口测试过程中需要插拔设备。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6319,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6320,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1836,
+        "mark": "Q01836",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，ECC生成密钥协商参数并输出测试流程中，辅助设备承担发起方角色",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0063标准原文，P30",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6321,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6322,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1837,
+        "mark": "Q01837",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，管理员PIN码锁死后设备业务功能不可用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6323,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6324,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1838,
+        "mark": "Q01838",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，关闭应用后，应用下的安全状态被清除。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0063标准原文，P17",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6325,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6326,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1839,
+        "mark": "Q01839",
+        "name": "在GM/T0063《智能密码钥匙应用接口检测规范》中，送检文档不需要提供安全设计说明。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0063标准原文，P43",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 49,
+        "category": "GM-T0063《智能密码钥匙应用接口检测规范》",
+        "optionsList": [
+          {
+            "id": 6327,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6328,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1840,
+        "mark": "Q01840",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，COS安全管理功能检测的目的是测试智能IC卡各项安全功能的运行情况，并检验实现的正确性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0063标准原文，P2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6329,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6330,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1841,
+        "mark": "Q01841",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，COS安全管理功能检测包括的测试项有哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0063标准原文，P2",
+        "options": "A: 外部认证测试\nB: PIN认证测试\nC: 应用锁定测试\nD: 应用解锁测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6331,
+            "name": "外部认证测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6332,
+            "name": "PIN认证测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6333,
+            "name": "应用锁定测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6334,
+            "name": "应用解锁测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1842,
+        "mark": "Q01842",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，COS安全机制检测的目的是测试智能IC卡COS为了实现安全管理而采取的手段和方法的正确性及有效性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，P2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6335,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6336,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1843,
+        "mark": "Q01843",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，COS安全机制检测包括下列哪几个方面的测试（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P2",
+        "options": "A: 报文安全传送测试\nB: 密钥安全传送测试\nC: 安全状态和访问权限测试\nD: 应用防火墙测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6337,
+            "name": "报文安全传送测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6338,
+            "name": "密钥安全传送测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6339,
+            "name": "安全状态和访问权限测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6340,
+            "name": "应用防火墙测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1844,
+        "mark": "Q01844",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，智能IC卡生成的随机数检测应符合GM/T0062中B类产品的要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6341,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6342,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1845,
+        "mark": "Q01845",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，密码算法实现正确性检测包括下列哪几个方面的测试（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 分组算法实现正确性测试\nB: 非对称密钥密码算法密钥生成正确性测试\nC: 杂凑算法实现正确性测试\nD: 非对称密钥密码算法数字签名及签名验证正确性测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6343,
+            "name": "分组算法实现正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6344,
+            "name": "非对称密钥密码算法密钥生成正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6345,
+            "name": "杂凑算法实现正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6346,
+            "name": "非对称密钥密码算法数字签名及签名验证正确性测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1846,
+        "mark": "Q01846",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，密码算法实现正确性检测项中包括哪几项（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 分组算法实现正确性测试\nB: 序列算法正确性测试\nC: 杂凑算法实现正确性测试\nD: 非对称密钥密码算法数字签名及签名验证正确性测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6347,
+            "name": "分组算法实现正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6348,
+            "name": "序列算法正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6349,
+            "name": "杂凑算法实现正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6350,
+            "name": "非对称密钥密码算法数字签名及签名验证正确性测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1847,
+        "mark": "Q01847",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，密码算法实现性能检测包括下列哪几个方面的性能测试（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 分组密钥密码算法的加密性能测试\nB: 分组密钥密码算法的解密性能测试\nC: 非对称密钥密码算法密钥对生成性能测试\nD: 非对称密钥密码算法的加密性能测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6351,
+            "name": "分组密钥密码算法的加密性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6352,
+            "name": "分组密钥密码算法的解密性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6353,
+            "name": "非对称密钥密码算法密钥对生成性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6354,
+            "name": "非对称密钥密码算法的加密性能测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1848,
+        "mark": "Q01848",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，智能IC卡安全性测试项目应遵照GM/T0039《密码模块安全检测要求》。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6355,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6356,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1849,
+        "mark": "Q01849",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，如果送检产品有为测试独立开放的测试接口指令，需要在送检文档中加以明确说明，并在检测完毕后予以失效。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6357,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6358,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1850,
+        "mark": "Q01850",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，独立开放的测试接口只用于检测使用，不提供应用密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，P3",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6359,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6360,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1851,
+        "mark": "Q01851",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，对外部认证进行正常测试，下列哪个步骤不正确（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0041标准原文，P4\n正确的外部认证密钥进行认证，测试对象应返回认证成功的响应；\n在认证前操作需要安全状态的文件，测试对象应返回不满足安全状态；\n在认证后操作需要安全状态的文件，测试对象应返回操作成功。",
+        "options": "A: 使用正确的外部认证密钥进行认证，测试对象应返回认证成功的响应\nB: 在认证前操作需要安全状态的文件，测试对象应返回不满足安全状态\nC: 在操作需要安全状态的文件，测试对象应返回满足安全状态\nD: 在认证后操作需要安全状态的文件，测试对象应返回操作成功",
+        "answer": "C",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6361,
+            "name": "使用正确的外部认证密钥进行认证，测试对象应返回认证成功的响应",
+            "isAnswer": 0
+          },
+          {
+            "id": 6362,
+            "name": "在认证前操作需要安全状态的文件，测试对象应返回不满足安全状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 6363,
+            "name": "在操作需要安全状态的文件，测试对象应返回满足安全状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6364,
+            "name": "在认证后操作需要安全状态的文件，测试对象应返回操作成功",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1852,
+        "mark": "Q01852",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，对外部认证进行异常测试，下列哪些步骤正确（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P4",
+        "options": "A: 用错误的外部认证密钥去认证，测试对象应返回认证不成功并提示剩余认证次数，当剩余认证次数为零时，外部认证密钥锁定\nB: 用错误的外部认证密钥去认证，在认证后操作需要安全状态的文件，测试对象应返回不满足安全状态\nC: 用错误的密钥标识去做外部认证，测试对象应返回密钥没有找到\nD: 当测试对象存在多个外部认证密钥，成功认证外部认证密钥1，操作受外部认证密钥2保护的文件，测试对象应返回不满足安全状态",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6365,
+            "name": "用错误的外部认证密钥去认证，测试对象应返回认证不成功并提示剩余认证次数，当剩余认证次数为零时，外部认证密钥锁定",
+            "isAnswer": 1
+          },
+          {
+            "id": 6366,
+            "name": "用错误的外部认证密钥去认证，在认证后操作需要安全状态的文件，测试对象应返回不满足安全状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6367,
+            "name": "用错误的密钥标识去做外部认证，测试对象应返回密钥没有找到",
+            "isAnswer": 1
+          },
+          {
+            "id": 6368,
+            "name": "当测试对象存在多个外部认证密钥，成功认证外部认证密钥1，操作受外部认证密钥2保护的文件，测试对象应返回不满足安全状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1853,
+        "mark": "Q01853",
+        "name": "在GMT0041《智能IC卡密码检测规范》中，对PIN认证进行正常测试，下列哪些步骤正确（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P4",
+        "options": "A: 使用正确的PIN进行认证，测试对象应返回认证成功响应\nB: 在认证前操作需要 PIN保护的文件，测试对象应返回不满足安全状态\nC: 在GM/T 0041《智能 IC卡密码检测规范》中，对外部认证进行异常测试\nD: 在认证后操作需要 PIN保护的文件，测试对象应返回操作成功",
+        "answer": "ABD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6369,
+            "name": "使用正确的PIN进行认证，测试对象应返回认证成功响应",
+            "isAnswer": 1
+          },
+          {
+            "id": 6370,
+            "name": "在认证前操作需要 PIN保护的文件，测试对象应返回不满足安全状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6371,
+            "name": "在GM/T 0041《智能 IC卡密码检测规范》中，对外部认证进行异常测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 6372,
+            "name": "在认证后操作需要 PIN保护的文件，测试对象应返回操作成功",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1854,
+        "mark": "Q01854",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，对PIN重装进行异常测试，下列哪个步骤不正确（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0041标准原文，P5",
+        "options": "A: 用错误的填充方法计算MAC进行重装操作，测试对象应返回安全报文错误\nB: 用错误的密钥计算 MAC进行重装操作，测试对象应返回安全报文错误\nC: 取随机数直接计算 MAC进行重装操作，测试对象应返回该随机数\nD: PIN的长度超出设计范围，测试对象应返回不成功",
+        "answer": "C",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6373,
+            "name": "用错误的填充方法计算MAC进行重装操作，测试对象应返回安全报文错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 6374,
+            "name": "用错误的密钥计算 MAC进行重装操作，测试对象应返回安全报文错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 6375,
+            "name": "取随机数直接计算 MAC进行重装操作，测试对象应返回该随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6376,
+            "name": "PIN的长度超出设计范围，测试对象应返回不成功",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1855,
+        "mark": "Q01855",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，对应用解锁进行异常测试，下列哪些步骤正确（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P5",
+        "options": "A: 用错误的Lc计算 MAC进行应用解锁操作，测试对象应返回安全报文错误\nB: 用错误的填充方法计算MAC进行应用解锁操作，测试对象应返回安全报文错误\nC: 用错误的密钥计算 MAC进行应用解锁操作，测试对象应返回安全报文错误\nD: 未取随机数直接计算MAC进行应用解锁操作，测试对象应返回未取随机数",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6377,
+            "name": "用错误的Lc计算 MAC进行应用解锁操作，测试对象应返回安全报文错误",
+            "isAnswer": 1
+          },
+          {
+            "id": 6378,
+            "name": "用错误的填充方法计算MAC进行应用解锁操作，测试对象应返回安全报文错误",
+            "isAnswer": 1
+          },
+          {
+            "id": 6379,
+            "name": "用错误的密钥计算 MAC进行应用解锁操作，测试对象应返回安全报文错误",
+            "isAnswer": 1
+          },
+          {
+            "id": 6380,
+            "name": "未取随机数直接计算MAC进行应用解锁操作，测试对象应返回未取随机数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1856,
+        "mark": "Q01856",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，对密钥安全传送测试，下列哪个步骤不正确（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0041标准原文，P8",
+        "options": "A: 用带MAC的密文方式写入外部认证密钥，并进行外部认证，测试对象应返回认证成功的响应\nB: 用带MAC的密文方式写入内部认证密钥，并进行内部认证，测试对象应返回认证成功的响应\nC: 写入PIN，并进行 PIN验证，测试对象应返回认证成功的响应\nD: 用带MAC的密文方式更新外部认证密钥",
+        "answer": "C",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6381,
+            "name": "用带MAC的密文方式写入外部认证密钥，并进行外部认证，测试对象应返回认证成功的响应",
+            "isAnswer": 0
+          },
+          {
+            "id": 6382,
+            "name": "用带MAC的密文方式写入内部认证密钥，并进行内部认证，测试对象应返回认证成功的响应",
+            "isAnswer": 0
+          },
+          {
+            "id": 6383,
+            "name": "写入PIN，并进行 PIN验证，测试对象应返回认证成功的响应",
+            "isAnswer": 1
+          },
+          {
+            "id": 6384,
+            "name": "用带MAC的密文方式更新外部认证密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1857,
+        "mark": "Q01857",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，非对称密钥使用权限测试，下列哪些步骤正确（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P9",
+        "options": "A: 未获得权限，使用非对称密钥，测试对象应返回不满足安全状态\nB: 获得权限后，可以成功使用非对称密钥运算\nC: 不应有输出明文私钥的指令\nD: 私钥删除后不能再使用",
+        "answer": "AB",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6385,
+            "name": "未获得权限，使用非对称密钥，测试对象应返回不满足安全状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6386,
+            "name": "获得权限后，可以成功使用非对称密钥运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 6387,
+            "name": "不应有输出明文私钥的指令",
+            "isAnswer": 0
+          },
+          {
+            "id": 6388,
+            "name": "私钥删除后不能再使用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1858,
+        "mark": "Q01858",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，应用防火墙测试，下列哪些步骤正确（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P9-10",
+        "options": "A: 外部认证安全状态测试\nB: PIN认证安全状态测试\nC: 应用锁定状态测试\nD: 文件更新测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6389,
+            "name": "外部认证安全状态测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6390,
+            "name": "PIN认证安全状态测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6391,
+            "name": "应用锁定状态测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6392,
+            "name": "文件更新测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1859,
+        "mark": "Q01859",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，对于具有随机数生成功能的智能IC卡，需要进行随机数质量检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，P10",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6393,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6394,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1860,
+        "mark": "Q01860",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，非对称密钥密码算法加密解密实现正确性测试中，下列哪个步骤不正确（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0041标准原文，P10",
+        "options": "A: 执行非对称密钥加解密运算指令\nB: 导出公钥，对数据进行签名验证\nC: 通过加密和解密运算，生成密文结果和还原明文数据\nD: 返回运算结果，与预期结果进行比 较，确认是否通过正确性验证",
+        "answer": "B",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6395,
+            "name": "执行非对称密钥加解密运算指令",
+            "isAnswer": 0
+          },
+          {
+            "id": 6396,
+            "name": "导出公钥，对数据进行签名验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 6397,
+            "name": "通过加密和解密运算，生成密文结果和还原明文数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 6398,
+            "name": "返回运算结果，与预期结果进行比 较，确认是否通过正确性验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1861,
+        "mark": "Q01861",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，分组密码算法加密解密实现正确性测试包含哪些步骤（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P10",
+        "options": "A: 执行分组密码算法的运算指令，采用指定密钥进行运算\nB: 通过加密和解密运算，生成密文结果和还原明文数据\nC: 使用测试密钥对数据进行卡外签名\nD: 运算结果应能通过正确性验证",
+        "answer": "ABD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6399,
+            "name": "执行分组密码算法的运算指令，采用指定密钥进行运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 6400,
+            "name": "通过加密和解密运算，生成密文结果和还原明文数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6401,
+            "name": "使用测试密钥对数据进行卡外签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 6402,
+            "name": "运算结果应能通过正确性验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1862,
+        "mark": "Q01862",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，分组算法加密性能测试包含哪些步骤（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 预先产生M组（M≥ 1000）随机数据和随机密钥，依次通过分组算法加密指令执行加密运算\nB: 验证加密结果正确性\nC: 累积总的运算时间T\nD: 计算加密速率V，V=M/T(次/秒)",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6403,
+            "name": "预先产生M组（M≥ 1000）随机数据和随机密钥，依次通过分组算法加密指令执行加密运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 6404,
+            "name": "验证加密结果正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6405,
+            "name": "累积总的运算时间T",
+            "isAnswer": 1
+          },
+          {
+            "id": 6406,
+            "name": "计算加密速率V，V=M/T(次/秒)",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1863,
+        "mark": "Q01863",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，测试对象符合下列哪些条件，可判定为合格（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文，P13",
+        "options": "A: 至少应使用一种经国家密码管理主管部门批准的密码算法\nB: 如测试对象支持GMT 0041《智能IC卡密码检测规范》的6.2COS安全管理功能检测规定的全部或部分测试\nC: 应通过GMT 0041《智能IC卡密码检测规范》6.3COS安全机制检测规定的全部或部分测试\nD: 如测试对象具有RSA算法密钥对生成功能，应通过GMT 0041《智能IC卡密码检测规范》6.4 RSA密钥的素性检测规定的测试",
+        "answer": "ABCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6407,
+            "name": "至少应使用一种经国家密码管理主管部门批准的密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6408,
+            "name": "如测试对象支持GMT 0041《智能IC卡密码检测规范》的6.2COS安全管理功能检测规定的全部或部分测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6409,
+            "name": "应通过GMT 0041《智能IC卡密码检测规范》6.3COS安全机制检测规定的全部或部分测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6410,
+            "name": "如测试对象具有RSA算法密钥对生成功能，应通过GMT 0041《智能IC卡密码检测规范》6.4 RSA密钥的素性检测规定的测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1864,
+        "mark": "Q01864",
+        "name": "除申报安全等级为一级的智能IC卡产品外，测试对象至少应达到GM/T0028安全二级。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 48,
+        "category": "GM-T0039-2015密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 6411,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6412,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1865,
+        "mark": "Q01865",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，规定了智能IC卡产品的检测项目及检测方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，目录",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6413,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6414,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1866,
+        "mark": "Q01866",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，数字信封是一种数据结构，包含用对称密钥加密的密文和用私钥加密的该对称密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0041标准原文，术语",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6415,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6416,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1867,
+        "mark": "Q01867",
+        "name": "在GM/T0041《智能IC卡密码检测规范》中，COS安全管理功能检测的目的是测试智能IC卡各项安全功能的运行情况，并检验实现的正确性。以下各项为COS安全管理功能检测的项目为（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文,P2",
+        "options": "A: 外部认证测试\nB: 内部认证测试\nC: 应用锁定测试\nD: 文件读写",
+        "answer": "ABC",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6417,
+            "name": "外部认证测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6418,
+            "name": "内部认证测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6419,
+            "name": "应用锁定测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6420,
+            "name": "文件读写",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1868,
+        "mark": "Q01868",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，以下为密码算法实现正确性检测的项目是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非对称密钥密码算法密钥生成正确性测试\nB: 杂凑算法实现正确性测试\nC: 随机数质量测试\nD: 序列算法正确性测试",
+        "answer": "ABD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6421,
+            "name": "非对称密钥密码算法密钥生成正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6422,
+            "name": "杂凑算法实现正确性测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6423,
+            "name": "随机数质量测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 6424,
+            "name": "序列算法正确性测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1869,
+        "mark": "Q01869",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，以下为密码算法实现性能检测的项目是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文,P3",
+        "options": "A: 分组密钥密码算法的解密性能测试\nB: 非对称密钥密码算法的签名验证性能测试\nC: 非对称密钥密码算法密钥对生成性能测试\nD: 随机数生成的性能测试",
+        "answer": "ABC",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6425,
+            "name": "分组密钥密码算法的解密性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6426,
+            "name": "非对称密钥密码算法的签名验证性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6427,
+            "name": "非对称密钥密码算法密钥对生成性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6428,
+            "name": "随机数生成的性能测试",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1870,
+        "mark": "Q01870",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，以下为针对智能IC卡的检测项目是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0041标准原文,P2-3",
+        "options": "A: 智能IC卡存储容量检测\nB: COS安全机制检测\nC: 密钥的素性检测\nD: COS安全管理功能检测",
+        "answer": "BCD",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6429,
+            "name": "智能IC卡存储容量检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 6430,
+            "name": "COS安全机制检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6431,
+            "name": "密钥的素性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6432,
+            "name": "COS安全管理功能检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1871,
+        "mark": "Q01871",
+        "name": "根据GM/T0041《智能IC卡密码检测规范》，COS的安全机制检测的目的是测试智能IC卡COS为了实现安全管理而采取的手段和方法的正确性及有效性。以下不是COS安全机制检测项目的是（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0041标准原文,P2",
+        "options": "A: 报文安全传送测试\nB: 密钥明文写入测试\nC: 安全状态和访问权限测试\nD: 应用防火墙测试",
+        "answer": "B",
+        "categoryId": 50,
+        "category": "GM-T0041《智能IC卡密码检测规范》",
+        "optionsList": [
+          {
+            "id": 6433,
+            "name": "报文安全传送测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 6434,
+            "name": "密钥明文写入测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6435,
+            "name": "安全状态和访问权限测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 6436,
+            "name": "应用防火墙测试",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1872,
+        "mark": "Q01872",
+        "name": "在《PCI密码卡技术规范》中，下列哪项不属于PCI密码卡的功能（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《PCI密码卡技术规范》P4、P6",
+        "options": "A: 密码运算功能\nB: 密钥管理功能\nC: 物理随机数产生功能\nD: 随主计算机可信检测功能",
+        "answer": "D",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6437,
+            "name": "密码运算功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6438,
+            "name": "密钥管理功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6439,
+            "name": "物理随机数产生功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6440,
+            "name": "随主计算机可信检测功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1873,
+        "mark": "Q01873",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡硬件自检不包含哪项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《PCI密码卡技术规范》P10",
+        "options": "A: 物理噪声源\nB: 密码运算单元\nC: 静态数据完整性\nD: 用户认证数据",
+        "answer": "D",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6441,
+            "name": "物理噪声源",
+            "isAnswer": 0
+          },
+          {
+            "id": 6442,
+            "name": "密码运算单元",
+            "isAnswer": 0
+          },
+          {
+            "id": 6443,
+            "name": "静态数据完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 6444,
+            "name": "用户认证数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1874,
+        "mark": "Q01874",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡不适用于哪类设备（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密管服务器\nB: 手持式安全移动终端\nC: 云VPN\nD: 签名服务器",
+        "answer": "B",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6445,
+            "name": "密管服务器",
+            "isAnswer": 0
+          },
+          {
+            "id": 6446,
+            "name": "手持式安全移动终端",
+            "isAnswer": 1
+          },
+          {
+            "id": 6447,
+            "name": "云VPN",
+            "isAnswer": 0
+          },
+          {
+            "id": 6448,
+            "name": "签名服务器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1875,
+        "mark": "Q01875",
+        "name": "在《PCI密码卡技术规范》中，下列哪项不是PCI密码卡支持的算法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM3\nB: ECC\nC: RSA\nD: NTRU",
+        "answer": "D",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6449,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 6450,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 6451,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 6452,
+            "name": "NTRU",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1876,
+        "mark": "Q01876",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡宿主端驱动程序应实现的功能包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 驱动程序的安装与卸载\nB: PCI设备的打开与关闭\nC: 设备的读写操作和控制操作\nD: 应用数据的解析",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6453,
+            "name": "驱动程序的安装与卸载",
+            "isAnswer": 1
+          },
+          {
+            "id": 6454,
+            "name": "PCI设备的打开与关闭",
+            "isAnswer": 1
+          },
+          {
+            "id": 6455,
+            "name": "设备的读写操作和控制操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6456,
+            "name": "应用数据的解析",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1877,
+        "mark": "Q01877",
+        "name": "在《PCI密码卡技术规范》中，规定会话密钥长度不低于（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《PCI密码卡技术规范》P5",
+        "options": "A: 1024\nB: 512\nC: 256\nD: 128",
+        "answer": "D",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6457,
+            "name": "1024",
+            "isAnswer": 0
+          },
+          {
+            "id": 6458,
+            "name": "512",
+            "isAnswer": 0
+          },
+          {
+            "id": 6459,
+            "name": "256",
+            "isAnswer": 0
+          },
+          {
+            "id": 6460,
+            "name": "128",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1878,
+        "mark": "Q01878",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡必须支持至少（）种对称密钥密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《PCI密码卡技术规范》P4",
+        "options": "A: 一\nB: 二\nC: 三\nD: 四",
+        "answer": "A",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6461,
+            "name": "一",
+            "isAnswer": 1
+          },
+          {
+            "id": 6462,
+            "name": "二",
+            "isAnswer": 0
+          },
+          {
+            "id": 6463,
+            "name": "三",
+            "isAnswer": 0
+          },
+          {
+            "id": 6464,
+            "name": "四",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1879,
+        "mark": "Q01879",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡必须要支持的算法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》P4",
+        "options": "A: 对称密钥密码算法\nB: 非对称密钥密码算法\nC: 杂凑算法\nD: 随机数生成算法",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6465,
+            "name": "对称密钥密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6466,
+            "name": "非对称密钥密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6467,
+            "name": "杂凑算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6468,
+            "name": "随机数生成算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1880,
+        "mark": "Q01880",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡可以支持的分组运算工作模式有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》PCI密码卡提供的分组密码算法应支持ECB和CBC两种链接模式，其他链接模式（例如CFB、OFB等）作为扩展功能选择支持。",
+        "options": "A: ECB\nB: CBC\nC: OFB\nD: CFB",
+        "answer": "ABCD",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6469,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 6470,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 6471,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 6472,
+            "name": "CFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1881,
+        "mark": "Q01881",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡包含了以下哪些密钥（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》P5",
+        "options": "A: 设备密钥对\nB: 用户密钥对\nC: 密钥加密密钥\nD: 会话密钥",
+        "answer": "ABCD",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6473,
+            "name": "设备密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6474,
+            "name": "用户密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6475,
+            "name": "密钥加密密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6476,
+            "name": "会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1882,
+        "mark": "Q01882",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡硬件组成中以下哪些单元是不可或缺的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》PCI密码卡的基本硬件组成包括以下几种部件：密码算法模块、处理器（DSP或CPU）、物理噪声源、非易失性存储器、IC卡接口或者USB接口、PCI桥接芯片或者PCIExpress桥接芯片等。在具体实现中，以上部件不一定独立存在于PCI密码卡中，但上述部件所具有的功能是必不可少的。随着技术的不断发展，不排除多个部件集成于一体的可能性。",
+        "options": "A: 实时时钟管理单元\nB: 密码运算单元\nC: 主控单元\nD: 接口单元",
+        "answer": "BCD",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6477,
+            "name": "实时时钟管理单元",
+            "isAnswer": 0
+          },
+          {
+            "id": 6478,
+            "name": "密码运算单元",
+            "isAnswer": 1
+          },
+          {
+            "id": 6479,
+            "name": "主控单元",
+            "isAnswer": 1
+          },
+          {
+            "id": 6480,
+            "name": "接口单元",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1883,
+        "mark": "Q01883",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡的密钥管理安全描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》P5-7",
+        "options": "A: 密码卡的密钥或密钥对的私钥由物理噪声源产生，并通过随机性检测\nB: 任何时间、任何情况下会话密钥不能以明文形式出现在硬件设备外部\nC: 用户签名密钥对可以通过有效的保护机制进行导出\nD: 硬件存储的私钥必须支持私钥访问控制码的安全访问",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6481,
+            "name": "密码卡的密钥或密钥对的私钥由物理噪声源产生，并通过随机性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6482,
+            "name": "任何时间、任何情况下会话密钥不能以明文形式出现在硬件设备外部",
+            "isAnswer": 1
+          },
+          {
+            "id": 6483,
+            "name": "用户签名密钥对可以通过有效的保护机制进行导出",
+            "isAnswer": 1
+          },
+          {
+            "id": 6484,
+            "name": "硬件存储的私钥必须支持私钥访问控制码的安全访问",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1884,
+        "mark": "Q01884",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡的设备管理安全描述正确的是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PCI密码卡需具备足够强的物理保护能力，防止底层代码被监听、盗取\nB: 在PCI密码卡正常工作时，敏感安全参数（CSP）不能以明文形式出现在硬件设备外部\nC: 驱动程序必须支持透明传输上位机和下位机的能力，不得截获、解析应用系统中的数据\nD: 设备必须要由具备核准资格的密码主管或用户才能使用",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6485,
+            "name": "PCI密码卡需具备足够强的物理保护能力，防止底层代码被监听、盗取",
+            "isAnswer": 1
+          },
+          {
+            "id": 6486,
+            "name": "在PCI密码卡正常工作时，敏感安全参数（CSP）不能以明文形式出现在硬件设备外部",
+            "isAnswer": 1
+          },
+          {
+            "id": 6487,
+            "name": "驱动程序必须支持透明传输上位机和下位机的能力，不得截获、解析应用系统中的数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6488,
+            "name": "设备必须要由具备核准资格的密码主管或用户才能使用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1885,
+        "mark": "Q01885",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡的硬件上电自检必须完成以下哪些项目（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》P10",
+        "options": "A: 物理噪声源是否失效\nB: 密码运算单元是否失效\nC: 静态存储数据完整性是否被破坏\nD: 在线查阅安全固件是否为最新版本",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6489,
+            "name": "物理噪声源是否失效",
+            "isAnswer": 1
+          },
+          {
+            "id": 6490,
+            "name": "密码运算单元是否失效",
+            "isAnswer": 1
+          },
+          {
+            "id": 6491,
+            "name": "静态存储数据完整性是否被破坏",
+            "isAnswer": 1
+          },
+          {
+            "id": 6492,
+            "name": "在线查阅安全固件是否为最新版本",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1886,
+        "mark": "Q01886",
+        "name": "在《PCI密码卡技术规范》中，哪项不是PCI密码卡的硬件上电自检必须完成的项目（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《PCI密码卡技术规范》P10",
+        "options": "A: 物理噪声源是否失效\nB: 密码运算单元是否失效\nC: 静态存储数据完整性是否被破坏\nD: 在线查阅安全固件是否为最新版本",
+        "answer": "D",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6493,
+            "name": "物理噪声源是否失效",
+            "isAnswer": 0
+          },
+          {
+            "id": 6494,
+            "name": "密码运算单元是否失效",
+            "isAnswer": 0
+          },
+          {
+            "id": 6495,
+            "name": "静态存储数据完整性是否被破坏",
+            "isAnswer": 0
+          },
+          {
+            "id": 6496,
+            "name": "在线查阅安全固件是否为最新版本",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1887,
+        "mark": "Q01887",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡通过API接口完成的功能检测包含哪些项目（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在《PCI密码卡技术规范》中，PCI密码卡通过API接口完成的功能检测包括密码算法功能检测、密钥管理检测和程序升级接口功能检测。以下是具体分析：\n\n密码算法功能检测：\n\n密码算法功能是PCI密码卡的核心功能之一，它确保了密码操作的正确性和安全性。\n检测内容可能包括对称算法运算、非对称算法运算、杂凑算法运算以及随机数生成的能力。\n对称算法如SM1、SM4、AES等，非对称算法如SM2、SM9、RSA2048等，都需要进行加解密性能的测试。\n密钥管理检测：\n\n密钥管理是密码卡安全的重要组成部分，涉及密钥的生成、存储、使用和销毁等环节。\n检测内容可能包括密钥的生成、导入、导出、使用权限控制以及会话密钥的管理等。\n任何时间、任何情况下会话密钥不能以明文形式出现在硬件设备外部，这是密钥管理安全的重要要求。\n程序升级接口功能检测：\n\n程序升级接口允许对PCI密码卡的软件进行更新，以修复漏洞或增加新功能。\n检测内容可能包括升级过程的稳定性、升级后的兼容性以及升级过程中的数据保护等。",
+        "options": "A: 密码算法功能检测\nB: 密钥管理检测\nC: 程序升级接口功能检测\nD: 密码卡内敏感数据的安全保护检测",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6497,
+            "name": "密码算法功能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6498,
+            "name": "密钥管理检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6499,
+            "name": "程序升级接口功能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6500,
+            "name": "密码卡内敏感数据的安全保护检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1888,
+        "mark": "Q01888",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡性能测试描述正确的有哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 每次测试应具有足够数据的数据量，防止性能波动\nB: 所有的算法性能指标都以bps为单位进行标示\nC: 对称运算性能测试时应取不同长度的数据分别进行测试\nD: 算法正确性测试时必须测试ECB、CBC、CFB、OFB等工作模式",
+        "answer": "AC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6501,
+            "name": "每次测试应具有足够数据的数据量，防止性能波动",
+            "isAnswer": 1
+          },
+          {
+            "id": 6502,
+            "name": "所有的算法性能指标都以bps为单位进行标示",
+            "isAnswer": 0
+          },
+          {
+            "id": 6503,
+            "name": "对称运算性能测试时应取不同长度的数据分别进行测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 6504,
+            "name": "算法正确性测试时必须测试ECB、CBC、CFB、OFB等工作模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1889,
+        "mark": "Q01889",
+        "name": "在《PCI密码卡技术规范》中，PCI密码卡API函数集包含以下哪些功能模块（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "参考GM/T 0018",
+        "options": "A: 设备管理类函数\nB: 密钥管理类函数\nC: 算法运算类函数\nD: 文件管理类函数",
+        "answer": "ABC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6505,
+            "name": "设备管理类函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6506,
+            "name": "密钥管理类函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6507,
+            "name": "算法运算类函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6508,
+            "name": "文件管理类函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1890,
+        "mark": "Q01890",
+        "name": "在《PCI密码卡技术规范》中，非对称密码算法的基本要求包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》P4。非对称密钥算法应至少支持一种。",
+        "options": "A: 非对称密码算法应至少支持两种及以上\nB: 应提供数字签名和签名验证功能\nC: 选择支持RSA算法时，应具备2048比特及以上的模长\nD: 选择支持ECC算法时，应具备256比特及以上的模长",
+        "answer": "BCD",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6509,
+            "name": "非对称密码算法应至少支持两种及以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 6510,
+            "name": "应提供数字签名和签名验证功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6511,
+            "name": "选择支持RSA算法时，应具备2048比特及以上的模长",
+            "isAnswer": 1
+          },
+          {
+            "id": 6512,
+            "name": "选择支持ECC算法时，应具备256比特及以上的模长",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1891,
+        "mark": "Q01891",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡提供的分组密码算法必须支持哪种工作模式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PCI密码卡技术规范》P4。标准原文“应支持ECB和CBC，扩展支持CFB、OFB”",
+        "options": "A: ECB\nB: CFB\nC: CBC\nD: OFB",
+        "answer": "AC",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6513,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 6514,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 6515,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 6516,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1892,
+        "mark": "Q01892",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡内的密钥均需支持定期自动更换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《PCI密码卡技术规范》P6。设备密钥对定期更换不作具体规定。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6517,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6518,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1893,
+        "mark": "Q01893",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡未通过上电自检时，应拒绝一切密码功能调用服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《PCI密码卡技术规范》P10",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6519,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6520,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1894,
+        "mark": "Q01894",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡可以不支持杂凑算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《PCI密码卡技术规范》P4。至少支持一种杂凑算法。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6521,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6522,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1895,
+        "mark": "Q01895",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡可以不支持扩展密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《PCI密码卡技术规范》P4。PCI密码卡只在需要时才选择支持扩展密码算法。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6523,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6524,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1896,
+        "mark": "Q01896",
+        "name": "根据《PCI密码卡技术规范》，PCI密码卡的软件分为三个层次：底层软件（监控软件）、驱动程序和应用编程接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《PCI密码卡技术规范》P8",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6525,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6526,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1897,
+        "mark": "Q01897",
+        "name": "根据《PCI密码卡技术规范》，驱动程序应该支持多个PCI密码卡设备同时使用和操作的基本要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《PCI密码卡技术规范》P8",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 51,
+        "category": "PCI密码卡技术规范",
+        "optionsList": [
+          {
+            "id": 6527,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6528,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1898,
+        "mark": "Q01898",
+        "name": "在GM/T0018《密码设备应用接口规范》中，缩略词KEK表示的含义是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0018《密码设备应用接口规范》P2",
+        "options": "A: 椭圆曲线算法\nB: 内部加密公钥\nC: 外部加密公钥\nD: 密钥加密密钥",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6529,
+            "name": "椭圆曲线算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 6530,
+            "name": "内部加密公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6531,
+            "name": "外部加密公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6532,
+            "name": "密钥加密密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1899,
+        "mark": "Q01899",
+        "name": "在GM/T0018《密码设备应用接口规范》中，会话密钥使用设备接口函数生成或导入，会话密钥使用什么进行检索（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0018《密码设备应用接口规范》P3",
+        "options": "A: 接口\nB: 句柄\nC: 密钥值\nD: 设备",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6533,
+            "name": "接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 6534,
+            "name": "句柄",
+            "isAnswer": 1
+          },
+          {
+            "id": 6535,
+            "name": "密钥值",
+            "isAnswer": 0
+          },
+          {
+            "id": 6536,
+            "name": "设备",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1900,
+        "mark": "Q01900",
+        "name": "在GM/T0018《密码设备应用接口规范》中，获取私钥使用权限中的私钥访问控制码长度不少于多少字节（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0018《密码设备应用接口规范》P9",
+        "options": "A: 2\nB: 4\nC: 6\nD: 8",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6537,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 6538,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 6539,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 6540,
+            "name": "8",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1901,
+        "mark": "Q01901",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC加密数据结构为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: X分量、Y分量、明文的杂凑值、密文数据长度、密文数据\nB: X分量、Y分量、明文的杂凑值、密文数据\nC: X分量、Y分量、密文数据长度、密文数据\nD: X分量、Y分量、密文数据",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6541,
+            "name": "X分量、Y分量、明文的杂凑值、密文数据长度、密文数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 6542,
+            "name": "X分量、Y分量、明文的杂凑值、密文数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 6543,
+            "name": "X分量、Y分量、密文数据长度、密文数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 6544,
+            "name": "X分量、Y分量、密文数据",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1902,
+        "mark": "Q01902",
+        "name": "在GM/T0018《密码设备应用接口规范》定义的函数中，RSA密钥加解密数据时的填充方式为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 不填充\nB: PKCS#1\nC: PKCS#2\nD: PKCS#3",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6545,
+            "name": "不填充",
+            "isAnswer": 0
+          },
+          {
+            "id": 6546,
+            "name": "PKCS#1",
+            "isAnswer": 1
+          },
+          {
+            "id": 6547,
+            "name": "PKCS#2",
+            "isAnswer": 0
+          },
+          {
+            "id": 6548,
+            "name": "PKCS#3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1903,
+        "mark": "Q01903",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC加密数据结构中的字段M表示的含义是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 明文的杂凑值\nB: 密文数据长度\nC: 密文数据\nD: 密文的杂凑值",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6549,
+            "name": "明文的杂凑值",
+            "isAnswer": 1
+          },
+          {
+            "id": 6550,
+            "name": "密文数据长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 6551,
+            "name": "密文数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 6552,
+            "name": "密文的杂凑值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1904,
+        "mark": "Q01904",
+        "name": "在GM/T0018《密码设备应用接口规范》定义的设备信息中，设备编号包括日期、（）、流水号。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 版本号\nB: 设备型号\nC: 厂商名称\nD: 批次号",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6553,
+            "name": "版本号",
+            "isAnswer": 0
+          },
+          {
+            "id": 6554,
+            "name": "设备型号",
+            "isAnswer": 0
+          },
+          {
+            "id": 6555,
+            "name": "厂商名称",
+            "isAnswer": 0
+          },
+          {
+            "id": 6556,
+            "name": "批次号",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1905,
+        "mark": "Q01905",
+        "name": "在GM/T0018《密码设备应用接口规范》中，规定密钥加密密钥长度为（）位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 32\nB: 64\nC: 128\nD: 256",
+        "answer": "C",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6557,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 6558,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 6559,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 6560,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1906,
+        "mark": "Q01906",
+        "name": "在GM/T0018《密码设备应用接口规范》中，RSA公钥数据结构定义中模长变量定义的长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4字节\nB: 256字节\nC: 256bit\nD: 128字节",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6561,
+            "name": "4字节",
+            "isAnswer": 1
+          },
+          {
+            "id": 6562,
+            "name": "256字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 6563,
+            "name": "256bit",
+            "isAnswer": 0
+          },
+          {
+            "id": 6564,
+            "name": "128字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1907,
+        "mark": "Q01907",
+        "name": "在符合GM/T0018《密码设备应用接口规范》的密码设备中，用索引号0x00表示的密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥加密密钥\nB: 会话密钥\nC: 用户密钥\nD: 设备密钥",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6565,
+            "name": "密钥加密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6566,
+            "name": "会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6567,
+            "name": "用户密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6568,
+            "name": "设备密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1908,
+        "mark": "Q01908",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC加密数据结构中的密文数据长度变量用（）个字节表示。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 32\nB: 8\nC: 4\nD: 10",
+        "answer": "C",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6569,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 6570,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 6571,
+            "name": "4",
+            "isAnswer": 1
+          },
+          {
+            "id": 6572,
+            "name": "10",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1909,
+        "mark": "Q01909",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC公钥数据结构定义中的字段不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥位长\nB: 公钥x坐标\nC: 公钥y坐标\nD: 私钥",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6573,
+            "name": "密钥位长",
+            "isAnswer": 0
+          },
+          {
+            "id": 6574,
+            "name": "公钥x坐标",
+            "isAnswer": 0
+          },
+          {
+            "id": 6575,
+            "name": "公钥y坐标",
+            "isAnswer": 0
+          },
+          {
+            "id": 6576,
+            "name": "私钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1910,
+        "mark": "Q01910",
+        "name": "根据GM/T0018《密码设备应用接口规范》，在公钥密码基础设施应用技术体系框架中，以下哪些设备属于密码设备服务层（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码机\nB: 密码卡\nC: 智能密码终端\nD: 扫描仪",
+        "answer": "ABC",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6577,
+            "name": "密码机",
+            "isAnswer": 1
+          },
+          {
+            "id": 6578,
+            "name": "密码卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 6579,
+            "name": "智能密码终端",
+            "isAnswer": 1
+          },
+          {
+            "id": 6580,
+            "name": "扫描仪",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1911,
+        "mark": "Q01911",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC签名数据结构中的字段包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 签名的r部分\nB: 签名的s部分\nC: x分量\nD: y分量",
+        "answer": "AB",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6581,
+            "name": "签名的r部分",
+            "isAnswer": 1
+          },
+          {
+            "id": 6582,
+            "name": "签名的s部分",
+            "isAnswer": 1
+          },
+          {
+            "id": 6583,
+            "name": "x分量",
+            "isAnswer": 0
+          },
+          {
+            "id": 6584,
+            "name": "y分量",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1912,
+        "mark": "Q01912",
+        "name": "在GM/T0018《密码设备应用接口规范》中，需要分多步完成杂凑计算时，可以分为哪些步骤（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 杂凑运算初始化\nB: 多包杂凑运算\nC: 杂凑运算结束\nD: 杂凑运算结果校验",
+        "answer": "ABC",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6585,
+            "name": "杂凑运算初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 6586,
+            "name": "多包杂凑运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 6587,
+            "name": "杂凑运算结束",
+            "isAnswer": 1
+          },
+          {
+            "id": 6588,
+            "name": "杂凑运算结果校验",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1913,
+        "mark": "Q01913",
+        "name": "在GM/T0018《密码设备应用接口规范》中，密码设备应有安全机制和措施，保证密钥在（）整个生存期间的安全，此安全机制可由设备厂商自行设计实现。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 生成、安装\nB: 导入、存储\nC: 备份、恢复\nD: 销毁",
+        "answer": "ABCD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6589,
+            "name": "生成、安装",
+            "isAnswer": 1
+          },
+          {
+            "id": 6590,
+            "name": "导入、存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 6591,
+            "name": "备份、恢复",
+            "isAnswer": 1
+          },
+          {
+            "id": 6592,
+            "name": "销毁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1914,
+        "mark": "Q01914",
+        "name": "根据GM/T0018《密码设备应用接口规范》，设计及开发的密码设备在设备状态方面，应满足（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码设备应具有初始和就绪两个状态\nB: 未安装设备密钥的密码设备应处于初始状态，已安装设备密钥的密码设备应处于就绪状态\nC: 在初始状态下，除可读取设备信息、设备密钥的生成或恢复操作外，不能执行任何操作，生成或恢复设备密钥后，密码设备处于就绪状态\nD: 在就绪状态下，除设备密钥的生成或恢复操作外，应能执行任何操作；在就绪状态下进行的密钥操作，设备操作员应经过密码设备的认证",
+        "answer": "ABCD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6593,
+            "name": "密码设备应具有初始和就绪两个状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6594,
+            "name": "未安装设备密钥的密码设备应处于初始状态，已安装设备密钥的密码设备应处于就绪状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6595,
+            "name": "在初始状态下，除可读取设备信息、设备密钥的生成或恢复操作外，不能执行任何操作，生成或恢复设备密钥后，密码设备处于就绪状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 6596,
+            "name": "在就绪状态下，除设备密钥的生成或恢复操作外，应能执行任何操作；在就绪状态下进行的密钥操作，设备操作员应经过密码设备的认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1915,
+        "mark": "Q01915",
+        "name": "在GM/T0018《密码设备应用接口规范》中，RSA公钥数据结构定义中的字段包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 模长\nB: 模N\nC: 公钥指数\nD: 素数p和q",
+        "answer": "ABC",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6597,
+            "name": "模长",
+            "isAnswer": 1
+          },
+          {
+            "id": 6598,
+            "name": "模N",
+            "isAnswer": 1
+          },
+          {
+            "id": 6599,
+            "name": "公钥指数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6600,
+            "name": "素数p和q",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1916,
+        "mark": "Q01916",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC公钥数据结构定义中的字段包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥位长\nB: 公钥x坐标\nC: 公钥y坐标\nD: 私钥",
+        "answer": "ABC",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6601,
+            "name": "密钥位长",
+            "isAnswer": 1
+          },
+          {
+            "id": 6602,
+            "name": "公钥x坐标",
+            "isAnswer": 1
+          },
+          {
+            "id": 6603,
+            "name": "公钥y坐标",
+            "isAnswer": 1
+          },
+          {
+            "id": 6604,
+            "name": "私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1917,
+        "mark": "Q01917",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC加密数据结构中包含哪些字段（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: X分量和Y分量\nB: 明文的杂凑值\nC: 密文数据长度\nD: 密文数据",
+        "answer": "ABCD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6605,
+            "name": "X分量和Y分量",
+            "isAnswer": 1
+          },
+          {
+            "id": 6606,
+            "name": "明文的杂凑值",
+            "isAnswer": 1
+          },
+          {
+            "id": 6607,
+            "name": "密文数据长度",
+            "isAnswer": 1
+          },
+          {
+            "id": 6608,
+            "name": "密文数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1918,
+        "mark": "Q01918",
+        "name": "根据GM/T0018《密码设备应用接口规范》，密码设备在密钥方面应满足（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备密钥的使用不对应用系统开放\nB: 密钥必须使用安全的方法产生并存储\nC: 在任何时间、任何情况下，除公钥外的密钥均不能以明文形式出现在密码设备外\nD: 密码设备内部存储的密钥应具备有效的密钥保护机制",
+        "answer": "ABCD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6609,
+            "name": "设备密钥的使用不对应用系统开放",
+            "isAnswer": 1
+          },
+          {
+            "id": 6610,
+            "name": "密钥必须使用安全的方法产生并存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 6611,
+            "name": "在任何时间、任何情况下，除公钥外的密钥均不能以明文形式出现在密码设备外",
+            "isAnswer": 1
+          },
+          {
+            "id": 6612,
+            "name": "密码设备内部存储的密钥应具备有效的密钥保护机制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1919,
+        "mark": "Q01919",
+        "name": "根据GM/T0018《密码设备应用接口规范》，以下哪些属于密码设备的基本功能（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥管理\nB: 数据加密\nC: 应用管理\nD: 随机数生成",
+        "answer": "ABD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6613,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 6614,
+            "name": "数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 6615,
+            "name": "应用管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 6616,
+            "name": "随机数生成",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1920,
+        "mark": "Q01920",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC的私钥数据结构定义中包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥位长\nB: X坐标\nC: Y坐标\nD: 私钥K",
+        "answer": "AD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6617,
+            "name": "密钥位长",
+            "isAnswer": 1
+          },
+          {
+            "id": 6618,
+            "name": "X坐标",
+            "isAnswer": 0
+          },
+          {
+            "id": 6619,
+            "name": "Y坐标",
+            "isAnswer": 0
+          },
+          {
+            "id": 6620,
+            "name": "私钥K",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1921,
+        "mark": "Q01921",
+        "name": "在GM/T0018《密码设备应用接口规范》中，对称算法运算类函数包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称加密：SDF_Encrypt\nB: 对称解密：SDF_Decrypt\nC: 计算MAC: SDF_CalculateMAC\nD: 验证MAC：SDF_VerifyMAC",
+        "answer": "ABC",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6621,
+            "name": "对称加密：SDF_Encrypt",
+            "isAnswer": 1
+          },
+          {
+            "id": 6622,
+            "name": "对称解密：SDF_Decrypt",
+            "isAnswer": 1
+          },
+          {
+            "id": 6623,
+            "name": "计算MAC: SDF_CalculateMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 6624,
+            "name": "验证MAC：SDF_VerifyMAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1922,
+        "mark": "Q01922",
+        "name": "在GM/T0018《密码设备应用接口规范》中提供的算法不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0018《密码设备应用接口规范》目录未提到共识算法",
+        "options": "A: 非对称算法\nB: 对称算法\nC: 杂凑算法\nD: 共识算法",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6625,
+            "name": "非对称算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 6626,
+            "name": "对称算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 6627,
+            "name": "杂凑算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 6628,
+            "name": "共识算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1923,
+        "mark": "Q01923",
+        "name": "根据GM/T0018《密码设备应用接口规范》，函数中的会话密钥参数均以会话句柄的方式传递。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6629,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6630,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1924,
+        "mark": "Q01924",
+        "name": "根据GM/T0018《密码设备应用接口规范》，算法标识就是一种用于对密码算法进行唯一标识的符号。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6631,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6632,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1925,
+        "mark": "Q01925",
+        "name": "根据GM/T0018《密码设备应用接口规范》，当会话密钥不使用后，应该及时关闭与密码设备已建立的会话，并释放相关资源。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0018《密码设备应用接口规范》6.2.4",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6633,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6634,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1926,
+        "mark": "Q01926",
+        "name": "根据GM/T0018《密码设备应用接口规范》，RSA密钥结构存储时顺序为从低到高，即密钥存放时从密钥结构数组的最低位开始，最低字节填在最低位，不足位填充数据0。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6635,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6636,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1927,
+        "mark": "Q01927",
+        "name": "根据GM/T0018《密码设备应用接口规范》，设备密钥和用户密钥存放于密钥存储区，索引号为1表示设备密钥，索引号从2开始表示用户密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6637,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6638,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1928,
+        "mark": "Q01928",
+        "name": "根据GM/T0018《密码设备应用接口规范》，对称加解密函数均不对数据进行填充处理，且数据必须是指定算法分组长度的整数倍。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6639,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6640,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1929,
+        "mark": "Q01929",
+        "name": "GM/T0018《密码设备应用接口规范》标准是为密码设备服务层定义的接口规范。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6641,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6642,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1930,
+        "mark": "Q01930",
+        "name": "在GM/T0018《密码设备应用接口规范》中，ECC加密数据结构中包含明文的杂凑值字段。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6643,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6644,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1931,
+        "mark": "Q01931",
+        "name": "在GM/T0018《密码设备应用接口规范》中，产生随机数的接口支持产生自定义长度的随机数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6645,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6646,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1932,
+        "mark": "Q01932",
+        "name": "在GM/T0018《密码设备应用接口规范》中，会话密钥使用设备接口函数生成或导入，使用（）检索。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 句柄\nB: 数字\nC: 序号\nD: 字母",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6647,
+            "name": "句柄",
+            "isAnswer": 1
+          },
+          {
+            "id": 6648,
+            "name": "数字",
+            "isAnswer": 0
+          },
+          {
+            "id": 6649,
+            "name": "序号",
+            "isAnswer": 0
+          },
+          {
+            "id": 6650,
+            "name": "字母",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1933,
+        "mark": "Q01933",
+        "name": "在GM/T0018《密码设备应用接口规范》中，密钥管理系统下发到设备中的ECC加密密钥对保护结构中，对称算法应采用（）模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CBC\nB: ECB\nC: CFB\nD: OFB",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6651,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 6652,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 6653,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 6654,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1934,
+        "mark": "Q01934",
+        "name": "在GM/T0018《密码设备应用接口规范》中，以下（）函数不是对称算法类函数",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称加密\nB: 对称解密\nC: 计算MAC\nD: 产生随机数",
+        "answer": "D",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6655,
+            "name": "对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 6656,
+            "name": "对称解密",
+            "isAnswer": 0
+          },
+          {
+            "id": 6657,
+            "name": "计算MAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 6658,
+            "name": "产生随机数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1935,
+        "mark": "Q01935",
+        "name": "在GM/T0018《密码设备应用接口规范》中，密码设备一般有（）类型的密钥。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "1、设备密钥只能在设备初始化时生成或安装，用户密钥通过密码设备管理工具生成或安装。\n2、密钥加密密钥通过密码设备管理工具生成或安装\n3、会话密钥使用设备接口函数生成或导入",
+        "options": "A: 设备密钥\nB: 用户密钥\nC: 会话密钥\nD: 密钥加密密钥",
+        "answer": "ABCD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6659,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6660,
+            "name": "用户密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6661,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6662,
+            "name": "密钥加密密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1936,
+        "mark": "Q01936",
+        "name": "在GM/T0018《密码设备应用接口规范》中，用户文件操作类函数有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 创建文件\nB: 读文件\nC: 写文件\nD: 删除文件",
+        "answer": "ABCD",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6663,
+            "name": "创建文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6664,
+            "name": "读文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6665,
+            "name": "写文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 6666,
+            "name": "删除文件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1937,
+        "mark": "Q01937",
+        "name": "在GM/T0018《密码设备应用接口规范》中，密码设备的设备密钥和用户密钥都可以通过密钥管理工具，在需要使用时随时生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6667,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6668,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1938,
+        "mark": "Q01938",
+        "name": "在GM/T0018《密码设备应用接口规范》中，密码设备内部加密的会话密钥可以通过外部公钥进行加密转换，导出加密的会话密钥，用于数字信封转换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 52,
+        "category": "GM-T0018《密码设备应用接口规范》",
+        "optionsList": [
+          {
+            "id": 6669,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6670,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1939,
+        "mark": "Q01939",
+        "name": "在GM/T0121《密码卡检测规范》中，下列不符合密码卡密钥使用及更新检测要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 应采用访问控制技术控制内部存储密钥的访问和使用\nB: 用户密钥对和设备密钥对的私钥应具备私钥访问控制码的控制机制，防止非法使用\nC: 访问控制码的设置应由密码卡管理工具完成\nD: 访问控制码可采用口令方式，口令长度应不低于6字符，至少包含字母、数字及特殊字符中的两种",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6671,
+            "name": "应采用访问控制技术控制内部存储密钥的访问和使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6672,
+            "name": "用户密钥对和设备密钥对的私钥应具备私钥访问控制码的控制机制，防止非法使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6673,
+            "name": "访问控制码的设置应由密码卡管理工具完成",
+            "isAnswer": 0
+          },
+          {
+            "id": 6674,
+            "name": "访问控制码可采用口令方式，口令长度应不低于6字符，至少包含字母、数字及特殊字符中的两种",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1940,
+        "mark": "Q01940",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡如支持远程配置管理功能，宜符合（），支持或通过管理代理向上层管理应用提供设备管理应用接口。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0018《密码设备应用接口规范》\nB: GM/T 0028《密码模块安全技术要求》\nC: GM/T 0039《密码模块安全检测要求》\nD: GM/T 0050《密码设备管理 设备管理技术规范》",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6675,
+            "name": "GM/T 0018《密码设备应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6676,
+            "name": "GM/T 0028《密码模块安全技术要求》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6677,
+            "name": "GM/T 0039《密码模块安全检测要求》",
+            "isAnswer": 0
+          },
+          {
+            "id": 6678,
+            "name": "GM/T 0050《密码设备管理 设备管理技术规范》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1941,
+        "mark": "Q01941",
+        "name": "在GM/T0121《密码卡检测规范》中，若密码卡支持虚拟化功能，不同的虚拟密码卡之间应实现密钥隔离、（）隔离、使用隔离等功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 芯片\nB: 接口\nC: 人员\nD: 管理",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6679,
+            "name": "芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 6680,
+            "name": "接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 6681,
+            "name": "人员",
+            "isAnswer": 0
+          },
+          {
+            "id": 6682,
+            "name": "管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1942,
+        "mark": "Q01942",
+        "name": "在GM/T0121《密码卡检测规范》中，下列不符合密码卡密钥产生及存储检测要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 应支持安全存储一定数量的对称密钥和非对称密钥对\nB: 除会话密钥外的密钥均不能以明文形式出现在密码卡外\nC: 内部存储的密钥应具有权限控制机 制，防止非法使用和导出\nD: 应具备有效的密钥存储保护机制，防止解剖、探测和非法读取",
+        "answer": "B",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6683,
+            "name": "应支持安全存储一定数量的对称密钥和非对称密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6684,
+            "name": "除会话密钥外的密钥均不能以明文形式出现在密码卡外",
+            "isAnswer": 1
+          },
+          {
+            "id": 6685,
+            "name": "内部存储的密钥应具有权限控制机 制，防止非法使用和导出",
+            "isAnswer": 0
+          },
+          {
+            "id": 6686,
+            "name": "应具备有效的密钥存储保护机制，防止解剖、探测和非法读取",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1943,
+        "mark": "Q01943",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡出厂后，应支持使用（）生成会话密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 调试接口\nB: 管理接口\nC: 测试接口\nD: 服务接口",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6687,
+            "name": "调试接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 6688,
+            "name": "管理接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 6689,
+            "name": "测试接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 6690,
+            "name": "服务接口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1944,
+        "mark": "Q01944",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡密钥销毁检测要求描述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码卡内的密钥采用加密方式存储 时，应对用于加密存储的密钥提供安全有效的销毁措施\nB: 对密码卡内以密文形式存储的密钥，在需要销毁时应提供安全有效的销毁措施\nC: 对出现在密码卡内密码运算部件中的明文密钥，使用完应及时销毁\nD: 若密码卡采用微电保护措施存储密 钥，可不具备销毁密钥的触发装置",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6691,
+            "name": "密码卡内的密钥采用加密方式存储 时，应对用于加密存储的密钥提供安全有效的销毁措施",
+            "isAnswer": 0
+          },
+          {
+            "id": 6692,
+            "name": "对密码卡内以密文形式存储的密钥，在需要销毁时应提供安全有效的销毁措施",
+            "isAnswer": 0
+          },
+          {
+            "id": 6693,
+            "name": "对出现在密码卡内密码运算部件中的明文密钥，使用完应及时销毁",
+            "isAnswer": 0
+          },
+          {
+            "id": 6694,
+            "name": "若密码卡采用微电保护措施存储密 钥，可不具备销毁密钥的触发装置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1945,
+        "mark": "Q01945",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡权限管理检测要求描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码卡可不支持权限配置、访问控制配置等管理功能\nB: 可不支持管理员\nC: 各角色应持有表征身份信息的硬件装置，如经商用密码检测认证的智能密码钥匙或智能IC卡等\nD: 各角色持有的表征身份信息的硬件装置，可采用口令、生物识别等技术进行身份认证",
+        "answer": "C",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6695,
+            "name": "密码卡可不支持权限配置、访问控制配置等管理功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6696,
+            "name": "可不支持管理员",
+            "isAnswer": 0
+          },
+          {
+            "id": 6697,
+            "name": "各角色应持有表征身份信息的硬件装置，如经商用密码检测认证的智能密码钥匙或智能IC卡等",
+            "isAnswer": 1
+          },
+          {
+            "id": 6698,
+            "name": "各角色持有的表征身份信息的硬件装置，可采用口令、生物识别等技术进行身份认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1946,
+        "mark": "Q01946",
+        "name": "在GM/T0121《密码卡检测规范》中，在密码卡就绪状态下，未通过（），执行密钥管理操作和密码运算等安全服务操作应失败。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 上电自检\nB: 周期自检\nC: 操作员身份认证\nD: 管理员身份认证",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6699,
+            "name": "上电自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 6700,
+            "name": "周期自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 6701,
+            "name": "操作员身份认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 6702,
+            "name": "管理员身份认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1947,
+        "mark": "Q01947",
+        "name": "在GM/T0121《密码卡检测规范》中，若密码卡支持操作员角色，在就绪状态下，未通过（），执行密钥管理和密码运算等安全服务操作应失败。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 上电自检\nB: 周期自检\nC: 操作员身份认证\nD: 管理员身份认证",
+        "answer": "C",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6703,
+            "name": "上电自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 6704,
+            "name": "周期自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 6705,
+            "name": "操作员身份认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 6706,
+            "name": "管理员身份认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1948,
+        "mark": "Q01948",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡三层密钥结构中第二层密钥包括用户密钥对、密钥加密密钥和（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设备密钥对\nB: 主密钥\nC: 会话密钥\nD: 根密钥",
+        "answer": "A",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6707,
+            "name": "设备密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6708,
+            "name": "主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6709,
+            "name": "会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6710,
+            "name": "根密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1949,
+        "mark": "Q01949",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡用户密钥对包括签名密钥对和加密密钥对，用于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对其他密钥的管理\nB: 实现用户数字签名、签名验证，以及会话密钥的保护等\nC: 对会话密钥的保护\nD: 设备管理，不对上层应用开放",
+        "answer": "B",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6711,
+            "name": "对其他密钥的管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 6712,
+            "name": "实现用户数字签名、签名验证，以及会话密钥的保护等",
+            "isAnswer": 1
+          },
+          {
+            "id": 6713,
+            "name": "对会话密钥的保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 6714,
+            "name": "设备管理，不对上层应用开放",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1950,
+        "mark": "Q01950",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡指具有（）等功能的硬件板卡设备。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 自身安全防护\nB: 密钥管理\nC: 密码运算功能\nD: DDoS",
+        "answer": "ABC",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6715,
+            "name": "自身安全防护",
+            "isAnswer": 1
+          },
+          {
+            "id": 6716,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 6717,
+            "name": "密码运算功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6718,
+            "name": "DDoS",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1951,
+        "mark": "Q01951",
+        "name": "在GM/T0121《密码卡检测规范》中，哪些不属于硬件板卡设备的功能（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 自身安全防护\nB: 密钥管理\nC: 密码运算功能\nD: DDoS",
+        "answer": "D",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6719,
+            "name": "自身安全防护",
+            "isAnswer": 0
+          },
+          {
+            "id": 6720,
+            "name": "密钥管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 6721,
+            "name": "密码运算功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6722,
+            "name": "DDoS",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1952,
+        "mark": "Q01952",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡检测项目可包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 功能检测\nB: 性能检测\nC: 安全性检测\nD: 虚拟化检测",
+        "answer": "ABCD",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6723,
+            "name": "功能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6724,
+            "name": "性能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6725,
+            "name": "安全性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 6726,
+            "name": "虚拟化检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1953,
+        "mark": "Q01953",
+        "name": "在GM/T0121《密码卡检测规范》中，在初始状态下，密码卡可（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 读取设备信息\nB: 添加管理员、操作员\nC: 生成设备密钥对和保护密钥\nD: 恢复设备密钥对和保护密钥",
+        "answer": "ABCD",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6727,
+            "name": "读取设备信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 6728,
+            "name": "添加管理员、操作员",
+            "isAnswer": 1
+          },
+          {
+            "id": 6729,
+            "name": "生成设备密钥对和保护密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6730,
+            "name": "恢复设备密钥对和保护密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1954,
+        "mark": "Q01954",
+        "name": "在GM/T0121《密码卡检测规范》中，在就绪状态下，密码卡不能执行（）操作。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 满足权限时，能够提供用户密钥管理和密码运算等功能\nB: 通过删除操作员操作使密码卡进入初始状态\nC: 生成设备密钥对和保护密钥的生成操作\nD: 恢复设备密钥对和保护密钥的操作",
+        "answer": "CD",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6731,
+            "name": "满足权限时，能够提供用户密钥管理和密码运算等功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6732,
+            "name": "通过删除操作员操作使密码卡进入初始状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 6733,
+            "name": "生成设备密钥对和保护密钥的生成操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6734,
+            "name": "恢复设备密钥对和保护密钥的操作",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1955,
+        "mark": "Q01955",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡应采用加密等安全方式实现（）导入。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户密钥的加密密钥对\nB: 设备密钥的加密密钥对\nC: 密钥加密密钥\nD: 会话密钥",
+        "answer": "ABCD",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6735,
+            "name": "用户密钥的加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6736,
+            "name": "设备密钥的加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6737,
+            "name": "密钥加密密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6738,
+            "name": "会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1956,
+        "mark": "Q01956",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡的随机数质量检测应满足（）自检要求。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 上电/复位自检\nB: 周期自检\nC: 单次自检\nD: 接受指令后的自检",
+        "answer": "ABCD",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6739,
+            "name": "上电/复位自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 6740,
+            "name": "周期自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 6741,
+            "name": "单次自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 6742,
+            "name": "接受指令后的自检",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1957,
+        "mark": "Q01957",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡的性能检测应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 随机数产生性能\nB: 密钥产生性能\nC: 加解密、签名验签性能\nD: 杂凑运算性能",
+        "answer": "ABCD",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6743,
+            "name": "随机数产生性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6744,
+            "name": "密钥产生性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6745,
+            "name": "加解密、签名验签性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 6746,
+            "name": "杂凑运算性能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1958,
+        "mark": "Q01958",
+        "name": "在GM/T0121《密码卡检测规范》中，下列关于密码卡驱动程序检测要求描述正确的包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在指定的操作系统中应能够正确地安装和卸载\nB: 宜支持多个密码卡设备同时使用和操作的基本要求\nC: 宜与密码卡具备安全绑定机制\nD: 不可支持多个密码卡设备同时使用和操作",
+        "answer": "ABC",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6747,
+            "name": "在指定的操作系统中应能够正确地安装和卸载",
+            "isAnswer": 1
+          },
+          {
+            "id": 6748,
+            "name": "宜支持多个密码卡设备同时使用和操作的基本要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 6749,
+            "name": "宜与密码卡具备安全绑定机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 6750,
+            "name": "不可支持多个密码卡设备同时使用和操作",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1959,
+        "mark": "Q01959",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡应支持至少一种密码杂凑算法，宜支持GB/T15852.2规定的HMAC。杂凑函数采用SM3算法时，其实现应符合GB/T32905要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6751,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6752,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1960,
+        "mark": "Q01960",
+        "name": "在GM/T0121《密码卡检测规范》中，除用户私钥、设备私钥外，其他密钥可以以明文的形式出现在密码卡外部。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6753,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6754,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1961,
+        "mark": "Q01961",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡应支持产生自身的用户密钥对和设备密钥对的加密密钥对。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6755,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6756,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1962,
+        "mark": "Q01962",
+        "name": "在GM/T0121《密码卡检测规范》中，应支持以密文等安全形式备份密码卡内部长期存储的用户密钥对和密钥加密密钥；应支持将备份的密钥恢复到密码卡；同厂商同型号的密码卡之间应支持互相备份恢复；备份恢复只能在密码卡内进行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6757,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6758,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1963,
+        "mark": "Q01963",
+        "name": "在GM/T0121《密码卡检测规范》中，若密码卡采用微电保护措施存储密钥，应具备销毁密钥的触发装置，密码卡触发毁钥后，应立即清除微电保护存储的所有密钥，采用微电保护的密钥可以不加密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6759,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6760,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1964,
+        "mark": "Q01964",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡应支持权限配置、访问控制配置等管理功能。应至少支持管理员。各角色应持有表征身份信息的硬件装置。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6761,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6762,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1965,
+        "mark": "Q01965",
+        "name": "在GM/T0121《密码卡检测规范》中，用户密钥对和设备密钥对的公钥不能被导出到密码卡外使用；会话密钥的导出应采用加密等安全方式实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6763,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6764,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1966,
+        "mark": "Q01966",
+        "name": "在GM/T0121《密码卡检测规范》中，密码卡应至少具备PCI、PCI-E、MiniPCI-E、SATUSCPCI或M.2等接口的一种，且物理接口能正常工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 53,
+        "category": "GM-T0121《密码卡检测规范》",
+        "optionsList": [
+          {
+            "id": 6765,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6766,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1967,
+        "mark": "Q01967",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，在IPSecVPN中，可以为用户数据提供数据加密功能的协议是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: AH\nB: ESP\nC: SM3\nD: ISAKMP",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6767,
+            "name": "AH",
+            "isAnswer": 0
+          },
+          {
+            "id": 6768,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 6769,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 6770,
+            "name": "ISAKMP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1968,
+        "mark": "Q01968",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSecVPN实现的安全技术不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 隧道技术\nB: 加密技术\nC: 身份认证技术\nD: 入侵检测技术",
+        "answer": "D",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6771,
+            "name": "隧道技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 6772,
+            "name": "加密技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 6773,
+            "name": "身份认证技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 6774,
+            "name": "入侵检测技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1969,
+        "mark": "Q01969",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，以下关于IPSecVPN中的AH协议的功能说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 支持数据完整性校验\nB: 支持防报文重放\nC: 支持报文的加密\nD: 支持数据源验证",
+        "answer": "C",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6775,
+            "name": "支持数据完整性校验",
+            "isAnswer": 0
+          },
+          {
+            "id": 6776,
+            "name": "支持防报文重放",
+            "isAnswer": 0
+          },
+          {
+            "id": 6777,
+            "name": "支持报文的加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 6778,
+            "name": "支持数据源验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1970,
+        "mark": "Q01970",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，下列有关IPSecVPN中AH协议和ESP协议对NAT穿越支持的描述，错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 在传输模式下AH协议不能穿越NAT网关\nB: 在传输模式下ESP协议能否穿越NAT网关取决于原IP\nC: 在隧道模式下AH协议不能穿越NAT网关\nD: 在隧道模式下ESP协议不能穿越NAT网关",
+        "answer": "D",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6779,
+            "name": "在传输模式下AH协议不能穿越NAT网关",
+            "isAnswer": 0
+          },
+          {
+            "id": 6780,
+            "name": "在传输模式下ESP协议能否穿越NAT网关取决于原IP",
+            "isAnswer": 0
+          },
+          {
+            "id": 6781,
+            "name": "在隧道模式下AH协议不能穿越NAT网关",
+            "isAnswer": 0
+          },
+          {
+            "id": 6782,
+            "name": "在隧道模式下ESP协议不能穿越NAT网关",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1971,
+        "mark": "Q01971",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，完整的IPSecVPN密钥交换协议中，快速模式用来建立IPSecSA，对于快速模式的描述下面哪个是错误的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于一个ISAKMP SA的多个快速模式不能并行进行，否则会出现混乱\nB: ISAKMP头中的 MsgID唯一标识了一个正在进行中的快速模式的会话密钥协商过程\nC: 快速模式的密钥交换消息中，身份标识ID缺省定义为 ISAKMP双方的IP地址，并且没有强制规定允许的协议或端口号\nD: 在通信双方之间有多条隧道同时存在的情况下，身份标识ID为对应的IPSec SA标识并规定通信数据流进入对应的隧道",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6783,
+            "name": "基于一个ISAKMP SA的多个快速模式不能并行进行，否则会出现混乱",
+            "isAnswer": 1
+          },
+          {
+            "id": 6784,
+            "name": "ISAKMP头中的 MsgID唯一标识了一个正在进行中的快速模式的会话密钥协商过程",
+            "isAnswer": 0
+          },
+          {
+            "id": 6785,
+            "name": "快速模式的密钥交换消息中，身份标识ID缺省定义为 ISAKMP双方的IP地址，并且没有强制规定允许的协议或端口号",
+            "isAnswer": 0
+          },
+          {
+            "id": 6786,
+            "name": "在通信双方之间有多条隧道同时存在的情况下，身份标识ID为对应的IPSec SA标识并规定通信数据流进入对应的隧道",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1972,
+        "mark": "Q01972",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，关于IPSecVPN产品的密钥更新要求，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: IPSec VPN产品应具有根据时间周期和报文流量两种条件进行工作密钥和会话密钥的更新功能\nB: IPSecVPN产品必须同时实现根据时间周期条件根据报文流量条件进行密钥更新两种能力\nC: 工作密钥的最大更新周期不大于24小时\nD: 会话密钥的最大更新周期不大于1小时",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6787,
+            "name": "IPSec VPN产品应具有根据时间周期和报文流量两种条件进行工作密钥和会话密钥的更新功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 6788,
+            "name": "IPSecVPN产品必须同时实现根据时间周期条件根据报文流量条件进行密钥更新两种能力",
+            "isAnswer": 1
+          },
+          {
+            "id": 6789,
+            "name": "工作密钥的最大更新周期不大于24小时",
+            "isAnswer": 0
+          },
+          {
+            "id": 6790,
+            "name": "会话密钥的最大更新周期不大于1小时",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1973,
+        "mark": "Q01973",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，关于IPSecVPN实现的安全报文封装，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 安全报文封装协议包括AH协议和ESP协议\nB: AH协议应与ESP协议嵌套使用\nC: 当AH与ESP协议嵌套使用时，可以启用ESP协议中的验证操作\nD: 当ESP协议单独使用时，可以协商采用可鉴别的GCM加密机制实现可鉴别能力",
+        "answer": "C",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6791,
+            "name": "安全报文封装协议包括AH协议和ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6792,
+            "name": "AH协议应与ESP协议嵌套使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 6793,
+            "name": "当AH与ESP协议嵌套使用时，可以启用ESP协议中的验证操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6794,
+            "name": "当ESP协议单独使用时，可以协商采用可鉴别的GCM加密机制实现可鉴别能力",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1974,
+        "mark": "Q01974",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，关于VPN产品密钥的配置，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: VPN产品所使用的设备密钥是非对称密钥，包括签名密钥对和加密密钥对\nB: VPN产品所使用的签名密钥对由IPSec VPN产品自身产 生，其公钥证书由 CA认证机构签发，并导入到VPN产品中\nC: VPN产品所使用的加密密钥对可以由 CA的密钥管理系统产生，也可以由设备自身产生\nD: VPN产品所使用的加密密钥对对应的公钥加密证书应由第三方CA认证机构签发，并导入到 VPN产品中",
+        "answer": "D",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6795,
+            "name": "VPN产品所使用的设备密钥是非对称密钥，包括签名密钥对和加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6796,
+            "name": "VPN产品所使用的签名密钥对由IPSec VPN产品自身产 生，其公钥证书由 CA认证机构签发，并导入到VPN产品中",
+            "isAnswer": 0
+          },
+          {
+            "id": 6797,
+            "name": "VPN产品所使用的加密密钥对可以由 CA的密钥管理系统产生，也可以由设备自身产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 6798,
+            "name": "VPN产品所使用的加密密钥对对应的公钥加密证书应由第三方CA认证机构签发，并导入到 VPN产品中",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1975,
+        "mark": "Q01975",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSECVPN实现中，应支持以下哪种密码算法以实现对消息源的认证（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: IDEA\nB: AES\nC: SM3\nD: DES",
+        "answer": "C",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6799,
+            "name": "IDEA",
+            "isAnswer": 0
+          },
+          {
+            "id": 6800,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 6801,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 6802,
+            "name": "DES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1976,
+        "mark": "Q01976",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，IPSecVPN安全报文协议中，包括以下哪些协议（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: GRE\nB: ESP\nC: IKE\nD: AH",
+        "answer": "BD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6803,
+            "name": "GRE",
+            "isAnswer": 0
+          },
+          {
+            "id": 6804,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 6805,
+            "name": "IKE",
+            "isAnswer": 0
+          },
+          {
+            "id": 6806,
+            "name": "AH",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1977,
+        "mark": "Q01977",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSecVPN中的AH协议和ESP协议，均支持以下哪些封装模式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 隧道模式\nB: 交换模式\nC: 传输模式\nD: 路由模式",
+        "answer": "AC",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6807,
+            "name": "隧道模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 6808,
+            "name": "交换模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 6809,
+            "name": "传输模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 6810,
+            "name": "路由模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1978,
+        "mark": "Q01978",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPsecVPN在OSI模型的（）层进行加密。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 网络层\nB: 传输层\nC: 应用层\nD: 数据链路层",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6811,
+            "name": "网络层",
+            "isAnswer": 1
+          },
+          {
+            "id": 6812,
+            "name": "传输层",
+            "isAnswer": 0
+          },
+          {
+            "id": 6813,
+            "name": "应用层",
+            "isAnswer": 0
+          },
+          {
+            "id": 6814,
+            "name": "数据链路层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1979,
+        "mark": "Q01979",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，下列选项中，属于IPSecVPN的ESP协议所提供服务的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "属于IPSec的一种协议，用于提供IP数据包的连接的数据完整性验证、数据源身份认证、防重放攻击以及数据报加密。",
+        "options": "A: 无连接的数据完整性验证\nB: 数据源身份认证\nC: 数据报加密\nD: 防重放攻击",
+        "answer": "ABCD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6815,
+            "name": "无连接的数据完整性验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 6816,
+            "name": "数据源身份认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 6817,
+            "name": "数据报加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 6818,
+            "name": "防重放攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1980,
+        "mark": "Q01980",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSecVPN实现支持下列哪些类别的密钥（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备密钥\nB: 工作密钥\nC: 会话密钥\nD: 用户密钥",
+        "answer": "ABC",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6819,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6820,
+            "name": "工作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6821,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6822,
+            "name": "用户密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1981,
+        "mark": "Q01981",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSecVPN在协商NAT穿越时，需要完成以下工作：（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "先判断通信的双方是否支持NAT穿越，其次检测双方之间的路径上是否存在NAT, 最后决定如何使用UDP封装来处理NAT穿越。",
+        "options": "A: 判断通信双方是否支持NAT穿越\nB: 检测双方之间路径上是否存在NAT\nC: 决定如何使用UDP封装来处理NAT穿越\nD: 协商NAT穿越时使用的UDP端口号",
+        "answer": "ABC",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6823,
+            "name": "判断通信双方是否支持NAT穿越",
+            "isAnswer": 1
+          },
+          {
+            "id": 6824,
+            "name": "检测双方之间路径上是否存在NAT",
+            "isAnswer": 1
+          },
+          {
+            "id": 6825,
+            "name": "决定如何使用UDP封装来处理NAT穿越",
+            "isAnswer": 1
+          },
+          {
+            "id": 6826,
+            "name": "协商NAT穿越时使用的UDP端口号",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1982,
+        "mark": "Q01982",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，在IPsecVPN的数据报文传输阶段，AH封装协议可以单独使用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "AH封装协议不能单独使用",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6827,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6828,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1983,
+        "mark": "Q01983",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSecVPN中，VPN设备的签名密钥对由设备自己生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "签名密钥对由IPSec VPN产品自身产生，其公钥应能被导出，由外部认证机构签发签名证书。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6829,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6830,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1984,
+        "mark": "Q01984",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，IPSecVPN中，VPN设备的加密密钥对由VPN设备自己生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "加密密钥对由外部密钥管理机构产生并由外部认证机构签发加密证书。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6831,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6832,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1985,
+        "mark": "Q01985",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，密钥交换协议的协议报文应使用UDP协议500或4500端口进行传输。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "协议报文使用 UDP协议500端口进行传输",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6833,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6834,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1986,
+        "mark": "Q01986",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，快速模式用于IPSec密钥交换协议的第二阶段交换，实现通信双方IPSec安全联盟的协商，确定通信双方的IPSec安全策略及会话密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "快速模式用于第二阶段交换，实现通信双方IPSec SA的协商，确定通信双方的IPSec安全策略及会话密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6835,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6836,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1987,
+        "mark": "Q01987",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，密钥交换协议消息由一个定长的消息头和固定数量的载荷组成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥交换协议消息由一个定长的消息头和不定数量的载荷组成。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6837,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6838,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1988,
+        "mark": "Q01988",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，NAT_D载荷用于检测两个密钥交换通信方之间是否存在NAT设备，以及检测NAT设备的确切位置。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "NAT_D载荷用于检测两个密钥交换通信方之间是否存在NAT设备，以及检测NAT设备的确切位置，本载荷的类型值为20。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6839,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6840,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1989,
+        "mark": "Q01989",
+        "name": "根据GM/T0022《IPSecVPN技术规范》，在第二阶段的密钥交换过程中，快速模式交换的信息由ISAKMPSA来保护，除了ISAKMP头外，所有的载荷都处于加密状态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "NAT_D载荷用于检测两个密钥交换通信方之间是否存在NAT设备，以及检测NAT设备的确切位置，本载荷的类型值为20。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6841,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6842,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1990,
+        "mark": "Q01990",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，（）用于实现密钥协商。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ISAKMP协议是IKE协议的前身",
+        "options": "A: AH协议\nB: ESP协议\nC: ISAKMP协议\nD: SSL协议",
+        "answer": "C",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6843,
+            "name": "AH协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6844,
+            "name": "ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6845,
+            "name": "ISAKMP协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 6846,
+            "name": "SSL协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1991,
+        "mark": "Q01991",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，（）模式用于IPSec协议的第一阶段交换。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主模式用于第一阶段交换，实现通信双方的身份鉴别和密钥交换，得到工作密钥，该工作密钥用于 保护第二阶段的协商过程",
+        "options": "A: 主模式\nB: 快速模式\nC: 主模式或快速模式\nD: 以上都不对",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6847,
+            "name": "主模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 6848,
+            "name": "快速模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 6849,
+            "name": "主模式或快速模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 6850,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1992,
+        "mark": "Q01992",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，（）协议可用于提供机密性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "属于IPSec的一种协议，用于提供IP数据包的机密性、数据完整性以及对数据源鉴别以及抗重放攻击的功能",
+        "options": "A: AH协议\nB: ESP协议\nC: IKE协议\nD: 以上都可以",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6851,
+            "name": "AH协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6852,
+            "name": "ESP协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 6853,
+            "name": "IKE协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6854,
+            "name": "以上都可以",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1993,
+        "mark": "Q01993",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，应使用（）非对称算法密钥对。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "非对称算法使用的公私钥对，包括签名密钥对和加密密钥对，用于实体验证、数字签名和数字信封等。",
+        "options": "A: 加密密钥对\nB: 签名密钥对\nC: 加密密钥对和签名密钥对\nD: 加密密钥对或签名密钥对",
+        "answer": "C",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6855,
+            "name": "加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6856,
+            "name": "签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6857,
+            "name": "加密密钥对和签名密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 6858,
+            "name": "加密密钥对或签名密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1994,
+        "mark": "Q01994",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，（）用于抵抗重放攻击。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "序列号是一个无符号的4字节单调递增计数器，发送方对使用该SA的每个数据报文进行计数，接 收方必须检测这个字段来实现SA的抗重放攻击服务。",
+        "options": "A: 安全联盟SA\nB: 安全参数索引SPI\nC: 初始化向量IV\nD: 序列号",
+        "answer": "D",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6859,
+            "name": "安全联盟SA",
+            "isAnswer": 0
+          },
+          {
+            "id": 6860,
+            "name": "安全参数索引SPI",
+            "isAnswer": 0
+          },
+          {
+            "id": 6861,
+            "name": "初始化向量IV",
+            "isAnswer": 0
+          },
+          {
+            "id": 6862,
+            "name": "序列号",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1995,
+        "mark": "Q01995",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，IPSecVPN需要使用（）密码算法。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec VPN使用国家密码管理主管部门批准的非对称密码算法、对称密码算法、密码杂凑算法和随机数生成算法。",
+        "options": "A: 非对称密码算法\nB: 对称密码算法\nC: 密码杂凑算法\nD: PRF算法",
+        "answer": "ABCD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6863,
+            "name": "非对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6864,
+            "name": "对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6865,
+            "name": "密码杂凑算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 6866,
+            "name": "PRF算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1996,
+        "mark": "Q01996",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，IPSecVPN需要使用（）类型的密钥。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备密钥\nB: 工作密钥\nC: 会话密钥\nD: 存储密钥",
+        "answer": "ABC",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6867,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6868,
+            "name": "工作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6869,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6870,
+            "name": "存储密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1997,
+        "mark": "Q01997",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，密钥交换协议使用（）网络协议进行报文传输。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥交换协议定义了协商、建立、修改、删除安全联盟的过程和报文格式。协议报文使用 UDP协议500端口进行传输。",
+        "options": "A: TCP协议\nB: UDP协议\nC: SSL协议\nD: Http协议",
+        "answer": "B",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6871,
+            "name": "TCP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6872,
+            "name": "UDP协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 6873,
+            "name": "SSL协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 6874,
+            "name": "Http协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1998,
+        "mark": "Q01998",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，AH协议可提供（）安全服务。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "属于IPSec的一种协议，用于提供IP数据包的数据完整性、数据源鉴别以及抗重放攻击的功能，但不提供数据机密性的功能",
+        "options": "A: 数据保密性\nB: 数据完整性\nC: 数据源鉴别\nD: 抗重放攻击服务",
+        "answer": "BCD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6875,
+            "name": "数据保密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 6876,
+            "name": "数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6877,
+            "name": "数据源鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 6878,
+            "name": "抗重放攻击服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1999,
+        "mark": "Q01999",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，AH协议不提供（）安全服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "属于IPSec的一种协议，用于提供IP数据包的数据完整性、数据源鉴别以及抗重放攻击的功能，但不提供数据机密性的功能",
+        "options": "A: 数据机密性\nB: 数据完整性\nC: 数据源鉴别\nD: 抗重放攻击服务",
+        "answer": "A",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6879,
+            "name": "数据机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6880,
+            "name": "数据完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 6881,
+            "name": "数据源鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 6882,
+            "name": "抗重放攻击服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2000,
+        "mark": "Q02000",
+        "name": "在GM/T0022《IPSecVPN技术规范》中，安全联盟SA由一个三元组唯一标识，该三元组包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 安全参数索引SPI\nB: 源IP地址\nC: 目的IP地址\nD: 安全协议标识符",
+        "answer": "ACD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 6883,
+            "name": "安全参数索引SPI",
+            "isAnswer": 1
+          },
+          {
+            "id": 6884,
+            "name": "源IP地址",
+            "isAnswer": 0
+          },
+          {
+            "id": 6885,
+            "name": "目的IP地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 6886,
+            "name": "安全协议标识符",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

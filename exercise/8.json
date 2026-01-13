@@ -1,0 +1,6429 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 1401,
+        "mark": "Q01401",
+        "name": "SM2、SM9算法私钥值需大于椭圆曲线群的阶。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 4829,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 4830,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1402,
+        "mark": "Q01402",
+        "name": "在实际应用，RSA的加密过程是直接使用公钥对原始消息直接进行模幂计算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4831,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 4832,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1403,
+        "mark": "Q01403",
+        "name": "由于随机数的引入，即便使用同一公钥对同一消息加密，SM2密文每次都是随机的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 4833,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 4834,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1404,
+        "mark": "Q01404",
+        "name": "为方便验签，SM2算法签名过程中使用的随机值k可选择公开。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "不可以公开",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 4835,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 4836,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1405,
+        "mark": "Q01405",
+        "name": "SM2签名速率一般大于验签速率。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 4837,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 4838,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1406,
+        "mark": "Q01406",
+        "name": "在RSA公钥密码算法中，设Ф(n)为欧拉函数，则Ф(77)的值为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在RSA公钥密码算法中，设n = p * q，其中p和q是两个不相等的质数。欧拉函数φ(n)是小于n且与n互质的正整数的个数，公式为φ(n) = (p-1) * (q-1)。",
+        "options": "A: 63\nB: 60\nC: 48\nD: 49",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4839,
+            "name": "63",
+            "isAnswer": 0
+          },
+          {
+            "id": 4840,
+            "name": "60",
+            "isAnswer": 1
+          },
+          {
+            "id": 4841,
+            "name": "48",
+            "isAnswer": 0
+          },
+          {
+            "id": 4842,
+            "name": "49",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1407,
+        "mark": "Q01407",
+        "name": "椭圆曲线ECC中最关键的运算是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "p42椭圆曲线上的两个基本运算是点加和倍点 它们用来构造点乘 （标量乘 ）算法\n点乘运算是椭圆曲线机制最核心 也是最耗时的运算",
+        "options": "A: 倍点运算\nB: 矩阵加法运算\nC: 矩阵乘法运算\nD: 方程运算",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4843,
+            "name": "倍点运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 4844,
+            "name": "矩阵加法运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 4845,
+            "name": "矩阵乘法运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 4846,
+            "name": "方程运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1408,
+        "mark": "Q01408",
+        "name": "公钥密码的安全性理论基础是计算复杂性理论，其产生的最主要原因是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 简化密钥管理\nB: 加密算法简短\nC: 模运算\nD: 更安全",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4847,
+            "name": "简化密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 4848,
+            "name": "加密算法简短",
+            "isAnswer": 0
+          },
+          {
+            "id": 4849,
+            "name": "模运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 4850,
+            "name": "更安全",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1409,
+        "mark": "Q01409",
+        "name": "公钥密钥密码体制往往基于一个（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "公钥密码学的安全源于基本的数学原理。所以加密算法都是基于一些目前无解的数学问题，或者叫单向函数，例如整数分解或者离散对数。具体的算法有 RSA 和 ECC 等。什么叫单向函数呢？8616460799 是两个数相乘得到的，给这两个数，可以很容易算出结果，但是如果给出结果，要分解出两个乘数，就是一个数学上还没有解决的问题，叫做”整数分解“问题。换句话说，如果有一天整数分解问题解决了，攻击者就可以把公钥分解，那么私钥就很容易被算出来了，基于整数分解的加密算法也就失效了。",
+        "options": "A: 平衡布尔函数\nB: 杂凑函数\nC: 单向函数\nD: 陷门单向函数",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4851,
+            "name": "平衡布尔函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4852,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4853,
+            "name": "单向函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4854,
+            "name": "陷门单向函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1410,
+        "mark": "Q01410",
+        "name": "RSA 、ElGamal 及McEliecc 公钥密码算法的安全性基础依次是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "p21，1977 Rivest、Shamir和Adleman三人提出了第一个比较完善和实用的公钥加密算法和签名方案 这就是著名的RSA算法 人算法设计基于的数学难题是大整数因子分解问题 即将两个素数相乘是件很容易的事情 但要找到一个这样的乘积大整数的素因子却非常困难 因此可以将乘积公开作为密钥 1985年另一个强大而实用的公钥方案被公布 称作扭ElGamal算法 它的安全性基于离散对数问题在密码协议中有大量应用。同时基于椭圆曲线上离散对数问题的椭圆曲线公钥密码算法也于1985年提出之后基于其他数学难题的公钥密码算法也陆续登场们仅在计算方面具有安全性 而不是无条件安全\n",
+        "options": "A: 计算离散对数的困难性、一般线性纠错码的困难性及分解大整数的困难性\nB: 计算离散对数的困难性、分解大整数的困难性及一般线性纠错码的困难性\nC: 分解大整数的困难性、计算离散对数的困难性及一般线性纠错码的困难性\nD: 分解大整数的困难性、一般线性纠错码的困难性及计算离散对数的困难性",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4855,
+            "name": "计算离散对数的困难性、一般线性纠错码的困难性及分解大整数的困难性",
+            "isAnswer": 0
+          },
+          {
+            "id": 4856,
+            "name": "计算离散对数的困难性、分解大整数的困难性及一般线性纠错码的困难性",
+            "isAnswer": 0
+          },
+          {
+            "id": 4857,
+            "name": "分解大整数的困难性、计算离散对数的困难性及一般线性纠错码的困难性",
+            "isAnswer": 1
+          },
+          {
+            "id": 4858,
+            "name": "分解大整数的困难性、一般线性纠错码的困难性及计算离散对数的困难性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1411,
+        "mark": "Q01411",
+        "name": "SM2标准中规定采用（ ）比特的椭圆曲线域参数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 128\nB: 192\nC: 256\nD: 512",
+        "answer": "C",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 4859,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 4860,
+            "name": "192",
+            "isAnswer": 0
+          },
+          {
+            "id": 4861,
+            "name": "256",
+            "isAnswer": 1
+          },
+          {
+            "id": 4862,
+            "name": "512",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1412,
+        "mark": "Q01412",
+        "name": "关于RSA公钥密码体制、ElGamal公钥密码体制、ECC公钥密码体制，下列描述正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 如果密码体制参数不变，且不考虑填充的问题，明文和密钥一定时，则每次RSA加密的密文一定相同\nB: 如果明文和密钥一定时，则每次ECC加密的密文一定相同\nC: 如果明文和密钥一定时，则每次 ElGamal加密的密文一定相同\nD: 以上都不对",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4863,
+            "name": "如果密码体制参数不变，且不考虑填充的问题，明文和密钥一定时，则每次RSA加密的密文一定相同",
+            "isAnswer": 1
+          },
+          {
+            "id": 4864,
+            "name": "如果明文和密钥一定时，则每次ECC加密的密文一定相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 4865,
+            "name": "如果明文和密钥一定时，则每次 ElGamal加密的密文一定相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 4866,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1413,
+        "mark": "Q01413",
+        "name": "公钥密码的安全性理论基础是计算复杂性理论，如下哪些算法属于公钥密码算法 （ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2算法\nB: SM9算法\nC: RSA算法\nD: SM3算法",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4867,
+            "name": "SM2算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 4868,
+            "name": "SM9算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 4869,
+            "name": "RSA算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 4870,
+            "name": "SM3算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1414,
+        "mark": "Q01414",
+        "name": "SM2是我国商用公钥密码算法标准，是基于椭圆曲线的公钥密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 4871,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 4872,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1415,
+        "mark": "Q01415",
+        "name": "SM9是一种（ ）算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 序列密码\nB: 分组密码\nC: 公钥密码\nD: 杂凑函数",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4873,
+            "name": "序列密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 4874,
+            "name": "分组密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 4875,
+            "name": "公钥密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 4876,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1416,
+        "mark": "Q01416",
+        "name": "SM9是一种（ ）的公钥密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM9密码算法涉及有限域和椭圆曲线 双线性对及安全曲线 椭圆曲线上双线 性对的运算等基本知识和技术",
+        "options": "A: 基于格\nB: 基于编码\nC: 基于多变量\nD: 基于椭圆曲线双线性对",
+        "answer": "D",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4877,
+            "name": "基于格",
+            "isAnswer": 0
+          },
+          {
+            "id": 4878,
+            "name": "基于编码",
+            "isAnswer": 0
+          },
+          {
+            "id": 4879,
+            "name": "基于多变量",
+            "isAnswer": 0
+          },
+          {
+            "id": 4880,
+            "name": "基于椭圆曲线双线性对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1417,
+        "mark": "Q01417",
+        "name": "（ ）是SM9密码算法的特点。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于数字证书\nB: 抗量子计算攻击\nC: 基于标识\nD: 安全性基于大数分解问题难解性",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4881,
+            "name": "基于数字证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 4882,
+            "name": "抗量子计算攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 4883,
+            "name": "基于标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 4884,
+            "name": "安全性基于大数分解问题难解性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1418,
+        "mark": "Q01418",
+        "name": "在（ ）年，中国国家密码管理局将SM9密码算法正式发布为密码行业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2014\nB: 2015\nC: 2016\nD: 2017",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4885,
+            "name": "2014",
+            "isAnswer": 0
+          },
+          {
+            "id": 4886,
+            "name": "2015",
+            "isAnswer": 0
+          },
+          {
+            "id": 4887,
+            "name": "2016",
+            "isAnswer": 1
+          },
+          {
+            "id": 4888,
+            "name": "2017",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1419,
+        "mark": "Q01419",
+        "name": "在（ ） 年， SM9 数字签名算法被一致通过为ISO/IEC国际标准，正式进入标准发布阶段。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2014\nB: 2015\nC: 2016\nD: 2017",
+        "answer": "D",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4889,
+            "name": "2014",
+            "isAnswer": 0
+          },
+          {
+            "id": 4890,
+            "name": "2015",
+            "isAnswer": 0
+          },
+          {
+            "id": 4891,
+            "name": "2016",
+            "isAnswer": 0
+          },
+          {
+            "id": 4892,
+            "name": "2017",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1420,
+        "mark": "Q01420",
+        "name": "以下（ ）不能作为SM9密码算法的标识。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "标识的定义中给出的实例包括：可识别名称，电子邮箱，身份证号，电话号码，街道地址等。所以姓名不能唯一确定实体身份。",
+        "options": "A: 姓名\nB: 身份证号\nC: 手机号码\nD: 电子邮箱",
+        "answer": "A",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4893,
+            "name": "姓名",
+            "isAnswer": 1
+          },
+          {
+            "id": 4894,
+            "name": "身份证号",
+            "isAnswer": 0
+          },
+          {
+            "id": 4895,
+            "name": "手机号码",
+            "isAnswer": 0
+          },
+          {
+            "id": 4896,
+            "name": "电子邮箱",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1421,
+        "mark": "Q01421",
+        "name": "SM9密钥交换协议的辅助函数不包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在本部分规定的基于标识的密钥交换协议中，涉及3类辅助函数：密码杂凑函数、密钥派生函数与随机数发生器。",
+        "options": "A: 杂凑函数\nB: 密钥派生函数\nC: 随机数发生器\nD: 分组密码算法",
+        "answer": "D",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4897,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4898,
+            "name": "密钥派生函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4899,
+            "name": "随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4900,
+            "name": "分组密码算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1422,
+        "mark": "Q01422",
+        "name": "（ ）算法是基于标识的密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4901,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 4902,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4903,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4904,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1423,
+        "mark": "Q01423",
+        "name": "SM9密码算法系统参数不包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "其他的明显都是椭圆曲线的选取参数。",
+        "options": "A: 椭圆曲线方程参数\nB: 私钥生成函数识别符\nC: 椭圆曲线识别符\nD: 双线性对识别符",
+        "answer": "B",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4905,
+            "name": "椭圆曲线方程参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4906,
+            "name": "私钥生成函数识别符",
+            "isAnswer": 1
+          },
+          {
+            "id": 4907,
+            "name": "椭圆曲线识别符",
+            "isAnswer": 0
+          },
+          {
+            "id": 4908,
+            "name": "双线性对识别符",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1424,
+        "mark": "Q01424",
+        "name": "SM9密码算法椭圆曲线无穷远点的字节串表示形式是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0044.1的6.1章。",
+        "options": "A: 单一零字节表示形式\nB: 压缩表示形式\nC: 未压缩表示形式\nD: 混合表示形式",
+        "answer": "A",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4909,
+            "name": "单一零字节表示形式",
+            "isAnswer": 1
+          },
+          {
+            "id": 4910,
+            "name": "压缩表示形式",
+            "isAnswer": 0
+          },
+          {
+            "id": 4911,
+            "name": "未压缩表示形式",
+            "isAnswer": 0
+          },
+          {
+            "id": 4912,
+            "name": "混合表示形式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1425,
+        "mark": "Q01425",
+        "name": "关于SM9密码算法选用椭圆曲线的嵌入次数说法正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM9的安全性也和嵌入次数有关，即嵌入次数越多安全性越高，双线性对的计算越困难。目前SM9采用了嵌入次数适中且达到安全性标准的圆曲线。",
+        "options": "A: 嵌入次数越大安全性越高\nB: 嵌入次数越大双线性对计算越容易\nC: 选择椭圆曲线的嵌入次数越大越好\nD: 选择椭圆曲线的嵌入次数越小越好",
+        "answer": "A",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4913,
+            "name": "嵌入次数越大安全性越高",
+            "isAnswer": 1
+          },
+          {
+            "id": 4914,
+            "name": "嵌入次数越大双线性对计算越容易",
+            "isAnswer": 0
+          },
+          {
+            "id": 4915,
+            "name": "选择椭圆曲线的嵌入次数越大越好",
+            "isAnswer": 0
+          },
+          {
+            "id": 4916,
+            "name": "选择椭圆曲线的嵌入次数越小越好",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1426,
+        "mark": "Q01426",
+        "name": "SM9密码算法采用的椭圆曲线双线性对是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "双线性对e:G×G2-GT,用一个字节的识别符eid表示:0;x01表示Tate对,0x02表示Weil对,0x03表示Ate对,0x04表示R-ate对;GMT 0044.5-2016 SM9标识密码算法 第5部分：参数定义中可以看到：“双线性对的识别符eid:0x04”",
+        "options": "A: Weil对\nB: Tate对\nC: Ate对\nD: R-ate对",
+        "answer": "D",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4917,
+            "name": "Weil对",
+            "isAnswer": 0
+          },
+          {
+            "id": 4918,
+            "name": "Tate对",
+            "isAnswer": 0
+          },
+          {
+            "id": 4919,
+            "name": "Ate对",
+            "isAnswer": 0
+          },
+          {
+            "id": 4920,
+            "name": "R-ate对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1427,
+        "mark": "Q01427",
+        "name": "SM9密码算法采用的椭圆曲线的嵌入次数是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "k称为椭圆曲线相对于r的嵌入次数。GMT 0044.5-2016 SM9标识密码算法 第5部分：参数定义中可以看到：“k=12”",
+        "options": "A: 10\nB: 11\nC: 12\nD: 13",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4921,
+            "name": "10",
+            "isAnswer": 0
+          },
+          {
+            "id": 4922,
+            "name": "11",
+            "isAnswer": 0
+          },
+          {
+            "id": 4923,
+            "name": "12",
+            "isAnswer": 1
+          },
+          {
+            "id": 4924,
+            "name": "13",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1428,
+        "mark": "Q01428",
+        "name": "（ ）算法可用于做SM9数字签名算法的辅助函数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM1\nB: SM2\nC: SM3\nD: SM4",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4925,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4926,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 4927,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 4928,
+            "name": "SM4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1429,
+        "mark": "Q01429",
+        "name": "SM9数字签名的生成会用到（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 主公钥\nB: 主私钥\nC: 标识\nD: 数字证书",
+        "answer": "A",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4929,
+            "name": "主公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 4930,
+            "name": "主私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 4931,
+            "name": "标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 4932,
+            "name": "数字证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1430,
+        "mark": "Q01430",
+        "name": "SM9密码算法主公钥由（ ）产生。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: KGC通过随机数发生器\nB: KGC通过主私钥结合系统参数\nC: 用户通过随机数发生器\nD: 用户通过主私钥结合系统参数",
+        "answer": "B",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4933,
+            "name": "KGC通过随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4934,
+            "name": "KGC通过主私钥结合系统参数",
+            "isAnswer": 1
+          },
+          {
+            "id": 4935,
+            "name": "用户通过随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4936,
+            "name": "用户通过主私钥结合系统参数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1431,
+        "mark": "Q01431",
+        "name": "SM9密码算法主私钥由（ ）产生。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: KGC通过随机数发生器\nB: KGC通过主公钥结合系统参数\nC: 用户通过随机数发生器\nD: 用户通过主公钥结合系统参数",
+        "answer": "A",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4937,
+            "name": "KGC通过随机数发生器",
+            "isAnswer": 1
+          },
+          {
+            "id": 4938,
+            "name": "KGC通过主公钥结合系统参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4939,
+            "name": "用户通过随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4940,
+            "name": "用户通过主公钥结合系统参数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1432,
+        "mark": "Q01432",
+        "name": "SM9密码算法用户私钥由（ ）产生。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "KGC 用签名主私钥和用户的标识生成用户的签名私钥。",
+        "options": "A: KGC通过随机数发生器\nB: KGC通过主私钥结合用户标识\nC: 用户通过随机数发生器\nD: 用户通过主私钥结合用户标识",
+        "answer": "B",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4941,
+            "name": "KGC通过随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4942,
+            "name": "KGC通过主私钥结合用户标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 4943,
+            "name": "用户通过随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4944,
+            "name": "用户通过主私钥结合用户标识",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1433,
+        "mark": "Q01433",
+        "name": "SM9密码算法用户公钥（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "每个人的公钥就是他的身份标识",
+        "options": "A: 通过随机数发生器生成\nB: 根据用户标识唯一确定\nC: 通过主私钥结合系统参数生成\nD: 通过用户私钥结合系统参数生成",
+        "answer": "B",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4945,
+            "name": "通过随机数发生器生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 4946,
+            "name": "根据用户标识唯一确定",
+            "isAnswer": 1
+          },
+          {
+            "id": 4947,
+            "name": "通过主私钥结合系统参数生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 4948,
+            "name": "通过用户私钥结合系统参数生成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1434,
+        "mark": "Q01434",
+        "name": "SM9密码算法的功能不包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名\nB: 密钥交换\nC: 杂凑函数\nD: 公钥加密",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4949,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 4950,
+            "name": "密钥交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 4951,
+            "name": "杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 4952,
+            "name": "公钥加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1435,
+        "mark": "Q01435",
+        "name": "在SM9数字签名的生成和验证过程之前，杂凑函数（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "题目是签名和验证过程，所以对签名消息和验证消息都要压缩",
+        "options": "A: 仅对待签名消息进行压缩\nB: 仅对待验证消息进行压缩\nC: 对待签名消息和待验证消息都要压缩\nD: 不起任何作用",
+        "answer": "C",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4953,
+            "name": "仅对待签名消息进行压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 4954,
+            "name": "仅对待验证消息进行压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 4955,
+            "name": "对待签名消息和待验证消息都要压缩",
+            "isAnswer": 1
+          },
+          {
+            "id": 4956,
+            "name": "不起任何作用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1436,
+        "mark": "Q01436",
+        "name": "SM9密钥封装机制封装的秘密密钥是（ ）生成的。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在k的生成过程中，需要取一个随机数r参与计算，但是不能认为k是由随机数发生器生成的。",
+        "options": "A: 根据主公钥\nB: 根据接受者的用户标识\nC: 由随机数发生器\nD: 以上都不对",
+        "answer": "B",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4957,
+            "name": "根据主公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 4958,
+            "name": "根据接受者的用户标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 4959,
+            "name": "由随机数发生器",
+            "isAnswer": 0
+          },
+          {
+            "id": 4960,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1437,
+        "mark": "Q01437",
+        "name": "以下（ ）算法可以提供数字签名功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM1\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4961,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4962,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4963,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4964,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1438,
+        "mark": "Q01438",
+        "name": "以下（ ）算法可以提供密钥封装功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM1\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4965,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4966,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4967,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4968,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1439,
+        "mark": "Q01439",
+        "name": "以下（ ）算法可以提供公钥加密功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM1\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4969,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4970,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4971,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4972,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1440,
+        "mark": "Q01440",
+        "name": "SM9密码算法的主要内容包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数字签名算法\nB: 密钥交换协议\nC: 密钥封装机制\nD: 公钥加密算法",
+        "answer": "ABCD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4973,
+            "name": "数字签名算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 4974,
+            "name": "密钥交换协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 4975,
+            "name": "密钥封装机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 4976,
+            "name": "公钥加密算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1441,
+        "mark": "Q01441",
+        "name": "SM9密码算法KGC是负责（ ）的可信机构。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 选择系统参数\nB: 生成主密钥\nC: 生成用户标识\nD: 生成用户私钥",
+        "answer": "BD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4977,
+            "name": "选择系统参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4978,
+            "name": "生成主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 4979,
+            "name": "生成用户标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 4980,
+            "name": "生成用户私钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1442,
+        "mark": "Q01442",
+        "name": "SM9数字签名算法的辅助函数包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在本部分规定的基于标识的数字签名算法中，涉及两类辅助函数：密码杂凑函数与随机数发生器",
+        "options": "A: 杂凑函数\nB: 密钥派生函数\nC: 随机数发生器\nD: 分组密码算法",
+        "answer": "AC",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4981,
+            "name": "杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 4982,
+            "name": "密钥派生函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 4983,
+            "name": "随机数发生器",
+            "isAnswer": 1
+          },
+          {
+            "id": 4984,
+            "name": "分组密码算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1443,
+        "mark": "Q01443",
+        "name": "（ ）问题的难解性是SM9密码算法安全性的重要基础。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0044.1的5.2章。",
+        "options": "A: 双线性逆\nB: 判定性双线性逆\nC: τ-双线性逆\nD: τ-Gap-双线性逆",
+        "answer": "ABCD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4985,
+            "name": "双线性逆",
+            "isAnswer": 1
+          },
+          {
+            "id": 4986,
+            "name": "判定性双线性逆",
+            "isAnswer": 1
+          },
+          {
+            "id": 4987,
+            "name": "τ-双线性逆",
+            "isAnswer": 1
+          },
+          {
+            "id": 4988,
+            "name": "τ-Gap-双线性逆",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1444,
+        "mark": "Q01444",
+        "name": "SM9密码算法涉及的数据类型有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在本部分中,数据类型包括比特串、字节串、域元素、椭圆曲线上的点和整数",
+        "options": "A: 比特串\nB: 字节串\nC: 有限域元素\nD: 椭圆曲线上的点",
+        "answer": "ABCD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4989,
+            "name": "比特串",
+            "isAnswer": 1
+          },
+          {
+            "id": 4990,
+            "name": "字节串",
+            "isAnswer": 1
+          },
+          {
+            "id": 4991,
+            "name": "有限域元素",
+            "isAnswer": 1
+          },
+          {
+            "id": 4992,
+            "name": "椭圆曲线上的点",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1445,
+        "mark": "Q01445",
+        "name": "截至2017年底，（ ）没有被ISO/IEC通过为国际标准。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2数字签名算法\nB: SM2密钥交换协议\nC: SM9数字签名算法\nD: SM9密钥交换协议",
+        "answer": "BD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4993,
+            "name": "SM2数字签名算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 4994,
+            "name": "SM2密钥交换协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 4995,
+            "name": "SM9数字签名算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 4996,
+            "name": "SM9密钥交换协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1446,
+        "mark": "Q01446",
+        "name": "SM9密码算法椭圆曲线非无穷远点的字节串表示形式有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T 0044.1的6.1章。",
+        "options": "A: 单一零字节表示形式\nB: 压缩表示形式\nC: 未压缩表示形式\nD: 混合表示形式",
+        "answer": "BCD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 4997,
+            "name": "单一零字节表示形式",
+            "isAnswer": 0
+          },
+          {
+            "id": 4998,
+            "name": "压缩表示形式",
+            "isAnswer": 1
+          },
+          {
+            "id": 4999,
+            "name": "未压缩表示形式",
+            "isAnswer": 1
+          },
+          {
+            "id": 5000,
+            "name": "混合表示形式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1447,
+        "mark": "Q01447",
+        "name": "（ ）算法用于SM9密码算法的辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM1\nB: SM2\nC: SM3\nD: SM4",
+        "answer": "CD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5001,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 5002,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 5003,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 5004,
+            "name": "SM4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1448,
+        "mark": "Q01448",
+        "name": "关于SM9密码算法涉及的辅助函数以下说法正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GB∕T 38635.2-2020\n本部分规定使用国家密码管理部门批准\n的密码杂凑函数，见GB/Ｔ32905\n应使用符合国家密码管理部门批准的分组密码算法",
+        "options": "A: 根据SM9标识密码算法行业标准的规定，SM9密码算法使用的杂凑函数必须是SHA-256算法\nB: 根据SM9标识密码算法行业标准的规定，SM9密码算法使用的杂凑函数必须是国家密码管理主管部门批准的杂凑函数\nC: 根据SM9标识密码算法行业标准的规定，SM9密码算法使用的分组密码算法必须是AES算法\nD: 根据SM9标识密码算法行业标准的规定，SM9密码算法使用的分组密码算法必须是国家密码管理主管部门批准的分组密码算法",
+        "answer": "BD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5005,
+            "name": "根据SM9标识密码算法行业标准的规定，SM9密码算法使用的杂凑函数必须是SHA-256算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5006,
+            "name": "根据SM9标识密码算法行业标准的规定，SM9密码算法使用的杂凑函数必须是国家密码管理主管部门批准的杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 5007,
+            "name": "根据SM9标识密码算法行业标准的规定，SM9密码算法使用的分组密码算法必须是AES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5008,
+            "name": "根据SM9标识密码算法行业标准的规定，SM9密码算法使用的分组密码算法必须是国家密码管理主管部门批准的分组密码算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1449,
+        "mark": "Q01449",
+        "name": "杂凑函数和随机数发生器是（ ）算法的辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "sm9数字签名：杂凑函数、随机数发生器、密钥派生函数sm9密钥交换：杂凑函数、随机数发生器、密钥派生函数sm9密钥封装和公钥加密：杂凑函数、随机数发生器、分组密码算法、消息认证码函数、密钥派生函数",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5009,
+            "name": "SM9数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5010,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5011,
+            "name": "SM9密钥封装",
+            "isAnswer": 1
+          },
+          {
+            "id": 5012,
+            "name": "SM9公钥加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1450,
+        "mark": "Q01450",
+        "name": "密钥派生函数是（ ）算法的辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《GMT 0044.3-2016 SM9 标识密码算法 第3部分：密钥交换协议.pdf》6.2 密钥交换协议流程，中体现了KDF（密钥派生函数）《GMT 0044.4-2016 SM9 标识密码算法 第4部分：密钥封装机制和公钥加密算法.pdf》6 密钥封装 中6.1.2和6.2.2 流程图中体现了 KDF（密钥派生函数）7 公钥加密算法及流程 7.1.2和7.2.2 流程图中体现了 KDF（密钥派生函数）《GMT 0044.2-2016 SM9 标识密码算法 第2部分：数字签名算法.pdf》 6 数字签名生成算法及流程 7 数字签名验证算法及流程  6.2和7.2流程图中未体现KDF",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5013,
+            "name": "SM9数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5014,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5015,
+            "name": "SM9密钥封装",
+            "isAnswer": 1
+          },
+          {
+            "id": 5016,
+            "name": "SM9公钥加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1451,
+        "mark": "Q01451",
+        "name": "SM9密码算法的特点有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 抗量子计算攻击\nB: 基于椭圆曲线双线性对\nC: 基于标识\nD: 基于数字证书",
+        "answer": "BC",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5017,
+            "name": "抗量子计算攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 5018,
+            "name": "基于椭圆曲线双线性对",
+            "isAnswer": 1
+          },
+          {
+            "id": 5019,
+            "name": "基于标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 5020,
+            "name": "基于数字证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1452,
+        "mark": "Q01452",
+        "name": "SM9密码算法的标识可以有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 性别\nB: 电子邮箱\nC: 年龄\nD: 手机号码",
+        "answer": "BD",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5021,
+            "name": "性别",
+            "isAnswer": 0
+          },
+          {
+            "id": 5022,
+            "name": "电子邮箱",
+            "isAnswer": 1
+          },
+          {
+            "id": 5023,
+            "name": "年龄",
+            "isAnswer": 0
+          },
+          {
+            "id": 5024,
+            "name": "手机号码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1453,
+        "mark": "Q01453",
+        "name": "（ ）算法需要杂凑函数作为辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5025,
+            "name": "SM9数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5026,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5027,
+            "name": "SM9密钥封装",
+            "isAnswer": 1
+          },
+          {
+            "id": 5028,
+            "name": "SM9公钥加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1454,
+        "mark": "Q01454",
+        "name": "（ ）算法需要随机数发生器作为辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5029,
+            "name": "SM9数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5030,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5031,
+            "name": "SM9密钥封装",
+            "isAnswer": 1
+          },
+          {
+            "id": 5032,
+            "name": "SM9公钥加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1455,
+        "mark": "Q01455",
+        "name": "（ ）算法需要密钥派生函数作为辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "签名算法中没有密钥派生函数参与，数字签名的辅助函数只有密码杂凑函数与随机数发生器。见标准5.4.1概述说明",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5033,
+            "name": "SM9数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 5034,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5035,
+            "name": "SM9密钥封装",
+            "isAnswer": 1
+          },
+          {
+            "id": 5036,
+            "name": "SM9公钥加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1456,
+        "mark": "Q01456",
+        "name": "（ ）算法不需要消息鉴别码函数作为辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5037,
+            "name": "SM9数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5038,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5039,
+            "name": "SM9密钥封装",
+            "isAnswer": 0
+          },
+          {
+            "id": 5040,
+            "name": "SM9公钥加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1457,
+        "mark": "Q01457",
+        "name": "（ ）算法不需要分组密码算法作为辅助函数。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM9数字签名\nB: SM9密钥交换\nC: SM9密钥封装\nD: SM9公钥加密",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5041,
+            "name": "SM9数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5042,
+            "name": "SM9密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5043,
+            "name": "SM9密钥封装",
+            "isAnswer": 0
+          },
+          {
+            "id": 5044,
+            "name": "SM9公钥加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1458,
+        "mark": "Q01458",
+        "name": "具有64位长度密钥的RSA是绝对安全，不可以被破译的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5045,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5046,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1459,
+        "mark": "Q01459",
+        "name": "RSA体制的安全性是基于大整数因式分解问题的难解性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5047,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5048,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1460,
+        "mark": "Q01460",
+        "name": "RSA体制的安全性是基于离散对数问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5049,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5050,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1461,
+        "mark": "Q01461",
+        "name": "ELGamal密码体制的安全性是基于离散对数问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5051,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5052,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1462,
+        "mark": "Q01462",
+        "name": "在公钥密码体制中，密钥的秘密性不需要保护。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5053,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5054,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1463,
+        "mark": "Q01463",
+        "name": "GM/T 0009《SM2密码算法使用规范》中，使用 SM2密码算法对数据进行加密的过程内部中调用了（ ）密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM7\nB: SM4\nC: SM3\nD: ZUC",
+        "answer": "C",
+        "categoryId": 31,
+        "category": "GM-T 0009《SM2密码算法使用规范》",
+        "optionsList": [
+          {
+            "id": 5055,
+            "name": "SM7",
+            "isAnswer": 0
+          },
+          {
+            "id": 5056,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 5057,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 5058,
+            "name": "ZUC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1464,
+        "mark": "Q01464",
+        "name": "消息鉴别码与数字签名的共同特点是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "消息认证码和数字签名都属于哈希函数的应用，目的是保障数据完整性 ，其关键在于哈希函数的单向性 。",
+        "options": "A: 保护数据机密性\nB: 保护数据完整性\nC: 属于对称体制\nD: 运行速度快",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5059,
+            "name": "保护数据机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5060,
+            "name": "保护数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5061,
+            "name": "属于对称体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 5062,
+            "name": "运行速度快",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1465,
+        "mark": "Q01465",
+        "name": "GM/T 0009《SM2密码算法使用规范》中，若n为SM2椭圆曲线的阶，则合规的私钥取值包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SM2私钥是一个大于等于1且小于n-1的整数(n为SM2算法的阶,其值参见GM/T 0003),简记为k,长度为256位。",
+        "options": "A: n\nB: n-1\nC: n-2\nD: n-3",
+        "answer": "CD",
+        "categoryId": 31,
+        "category": "GM-T 0009《SM2密码算法使用规范》",
+        "optionsList": [
+          {
+            "id": 5063,
+            "name": "n",
+            "isAnswer": 0
+          },
+          {
+            "id": 5064,
+            "name": "n-1",
+            "isAnswer": 0
+          },
+          {
+            "id": 5065,
+            "name": "n-2",
+            "isAnswer": 1
+          },
+          {
+            "id": 5066,
+            "name": "n-3",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1466,
+        "mark": "Q01466",
+        "name": "GM/T  0009 《SM2 密码算法使用规范》中， 在 SM2密钥协商过程中, 发起方计算共享密钥时的输入数据包括（  ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "作为用户A，需要输入：用户A的公钥、用户B的公钥、用户A的临时公钥、用户A的用户身份标识、用户B的临时公钥、用户B的用户身份标识、用户A的私钥、用户A的临时私钥、需要输出的密钥数据的比特长度，双方需要输入的数据仅差别在于使用自己的私钥和临时私钥。",
+        "options": "A: 自身的公钥\nB: 自身的临时公钥\nC: 自身的私钥\nD: 自身的用户身份标识",
+        "answer": "ABCD",
+        "categoryId": 31,
+        "category": "GM-T 0009《SM2密码算法使用规范》",
+        "optionsList": [
+          {
+            "id": 5067,
+            "name": "自身的公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5068,
+            "name": "自身的临时公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5069,
+            "name": "自身的私钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5070,
+            "name": "自身的用户身份标识",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1467,
+        "mark": "Q01467",
+        "name": "GM/T 0009《SM2密码算法使用规范》中，长度为32字节的数据包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "默认用户身份标识ID为16字节,故C错误预处理1输出为Z，Z为SM3算法的杂凑值，为256位签名者私钥d,预处理2的结果H为签名输入，签名私钥为256位，预处理2结果为SM3算法的输出，即H也为256位SM2算法签名数据中R和S均为256位",
+        "options": "A: SM2签名结果中的R\nB: Z值\nC: 默认的用户标识\nD: SM2签名的输入数据",
+        "answer": "ABD",
+        "categoryId": 31,
+        "category": "GM-T 0009《SM2密码算法使用规范》",
+        "optionsList": [
+          {
+            "id": 5071,
+            "name": "SM2签名结果中的R",
+            "isAnswer": 1
+          },
+          {
+            "id": 5072,
+            "name": "Z值",
+            "isAnswer": 1
+          },
+          {
+            "id": 5073,
+            "name": "默认的用户标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 5074,
+            "name": "SM2签名的输入数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1468,
+        "mark": "Q01468",
+        "name": "GM/T 0009《SM2密码算法使用规范》中，SM2密文的数据结构中包含有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《GMT 0009-2012 SM2密码算法使用规范 .pdf》9.2 加密  查看输出参数",
+        "options": "A: 一个随机的椭圆曲线点\nB: 一个用于校验的杂凑值\nC: 与明文长度相同的密文数据\nD: 一个随机数",
+        "answer": "ABC",
+        "categoryId": 31,
+        "category": "GM-T 0009《SM2密码算法使用规范》",
+        "optionsList": [
+          {
+            "id": 5075,
+            "name": "一个随机的椭圆曲线点",
+            "isAnswer": 1
+          },
+          {
+            "id": 5076,
+            "name": "一个用于校验的杂凑值",
+            "isAnswer": 1
+          },
+          {
+            "id": 5077,
+            "name": "与明文长度相同的密文数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 5078,
+            "name": "一个随机数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1469,
+        "mark": "Q01469",
+        "name": "Shor量子算法容易解决的问题有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 大整数因子分解问题\nB: 离散对数问题\nC: 格最小向量问题\nD: NP完全问题",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5079,
+            "name": "大整数因子分解问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 5080,
+            "name": "离散对数问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 5081,
+            "name": "格最小向量问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5082,
+            "name": "NP完全问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1470,
+        "mark": "Q01470",
+        "name": "GM/T 0010《SM2密码算法加密签名消息语法规范》中规范了使用SM2密码算法时相关的（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "0010的范围1确定AB，表1确定C，附录A.1确定D",
+        "options": "A: 加密和签名消息语法\nB: 加密和签名操作结果的标准化封装\nC: 对象标识符\nD: 椭圆曲线参数语法",
+        "answer": "ABCD",
+        "categoryId": 32,
+        "category": "GM-T 0010《SM2密码算法加密签名消息语法规范》",
+        "optionsList": [
+          {
+            "id": 5083,
+            "name": "加密和签名消息语法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5084,
+            "name": "加密和签名操作结果的标准化封装",
+            "isAnswer": 1
+          },
+          {
+            "id": 5085,
+            "name": "对象标识符",
+            "isAnswer": 1
+          },
+          {
+            "id": 5086,
+            "name": "椭圆曲线参数语法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1471,
+        "mark": "Q01471",
+        "name": "GM/T 0010《SM2密码算法加密签名消息语法规范》中的数字信封envelopedData数据类型由加密数据和至少一个接收者的数据加密密钥的密文组成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 32,
+        "category": "GM-T 0010《SM2密码算法加密签名消息语法规范》",
+        "optionsList": [
+          {
+            "id": 5087,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5088,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1472,
+        "mark": "Q01472",
+        "name": "如果采用相同长度的密钥，则椭圆曲线密码的安全性比RSA密码的安全性要高。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5089,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5090,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1473,
+        "mark": "Q01473",
+        "name": "盲签名比普通的数字签名的安全性要高。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "【百度】盲签名允许消息者先将消息盲化，而后让签名者对盲化的消息进行签名，最后消息拥有者对签字除去盲因子，得到签名者关于原消息的签名。盲签名就是接收者在不让签名者获取所签署消息具体内容的情况下所采取的一种特殊的数字签名技术，它除了满足一般的数字签名条件外，还必须满足下面的两条性质：\n1. 签名者对其所签署的消息是不可见的，即签名者不知道他所签署消息的具体内容。\n2. 签名消息不可追踪，即当签名消息被公布后，签名者无法知道这是他哪次的签署的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5091,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5092,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1474,
+        "mark": "Q01474",
+        "name": "如果已知RSA密码体制中的私钥d，则利用公钥可以分解模数n。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5093,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5094,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1475,
+        "mark": "Q01475",
+        "name": "椭圆曲线密码体制的安全性是基于椭圆曲线离散对数问题的困难性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SM2是基于椭圆曲线离散对数问题",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5095,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5096,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1476,
+        "mark": "Q01476",
+        "name": "RSA密码体制的安全性，取决于（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 大整数分解\nB: 算法的保密性\nC: 指数运算\nD: 模幂运算",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5097,
+            "name": "大整数分解",
+            "isAnswer": 1
+          },
+          {
+            "id": 5098,
+            "name": "算法的保密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5099,
+            "name": "指数运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 5100,
+            "name": "模幂运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1477,
+        "mark": "Q01477",
+        "name": "SM2算法的安全级别是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 256比特\nB: 192比特\nC: 128比特\nD: 512比特",
+        "answer": "C",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5101,
+            "name": "256比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 5102,
+            "name": "192比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 5103,
+            "name": "128比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 5104,
+            "name": "512比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1478,
+        "mark": "Q01478",
+        "name": "以下不是SM2的应用场景的有（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 生成随机数\nB: 协商密钥\nC: 加密数据\nD: 数据源认证",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5105,
+            "name": "生成随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 5106,
+            "name": "协商密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5107,
+            "name": "加密数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 5108,
+            "name": "数据源认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1479,
+        "mark": "Q01479",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于CA管理和操作人员的叙述不正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "“审计管理员”负责创建审计员并进行管理 “审计员”负责对涉及系统安全的事件和各类管理和操作人员的行为进行审计和监督",
+        "options": "A: 超级管理员负责CA系统的策略设置\nB: 业务管理员负责CA系统的某个子系统的业务管理\nC: 审计管理员负责对涉及系统安全的事件和各类管理和操作人员的行为进行审计和监督\nD: 业务操作员按其权限进行具体的业务操作",
+        "answer": "C",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5109,
+            "name": "超级管理员负责CA系统的策略设置",
+            "isAnswer": 0
+          },
+          {
+            "id": 5110,
+            "name": "业务管理员负责CA系统的某个子系统的业务管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 5111,
+            "name": "审计管理员负责对涉及系统安全的事件和各类管理和操作人员的行为进行审计和监督",
+            "isAnswer": 1
+          },
+          {
+            "id": 5112,
+            "name": "业务操作员按其权限进行具体的业务操作",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1480,
+        "mark": "Q01480",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于密钥安全基本要求的叙述不正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对密码设备操作必须由多个操作员实施",
+        "options": "A: 存在于硬件密码设备之外的所有密钥应加密\nB: 对密码设备操作应由多个业务管理员实施\nC: 密钥应有安全可靠的备份恢复机制\nD: 密钥的生成和使用应在硬件密码设备中完成",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5113,
+            "name": "存在于硬件密码设备之外的所有密钥应加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5114,
+            "name": "对密码设备操作应由多个业务管理员实施",
+            "isAnswer": 1
+          },
+          {
+            "id": 5115,
+            "name": "密钥应有安全可靠的备份恢复机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 5116,
+            "name": "密钥的生成和使用应在硬件密码设备中完成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1481,
+        "mark": "Q01481",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，CA和KMC的根密钥需要用密钥分割或秘密共享机制分割，（）不能成为分管者。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "分管者的选择条件如分管者应符合可信人员策略规定的条件;\na)符合下列条件之一者,不能成为分管者:\n1)本证书认证系统的超级管理员；证书认证系统的业务管理员\n2本证书认证系统的业务操作员，本证书认证系统的系统维护人员",
+        "options": "A: 业务操作员\nB: 业务管理员\nC: 系统维护人员\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5117,
+            "name": "业务操作员",
+            "isAnswer": 0
+          },
+          {
+            "id": 5118,
+            "name": "业务管理员",
+            "isAnswer": 0
+          },
+          {
+            "id": 5119,
+            "name": "系统维护人员",
+            "isAnswer": 0
+          },
+          {
+            "id": 5120,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1482,
+        "mark": "Q01482",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于密钥库以下说法不正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥库中的密钥数据应加密存放\nB: 分为备用库、在用库和历史库\nC: CA申请的密钥从在用库中取出\nD: 历史库存放过期或已被注销的密钥对",
+        "answer": "C",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5121,
+            "name": "密钥库中的密钥数据应加密存放",
+            "isAnswer": 0
+          },
+          {
+            "id": 5122,
+            "name": "分为备用库、在用库和历史库",
+            "isAnswer": 0
+          },
+          {
+            "id": 5123,
+            "name": "CA申请的密钥从在用库中取出",
+            "isAnswer": 1
+          },
+          {
+            "id": 5124,
+            "name": "历史库存放过期或已被注销的密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1483,
+        "mark": "Q01483",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，以下说法不正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "系统管理10.2.3.1\n系统管理的操作与维护规范应包括以下内容:\na) 对 CA系统进行任何操作之前,应充分考虑并预计操作之后的结果,每次操作都必须记录;\nb)改变系统的配置，应制订实施计划和相关文档说明,经上级主管批准后才能进行操作,操作时应有双人在场；\nc)系统出现故障时,应由系统管理人员检查处理,其他人员未经批准不得处理；\nd)未经批准不得在服务器上安装任何软件和硬件;\ne)未经批准禁止删除服务器上任何文件",
+        "options": "A: 改变系统的配置如无上级主管批准，操作时应有双人在场\nB: 系统出现故障时，应由系统管理人员检查处理，其它人员未经批准不得处理\nC: 对CA系统的每次操作都应记录\nD: 未经批准不得在服务器上安装任何软件",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5125,
+            "name": "改变系统的配置如无上级主管批准，操作时应有双人在场",
+            "isAnswer": 1
+          },
+          {
+            "id": 5126,
+            "name": "系统出现故障时，应由系统管理人员检查处理，其它人员未经批准不得处理",
+            "isAnswer": 0
+          },
+          {
+            "id": 5127,
+            "name": "对CA系统的每次操作都应记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 5128,
+            "name": "未经批准不得在服务器上安装任何软件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1484,
+        "mark": "Q01484",
+        "name": "下列属于公钥的分配方法（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "用户公开发布\n公钥授权维护公开目录\n利用公钥证书",
+        "options": "A: 公用目录表\nB: 公钥管理机构\nC: 公钥证书\nD: 秘密传输",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5129,
+            "name": "公用目录表",
+            "isAnswer": 1
+          },
+          {
+            "id": 5130,
+            "name": "公钥管理机构",
+            "isAnswer": 1
+          },
+          {
+            "id": 5131,
+            "name": "公钥证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 5132,
+            "name": "秘密传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1485,
+        "mark": "Q01485",
+        "name": "公钥密码体制的基本思想包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 将传统分组密码的密钥一分为二，分为加密密钥和解密密钥\nB: 加密密钥公开，解密密钥保密\nC: 由加密密钥推出解密密钥，在计算上是不可行的\nD: 以上都不对",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5133,
+            "name": "将传统分组密码的密钥一分为二，分为加密密钥和解密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5134,
+            "name": "加密密钥公开，解密密钥保密",
+            "isAnswer": 1
+          },
+          {
+            "id": 5135,
+            "name": "由加密密钥推出解密密钥，在计算上是不可行的",
+            "isAnswer": 1
+          },
+          {
+            "id": 5136,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1486,
+        "mark": "Q01486",
+        "name": "在GM/T 0003.1《SM2椭圆曲线公钥密码算法》中，包含（ ）等部分。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 公钥加密\nB: 数字签名\nC: 密钥交换\nD: 身份认证",
+        "answer": "ABC",
+        "categoryId": 34,
+        "category": "GM-T 0003.1《SM2椭圆曲线公钥密码算法》",
+        "optionsList": [
+          {
+            "id": 5137,
+            "name": "公钥加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 5138,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 5139,
+            "name": "密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5140,
+            "name": "身份认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1487,
+        "mark": "Q01487",
+        "name": "与SM2算法基于类似数学困难问题的算法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM9\nB: RSA\nC: ZUC\nD: ECDSA",
+        "answer": "AD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5141,
+            "name": "SM9",
+            "isAnswer": 1
+          },
+          {
+            "id": 5142,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 5143,
+            "name": "ZUC",
+            "isAnswer": 0
+          },
+          {
+            "id": 5144,
+            "name": "ECDSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1488,
+        "mark": "Q01488",
+        "name": "SM2算法的应用场景包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据源认证\nB: 消息机密性保护\nC: 数据完整性认证\nD: 抗抵赖",
+        "answer": "ABCD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5145,
+            "name": "数据源认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5146,
+            "name": "消息机密性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 5147,
+            "name": "数据完整性认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5148,
+            "name": "抗抵赖",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1489,
+        "mark": "Q01489",
+        "name": "SM2算法数字签名算法的公开参数有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 基域规模\nB: 椭圆曲线基点\nC: 无穷远点\nD: 随机数种子",
+        "answer": "AB",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5149,
+            "name": "基域规模",
+            "isAnswer": 1
+          },
+          {
+            "id": 5150,
+            "name": "椭圆曲线基点",
+            "isAnswer": 1
+          },
+          {
+            "id": 5151,
+            "name": "无穷远点",
+            "isAnswer": 0
+          },
+          {
+            "id": 5152,
+            "name": "随机数种子",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1490,
+        "mark": "Q01490",
+        "name": "SM2算法涉及到的运算有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "p42椭圆曲线上的两个基本运算是点加和倍点 它们用来构造点乘 （标量乘 ）算法，点乘运算是椭圆曲线机制最核心 也是最耗时的运算",
+        "options": "A: 椭圆曲线点乘\nB: 散列值计算\nC: 椭圆曲线点加\nD: 随机数生成",
+        "answer": "ABCD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5153,
+            "name": "椭圆曲线点乘",
+            "isAnswer": 1
+          },
+          {
+            "id": 5154,
+            "name": "散列值计算",
+            "isAnswer": 1
+          },
+          {
+            "id": 5155,
+            "name": "椭圆曲线点加",
+            "isAnswer": 1
+          },
+          {
+            "id": 5156,
+            "name": "随机数生成",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1491,
+        "mark": "Q01491",
+        "name": "SM2算法的密钥生成算法涉及到的运算有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GMT 0003.1-2012 SM2椭圆曲线公钥密码算法第1部分：总则 P9",
+        "options": "A: 随机数生成\nB: 椭圆曲线点乘\nC: 素性检测\nD: 因子分解",
+        "answer": "AB",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5157,
+            "name": "随机数生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5158,
+            "name": "椭圆曲线点乘",
+            "isAnswer": 1
+          },
+          {
+            "id": 5159,
+            "name": "素性检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 5160,
+            "name": "因子分解",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1492,
+        "mark": "Q01492",
+        "name": "SM2算法选择的安全椭圆曲线需要满足的条件包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 抗MOV攻击\nB: 抗异常曲线攻击\nC: 抗量子计算攻击\nD: 抗GHS攻击",
+        "answer": "ABD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5161,
+            "name": "抗MOV攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5162,
+            "name": "抗异常曲线攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5163,
+            "name": "抗量子计算攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 5164,
+            "name": "抗GHS攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1493,
+        "mark": "Q01493",
+        "name": "与SM2算法不属于同类型的算法包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "RSA、NTRU属于公钥密码算法，SM3是哈希、ZUC是对称算法。",
+        "options": "A: RSA\nB: NTRU\nC: SM3\nD: ZUC",
+        "answer": "CD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5165,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 5166,
+            "name": "NTRU",
+            "isAnswer": 0
+          },
+          {
+            "id": 5167,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 5168,
+            "name": "ZUC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1494,
+        "mark": "Q01494",
+        "name": "SM2数字签名算法可以抵抗的攻击有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 私钥恢复攻击\nB: 存在性伪造攻击\nC: 量子计算攻击\nD: 强不可伪造攻击",
+        "answer": "ABD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5169,
+            "name": "私钥恢复攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5170,
+            "name": "存在性伪造攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5171,
+            "name": "量子计算攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 5172,
+            "name": "强不可伪造攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1495,
+        "mark": "Q01495",
+        "name": "SM2数字签名算法涉及到的运算有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "素性检测是rsa的",
+        "options": "A: 随机数生成\nB: 椭圆曲线点乘\nC: 素性检测\nD: 杂凑值计算",
+        "answer": "ABD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5173,
+            "name": "随机数生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5174,
+            "name": "椭圆曲线点乘",
+            "isAnswer": 1
+          },
+          {
+            "id": 5175,
+            "name": "素性检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 5176,
+            "name": "杂凑值计算",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1496,
+        "mark": "Q01496",
+        "name": "SM2数字签名算法的验证过程涉及到的运算有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "标准中随机数k仅在签名生成时参与，验证时不需要进行随机数生成；素性检测是检验随机生成的整数p是不是素数。因为SM2本身就没有大素数生成，故B不对，椭圆曲线点运算是核心验证步骤，验证过程中需要验证用户的标识相关内容，使用杂凑算法；故CD对",
+        "options": "A: 随机数生成\nB: 素性检测\nC: 椭圆曲线点乘\nD: 杂凑值计算",
+        "answer": "CD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5177,
+            "name": "随机数生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 5178,
+            "name": "素性检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 5179,
+            "name": "椭圆曲线点乘",
+            "isAnswer": 1
+          },
+          {
+            "id": 5180,
+            "name": "杂凑值计算",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1497,
+        "mark": "Q01497",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，证书认证系统在逻辑上可分为（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 核心层\nB: 管理层\nC: 服务层\nD: 公共层",
+        "answer": "ABC",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5181,
+            "name": "核心层",
+            "isAnswer": 1
+          },
+          {
+            "id": 5182,
+            "name": "管理层",
+            "isAnswer": 1
+          },
+          {
+            "id": 5183,
+            "name": "服务层",
+            "isAnswer": 1
+          },
+          {
+            "id": 5184,
+            "name": "公共层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1498,
+        "mark": "Q01498",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，证书认证系统的管理层包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥管理中心\nB: 证书管理系统\nC: 安全管理系统\nD: 证书注册管理系统",
+        "answer": "BC",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5185,
+            "name": "密钥管理中心",
+            "isAnswer": 0
+          },
+          {
+            "id": 5186,
+            "name": "证书管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 5187,
+            "name": "安全管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 5188,
+            "name": "证书注册管理系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1499,
+        "mark": "Q01499",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，密钥管理系统的密钥生成模块应具有（ ）功能。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非对称密钥对的生成\nB: 对称密钥的生成\nC: 随机数的生成\nD: 备用库密钥不足时自动补充",
+        "answer": "ABCD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5189,
+            "name": "非对称密钥对的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5190,
+            "name": "对称密钥的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5191,
+            "name": "随机数的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 5192,
+            "name": "备用库密钥不足时自动补充",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1500,
+        "mark": "Q01500",
+        "name": "GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，证书的管理安全应满足（ ）要求。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书申请者的身份应通过验证\nB: 由RA签发与申请者身份相符的证书\nC: 可以通过审计日志对证书事件进行跟踪\nD: 对于证书的任何处理都应作日志记录",
+        "answer": "ACD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5193,
+            "name": "证书申请者的身份应通过验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5194,
+            "name": "由RA签发与申请者身份相符的证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 5195,
+            "name": "可以通过审计日志对证书事件进行跟踪",
+            "isAnswer": 1
+          },
+          {
+            "id": 5196,
+            "name": "对于证书的任何处理都应作日志记录",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1501,
+        "mark": "Q01501",
+        "name": "在公钥密码体制中，使用接收方的公钥加密的消息只能被接收方的私钥解密，而公钥是可以公开的，因此，密钥离线分发的必要性就不存在了。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5197,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5198,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1502,
+        "mark": "Q01502",
+        "name": "GM/T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中规定，RA的业务管理员应由CA业务管理员管理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ＣＡ超级管理员：其权限为添加、删除、修改ＣＡ业务管理员账号。\nｂ）ＣＡ业务管理员：其权限为添加、删除、修改ＣＡ业务操作员账号。\nｃ）ＣＡ业务操作员：其权限为管理证书模板、配置证书策略，以及对系统进行配置，如配置主机加密服务器参数、目录服务器、ＣＡ系统参数、ＲＡ系统参数等。添加、删除、修改ＲＡ业务管理员和ＲＡ审计员账号。\nｄ）ＣＡ审计管理员：其权限为添加、删除、修改ＣＡ审计员账号。\nｅ）ＣＡ审计员：负责查询ＣＡ系统日志、查询审计ＣＡ操作记录。\nｆ）ＲＡ业务管理员：其权限为添加、删除、修改ＲＡ业务操作员账号。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 35,
+        "category": "GM-T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5199,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5200,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1503,
+        "mark": "Q01503",
+        "name": "GM/T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中规定，密钥恢复操作应由密钥管理中心业务操作员和司法取证人员同时在场。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 35,
+        "category": "GM-T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5201,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5202,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1504,
+        "mark": "Q01504",
+        "name": "GM/T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中规定，证书认证中心对数据变化量少的服务器，可每周做一次备份。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GB∕T25056-2018信息安全技术证书认证系统密码及其相关安全技术规范10.2.3.2数据备份。数据备份的操作与维护规范应包括以下内容：ａ）系统升级后，应立即进行全备份；ｂ）对数据变化量大的服务器，应每天做一次增量备份，每周做一次全备份；ｃ）对数据变化量少的服务器，可每周做一次备份；ｄ）对重要数据应准备两套备份，其中异地存放一套；ｅ）对数据库的备份应单独进行；ｆ）对重要的目录应单独进行备份；ｇ）手工进行的备份，应在介质上标明备份的服务器及路径；ｈ）自动进行的备份，应将备份介质有效区分；ｉ）选择的备份介质应能保证数据的长期可靠，否则应定期更新。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 35,
+        "category": "GM-T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 5203,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5204,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1505,
+        "mark": "Q01505",
+        "name": "SM2椭圆曲线公钥密码算法不需要验证公钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "在使用公钥之前需验证公钥的完整性，真实性",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5205,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5206,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1506,
+        "mark": "Q01506",
+        "name": "SM2椭圆曲线公钥密码算法密钥生成过程中的整数d由（）生成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GMT 0003.1-2012 SM2椭圆曲线公钥密码算法第1部分：总则 P9“用随机数发生器产生整数d”",
+        "options": "A: S盒\nB: 伪随机数生成器\nC: 密钥流\nD: 线性函数",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5207,
+            "name": "S盒",
+            "isAnswer": 0
+          },
+          {
+            "id": 5208,
+            "name": "伪随机数生成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 5209,
+            "name": "密钥流",
+            "isAnswer": 0
+          },
+          {
+            "id": 5210,
+            "name": "线性函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1507,
+        "mark": "Q01507",
+        "name": "SM2椭圆曲线公钥密码算法的辅助函数包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SM2按照标准分为数字签名算法（密码杂凑函数、随机数发生器）、密钥交换协议（密码杂凑函数、密钥派生函数、随机数发生器）、公钥加密算法（密码杂凑函数、密钥派生函数、随机数发生器）。",
+        "options": "A: 填充函数\nB: 密码杂凑函数\nC: 密钥派生函数\nD: 随机数发生器",
+        "answer": "BCD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5211,
+            "name": "填充函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 5212,
+            "name": "密码杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 5213,
+            "name": "密钥派生函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 5214,
+            "name": "随机数发生器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1508,
+        "mark": "Q01508",
+        "name": "SM2椭圆曲线公钥密码算法用户密钥对包含私钥和公钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5215,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5216,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1509,
+        "mark": "Q01509",
+        "name": "下面不是公钥密码算法可依据的难解问题的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "公钥密码体制包括基于大整数因子分解 困难性的 RSA密码算法, 基于离散\n对数问题 困难性的密码算法 ( 包 括有限域上的离散对数问题, 如 El Gama1; 椭 圆曲\n线上的离散对数问题, 如 SM2) , 以 及 目前正在开展研究的后量子密码 ( 如 基于格\n的密码) 。",
+        "options": "A: 大整数分解问题（简称IFP）\nB: 离散对数问题（简称DLP）\nC: 椭圆曲线离散对数问题（简称ECDLP）\nD: 置换-代换",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5217,
+            "name": "大整数分解问题（简称IFP）",
+            "isAnswer": 0
+          },
+          {
+            "id": 5218,
+            "name": "离散对数问题（简称DLP）",
+            "isAnswer": 0
+          },
+          {
+            "id": 5219,
+            "name": "椭圆曲线离散对数问题（简称ECDLP）",
+            "isAnswer": 0
+          },
+          {
+            "id": 5220,
+            "name": "置换-代换",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1510,
+        "mark": "Q01510",
+        "name": "数字信封是用来解决（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 公钥分发问题\nB: 私钥分发问题\nC: 对称密钥分发问题\nD: 数据完整性问题",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5221,
+            "name": "公钥分发问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5222,
+            "name": "私钥分发问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5223,
+            "name": "对称密钥分发问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 5224,
+            "name": "数据完整性问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1511,
+        "mark": "Q01511",
+        "name": "在公钥密码体制中，用于加密运算的密钥为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 公钥\nB: 私钥\nC: 公钥或私钥\nD: 以上都不对",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5225,
+            "name": "公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5226,
+            "name": "私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5227,
+            "name": "公钥或私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5228,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1512,
+        "mark": "Q01512",
+        "name": "关于RSA密码算法下列说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA算法是一种公钥密码算法\nB: RSA算法可用于某种数字签名方案\nC: RSA的安全性主要基于素因子分解的难度\nD: RSA算法是一种对称加密算法",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5229,
+            "name": "RSA算法是一种公钥密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5230,
+            "name": "RSA算法可用于某种数字签名方案",
+            "isAnswer": 0
+          },
+          {
+            "id": 5231,
+            "name": "RSA的安全性主要基于素因子分解的难度",
+            "isAnswer": 0
+          },
+          {
+            "id": 5232,
+            "name": "RSA算法是一种对称加密算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1513,
+        "mark": "Q01513",
+        "name": "下边对RSA算法的描述，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA是对称密钥算法\nB: RSA是非对称密钥算法\nC: RSA的密钥可以完全公开\nD: RSA的密钥完全保密",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5233,
+            "name": "RSA是对称密钥算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 5234,
+            "name": "RSA是非对称密钥算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5235,
+            "name": "RSA的密钥可以完全公开",
+            "isAnswer": 0
+          },
+          {
+            "id": 5236,
+            "name": "RSA的密钥完全保密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1514,
+        "mark": "Q01514",
+        "name": "下列密码体制的安全性是基于离散对数问题的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "Rabin加密算法的安全性基于大整数分解问题，不是基于离散对数问题。\nRSA加密算法的安全性基于大整数分解问题，而不是离散对数问题。\nMcEliece密码体系的安全性基于纠错码的难解性（例如，二进制代码的重构问题）",
+        "options": "A: Rabin密码\nB: RSA密码\nC: McEliece密码\nD: ElGamal密码",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5237,
+            "name": "Rabin密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 5238,
+            "name": "RSA密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 5239,
+            "name": "McEliece密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 5240,
+            "name": "ElGamal密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1515,
+        "mark": "Q01515",
+        "name": "SM2算法的安全性是基于因子分解困难问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SM2椭圆曲线公钥密码算法 (简称SM2算法) 是基于椭圆曲线离散对数问题。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5241,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5242,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1516,
+        "mark": "Q01516",
+        "name": "SM2算法的安全性是基于椭圆曲线离散对数问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5243,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5244,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1517,
+        "mark": "Q01517",
+        "name": "SM2算法可以有效抵抗量子计算攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "量子计算可破解RSA等基于大整数分解的公钥密码算法和ECDSA、SM2等基于离散对数的ECC椭圆曲线公钥密码算法。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5245,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5246,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1518,
+        "mark": "Q01518",
+        "name": "SM2数字签名算法已经入选ISO国际标准。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5247,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5248,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1519,
+        "mark": "Q01519",
+        "name": "SM2加密算法可以用来保护消息机密性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5249,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5250,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1520,
+        "mark": "Q01520",
+        "name": "SM2算法与国际ECDSA算法采用了部分类似的数学结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5251,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5252,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1521,
+        "mark": "Q01521",
+        "name": "Rabin密码体制的安全性是基于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 大整数分解问题\nB: 欧拉定理\nC: 离散对数问题\nD: 背包问题",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5253,
+            "name": "大整数分解问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 5254,
+            "name": "欧拉定理",
+            "isAnswer": 0
+          },
+          {
+            "id": 5255,
+            "name": "离散对数问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5256,
+            "name": "背包问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1522,
+        "mark": "Q01522",
+        "name": "若Alice想向Bob分发一个会话密钥，采用ElGamal公钥加密算法，那么Alice应该选用的密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字信封",
+        "options": "A: Alice的公钥\nB: Alice的私钥\nC: Bob的公钥\nD: Bob的私钥",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5257,
+            "name": "Alice的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5258,
+            "name": "Alice的私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5259,
+            "name": "Bob的公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5260,
+            "name": "Bob的私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1523,
+        "mark": "Q01523",
+        "name": "公钥加密与分组加密体制的主要区别是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密强度高\nB: 密钥管理方便\nC: 密钥长度大\nD: 使用一个公共密钥用来对数据进行加密，而一个私有密钥用来对数据进行解密",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5261,
+            "name": "加密强度高",
+            "isAnswer": 0
+          },
+          {
+            "id": 5262,
+            "name": "密钥管理方便",
+            "isAnswer": 0
+          },
+          {
+            "id": 5263,
+            "name": "密钥长度大",
+            "isAnswer": 0
+          },
+          {
+            "id": 5264,
+            "name": "使用一个公共密钥用来对数据进行加密，而一个私有密钥用来对数据进行解密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1524,
+        "mark": "Q01524",
+        "name": "RSA密码体制中用到了（）等数论知识。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "中国剩余定理在进行模拟运算中可以得到",
+        "options": "A: Euclidean算法\nB: 中国剩余定理\nC: 费马小定理\nD: 欧拉函数",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5265,
+            "name": "Euclidean算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5266,
+            "name": "中国剩余定理",
+            "isAnswer": 1
+          },
+          {
+            "id": 5267,
+            "name": "费马小定理",
+            "isAnswer": 1
+          },
+          {
+            "id": 5268,
+            "name": "欧拉函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1525,
+        "mark": "Q01525",
+        "name": "SM2算法是对称加密算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5269,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5270,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1526,
+        "mark": "Q01526",
+        "name": "非对称密码体制也称公钥密码体制，即所有的密钥都是公开的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5271,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5272,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1527,
+        "mark": "Q01527",
+        "name": "椭圆曲线密码体制的安全性是基于椭圆曲线离散对数问题的困难性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5273,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5274,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1528,
+        "mark": "Q01528",
+        "name": "SM2密码算法可用于生成随机数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SM2密码算法本身，并不是用来生成随机数的。SM2是一种基于椭圆曲线的公钥密码算法，主要用于数字签名、密钥交换和密钥协商等安全通信协议中。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5275,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5276,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1529,
+        "mark": "Q01529",
+        "name": "DSA算法的安全性依赖于求解离散对数问题的难度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "DSA是Schnorr和ElGamal签名算法的变形，该算法的安全性依赖于计算模数的离散对数的难度。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5277,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5278,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1530,
+        "mark": "Q01530",
+        "name": "若A想向B分发一个会话密钥，采用公钥加密算法，那么A应该选用的加密会话密钥的密钥是A的私钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "B的公钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5279,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5280,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1531,
+        "mark": "Q01531",
+        "name": "RSA公钥密码体制是一种概率密码体制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5281,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5282,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1532,
+        "mark": "Q01532",
+        "name": "ElGamal公钥密码体制是一种概率密码体制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "概率加密体制",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5283,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5284,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1533,
+        "mark": "Q01533",
+        "name": "我国商用密码SM2签名算法是一种非确定性算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5285,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5286,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1534,
+        "mark": "Q01534",
+        "name": "与RSA算法相比，AES算法能实现数字签名和数字认证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "AES对称密码算法",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5287,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5288,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1535,
+        "mark": "Q01535",
+        "name": "公钥密码算法中用一个密钥进行加密，而用另一个不相同但是有关的密钥进行解密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5289,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5290,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1536,
+        "mark": "Q01536",
+        "name": "SM2算法是最为流行的加密算法之一，SM2算法属于加密技术中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称加密\nB: 非对称加密\nC: 不可逆加密\nD: 以上都是",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 5291,
+            "name": "对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5292,
+            "name": "非对称加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 5293,
+            "name": "不可逆加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5294,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1537,
+        "mark": "Q01537",
+        "name": "RSA算法的安全理论基础是大整数因子分解难题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5295,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5296,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1538,
+        "mark": "Q01538",
+        "name": "与RSA算法相比，DES算法能实现数字签名和数字认证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "DES对称密码算法",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5297,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5298,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1539,
+        "mark": "Q01539",
+        "name": "在相同的安全强度条件下，RSA算法所需的密钥长度比椭圆曲线密码算法大。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "与 RSA算法相比, SM2算法具有以下优势:\n①安全性高。\n②密钥短。\n③私钥产生简单。\n④签名速度快。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5299,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5300,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1540,
+        "mark": "Q01540",
+        "name": "在数字签名方案中有签名者和签名验证者，有公钥也有私钥，在验证签名时使用（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "签名者私钥签名，签名者公钥验签",
+        "options": "A: 签名者的公钥\nB: 签名者的私钥\nC: 验证者的公钥\nD: 验证者的私钥",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5301,
+            "name": "签名者的公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5302,
+            "name": "签名者的私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5303,
+            "name": "验证者的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5304,
+            "name": "验证者的私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1541,
+        "mark": "Q01541",
+        "name": "在数字签名方案中有签名者和签名验证者，有公钥也有私钥，在签名时使用（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "签名者私钥签名，签名者公钥验签",
+        "options": "A: 签名者的公钥\nB: 签名者的私钥\nC: 验证者的公钥\nD: 验证者的私钥",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5305,
+            "name": "签名者的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5306,
+            "name": "签名者的私钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5307,
+            "name": "验证者的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5308,
+            "name": "验证者的私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1542,
+        "mark": "Q01542",
+        "name": "可用于实现身份鉴别的安全机制是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密机制和数字签名机制\nB: 加密机制和访问控制机制\nC: 数字签名机制和路由控制机制\nD: 访问控制机制和路由控制机制",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5309,
+            "name": "加密机制和数字签名机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 5310,
+            "name": "加密机制和访问控制机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 5311,
+            "name": "数字签名机制和路由控制机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 5312,
+            "name": "访问控制机制和路由控制机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1543,
+        "mark": "Q01543",
+        "name": "Kerberos协议模型中能安装在网络上的实体是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 客户机\nB: 服务器\nC: 网卡\nD: 声卡",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5313,
+            "name": "客户机",
+            "isAnswer": 1
+          },
+          {
+            "id": 5314,
+            "name": "服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 5315,
+            "name": "网卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 5316,
+            "name": "声卡",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1544,
+        "mark": "Q01544",
+        "name": "Kerberos协议使用的凭证有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "Kerberos使用两类凭证：票据(ticket)和鉴别码(authenticator)。",
+        "options": "A: 口令\nB: 证书\nC: 票据\nD: 鉴别码",
+        "answer": "CD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5317,
+            "name": "口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 5318,
+            "name": "证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 5319,
+            "name": "票据",
+            "isAnswer": 1
+          },
+          {
+            "id": 5320,
+            "name": "鉴别码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1545,
+        "mark": "Q01545",
+        "name": "GB/T15843《信息技术安全技术实体鉴别》，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "C：双向鉴别一般2次或3次传递\nD：如果使用了单向密钥，可区分标示符 IA 和 IB 也可以被省去\n如果采用使用随机数的“挑战-响应”方法，单向鉴别需两次传递，相互鉴别则需三次或四次传递（依赖于所采用的机制）。",
+        "options": "A: 给出了采用对称加密算法、数字签名技术和密码校验函数实现机制\nB: 采用时间戳、序号或随机数等时变参数防止重放攻击\nC: 当采用使用随机数的挑战响应方法 时，相互鉴别需要四次传递\nD: 生成方在反馈验证方B的权标（TokenAB）中，可通过单向密钥取代可区分标识符",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5321,
+            "name": "给出了采用对称加密算法、数字签名技术和密码校验函数实现机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 5322,
+            "name": "采用时间戳、序号或随机数等时变参数防止重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5323,
+            "name": "当采用使用随机数的挑战响应方法 时，相互鉴别需要四次传递",
+            "isAnswer": 1
+          },
+          {
+            "id": 5324,
+            "name": "生成方在反馈验证方B的权标（TokenAB）中，可通过单向密钥取代可区分标识符",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1546,
+        "mark": "Q01546",
+        "name": "按照GM/T0022《IPSecVPN技术规范》，以下哪些报文的出现意味着SSL协议正在进行双向身份鉴别（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "阶段三: 若服务端发送 了一个证书请求消息Certificate Request, 客 户端必须返回一个证书消息 Client Certincate。 然后, 客户端发送密钥交换消息 Client Key Exchange, 消息内容取决于双方Hello消息协商出的密钥交换算法, 如交换算法为ECC, 则客户端应产生弱字节随机数与版本号一起构成预主密钥, 并采用服务端的加密公钥进行加密并放在 Client Key Exchange消息中发送给服务端; 如交换算法为 ECDHE, 则 Client Key Exchange消息包含计算预主密钥的客户端密钥交换参数。\n同时, 客户端根据双方的密钥交换消息生成预主密钥。如果客户端发送了证书消息Client Certificate, 那么也应发送一个带数字签名的消息供服务端验证客户端的身份。在对交换数据进行加密和签名计算时, 交换数据的加密运算采用对方加密证书中的公钥来完成; 交换数据的签名运算采用本方签名私钥来完成, 而且签名计算的输入应包括加密证书。",
+        "options": "A: Certificate Request\nB: Client Certificate\nC: Certificate Verify\nD: Client Key Exchange",
+        "answer": "ABCD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 5325,
+            "name": "Certificate Request",
+            "isAnswer": 1
+          },
+          {
+            "id": 5326,
+            "name": "Client Certificate",
+            "isAnswer": 1
+          },
+          {
+            "id": 5327,
+            "name": "Certificate Verify",
+            "isAnswer": 1
+          },
+          {
+            "id": 5328,
+            "name": "Client Key Exchange",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1547,
+        "mark": "Q01547",
+        "name": "在量子身份认证方面，以色列密码学者E、Biham等人于（）年首先提出了量子身份认证协议，该协议可用干具有对称密钥的通信者之间的身份认证问题。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "1996年以色列密码学着E.Biham等人首先提出了量子身份认证协议，该协议可用于具有对称密钥的通信者之间的身份认证问题。2000年，著者提出了基于可信依赖中心的认证协议，在此基础上进一步研究了无可信赖中心的量子身份认证方案。另外，著者还首次提出了量子签名的概念，并研究了基于对称密钥的量子签名方案和基于非对称密钥的量子签名方案。",
+        "options": "A: 1996年\nB: 1998年\nC: 2000年\nD: 2001年",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5329,
+            "name": "1996年",
+            "isAnswer": 1
+          },
+          {
+            "id": 5330,
+            "name": "1998年",
+            "isAnswer": 0
+          },
+          {
+            "id": 5331,
+            "name": "2000年",
+            "isAnswer": 0
+          },
+          {
+            "id": 5332,
+            "name": "2001年",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1548,
+        "mark": "Q01548",
+        "name": "在GM/T0019《通用密码服务接口规范》中，可用于信息机密性保护的函数有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 计算会话密钥\nB: 单块加密运算\nC: 结束解密运算\nD: 多组数据消息鉴别码运算",
+        "answer": "AB",
+        "categoryId": 37,
+        "category": "GM-T0019《通用密码服务接口规范》",
+        "optionsList": [
+          {
+            "id": 5333,
+            "name": "计算会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5334,
+            "name": "单块加密运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 5335,
+            "name": "结束解密运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 5336,
+            "name": "多组数据消息鉴别码运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1549,
+        "mark": "Q01549",
+        "name": "基于口令（PASSWORD）的密钥派生函数需要调用密码杂凑函数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5337,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5338,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1550,
+        "mark": "Q01550",
+        "name": "SM9标识密码算法密钥交换过程中不需要计算群中的元素。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥交换协议及流程\n密钥交换协议4.1\n设用户A 和 B 协商获得密钥数据的长度为 len 比特，用户A 为发起方，用户B 为响应方。用户 A 和 B 双方为了获得相同的密钥，应实现如下运算步骤:用户A:\nAl: 计算群G中的元素 O8=[HI(IDelhid,]P+P-e\nA2:产生随机数 rae[1,N-1];\n计算群G中的元素 Ra=[ralQB;A3:\nA4:将 R发送给用户 B;\nBl: 计算群G中的元素 Q=[H(IDllhid,M]P+Ppue;\nB2:产生随机数 ree[1,N-1]:\nB3:计算群G中的元素 R=[rs]On;\nB4:验证 RaeG是否成立，若不成立则协商失败;否则计算群 G中的元素 ge(R, de)，g2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5339,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5340,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1551,
+        "mark": "Q01551",
+        "name": "下面容易受到“中间人”攻击的协议是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "Diffie-Hellman密钥交换协议之所以受到中间人攻击，是因为这个协议没有提供对消息源的认证。",
+        "options": "A: Kerboros密钥传输协议\nB: Diffle－Hellman密钥交换协议\nC: Shamir方案\nD: Guillou-Quisquater识别协议",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5341,
+            "name": "Kerboros密钥传输协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5342,
+            "name": "Diffle－Hellman密钥交换协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 5343,
+            "name": "Shamir方案",
+            "isAnswer": 0
+          },
+          {
+            "id": 5344,
+            "name": "Guillou-Quisquater识别协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1552,
+        "mark": "Q01552",
+        "name": "数字信封通常是用来解决（）问题。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字信封是将对称密钥通过非对称加密(即: 有公钥和私钥两个)的结果分发对称客钥的方法。数字信封是实现信息保容性验证的技术",
+        "options": "A: 公钥分发问题\nB: 私钥分发问题\nC: 对称密钥分发问题\nD: 私钥保密问题",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5345,
+            "name": "公钥分发问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5346,
+            "name": "私钥分发问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 5347,
+            "name": "对称密钥分发问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 5348,
+            "name": "私钥保密问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1553,
+        "mark": "Q01553",
+        "name": "以下可以进行密钥交换的做法是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 依靠非对称加密算法\nB: 依靠专门的密钥交换算法\nC: 依靠通讯双方事先已经共享的“秘密”\nD: 依靠哈希函数",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5349,
+            "name": "依靠非对称加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5350,
+            "name": "依靠专门的密钥交换算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 5351,
+            "name": "依靠通讯双方事先已经共享的“秘密”",
+            "isAnswer": 1
+          },
+          {
+            "id": 5352,
+            "name": "依靠哈希函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1554,
+        "mark": "Q01554",
+        "name": "由于传统的密码体制只有一个密钥，加密密钥等于解密密钥，所以密钥分配过程中必须保证（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机密性\nB: 可用性\nC: 真实性\nD: 完整性",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5353,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5354,
+            "name": "可用性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5355,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5356,
+            "name": "完整性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1555,
+        "mark": "Q01555",
+        "name": "在GM/T0024《SSLVPN技术规范》标准中，选用以下哪些密钥交换算法时，是由客户端单独完成预主密钥产生的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "Client Key Exchange 消息\n本消息为客户端密钥交换消息\n如果服务端请求客户端证书,本消息紧跟于客户端证书消息之后,否则本消息是客户端接收到服务端 hello 完成消息后所发送的第一条消息。\n如果密钥交换算法使用 RSA 算法、ECC 算法和 IBC 算法,本消息中包含预主密钥,该预主密钥由客户端产生,采用服务端的加密公钥进行加密。当服务端收到加密后的预主密钥后,利用相应的私钥进行解密,获取所述预主密钥的明文。如果是IBC 算法,客户端利用获取的服务端标识和 IBC 公开参数立生服条端公钥。如果是RSA 算法,建议使用 PKCS#1版本 1.5 对 RSA 加密后的密文进行编码。如果密钥交换算法使用 ECDHE 算法或 IBSDH 算法,本消息中包含计算预主密钥的客户端密钥交换参数。",
+        "options": "A: ECC\nB: IBC\nC: ECDHE\nD: RSA",
+        "answer": "ABD",
+        "categoryId": 38,
+        "category": "GM-T0024-2014SSLVPN技术规范",
+        "optionsList": [
+          {
+            "id": 5357,
+            "name": "ECC",
+            "isAnswer": 1
+          },
+          {
+            "id": 5358,
+            "name": "IBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 5359,
+            "name": "ECDHE",
+            "isAnswer": 0
+          },
+          {
+            "id": 5360,
+            "name": "RSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1556,
+        "mark": "Q01556",
+        "name": "下列哪种密钥交换协议提供认证性和前向安全性（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2 密钥交换协议\nB: Diffie-Hellman 密钥交换协议\nC: 基于椭圆曲线的 Diffie-Hellman 密钥交换协议（ECDH）\nD: MQV 密钥交换协议",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5361,
+            "name": "SM2 密钥交换协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 5362,
+            "name": "Diffie-Hellman 密钥交换协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5363,
+            "name": "基于椭圆曲线的 Diffie-Hellman 密钥交换协议（ECDH）",
+            "isAnswer": 1
+          },
+          {
+            "id": 5364,
+            "name": "MQV 密钥交换协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1557,
+        "mark": "Q01557",
+        "name": "以下关于Diffie-Hellman密钥交换协议说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "Diffie-Hellman 密钥交换协议只能提供建立会话密钥的功能, 并不能抵抗\n中间人攻击, 同时也不能提供相互鉴别的安全保障。在具有鉴别功能的密钥交换协议中, Menezes等 人在 19%年给出的 MQV方案最具代表性.经典的Diffie-Hellman密 钥交换协议运算在有限循环群上",
+        "options": "A: Diffie-Hellman 密钥交换协议能提供建立会话密钥的功能\nB: Diffie-Hellman 密钥交换协议不能抵抗中间人攻击\nC: Diffie-Hellman 密钥交换协议不能提供相互认证的安全保障\nD: Diffie-Hellman 密钥交换协议运算在有限循环群上",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5365,
+            "name": "Diffie-Hellman 密钥交换协议能提供建立会话密钥的功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 5366,
+            "name": "Diffie-Hellman 密钥交换协议不能抵抗中间人攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5367,
+            "name": "Diffie-Hellman 密钥交换协议不能提供相互认证的安全保障",
+            "isAnswer": 1
+          },
+          {
+            "id": 5368,
+            "name": "Diffie-Hellman 密钥交换协议运算在有限循环群上",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1558,
+        "mark": "Q01558",
+        "name": "在Diffie-Hellman密钥交换中，双方可以通过交换一些可以公开的信息生成出共享密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5369,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5370,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1559,
+        "mark": "Q01559",
+        "name": "GM/T0042-2015《三元对等密码安全协议测试规范》中测试平台需要使用信号采集器等设备主动捕采集测试数据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 39,
+        "category": "GM-T0042-2015《三元对等密码安全协议测试规范》",
+        "optionsList": [
+          {
+            "id": 5371,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5372,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1560,
+        "mark": "Q01560",
+        "name": "GM/T0042-2015《三元对等密码安全协议测试规范》中定义的统一封装格式中带有收发标识字段。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "—收发标识字段，长度为１个八位位组，其中比特０有意义，其值表示使用三元对等密码安全协议测试统一封装所封装的原始消息是提供该封装数据的设备收到的数据还是发出的数据，比特０取值为０表示收到的数据，比特０取值为１表示发出的数据；比特１～７保留；",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 39,
+        "category": "GM-T0042-2015《三元对等密码安全协议测试规范》",
+        "optionsList": [
+          {
+            "id": 5373,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5374,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1561,
+        "mark": "Q01561",
+        "name": "根据密钥信息的交换方式，密钥分发可以分为（）两类。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 人工（离线）密钥分发\nB: 自动（在线）密钥分发\nC: 固定密钥分发\nD: 随机密钥分发",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5375,
+            "name": "人工（离线）密钥分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 5376,
+            "name": "自动（在线）密钥分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 5377,
+            "name": "固定密钥分发",
+            "isAnswer": 0
+          },
+          {
+            "id": 5378,
+            "name": "随机密钥分发",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1562,
+        "mark": "Q01562",
+        "name": "SM9密钥交换协议中通信双方共需（）次消息传递。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2\nB: 3\nC: 4\nD: 2或3",
+        "answer": "D",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5379,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 5380,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 5381,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 5382,
+            "name": "2或3",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1563,
+        "mark": "Q01563",
+        "name": "关于SM9密钥交换协议以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM9密钥交换协议。该协议可以使通信双方通过对方的标识和自身的私钥经两次或可选三次信息传递过程，计算获取一个由双方共同决定的共享秘密密钥。该秘密密钥可作为对称密码算法的会话密钥，协议中可以实现密钥确认。A、D相比选D，是通过对方标识及自身私钥来实现密钥共享的。其中，私钥均由密钥生成中心通过主私钥和用户的标识结合产生。",
+        "options": "A: 通信双方通过2次信息传递可以协商共享密钥\nB: 提供可选的密钥确认功能\nC: 基于椭圆曲线双线性对\nD: 通过双方主密钥实现密钥协商",
+        "answer": "D",
+        "categoryId": 30,
+        "category": "算法相关-SM9",
+        "optionsList": [
+          {
+            "id": 5383,
+            "name": "通信双方通过2次信息传递可以协商共享密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5384,
+            "name": "提供可选的密钥确认功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 5385,
+            "name": "基于椭圆曲线双线性对",
+            "isAnswer": 0
+          },
+          {
+            "id": 5386,
+            "name": "通过双方主密钥实现密钥协商",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1564,
+        "mark": "Q01564",
+        "name": "以下（）算法可以提供密钥交换功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM1\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5387,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 5388,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 5389,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 5390,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1565,
+        "mark": "Q01565",
+        "name": "IPSec协议是为了弥补（）协议簇的安全缺陷，为IP层及其上层协议提供保护而设计的。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: HTTP\nB: IP\nC: SNMP\nD: PPP",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5391,
+            "name": "HTTP",
+            "isAnswer": 0
+          },
+          {
+            "id": 5392,
+            "name": "IP",
+            "isAnswer": 1
+          },
+          {
+            "id": 5393,
+            "name": "SNMP",
+            "isAnswer": 0
+          },
+          {
+            "id": 5394,
+            "name": "PPP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1566,
+        "mark": "Q01566",
+        "name": "IPSec协议中，ISAKMP的全称是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: AH鉴别头协议\nB: ESP封装安全载荷协议\nC: Internet密钥交换协议\nD: Internet安全关联和密钥管理协议",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5395,
+            "name": "AH鉴别头协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5396,
+            "name": "ESP封装安全载荷协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5397,
+            "name": "Internet密钥交换协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5398,
+            "name": "Internet安全关联和密钥管理协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1567,
+        "mark": "Q01567",
+        "name": "UDP、TCP和SCTP都是（）层协议。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "传输控制协议（TCP，TransmissionControlProtocol）是一种面向连接的、可靠的、基于字节流的传输层通信协议",
+        "options": "A: 物理\nB: 数据链路\nC: 网络\nD: 传输",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5399,
+            "name": "物理",
+            "isAnswer": 0
+          },
+          {
+            "id": 5400,
+            "name": "数据链路",
+            "isAnswer": 0
+          },
+          {
+            "id": 5401,
+            "name": "网络",
+            "isAnswer": 0
+          },
+          {
+            "id": 5402,
+            "name": "传输",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1568,
+        "mark": "Q01568",
+        "name": "SSH1.0是一种不安全的远程管理协议，原因之一即其使用了（）来保证数据的完整性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: HMAC\nB: CMAC\nC: CRC\nD: NMAC",
+        "answer": "C",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5403,
+            "name": "HMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 5404,
+            "name": "CMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 5405,
+            "name": "CRC",
+            "isAnswer": 1
+          },
+          {
+            "id": 5406,
+            "name": "NMAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1569,
+        "mark": "Q01569",
+        "name": "下列不是SSL所提供的服务是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 用户和服务器的身份鉴别\nB: 数据加密传输\nC: 数据完整性保护\nD: 通信双方通信时的基本信息",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5407,
+            "name": "用户和服务器的身份鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 5408,
+            "name": "数据加密传输",
+            "isAnswer": 0
+          },
+          {
+            "id": 5409,
+            "name": "数据完整性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 5410,
+            "name": "通信双方通信时的基本信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1570,
+        "mark": "Q01570",
+        "name": "针对多数据源模型训练的隐私保护可以利用（）技术,主要用于多个移动终端用户协同训练一个模型。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "联邦学习是一种分布式机器学习模型，本质上是通过多个用户设备共同训练一个代表所有用户设备的全局模型，而训练的过程不需要用户数据的交换。",
+        "options": "A: 安全多方计算\nB: 联邦学习\nC: 可信执行环境\nD: 区块链",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5411,
+            "name": "安全多方计算",
+            "isAnswer": 0
+          },
+          {
+            "id": 5412,
+            "name": "联邦学习",
+            "isAnswer": 1
+          },
+          {
+            "id": 5413,
+            "name": "可信执行环境",
+            "isAnswer": 0
+          },
+          {
+            "id": 5414,
+            "name": "区块链",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1571,
+        "mark": "Q01571",
+        "name": "SSL协议可以实现的安全需求有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 服务器对用户身份认证\nB: 用户对服务器身份认证\nC: 传输信息的机密性\nD: 传输信息的完整性",
+        "answer": "ABCD",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5415,
+            "name": "服务器对用户身份认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5416,
+            "name": "用户对服务器身份认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 5417,
+            "name": "传输信息的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5418,
+            "name": "传输信息的完整性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1572,
+        "mark": "Q01572",
+        "name": "SSL协议体系结构包括的协议子层是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 握手协议层\nB: 记录协议层\nC: 发送数据层\nD: 接收数据层",
+        "answer": "AB",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5419,
+            "name": "握手协议层",
+            "isAnswer": 1
+          },
+          {
+            "id": 5420,
+            "name": "记录协议层",
+            "isAnswer": 1
+          },
+          {
+            "id": 5421,
+            "name": "发送数据层",
+            "isAnswer": 0
+          },
+          {
+            "id": 5422,
+            "name": "接收数据层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1573,
+        "mark": "Q01573",
+        "name": "SSL协议提供的安全通道具有的特征有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机密性\nB: 真实性\nC: 完整性\nD: 高效、快速",
+        "answer": "ABC",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5423,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5424,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5425,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5426,
+            "name": "高效、快速",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1574,
+        "mark": "Q01574",
+        "name": "IPSec协议不可以做到（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 通信实体认证\nB: 完整性检查\nC: 加密\nD: 签发证书",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5427,
+            "name": "通信实体认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 5428,
+            "name": "完整性检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 5429,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 5430,
+            "name": "签发证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1575,
+        "mark": "Q01575",
+        "name": "基于（）加密的密文检索方法可以直接对加密数据进行检索，有效降低运算复杂度的同时不改变相应的明文顺序，既保护了用户数据安全，又提高了密文检索效率。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 秘密共享\nB: 全同态\nC: 区块链\nD: 不经意传输",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5431,
+            "name": "秘密共享",
+            "isAnswer": 0
+          },
+          {
+            "id": 5432,
+            "name": "全同态",
+            "isAnswer": 1
+          },
+          {
+            "id": 5433,
+            "name": "区块链",
+            "isAnswer": 0
+          },
+          {
+            "id": 5434,
+            "name": "不经意传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1576,
+        "mark": "Q01576",
+        "name": "IPSec协议中的SA分为IPSecSA和IKESA，其中单个IPSecSA是（），单个IKESA是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 单向，双向\nB: 单向，单向\nC: 双向，双向\nD: 双向，单向",
+        "answer": "A",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5435,
+            "name": "单向，双向",
+            "isAnswer": 1
+          },
+          {
+            "id": 5436,
+            "name": "单向，单向",
+            "isAnswer": 0
+          },
+          {
+            "id": 5437,
+            "name": "双向，双向",
+            "isAnswer": 0
+          },
+          {
+            "id": 5438,
+            "name": "双向，单向",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1577,
+        "mark": "Q01577",
+        "name": "SSL协议中，记录层协议将数据分为长度为（）或更小的数据块。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "第1步:数据分段。当记录层从上面的应用层接收到不间断的数据流时，将对数据进行分段，每一个记录块的长度为2的14次方字节或者更小。",
+        "options": "A: 1KB\nB: 4KB\nC: 16KB\nD: 64KB",
+        "answer": "C",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5439,
+            "name": "1KB",
+            "isAnswer": 0
+          },
+          {
+            "id": 5440,
+            "name": "4KB",
+            "isAnswer": 0
+          },
+          {
+            "id": 5441,
+            "name": "16KB",
+            "isAnswer": 1
+          },
+          {
+            "id": 5442,
+            "name": "64KB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1578,
+        "mark": "Q01578",
+        "name": "下面哪个说法在SSL握手协议中的过程是错误的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥计算。主密钥为48 字节对称密钥，由预主密钥、客户端随机数、服务端随机数、常量字符串，经PRF 计算生成。\n工作密钥的具体密钥长度由选用的密码算法决定，由主密钥、客户端随机数、服务端随机数、常量字符串经 PRF 计算生成。工作密钥包括两个对称密钥:用于加密的工作密钥，用于验证完整性和数据源身份的工作密钥。",
+        "options": "A: 预主密钥生成主密钥\nB: 主密钥生成工作密钥\nC: hello消息中协商密码套件\nD: 主密钥生成预主密钥",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5443,
+            "name": "预主密钥生成主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5444,
+            "name": "主密钥生成工作密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 5445,
+            "name": "hello消息中协商密码套件",
+            "isAnswer": 0
+          },
+          {
+            "id": 5446,
+            "name": "主密钥生成预主密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1579,
+        "mark": "Q01579",
+        "name": "当ESP处于（）情况下，ESP头放在新建外部IP头之后，原IP数据报文之前，为整个原IP报文提供机密性保护，为新建外部IP头后的内容提供认证保护。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ESP头在传输模式和隧道模式中分别有不同的放置位置, 保护范围也有所不同。使用传输模式时, ESP头放在原IP头之后, 上层协议之前,为ESP头后的载荷提供保密性保护, 为原IP头后的内容提供认证保护; 使用 隧道原IP头 AH 协议头( ESP) 数据新IP报文中的认证范围模式时, ESP头放在新建外部IP头之后, 原IP数据报文之前, 为整个原IP报文提供保密性保护, 为新建外部IP头后的内容提供认证保护。",
+        "options": "A: 主模式\nB: 快速模式\nC: 传输模式\nD: 隧道模式",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5447,
+            "name": "主模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 5448,
+            "name": "快速模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 5449,
+            "name": "传输模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 5450,
+            "name": "隧道模式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1580,
+        "mark": "Q01580",
+        "name": "SSL协议采用两套密钥分别用于两个方向的通信，IPSec使用两个单向的IPSecSA实现双向通信，这样设计可以防范（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "sSL协 议的安全功能和IPSec类似，有数据加密、完整性保护、数据源鉴别和抗重放攻击等功能。",
+        "options": "A: 重放攻击\nB: 中间相遇攻击\nC: 中间人攻击\nD: 侧信道攻击",
+        "answer": "A",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5451,
+            "name": "重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 5452,
+            "name": "中间相遇攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 5453,
+            "name": "中间人攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 5454,
+            "name": "侧信道攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1581,
+        "mark": "Q01581",
+        "name": "参照GM/T0024标准实现的SSL协议，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "a项：6.5.1主密钥由48字节组成,由预主密钥、客户端随机数、服务端随植机数、常量字符串,经PRF计算生成。b项：ServerKeyExchange当密钥交换方式为ECDHE、IBSDH和IBC时signed_params是服务端对双方随机数和服务端密钥交换参数的签名;当密钥交换方式为ECC和RSA时signed_params是服务端对双方随机数和服务端加密证书的签名。c项：5.1.5伪随机函数PRF计算方法PRF(secret,label,seed)=P_SM3(secret,label+seed)d项：表2在本标准中实现ECC和ECDHE的算法为SM2;实现IBC和IBSDH的算法为SM9",
+        "options": "A: Hello消息中，双方交换的随机数用于派生出主密钥\nB: 对服务端进行身份鉴别时采用数字签名方式，若密钥交换方式为ECDHE，则签名数据中包含有服务端密钥交换参数\nC: IBC_SM4_SM3密码套件中采用SM9算法实现身份鉴别\nD: 生成密钥的PRF算法可用SM3实现",
+        "answer": "ABCD",
+        "categoryId": 38,
+        "category": "GM-T0024-2014SSLVPN技术规范",
+        "optionsList": [
+          {
+            "id": 5455,
+            "name": "Hello消息中，双方交换的随机数用于派生出主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 5456,
+            "name": "对服务端进行身份鉴别时采用数字签名方式，若密钥交换方式为ECDHE，则签名数据中包含有服务端密钥交换参数",
+            "isAnswer": 1
+          },
+          {
+            "id": 5457,
+            "name": "IBC_SM4_SM3密码套件中采用SM9算法实现身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 5458,
+            "name": "生成密钥的PRF算法可用SM3实现",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1582,
+        "mark": "Q01582",
+        "name": "参照GM/T0022标准实现的IPSec协议，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A项：第一阶段是主模式，通信双方建立一个ISAKMPSA,并实现双方的身份鉴别和密钥交换，得到工作密钥，该工作密钥用于保护第二阶段的协商过程；第二阶段是快速模式，使用已建立的ISAKMPSA提供保护，实现通信双方IPSecSA的协商，确定通信双方IPSec安全策略和会话密钥B项：单独使用ESP封装方式时，不会对数据报文的IP头进行认证，因此这种情况支持网络地址转换(NAT)穿越C项：传输模式：一般用于端到端的应用场景，只有IP载荷部分被保护，对IP头不做改动D项：信息使用用于加密的工作密钥进行对称加密保护。对称密码算法由消息1和2确定。(《商用密码应用与安全性评估》P77图1-24）",
+        "options": "A: 用于通信隧道传输保护的会话密钥是在IKE阶段快速模式中生成的\nB: ESP封装模式下，可对整个IP报文提供加密保护\nC: 传输模式下，AH子协议对原有IP报文和新加IP头提供完整性、数据源鉴别安全功能\nD: IKE阶段主模式中，密钥协商时的密钥素材是直接采用对方加密公钥实现机密性传输保护的",
+        "answer": "BCD",
+        "categoryId": 36,
+        "category": "GM-T0022-2014IPSecVPN技术规范",
+        "optionsList": [
+          {
+            "id": 5459,
+            "name": "用于通信隧道传输保护的会话密钥是在IKE阶段快速模式中生成的",
+            "isAnswer": 0
+          },
+          {
+            "id": 5460,
+            "name": "ESP封装模式下，可对整个IP报文提供加密保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 5461,
+            "name": "传输模式下，AH子协议对原有IP报文和新加IP头提供完整性、数据源鉴别安全功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 5462,
+            "name": "IKE阶段主模式中，密钥协商时的密钥素材是直接采用对方加密公钥实现机密性传输保护的",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1583,
+        "mark": "Q01583",
+        "name": "以下关于SSL/TLS说法，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在SSL/TLS中，并不一定要实现双向身份鉴别：SSL/TLS协议支持双向身份鉴别，即客户端和服务器双方都进行身份验证。但并不是所有的SSL/TLS连接都要求双向身份鉴别，有些情况下仅需要单向身份鉴别，只要求服务器进行身份验证。",
+        "options": "A: 使用SSL/TLS可以确保通信报文的机密性\nB: 在SSL/TLS中，使用数字签名技术来认证通信双方的身份\nC: 在SSL/TLS中，可以确保通信报文的完整性\nD: 在SSL/TLS中，一定是实现了双向身份鉴别",
+        "answer": "ABC",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5463,
+            "name": "使用SSL/TLS可以确保通信报文的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5464,
+            "name": "在SSL/TLS中，使用数字签名技术来认证通信双方的身份",
+            "isAnswer": 1
+          },
+          {
+            "id": 5465,
+            "name": "在SSL/TLS中，可以确保通信报文的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5466,
+            "name": "在SSL/TLS中，一定是实现了双向身份鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1584,
+        "mark": "Q01584",
+        "name": "参照GM/T0024标准实现的SSL协议，握手协议的描述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在服务端发送完hello消息之后，接着发送自己的证书消息，服务端密钥交换消息。 如果服务端需要验证客户端的身份，则向客户端发送证书请求消息。 然后发送服务端hello完成消息，表示 hello消息阶段已经结束，服务端等待客户端的返回消息。 如果服务端发送了一个证书请求消息，客户端必须返回一个证书消息。",
+        "options": "A: 在客户端和服务端 Hello消息之后，服务端向客户端发送服务端证书且必须向客户端发送证书请求消息\nB: 在对交换数据进行加密和签名计算 时，交换数据的加密和签名运算可以采用同一公私钥对\nC: 客户端和服务端之间使用的密钥交换算法由协议的版本决定\nD: 工作密钥的具体密钥长度由选用的密码算法决定",
+        "answer": "ABC",
+        "categoryId": 38,
+        "category": "GM-T0024-2014SSLVPN技术规范",
+        "optionsList": [
+          {
+            "id": 5467,
+            "name": "在客户端和服务端 Hello消息之后，服务端向客户端发送服务端证书且必须向客户端发送证书请求消息",
+            "isAnswer": 1
+          },
+          {
+            "id": 5468,
+            "name": "在对交换数据进行加密和签名计算 时，交换数据的加密和签名运算可以采用同一公私钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 5469,
+            "name": "客户端和服务端之间使用的密钥交换算法由协议的版本决定",
+            "isAnswer": 1
+          },
+          {
+            "id": 5470,
+            "name": "工作密钥的具体密钥长度由选用的密码算法决定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1585,
+        "mark": "Q01585",
+        "name": "在测评时，发现在SSL协议的ClientHello报文中出现了{0xe0,0x13}属性值，那么意味着该链路正在使用ECC_SM4_SM3套件。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 5471,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5472,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1586,
+        "mark": "Q01586",
+        "name": "经抓包发现通信双方协商的密码套件为ECDH_RSA_WITH_AES_256_CBC_SHA和ECDHE_RSA_WITH_AES_256_CBC_SHA，前者无法提供前向安全性，而后者可以提供。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "在传输层安全协议（TLS）中，提供了基于临时迪菲-赫尔曼密钥交换（DHE）的前向安全通讯，分别为DHE-RSA、DHE-DSA和DHE-ECDSA；还有基于椭圆曲线迪菲-赫尔曼密钥交换（ECDHE）的前向安全通讯，包括ECDHE-RSA与ECDHE-ECDSA。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5473,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5474,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1587,
+        "mark": "Q01587",
+        "name": "经抓包发现通信双方协商的密码套件为ECC_SM4_SM3和ECDHE_SM4_SM3，前者无法提供前向安全性，而后者可以提供。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 5475,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5476,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1588,
+        "mark": "Q01588",
+        "name": "经抓包发现通信双方协商的密码套件为RSA_WITH_AES_256_CBC_SHA，该套件无法提供前向安全性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5477,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5478,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1589,
+        "mark": "Q01589",
+        "name": "通过协议解析工具可以解析ISAKMP协议第二阶段（快速模式）中除了协议头之外的数据包。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5479,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5480,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1590,
+        "mark": "Q01590",
+        "name": "TLS1.0版本协议中CBC模式的IV没有使用不可预测的随机数，而是使用了上一次CBC模式加密时的最后一个分组，从而导致被攻击。因此，为了防御此类攻击，TLS1.1以上的版本中要求必须隐式地传送IV。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 5481,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5482,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1591,
+        "mark": "Q01591",
+        "name": "SSL协议中，最终客户端和服务端会生成一对密钥，用于双方通信时对数据报文加密和校验。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "当客户端和服务端握手成功后, 待传输的应用数据通过记录层协议封装, 并得到保密性和完整性保护, 具体过程如图 ⒈30所示。接收到这些信息的实体要将该过程逆向执行一遍, 从而获取原始数据。\n第 1步 : 数据分段。当记录层从上面的应用层接收到不间断的数据流时, 将对数据进行分段, 每一个记录块的长度为2M字节或者更小。\n第 2步 : 数据压缩。所有的记录块使用当前会话状态 指定的压缩算法进行压缩。压缩应采用无损压缩方法, 并且增加长度不超过1024字节。在标准GM/T OO24- ⒛ 14中 没有指定压缩算法, 默认的压缩算法为空。\n第 3步: 数据添加 MAC。 使用握手协议的密码套件中协定的密码杂凑算法和用于校验的工作密钥, 对每块明文记录计算 MAC。\n第 4步: 对数据和MAC加密。使用握手协议的密码套件中协定的对称密码算法和用于加密的工作密钥, 对压缩的数据及与之相关联的 NFAC进 行加密。\n第 5步 : 附加 SSL记录报头。增加由内容类型、主要版本、次要版本和压缩长度组成的首部。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5483,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5484,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1592,
+        "mark": "Q01592",
+        "name": "在TLS1.2协议中，如果客户端和服务端选用密码套件ECDHE-RSA-AES256-CBC-SHA256，那么SHA256的作用是用于数据报文的完整性保护。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5485,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 5486,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1593,
+        "mark": "Q01593",
+        "name": "仅使用HTTPS就可以保障网上支付各个环节的安全性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "题目描述过于绝对，例如还需要看服务端证书是否合规有效。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5487,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5488,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1594,
+        "mark": "Q01594",
+        "name": "SSL协议的密码套件中，经抓包发现通信双方协商的密码套件为ECDHE_RSA_WITH_AES_128_GCM_SHA，下列说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA算法用于实现身份鉴别\nB: 基于RSA数字信封方式进行密钥交换\nC: AES-GCM算法用于实现通信数据机密性保护\nD: AES-GCM算法用于实现通信数据完整性保护",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5489,
+            "name": "RSA算法用于实现身份鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 5490,
+            "name": "基于RSA数字信封方式进行密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 5491,
+            "name": "AES-GCM算法用于实现通信数据机密性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 5492,
+            "name": "AES-GCM算法用于实现通信数据完整性保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1595,
+        "mark": "Q01595",
+        "name": "以下最适合用于支持NAT（网络地址转换）穿越的模式是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ESP协议和 AH协议相比,ESP协议增加了对数据报文的加密功能, 它可同时使用用于加密 的会话密钥及用于验证完整性和数据源身份的会话密钥, 来为数据提供全面保护。由于ESP提供的安全功能更为全面, 在标准 GNI /T OO22¨ 2014中 规定, ESP可单独使用, 并同时选择保密性和数据源身份鉴别服务; 当 EsP和 AH结合使用时,无须 EsP提供数据源身份鉴别服务, 而 由AH提供该项安全服务。由于单独使用EsP封装方式时, 不会对数据报文的 I P头进行认证, 因 此这种情况支持网络地址转换 ( NAT) 穿越。ESP头在传输模式和 隧道模式 中分别有不同的放置位置, 保护范 围也有所不同, 如 图 ⒈27所示。使用传输模时, ESP头 放在原 IP头之后, 上层协议之前,为 ESP头后的载荷提供保密性保护, 为原IP头后的内容提供认证保护; 使用 隧道模式时, EsP头放在新建部IP头之后, 原IP数据报文之前, 为整个原IP报文提供保密性保护, 为新建外部IP头后的内容提供认证保护。",
+        "options": "A: 传输模式下使用AH+ESP协议\nB: 隧道模式下使用AH+ESP协议\nC: 传输模式下使用ESP协议\nD: 隧道模式下使用ESP协议",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5493,
+            "name": "传输模式下使用AH+ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5494,
+            "name": "隧道模式下使用AH+ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5495,
+            "name": "传输模式下使用ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 5496,
+            "name": "隧道模式下使用ESP协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1596,
+        "mark": "Q01596",
+        "name": "SSL/TLS可以确保通信的机密性，还可以防止数据被篡改，但无法对服务器进行认证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SSL不是单个协议, 而是由多个协议组成的两层协议集合, 如图 1- 28所示。\nSsL协议工作于应用层和传输层之间, 协议的上层有握手协议等四个协议, 下层是记录层协议 ( Record Prot Ocol ) 。 记录层协议用于封装不同的更高层协议的数据,为数据提供保密性、完整性和数据分段等服务, 特别是它可为 B/S的交互提供传输服务的超文本传输协议 ( HTTP) 提供安全服务。SSL协 议中定义了三个更高层协议:握手协议、密码规格变更协议和报警协议。其中, 握手协议实现了服务端和客户端之间相互的身份鉴别、交互过程 中密码套件 ( 公钥密码算法、对称密码算法和密码杂凑算法的集合) 与密钥的协商; 密码规格变更协议则是用于通知对方其后的通信消息将用刚刚协商的密码规格及相关联的密钥来保护; 报警协议用于关闭连接的通知, 以及对整个连接过程中出现的错误进行报警, 其中关闭通知由发起者发送, 错误报警由错误的发现者发送, 报警消息中包含报警级别和报警 内容。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5497,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5498,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1597,
+        "mark": "Q01597",
+        "name": "S-HTTP（安全超文本传输协议）是一种结合HTTP而设计的安全通信协议，它工作（）层。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 传输层\nB: 链路层\nC: 网络层\nD: 应用层",
+        "answer": "D",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5499,
+            "name": "传输层",
+            "isAnswer": 0
+          },
+          {
+            "id": 5500,
+            "name": "链路层",
+            "isAnswer": 0
+          },
+          {
+            "id": 5501,
+            "name": "网络层",
+            "isAnswer": 0
+          },
+          {
+            "id": 5502,
+            "name": "应用层",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1598,
+        "mark": "Q01598",
+        "name": "在IPSec中，设计AH协议的主要目的是用来增加IP数据包（）的认证机制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "AH协议的主要作用是为整个IP数据报文提供高强度完整性校验，以确保被篡改过的数据包可以被检查出来。",
+        "options": "A: 安全性\nB: 完整性\nC: 可靠性\nD: 机密性",
+        "answer": "B",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5503,
+            "name": "安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5504,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5505,
+            "name": "可靠性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5506,
+            "name": "机密性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1599,
+        "mark": "Q01599",
+        "name": "SSL记录协议（RecordProtocol）为SSL连接提供的服务有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 保密性\nB: 便捷性\nC: 高效性\nD: 完整性",
+        "answer": "AD",
+        "categoryId": 40,
+        "category": "协议相关",
+        "optionsList": [
+          {
+            "id": 5507,
+            "name": "保密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 5508,
+            "name": "便捷性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5509,
+            "name": "高效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 5510,
+            "name": "完整性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1600,
+        "mark": "Q01600",
+        "name": "在实际应用中，一般使用主密钥对通信数据进行加密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "主密钥是一种密钥加密密钥, 其主要作用是保护其下层密钥的安全传输和存储。主密钥的存储必须采用强安全措施,不能以明文方式出现在密码机外。\n主密钥可采用加密存储或微电保护存储方式。采用微电保护存储方式时,密钥可以明文方式存储,但需要设计有销毁密钥的触发装置,当触发装置被触发时,销毁存储的所有密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 5511,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 5512,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

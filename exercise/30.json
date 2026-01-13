@@ -1,0 +1,6349 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 5819,
+        "mark": "Q05819",
+        "name": "测评机构下列___事项发生变更时,应向国家密码管理局报告。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "测评机构下列事项变更时,应在10个工作日内向国家密码管理局报告:1.测评机构名称、地址、主要负责人发生变更的;2.测评机构法人、股权结构发生变更的;3.其他重大事项发生变更的。",
+        "options": "A: 测评机构名称发生变更的\nB: 测评机构法人、股权结构发生变更的\nC: 测评机构办公地址发生变更的\nD: 测评机构注册地址发生变更的\nE: 测评机构名称主要负责人发生变更的",
+        "answer": "ABCDE",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19911,
+            "name": "测评机构名称发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 19912,
+            "name": "测评机构法人、股权结构发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 19913,
+            "name": "测评机构办公地址发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 19914,
+            "name": "测评机构注册地址发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 19915,
+            "name": "测评机构名称主要负责人发生变更的",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5820,
+        "mark": "Q05820",
+        "name": "密码由来已久,其发展大致经历了()几个阶段。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "见白皮书P16的“密码技术发展”小节。",
+        "options": "A: 古典密码\nB: 近代密码\nC: 现代密码\nD: 机械密码",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19916,
+            "name": "古典密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 19917,
+            "name": "近代密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 19918,
+            "name": "现代密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 19919,
+            "name": "机械密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5821,
+        "mark": "Q05821",
+        "name": "采用IPSec和SSL密码协议为公用网络中通信的数据提供____安全功能。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p200。分别采用IPSec和SSL密码协议为公用网络中通信的数据提供加密、完整性校验、数据源身份鉴别和抗重放攻击等安全功能。",
+        "options": "A: 加密\nB: 完整性校验\nC: 数据源身份鉴别\nD: 抗重放攻击",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19920,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 19921,
+            "name": "完整性校验",
+            "isAnswer": 1
+          },
+          {
+            "id": 19922,
+            "name": "数据源身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 19923,
+            "name": "抗重放攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5822,
+        "mark": "Q05822",
+        "name": "密码防伪类产品主要是指提供密码防伪验证功能的产品,属于此类产品的有()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "如服务器密码机、VPN等设备属于数据加解密类产品。",
+        "options": "A: 电子印章系统\nB: 支付密码器\nC: 数字水印系统\nD: 服务器密码机",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19924,
+            "name": "电子印章系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 19925,
+            "name": "支付密码器",
+            "isAnswer": 1
+          },
+          {
+            "id": 19926,
+            "name": "数字水印系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 19927,
+            "name": "服务器密码机",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5823,
+        "mark": "Q05823",
+        "name": "我国密码安全主要体现在密码应用不广泛,使用不安全的密码产品,密码使用没有一个严格的规范。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《密码法》-商用密码应用问题及安全性评估的重要性",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19928,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 19929,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5824,
+        "mark": "Q05824",
+        "name": "《网络安全等级保护条例(征求意见稿)》中,重点面向的是等级保护二级及以上系统,网络运营者应当履行网络保护业务,并明确在网络等级保护制度的基础上,对关键基础信息设施重点保护,并落实密码安全性评估制度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《密码法》-商用密码应用问题及安全性评估的重要性,重点面向等级保护三级及以上的系统,并落实密码安全性评估制度。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19930,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 19931,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5825,
+        "mark": "Q05825",
+        "name": "网络运行者和主管部门针对网络安全等级保护第三级及以上的信息系统,并开展对关键信息基础设施开展密评工作,是法律赋予他们的责任()。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《密码法》-商用密码应用问题及安全性评估的重要性,针对网络安全等级保护第三级及以上的信息系统,并开展对关键信息基础设施开展密评工作,是网络运行者和主管部门的法定责任。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19932,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 19933,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5826,
+        "mark": "Q05826",
+        "name": "测评机构应当在年底编制商用密码应用安全性评估工作报告,并报送国家密码管理局。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》P457。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19934,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 19935,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5827,
+        "mark": "Q05827",
+        "name": "密码杂凑算法对任意长度的信息进行压缩,输出定长的消息摘要或杂凑值。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19936,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 19937,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5828,
+        "mark": "Q05828",
+        "name": "密码应用解决方案中对信息系统面临的安全风险和风险控制需求进行分析时,应重点标示拟通过密码技术解决的风险控制需求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "要对信息系统面临的安全风险和风险控制需求进行分析,描述风险分析结果,并给出降低每个风险点的控制措施,同时应重点表示拟通过密码技术解决的风险控制需求,通过对风险控制需求分析,进一步明确密码应用需求,同时需要确保密码应用的合规性,既符合国家法律法规和相关标准的规定。方案设计需要明确设计的基本原则和依据,并给出密码应用方案的总体架构。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19938,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 19939,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5829,
+        "mark": "Q05829",
+        "name": "用户可以根据需求(包括要保护资产的价值和密码产品的使用环境)选择和部署不同等级的密码产品搭建信息系统。因此,密码产品的安全等级与信息系统的安全等级直接相关。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书p15需要注意的是,用户可以根据需求(包括要保护资产的价值和密码产品的使用环境)选择和部署不同等级的密码产品搭建信息系统。但是,密码产品的安全等级与信息系统的安全等级无直接关系。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19940,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 19941,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5830,
+        "mark": "Q05830",
+        "name": "密码不仅可以实现加密保护,还可以实现实体身份和信息来源的安全认证等功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "商用密码白皮书P4密码的功能。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19942,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 19943,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5831,
+        "mark": "Q05831",
+        "name": "GM/T 0034-2014标准中,是基于以下何总算法实现标准化()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《电子认证服务密码管理办法》。",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM1",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19944,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 19945,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 19946,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 19947,
+            "name": "SM1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5832,
+        "mark": "Q05832",
+        "name": "《政务信息系统政府采购管理暂行办法》中,应当落实()要求。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《政务信息系统政府采购管理暂行办法》。",
+        "options": "A: 同步规划,同步建设,同步运行\nB: 同步规划,同步建设,同步运行,定期评估\nC: 项目建设,项目运行,项目验收,项目评审\nD: 项目建设,项目运行,项目验收",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19948,
+            "name": "同步规划,同步建设,同步运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 19949,
+            "name": "同步规划,同步建设,同步运行,定期评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 19950,
+            "name": "项目建设,项目运行,项目验收,项目评审",
+            "isAnswer": 0
+          },
+          {
+            "id": 19951,
+            "name": "项目建设,项目运行,项目验收",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5833,
+        "mark": "Q05833",
+        "name": "《政务信息系统政府采购管理暂行办法》第十二条规定了项目验收方案中,应包括()等采购合同何文件规定的内容。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《政务信息系统政府采购管理暂行办法》第十二条。",
+        "options": "A: 安全系统运行情况\nB: 密码产品的采购\nC: 信息系统建设\nD: 安全审查情况",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19952,
+            "name": "安全系统运行情况",
+            "isAnswer": 0
+          },
+          {
+            "id": 19953,
+            "name": "密码产品的采购",
+            "isAnswer": 0
+          },
+          {
+            "id": 19954,
+            "name": "信息系统建设",
+            "isAnswer": 0
+          },
+          {
+            "id": 19955,
+            "name": "安全审查情况",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5834,
+        "mark": "Q05834",
+        "name": "《国家政务信息化项目建设管理办法》中,建设单位应向()发送备案文件。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《国家政务信息化项目建设管理办法》。",
+        "options": "A: 国家密码局\nB: 省密码管部门\nC: 发改委\nD: 中央密码工作领导小组",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19956,
+            "name": "国家密码局",
+            "isAnswer": 0
+          },
+          {
+            "id": 19957,
+            "name": "省密码管部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 19958,
+            "name": "发改委",
+            "isAnswer": 1
+          },
+          {
+            "id": 19959,
+            "name": "中央密码工作领导小组",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5835,
+        "mark": "Q05835",
+        "name": "负责数据安全保护、大数据安全保障工程、跨境流动数据安全监管等任务的职能部门的是()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《十三五国家信息化规划》。",
+        "options": "A: 国家密码局\nB: 中央密码工作领导小组\nC: 党中央\nD: 省部级密码管理办公室",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19960,
+            "name": "国家密码局",
+            "isAnswer": 1
+          },
+          {
+            "id": 19961,
+            "name": "中央密码工作领导小组",
+            "isAnswer": 0
+          },
+          {
+            "id": 19962,
+            "name": "党中央",
+            "isAnswer": 0
+          },
+          {
+            "id": 19963,
+            "name": "省部级密码管理办公室",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5836,
+        "mark": "Q05836",
+        "name": "现代密码学包含很多的散列值运算,以下不包含散列值运算的是()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 消息完整性\nB: 消息机密性\nC: 消息认证吗\nD: 数字签名",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19964,
+            "name": "消息完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 19965,
+            "name": "消息机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 19966,
+            "name": "消息认证吗",
+            "isAnswer": 0
+          },
+          {
+            "id": 19967,
+            "name": "数字签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5837,
+        "mark": "Q05837",
+        "name": "智能密码钥匙使用错误口令登录的次数限制不超过__次。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "智能密码要是的口令长度不小于6个字符,错误口令登录验证次数不大于10次。",
+        "options": "A: 4\nB: 6\nC: 8\nD: 10",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19968,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 19969,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 19970,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 19971,
+            "name": "10",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5838,
+        "mark": "Q05838",
+        "name": "()负责密码技术、产品、系统和管理等方面的标准化工作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》P142",
+        "options": "A: 密码行业标准化技术委员会\nB: 国家标准化管理委员会\nC: 国家密码管理局\nD: 国家网信部门",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19972,
+            "name": "密码行业标准化技术委员会",
+            "isAnswer": 1
+          },
+          {
+            "id": 19973,
+            "name": "国家标准化管理委员会",
+            "isAnswer": 0
+          },
+          {
+            "id": 19974,
+            "name": "国家密码管理局",
+            "isAnswer": 0
+          },
+          {
+            "id": 19975,
+            "name": "国家网信部门",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5839,
+        "mark": "Q05839",
+        "name": "密码行业标准化技术委员会于______成立()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材P142",
+        "options": "A: 2011年10月\nB: 2012年10月\nC: 2013年10月\nD: 2014年10月",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19976,
+            "name": "2011年10月",
+            "isAnswer": 1
+          },
+          {
+            "id": 19977,
+            "name": "2012年10月",
+            "isAnswer": 0
+          },
+          {
+            "id": 19978,
+            "name": "2013年10月",
+            "isAnswer": 0
+          },
+          {
+            "id": 19979,
+            "name": "2014年10月",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5840,
+        "mark": "Q05840",
+        "name": "电子认证服务机构按照《电子认证服务密码管理办法》的要求通过国家密码管理局的安全性审查,获得_____。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书p232共有52家第三方电子认证服务机构按《电子认证服务密码管理办法》的要求通过了国家密码管理局的安全性审查,获得了电子认证服务使用密码许可证。",
+        "options": "A: 电子认证授权许可证\nB: 电子认证服务使用密码许可证\nC: 电子认证许可证\nD: 电子认证服务应用密码许可证",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19980,
+            "name": "电子认证授权许可证",
+            "isAnswer": 0
+          },
+          {
+            "id": 19981,
+            "name": "电子认证服务使用密码许可证",
+            "isAnswer": 1
+          },
+          {
+            "id": 19982,
+            "name": "电子认证许可证",
+            "isAnswer": 0
+          },
+          {
+            "id": 19983,
+            "name": "电子认证服务应用密码许可证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5841,
+        "mark": "Q05841",
+        "name": "下面针对SM2描述错误的是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM2的私钥长度为32字节(256比特),公钥长度64字节(512比特)",
+        "options": "A: SM2算法是基于椭圆曲线离散对数问题\nB: SM2算法使用的私钥长度为256比特\nC: SM2算法的公钥长度为256比特\nD: SM2产生的密文比明文长768比特",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19984,
+            "name": "SM2算法是基于椭圆曲线离散对数问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 19985,
+            "name": "SM2算法使用的私钥长度为256比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 19986,
+            "name": "SM2算法的公钥长度为256比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 19987,
+            "name": "SM2产生的密文比明文长768比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5842,
+        "mark": "Q05842",
+        "name": "2018年10月,含有我国SM3杂凑算法的IS0/IEC10118-3:2018《信息安全技术杂凑函数第3部分:专用杂凑函数》由国际标准化组织(ISO)发布,SM3算法正式成为国际标准。SM3的杂凑值长度为()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8字节\nB: 16字节\nC: 32字节\nD: 64字节",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19988,
+            "name": "8字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 19989,
+            "name": "16字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 19990,
+            "name": "32字节",
+            "isAnswer": 1
+          },
+          {
+            "id": 19991,
+            "name": "64字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5843,
+        "mark": "Q05843",
+        "name": "《国家政务信息化项目建设管理办法》中,要求项目信息建设单位,应当()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《国家政务信息化项目建设管理办法》《密码法》-密码在网络空间中的重要作用",
+        "options": "A: 同步规划\nB: 同步建设\nC: 同步运行\nD: 定期评估",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19992,
+            "name": "同步规划",
+            "isAnswer": 1
+          },
+          {
+            "id": 19993,
+            "name": "同步建设",
+            "isAnswer": 1
+          },
+          {
+            "id": 19994,
+            "name": "同步运行",
+            "isAnswer": 1
+          },
+          {
+            "id": 19995,
+            "name": "定期评估",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5844,
+        "mark": "Q05844",
+        "name": "在PDCA体系中,检查阶段中,密码应用安全性评估包括()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《PDCA》模型",
+        "options": "A: 初次评估\nB: 定期评估\nC: 运行评估\nD: 应急评估",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 19996,
+            "name": "初次评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 19997,
+            "name": "定期评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 19998,
+            "name": "运行评估",
+            "isAnswer": 0
+          },
+          {
+            "id": 19999,
+            "name": "应急评估",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5845,
+        "mark": "Q05845",
+        "name": "以下属于对密码体制内攻击的是()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码体制攻击方式",
+        "options": "A: 唯密文攻击\nB: 已知明文攻击\nC: 选择明文攻击\nD: 选择密文攻击",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20000,
+            "name": "唯密文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 20001,
+            "name": "已知明文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 20002,
+            "name": "选择明文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 20003,
+            "name": "选择密文攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5846,
+        "mark": "Q05846",
+        "name": "SSL协议中定义了三个更高层协议为()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "记录协议在下层。上层是握手协议,报警协议,还有密码规格变更协议",
+        "options": "A: 握手协议\nB: 密码规格变更协议\nC: 报警协议\nD: 记录协议",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20004,
+            "name": "握手协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 20005,
+            "name": "密码规格变更协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 20006,
+            "name": "报警协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 20007,
+            "name": "记录协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5847,
+        "mark": "Q05847",
+        "name": "商用密码产品按形态可以划分为()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》P151",
+        "options": "A: 软件、芯片\nB: 模块、板卡\nC: 整机、系统\nD: 网关、动态口令系统",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20008,
+            "name": "软件、芯片",
+            "isAnswer": 1
+          },
+          {
+            "id": 20009,
+            "name": "模块、板卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 20010,
+            "name": "整机、系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 20011,
+            "name": "网关、动态口令系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5848,
+        "mark": "Q05848",
+        "name": "密码行业标准化技术委员会负责什么的标准化工作__。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教材P142",
+        "options": "A: 密码技术\nB: 产品\nC: 系统\nD: 管理",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20012,
+            "name": "密码技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 20013,
+            "name": "产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 20014,
+            "name": "系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 20015,
+            "name": "管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5849,
+        "mark": "Q05849",
+        "name": "国家鼓励和支持密码____和应用,依法保护密码领域的____,促进密码科学技术进步和创新。国家加强密码人才培养和队伍建设,对在密码工作中作出突出贡献的组织和个人,按照国家有关规定给予表彰和奖励。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码法第9条国家鼓励和支持密码科学技术研究和应用,依法保护密码领域的知识产权,促进密码科学技术进步和创新。国家加强密码人才培养和队伍建设,对在密码工作中做出突出贡献的组织和个人,按照国家有关规定给予表彰和奖励。",
+        "options": "A: 科学技术研究\nB: 知识产权\nC: 考察调研\nD: 国家主权",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20016,
+            "name": "科学技术研究",
+            "isAnswer": 1
+          },
+          {
+            "id": 20017,
+            "name": "知识产权",
+            "isAnswer": 1
+          },
+          {
+            "id": 20018,
+            "name": "考察调研",
+            "isAnswer": 0
+          },
+          {
+            "id": 20019,
+            "name": "国家主权",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5850,
+        "mark": "Q05850",
+        "name": "下列关于数字证书,说法正确的是()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "“双证书”是指加密证书和签名证书",
+        "options": "A: 数字证书主要是为了解决密钥归属问题\nB: 数字证书也称公钥证书,在证书中包含公钥持有者信息、公开密钥、有效期、扩展信息以及由CA对这些信息进行的数字签名\nC: “双证书“是指加密证书和解密证书\nD: 证书的产生包括密钥生成、提交申请、审核检查和证书签发四个步骤",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20020,
+            "name": "数字证书主要是为了解决密钥归属问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 20021,
+            "name": "数字证书也称公钥证书,在证书中包含公钥持有者信息、公开密钥、有效期、扩展信息以及由CA对这些信息进行的数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 20022,
+            "name": "“双证书“是指加密证书和解密证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 20023,
+            "name": "证书的产生包括密钥生成、提交申请、审核检查和证书签发四个步骤",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5851,
+        "mark": "Q05851",
+        "name": "国家密码管理部门负责全国商用密码应用安全性评估工作。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "见白皮书P452的“商用密码应用安全性评估管理办法”的第四条。密评实施为认定的密评机构来做。",
+        "options": "A: 指导\nB: 监督\nC: 实施\nD: 检查",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20024,
+            "name": "指导",
+            "isAnswer": 1
+          },
+          {
+            "id": 20025,
+            "name": "监督",
+            "isAnswer": 1
+          },
+          {
+            "id": 20026,
+            "name": "实施",
+            "isAnswer": 0
+          },
+          {
+            "id": 20027,
+            "name": "检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5852,
+        "mark": "Q05852",
+        "name": "《政务信息系统政府采购管理暂行办法》第十二条规定了,在验收时,必须邀请行业专家、第三方机构或相关主管单位参与验收。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《政务信息系统政府采购管理暂行办法》第十二条,必要时",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20028,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20029,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5853,
+        "mark": "Q05853",
+        "name": "对于不满足密码应用和网络安全的国家政务信息系统,不安排经费,不得扩建、新建、改建政务信息系统,对于相关责任人处以1万以上,10万以下罚款。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《政务信息系统政府采购管理暂行办法》第十二条",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20030,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20031,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5854,
+        "mark": "Q05854",
+        "name": "“生日攻击”是利用了HASH碰撞的原理达到的一种攻击目的,旨在通过模拟出不同的时间和不同的计算次数,达到一种攻击目的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "HASH碰撞原理",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20032,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20033,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5855,
+        "mark": "Q05855",
+        "name": "CA系统中密钥安全的基本要求是:密钥的生成和使用必须在硬件密码设备中",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "这里可能出现理解偏差,就是证书里面的密钥,是可以公开的。不一定要在硬件密码设备中啊。所以,要注意,这里题目的意思应该指的是CA系统自身的密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20034,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20035,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5856,
+        "mark": "Q05856",
+        "name": "证书认证系统是对生命周期内的数字证书进行全过程管理的系统,包括用户注册管理、证书/CRL的生成与签发、证书/CRL的存储与发布、证书状态的查询及安全管理等,通常还与密钥管理系统配合部署(“双中心”)。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》P153",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20036,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20037,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5857,
+        "mark": "Q05857",
+        "name": "密码行业标准化技术委员会目前设有总体工作组、基础工作组、应用工作组和测评工作组,分别从密码标准体系规划、通用基础密码标准建立、行业应用密码标准建立,以及产品检测和系统测评标准建立等方面开展工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教材P142",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20038,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20039,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5858,
+        "mark": "Q05858",
+        "name": "IPSecVPN的数据报文封装模式,其分为隧道模式和传输模式,都是必备功能,均可用于主机和网关的VPN实现。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书p210。传输模式是可选功能,仅用于主机的VPN实现。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20040,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20041,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5859,
+        "mark": "Q05859",
+        "name": "密码分析的目的是发现攻击者",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码算法分析的目的是通过各种攻击方式,找到密码算法的弱点或者不完美的地方。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20042,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20043,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5860,
+        "mark": "Q05860",
+        "name": "检测IPSecVPN和SSLVPN是否被正确、有效使用时,可利用端口扫描工具,探测IPSecVPN和SSLVPN服务端所对应的端口服务是否开启。IPSecVPN服务常用UDP协议下的____、____端口,SSLVPN服务常用TCP协议下的____端口。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "这个就是这样的。记忆即可。",
+        "options": "A: 4000、8000、25\nB: 4000、4500、443\nC: 500、4500、25\nD: 500、4500、443",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20044,
+            "name": "4000、8000、25",
+            "isAnswer": 0
+          },
+          {
+            "id": 20045,
+            "name": "4000、4500、443",
+            "isAnswer": 0
+          },
+          {
+            "id": 20046,
+            "name": "500、4500、25",
+            "isAnswer": 0
+          },
+          {
+            "id": 20047,
+            "name": "500、4500、443",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5861,
+        "mark": "Q05861",
+        "name": "____,经国家标准化管理委员会和国家密码管理局批准,密码行业标准化技术委员会即密标委,正式成立()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书p142。见密码标准化概况。",
+        "options": "A: 2011年\nB: 2006年\nC: 2015年\nD: 2021年",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20048,
+            "name": "2011年",
+            "isAnswer": 1
+          },
+          {
+            "id": 20049,
+            "name": "2006年",
+            "isAnswer": 0
+          },
+          {
+            "id": 20050,
+            "name": "2015年",
+            "isAnswer": 0
+          },
+          {
+            "id": 20051,
+            "name": "2021年",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5862,
+        "mark": "Q05862",
+        "name": "______SM3密码杂凑算法纳入ISO/IEC10118-3:2018()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材P142",
+        "options": "A: 43374\nB: 43739\nC: 44105\nD: 44470",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20052,
+            "name": "43374",
+            "isAnswer": 1
+          },
+          {
+            "id": 20053,
+            "name": "43739",
+            "isAnswer": 0
+          },
+          {
+            "id": 20054,
+            "name": "44105",
+            "isAnswer": 0
+          },
+          {
+            "id": 20055,
+            "name": "44470",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5863,
+        "mark": "Q05863",
+        "name": "密标委()开展产品检测和系统测评标准建立工作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》P142",
+        "options": "A: 总体工作组\nB: 基础工作组\nC: 应用工作组\nD: 测评工作组",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20056,
+            "name": "总体工作组",
+            "isAnswer": 0
+          },
+          {
+            "id": 20057,
+            "name": "基础工作组",
+            "isAnswer": 0
+          },
+          {
+            "id": 20058,
+            "name": "应用工作组",
+            "isAnswer": 0
+          },
+          {
+            "id": 20059,
+            "name": "测评工作组",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5864,
+        "mark": "Q05864",
+        "name": "以下能保证不可否认性的是",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM9标识密码算法,主要包括数字签名算法、密钥交换协议、密钥封装机制和公钥加密算法三个部分。SM9数字签名算法,用椭圆曲线对实现的基于标识的数字签名算法包括数字签名生成算法和验证算法。签名者持有一个标识和一个相应的私钥,该私钥由密钥生成中心通过主私钥和签名者的标识结合产生。签名者用自身私钥对数据产生数字签名,验证者用签名者的标识生成其公钥,验证签名的可靠性,即验证发送数据的完整性、来源的真实性和数据发送者的身份,也就是实现了不可否认性。",
+        "options": "A: SM9\nB: ZUC\nC: SM3\nD: SM4",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20060,
+            "name": "SM9",
+            "isAnswer": 1
+          },
+          {
+            "id": 20061,
+            "name": "ZUC",
+            "isAnswer": 0
+          },
+          {
+            "id": 20062,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 20063,
+            "name": "SM4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5865,
+        "mark": "Q05865",
+        "name": "密码模块安全三级在安全二级的基础上,增强了____。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "安全三级在安全二级的基础上,增强了物理安全,身份鉴别,环境保护,非入侵式攻击缓解,敏感参数管理等安全机制。可以抵扣使用简单工具的中等强度攻击。在无保护运行环境下,安全三级可用于保护价值较高的数据。",
+        "options": "A: 物理安全\nB: 身份鉴别\nC: 环境保护\nD: 非入侵式攻击缓解\nE: 敏感参数管理",
+        "answer": "ABCDE",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20064,
+            "name": "物理安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 20065,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 20066,
+            "name": "环境保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 20067,
+            "name": "非入侵式攻击缓解",
+            "isAnswer": 1
+          },
+          {
+            "id": 20068,
+            "name": "敏感参数管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5866,
+        "mark": "Q05866",
+        "name": "密标委目前设有()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p142。见密码标准化概况。",
+        "options": "A: 总体工作组\nB: 基础工作组\nC: 应用工作组\nD: 测评工作组",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20069,
+            "name": "总体工作组",
+            "isAnswer": 1
+          },
+          {
+            "id": 20070,
+            "name": "基础工作组",
+            "isAnswer": 1
+          },
+          {
+            "id": 20071,
+            "name": "应用工作组",
+            "isAnswer": 1
+          },
+          {
+            "id": 20072,
+            "name": "测评工作组",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5867,
+        "mark": "Q05867",
+        "name": "以下属于密码产品类标准的是__。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教材P147",
+        "options": "A: GM/T0022-2014《IPSecVPN技术规范》\nB: GM/T0026-2014《安全认证网关产品规范》\nC: GM/T0028-2014《密码模块安全技术要求》\nD: GM/T0051-2016《密码设备管理对称密钥管理技术规范》",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20073,
+            "name": "GM/T0022-2014《IPSecVPN技术规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20074,
+            "name": "GM/T0026-2014《安全认证网关产品规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20075,
+            "name": "GM/T0028-2014《密码模块安全技术要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20076,
+            "name": "GM/T0051-2016《密码设备管理对称密钥管理技术规范》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5868,
+        "mark": "Q05868",
+        "name": "以下()是分组密码的优点",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "分组密码的优缺点分别是,优点:明文信息良好的打散性;对插入的敏感性;不需要密钥同步;较强的适用性。缺点:加密速度慢;错误扩散和传播。",
+        "options": "A: 良好的扩散性\nB: 对插入的敏感程度高\nC: 不需要密钥同步\nD: 加密速度快",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20077,
+            "name": "良好的扩散性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20078,
+            "name": "对插入的敏感程度高",
+            "isAnswer": 1
+          },
+          {
+            "id": 20079,
+            "name": "不需要密钥同步",
+            "isAnswer": 1
+          },
+          {
+            "id": 20080,
+            "name": "加密速度快",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5869,
+        "mark": "Q05869",
+        "name": "站到站的VPN部署方式,要求两端成对部署VPN网关",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "站到站确实是这么要求的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20081,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20082,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5870,
+        "mark": "Q05870",
+        "name": "2018年10月,SM4密码杂凑算法纳入ISO/IEC10118-3:2018正文发布。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书p142。是SM3,不是SM4。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20083,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20084,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5871,
+        "mark": "Q05871",
+        "name": "商用密码产品按形态可以划分为六类:软件、芯片、模块、板卡、整机、系统。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教材P151",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20085,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20086,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5872,
+        "mark": "Q05872",
+        "name": "2018年10月,SM2/SM9数字签名算法纳入ISO/IEC14888-3:2018正文发布。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》P142",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20087,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20088,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5873,
+        "mark": "Q05873",
+        "name": "根据明文加密方式的不同,单钥密码体制分为对称密码和分组密码",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密文系统按将明文转换成密文的操作类型可分为:置换密码和易位密码:按明文的处理方法可分为:分组密码和序列密码;按密钥的使用个数可分为:对称密码体制和非对称密码体制。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20089,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20090,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5874,
+        "mark": "Q05874",
+        "name": "()标准描述了SM4分组密码算法",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书p163。",
+        "options": "A: GM/T0044-2016\nB: GM/T0002-2012\nC: GM/T0004-2012\nD: GM/T0009-2012",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20091,
+            "name": "GM/T0044-2016",
+            "isAnswer": 0
+          },
+          {
+            "id": 20092,
+            "name": "GM/T0002-2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 20093,
+            "name": "GM/T0004-2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 20094,
+            "name": "GM/T0009-2012",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5875,
+        "mark": "Q05875",
+        "name": "以下关于SM2描述不正确的是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "结合A和C的描述,请理解,SM2私钥长度是和选择的椭圆曲线相关的。所以直接说SM2的私钥长度是256是不对的。但是注意,公钥长度总是私钥长度的2倍。",
+        "options": "A: 私钥长度与所选择的素域的比特串长度一致或者与二元扩域的比特长度一致\nB: 公钥长度是私钥长度的两倍\nC: 一般而言,选择Fp-256,从而私钥长度为256比特,公钥为512比特\nD: SM2的私钥长度是256比特",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20095,
+            "name": "私钥长度与所选择的素域的比特串长度一致或者与二元扩域的比特长度一致",
+            "isAnswer": 0
+          },
+          {
+            "id": 20096,
+            "name": "公钥长度是私钥长度的两倍",
+            "isAnswer": 0
+          },
+          {
+            "id": 20097,
+            "name": "一般而言,选择Fp-256,从而私钥长度为256比特,公钥为512比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 20098,
+            "name": "SM2的私钥长度是256比特",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5876,
+        "mark": "Q05876",
+        "name": "()是对使用密码技术实现某种安全功能的应用系统提出的要求以及规范。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》P149",
+        "options": "A: 密码应用类标准\nB: 密码检测类标准\nC: 密码管理类标准\nD: 密码产品类标准",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20099,
+            "name": "密码应用类标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 20100,
+            "name": "密码检测类标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 20101,
+            "name": "密码管理类标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 20102,
+            "name": "密码产品类标准",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5877,
+        "mark": "Q05877",
+        "name": "______SM3密码杂凑算法纳入ISO/IEC10118-3:2018()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材P142",
+        "options": "A: 43374\nB: 43739\nC: 44105\nD: 44470",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20103,
+            "name": "43374",
+            "isAnswer": 1
+          },
+          {
+            "id": 20104,
+            "name": "43739",
+            "isAnswer": 0
+          },
+          {
+            "id": 20105,
+            "name": "44105",
+            "isAnswer": 0
+          },
+          {
+            "id": 20106,
+            "name": "44470",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5878,
+        "mark": "Q05878",
+        "name": "以下选项中,不属于生物识别方法的是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 掌纹识别\nB: 个人标记号识别\nC: 人脸识别\nD: 指纹识别",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20107,
+            "name": "掌纹识别",
+            "isAnswer": 0
+          },
+          {
+            "id": 20108,
+            "name": "个人标记号识别",
+            "isAnswer": 1
+          },
+          {
+            "id": 20109,
+            "name": "人脸识别",
+            "isAnswer": 0
+          },
+          {
+            "id": 20110,
+            "name": "指纹识别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5879,
+        "mark": "Q05879",
+        "name": "截至2019年12月,已发布密码行业标准()项,范围涵盖基础密码算法、密码应用协议、密码设备接口等方面,已经初步形成体系化的密码技术标准,基本满足了我国社会行业在构建信息安全保障体系时的应用需求。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材P142",
+        "options": "A: 90\nB: 91\nC: 92\nD: 93",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20111,
+            "name": "90",
+            "isAnswer": 0
+          },
+          {
+            "id": 20112,
+            "name": "91",
+            "isAnswer": 1
+          },
+          {
+            "id": 20113,
+            "name": "92",
+            "isAnswer": 0
+          },
+          {
+            "id": 20114,
+            "name": "93",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5880,
+        "mark": "Q05880",
+        "name": "密码模块可分为()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p168。见密码模块的类型。",
+        "options": "A: 硬件密码模块\nB: 软件密码模块\nC: 固件密码模块\nD: 混合密码模块",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20115,
+            "name": "硬件密码模块",
+            "isAnswer": 1
+          },
+          {
+            "id": 20116,
+            "name": "软件密码模块",
+            "isAnswer": 1
+          },
+          {
+            "id": 20117,
+            "name": "固件密码模块",
+            "isAnswer": 1
+          },
+          {
+            "id": 20118,
+            "name": "混合密码模块",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5881,
+        "mark": "Q05881",
+        "name": "已知SM2加密后的密文是C=C1||C3||C2,以下说法正确的是。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ABCD的描述都是正确的。具体可以翻阅最新的GBT。",
+        "options": "A: C1是椭圆曲线上面的一个点,它的长度跟选择的椭圆曲线相关。\nB: C2的长度和待加密的明文的长度一致。\nC: C3是一个hash值,推荐采用SM3算法。所以长度是256比特。\nD: 在老的标准里面,C=C=C1||C2||C3",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20119,
+            "name": "C1是椭圆曲线上面的一个点,它的长度跟选择的椭圆曲线相关。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20120,
+            "name": "C2的长度和待加密的明文的长度一致。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20121,
+            "name": "C3是一个hash值,推荐采用SM3算法。所以长度是256比特。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20122,
+            "name": "在老的标准里面,C=C=C1||C2||C3",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5882,
+        "mark": "Q05882",
+        "name": "()标准所处技术层次属于应用支撑类",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》P149",
+        "options": "A: GM/T0019-2012《通用密码服务接口规范》\nB: GM/T0033-2014《时间戳接口规范》\nC: GM/T0056-2018《多应用载体密码应用接口规范》\nD: GM/T0069-2019《开放的身份鉴别框架》",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20123,
+            "name": "GM/T0019-2012《通用密码服务接口规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20124,
+            "name": "GM/T0033-2014《时间戳接口规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20125,
+            "name": "GM/T0056-2018《多应用载体密码应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 20126,
+            "name": "GM/T0069-2019《开放的身份鉴别框架》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5883,
+        "mark": "Q05883",
+        "name": "以下属于密码产品类标准的是__。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教材P147",
+        "options": "A: GM/T0022-2014《IPSecVPN技术规范》\nB: GM/T0026-2014《安全认证网关产品规范》\nC: GM/T0028-2014《密码模块安全技术要求》\nD: GM/T0051-2016《密码设备管理对称密钥管理技术规范》",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20127,
+            "name": "GM/T0022-2014《IPSecVPN技术规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20128,
+            "name": "GM/T0026-2014《安全认证网关产品规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20129,
+            "name": "GM/T0028-2014《密码模块安全技术要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20130,
+            "name": "GM/T0051-2016《密码设备管理对称密钥管理技术规范》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5884,
+        "mark": "Q05884",
+        "name": "目前尚未找到有效量子攻击方法的公钥密码体制有()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "见白皮书P23的“抗量子攻击”小节。",
+        "options": "A: 基于格的密码\nB: 基于多变量的密码\nC: 基于编码的密码\nD: 基于杂凑函数的密码",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20131,
+            "name": "基于格的密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 20132,
+            "name": "基于多变量的密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 20133,
+            "name": "基于编码的密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 20134,
+            "name": "基于杂凑函数的密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5885,
+        "mark": "Q05885",
+        "name": "2018年11月,()算法纳入ISO/IEC14888-3:2018正式发布。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "2018年11月,SM2/SM9数字签名算法纳入ISO/IEC14888-3:2018正式发布。",
+        "options": "A: SM3\nB: SM2\nC: SM9\nD: SM4",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20135,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 20136,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 20137,
+            "name": "SM9",
+            "isAnswer": 1
+          },
+          {
+            "id": 20138,
+            "name": "SM4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5886,
+        "mark": "Q05886",
+        "name": "密码边界是密码模块中特有的重要概念()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书p167。见密码边界。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20139,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20140,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5887,
+        "mark": "Q05887",
+        "name": "SM2算法在加密的时候,相同的明文,每次生成的密文一般是不相同的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SM2每次加密都会生成不同的随机数k,因此,即使相同的明文,每次生成的密文也不相同",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20141,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20142,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5888,
+        "mark": "Q05888",
+        "name": "密码产品类标准主要规范各类密码产品的接口、规格以及安全要求,对于产品的安全性,则不区分产品功能的差异,而以统一的密码模块分级安全性标准给出要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》P146",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20143,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20144,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5889,
+        "mark": "Q05889",
+        "name": "商用密码产品按形态可以划分为六类:软件、芯片、模块、板卡、整机、系统。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教材P151",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20145,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20146,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5890,
+        "mark": "Q05890",
+        "name": "对称密码有两种主要形式,一是序列密码(也称流密码),一是分组密码(也称块密码)。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "见白皮书P30的“对称密码算法”小节。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20147,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20148,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5891,
+        "mark": "Q05891",
+        "name": "密码基础类标准主要对密码基础设施进行规范,它是体系框架内的基础性规范,主要包括密码术语与标识标准、密码算法标准、密码设计与使用标准等。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码基础类标准主要对通用密码技术进行规范,它是体系框架内的基础性规范,主要包括密码术语与标识标准、密码算法标准、密码设计与使用标准等。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20149,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20150,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5892,
+        "mark": "Q05892",
+        "name": "椭圆曲线在国密算法中使用到,以下说法错误的是: ",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "椭圆曲线的阶(Order of a curve):椭圆曲线所有点的个数,包括无穷远点。应该包括无穷远点。https://www.cnblogs.com/pam-sh/p/16564541.html",
+        "options": "A: 椭圆曲线的阶(Order of a curve):椭圆曲线所有点的个数,不包括无穷远点。\nB: 椭圆曲线上点的阶(Order of a point):P为椭圆曲线上的点,如果nP=无穷远点,n取最小可能的整数值,则n就是P的阶。\nC: 基点(Base point):是椭圆曲线上面的一个点。从数学上看,就是一个生成元。\nD: 余因子(cofactor):椭圆曲线的余因子,用h标识,为椭圆曲线的阶/基点的阶。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20151,
+            "name": "椭圆曲线的阶(Order of a curve):椭圆曲线所有点的个数,不包括无穷远点。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20152,
+            "name": "椭圆曲线上点的阶(Order of a point):P为椭圆曲线上的点,如果nP=无穷远点,n取最小可能的整数值,则n就是P的阶。",
+            "isAnswer": 0
+          },
+          {
+            "id": 20153,
+            "name": "基点(Base point):是椭圆曲线上面的一个点。从数学上看,就是一个生成元。",
+            "isAnswer": 0
+          },
+          {
+            "id": 20154,
+            "name": "余因子(cofactor):椭圆曲线的余因子,用h标识,为椭圆曲线的阶/基点的阶。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5893,
+        "mark": "Q05893",
+        "name": "国家政务信息化工程全面推进安全可靠产品及国产密码应用,提高( )能力,切实保障政务信息系统的安全可靠运行。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家发展和改革委员会《“十三五”国家政务信息化工程建设规划》要求,全面推进安全可靠产品及国产密码应用,提高自主保障能力,切实保障政务信息系统的安全可靠运行。",
+        "options": "A: 安全保护\nB: 应急处置\nC: 风险防控\nD: 自主保障",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20155,
+            "name": "安全保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 20156,
+            "name": "应急处置",
+            "isAnswer": 0
+          },
+          {
+            "id": 20157,
+            "name": "风险防控",
+            "isAnswer": 0
+          },
+          {
+            "id": 20158,
+            "name": "自主保障",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5894,
+        "mark": "Q05894",
+        "name": "国家支持社会团体、企业利用自主创新技术制定___国家标准、行业标准相关技术要求的商用密码团体标准、企业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》第二十二条规定,国家支持社会团体、企业利用自主创新技术制定高于国家标准、行业标准相关技术要求的商用密码团体标准、企业标准。",
+        "options": "A: 低于\nB: 多于\nC: 高于\nD: 相当于",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20159,
+            "name": "低于",
+            "isAnswer": 0
+          },
+          {
+            "id": 20160,
+            "name": "多于",
+            "isAnswer": 0
+          },
+          {
+            "id": 20161,
+            "name": "高于",
+            "isAnswer": 1
+          },
+          {
+            "id": 20162,
+            "name": "相当于",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5895,
+        "mark": "Q05895",
+        "name": "()简称“密标委”。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书142。",
+        "options": "A: 密码标准委员会\nB: 密码标准化技术委员会\nC: 密码行业标准化委员会\nD: 密码行业标准化技术委员会",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20163,
+            "name": "密码标准委员会",
+            "isAnswer": 0
+          },
+          {
+            "id": 20164,
+            "name": "密码标准化技术委员会",
+            "isAnswer": 0
+          },
+          {
+            "id": 20165,
+            "name": "密码行业标准化委员会",
+            "isAnswer": 0
+          },
+          {
+            "id": 20166,
+            "name": "密码行业标准化技术委员会",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5896,
+        "mark": "Q05896",
+        "name": "在IPSec VPN中SHA-1属性值为多少?()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM1属性值是128、SM4的属性值是129、SHA-1的属性值是2、SM2的属性值是2、公钥数字信封是10。",
+        "options": "A: 129\nB: 128\nC: 2\nD: 10",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20167,
+            "name": "129",
+            "isAnswer": 0
+          },
+          {
+            "id": 20168,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 20169,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 20170,
+            "name": "10",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5897,
+        "mark": "Q05897",
+        "name": "安全芯片产品遵循的密码行业标准是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书p176。安全芯片产品遵循的密码行业标准是 GM/T 0008-2012 《安全芯片密码检测准则》",
+        "options": "A: GM/T 0008-2012\nB: GM/T 0028-2014\nC: GM/T 0010 2012\nD: GM/T 0009-2012",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20171,
+            "name": "GM/T 0008-2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 20172,
+            "name": "GM/T 0028-2014",
+            "isAnswer": 0
+          },
+          {
+            "id": 20173,
+            "name": "GM/T 0010 2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 20174,
+            "name": "GM/T 0009-2012",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5898,
+        "mark": "Q05898",
+        "name": "域这个概念在密码学上面有广泛的使用,以下关于域的说法,正确的有",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": ".域的最基本的知识。\nhttps://blog.csdn.net/Quinn_Yim/article/details/109174861",
+        "options": "A: 含有有限个元素的域称为有限域Fq或伽罗华域GF(q),其中q为该有限域的元素个数。\nB: 含有2的m次方个元素的有限域称为二进制域。\nC: 含有p的m次方(p为素数)个元素的有限域称为特征值为p的域\nD: 一般描述有限域,通过对整数取模(mod)的余数来表示,比如所有整数模5的结果,就是一个有限域(只包含0~4),这是5这个素数的1次方。",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20175,
+            "name": "含有有限个元素的域称为有限域Fq或伽罗华域GF(q),其中q为该有限域的元素个数。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20176,
+            "name": "含有2的m次方个元素的有限域称为二进制域。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20177,
+            "name": "含有p的m次方(p为素数)个元素的有限域称为特征值为p的域",
+            "isAnswer": 1
+          },
+          {
+            "id": 20178,
+            "name": "一般描述有限域,通过对整数取模(mod)的余数来表示,比如所有整数模5的结果,就是一个有限域(只包含0~4),这是5这个素数的1次方。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5899,
+        "mark": "Q05899",
+        "name": "CBC使用最后一个分组的输出结果作为MAC,可用于检验()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书34页。",
+        "options": "A: 机密性\nB: 可用性\nC: 真实性\nD: 完整性",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20179,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 20180,
+            "name": "可用性",
+            "isAnswer": 0
+          },
+          {
+            "id": 20181,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20182,
+            "name": "完整性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5900,
+        "mark": "Q05900",
+        "name": "在密钥使用环节需要注意的安全问题,包括:( )。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GB/39786的附录B:秘钥生存周期管理的d)秘钥使用。",
+        "options": "A: 使用密钥前获得授权\nB: 使用公钥证书前对其进行有效性验证\nC: 采用安全措施防止密钥的泄露和替换\nD: 有必要为秘钥设定更换周期,并采取有效措施保证密钥更换时的安全性",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20183,
+            "name": "使用密钥前获得授权",
+            "isAnswer": 1
+          },
+          {
+            "id": 20184,
+            "name": "使用公钥证书前对其进行有效性验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 20185,
+            "name": "采用安全措施防止密钥的泄露和替换",
+            "isAnswer": 1
+          },
+          {
+            "id": 20186,
+            "name": "有必要为秘钥设定更换周期,并采取有效措施保证密钥更换时的安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5901,
+        "mark": "Q05901",
+        "name": "密码管理部门根据工作需要会同有关部门建立核心密码、普通密码的___和应急处置等协作机制,确保核心密码、普通密码安全管理的协同联动和有序高效。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《密码法》第十七条第一款规定,密码管理部门根据工作需要会同有关部门建立核心密码、普通密码的安全监测预警、安全风险评估、信息通报、重大事项会商和应急处置等协作机制,确保核心密码、普通密码安全管理的协同联动和有序高效。",
+        "options": "A: 安全监测预警\nB: 安全风险评估\nC: 信息通报\nD: 重大事项会商",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20187,
+            "name": "安全监测预警",
+            "isAnswer": 1
+          },
+          {
+            "id": 20188,
+            "name": "安全风险评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 20189,
+            "name": "信息通报",
+            "isAnswer": 1
+          },
+          {
+            "id": 20190,
+            "name": "重大事项会商",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5902,
+        "mark": "Q05902",
+        "name": "以下说法正确的是()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书146。",
+        "options": "A: 2011年,ZUC算法纳入3GPP国际组织4G LTE标准\nB: 2018年10月,SM3密码杂凑算法纳入ISO/IEC10118-3:2018正文发布\nC: 2018年11月,SM2/SM9数字签名算法纳入ISO/IEC 14888-3:2018正文发布\nD: 截至2018年11月,SM4分组算法已经获批纳入ISO/IEC 18033-3正文,进入最终国际标准草案阶段",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20191,
+            "name": "2011年,ZUC算法纳入3GPP国际组织4G LTE标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 20192,
+            "name": "2018年10月,SM3密码杂凑算法纳入ISO/IEC10118-3:2018正文发布",
+            "isAnswer": 1
+          },
+          {
+            "id": 20193,
+            "name": "2018年11月,SM2/SM9数字签名算法纳入ISO/IEC 14888-3:2018正文发布",
+            "isAnswer": 1
+          },
+          {
+            "id": 20194,
+            "name": "截至2018年11月,SM4分组算法已经获批纳入ISO/IEC 18033-3正文,进入最终国际标准草案阶段",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5903,
+        "mark": "Q05903",
+        "name": "密钥管理基础设施为密码应用技术四个框架提供哪些功能?()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P6",
+        "options": "A: 运维管理\nB: 信任管理\nC: 设备管理\nD: 密钥管理",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20195,
+            "name": "运维管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 20196,
+            "name": "信任管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 20197,
+            "name": "设备管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 20198,
+            "name": "密钥管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5904,
+        "mark": "Q05904",
+        "name": "智能IC卡应用中的鉴别机制有()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p180-181。见智能IC卡应用中的鉴别机制。",
+        "options": "A: 智能卡对持卡人的鉴别\nB: 智能卡对读卡器的鉴别\nC: 读卡器对智能卡的鉴别\nD: 读卡器和智能卡的相互间别",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20199,
+            "name": "智能卡对持卡人的鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 20200,
+            "name": "智能卡对读卡器的鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 20201,
+            "name": "读卡器对智能卡的鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 20202,
+            "name": "读卡器和智能卡的相互间别",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5905,
+        "mark": "Q05905",
+        "name": "当前学术界一般认为一个新的公钥加密算法都应达到IND-CCA2的要求",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "https://copyfuture.com/blogs-details/202205211124378961\n了解更多的密码学知识。可证明性安全。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20203,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20204,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5906,
+        "mark": "Q05906",
+        "name": "CTR模式下的消息长度可以不是分组长度的整数倍。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书34页。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20205,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20206,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5907,
+        "mark": "Q05907",
+        "name": "密评的测评报告归档时,应对测评报告副本及相关原始记录(含电子版本)进行归档保存,且原始记录归档前需加盖骑缝章。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P329。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20207,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20208,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5908,
+        "mark": "Q05908",
+        "name": "《中华人民共和国密码法》规定,违反本法第十四条规定,未按照要求使用核心密码、普通密码的,由密码管理部门责令改正或者停止违法行为,给予警告;情节严重的,由密码管理部门建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《密码法》第三十三条规定,违反本法第十四条规定,未按照要求使用核心密码、普通密码的,由密码管理部门责令改正或者停止违法行为,给予警告;情节严重的,由密码管理部门建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20209,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20210,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5909,
+        "mark": "Q05909",
+        "name": "密标委目前设有总体工作组、基础工作组、应用工作组和测评工作组,分别从密码标准体系规划、通用基础密码标准建立、行业应用密码标准建立,以及产品检测和系统测评标准建立等方面开展工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书142。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20211,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20212,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5910,
+        "mark": "Q05910",
+        "name": "单表代换密码的典型代表是仿射密码。仿射密码的加法变换可以表示为EK(i)=(ik1+k0)modN,其中密钥K=(K1+K0),N为明文字表的大小,i为明文,K1与N互素。当K0=0时变成乘法密码,当时K1=1是变成加法密码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P17",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20213,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20214,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5911,
+        "mark": "Q05911",
+        "name": "对于一些网络设备较少、拓扑简单的小型信息系统 ,可以不需要PK.I证书体系来完成证书的签发、验证、撤销等维护工作,但必须对实体标识与鉴别数据进行有效绑定。() ",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P250。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20215,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20216,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5912,
+        "mark": "Q05912",
+        "name": "关于域,以下说法错误的是: ",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "一定是一个素数的幂。",
+        "options": "A: 素域就是有素数个元素的有限域,即阶为素数的有限域(Prime field)\nB: 阶数不是素数,且大于1的有限域被称为扩展域(extension field)\nC: 有限域的特征数必为某一素数p, 每个有限域的阶不一定为素数的幂\nD: 密码学中,最常用的域是阶为p的素数域GF(p)或阶为2的m次方 的GF域。",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20217,
+            "name": "素域就是有素数个元素的有限域,即阶为素数的有限域(Prime field)",
+            "isAnswer": 0
+          },
+          {
+            "id": 20218,
+            "name": "阶数不是素数,且大于1的有限域被称为扩展域(extension field)",
+            "isAnswer": 0
+          },
+          {
+            "id": 20219,
+            "name": "有限域的特征数必为某一素数p, 每个有限域的阶不一定为素数的幂",
+            "isAnswer": 1
+          },
+          {
+            "id": 20220,
+            "name": "密码学中,最常用的域是阶为p的素数域GF(p)或阶为2的m次方 的GF域。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5913,
+        "mark": "Q05913",
+        "name": "密码管理部门和有关部门、单位的工作人员在密码工作中滥用职权、玩忽职守、徇私舞弊,或者泄露、非法向他人提供在履行职责中知悉的商业秘密和个人隐私的,依法给予()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》第四十条密码管理部门和有关部门、单位的工作人员在密码工作中滥用职权、玩忽职守、徇私舞弊,或者泄露、非法向他人提供在履行职责中知悉的商业秘密和个人隐私的,依法给予处分。",
+        "options": "A: 记大过\nB: 撤销党内职务\nC: 处分\nD: 刑事处罚",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20221,
+            "name": "记大过",
+            "isAnswer": 0
+          },
+          {
+            "id": 20222,
+            "name": "撤销党内职务",
+            "isAnswer": 0
+          },
+          {
+            "id": 20223,
+            "name": "处分",
+            "isAnswer": 1
+          },
+          {
+            "id": 20224,
+            "name": "刑事处罚",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5914,
+        "mark": "Q05914",
+        "name": "国家密码管理局于2006年发布了“无线局域网产品须使用的系列密码算法”,其中规定密钥协商算法应使用的是( ) ",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家密码管理局关于发布无线局域网产品密码事宜公告:根据国家有关法律、法规,为配合无线局域网产品政府采购工作的顺利实施,现将无线局域网产品和含有无线局域网功能的产品(以下简称无线局域网产品)有关的密码事宜公告如下:无线局域网产品须采用下列经批准的密码算法:1、对称密码算法:SMS4;2、签名算法:ECDSA;3、密钥协商算法:ECDH;椭圆曲线迪菲-赫尔曼秘钥交换(Elliptic Curve Diffie–Hellman key Exchange)4、杂凑算法:SHA-256;(这个应该是不是已经更新为SM3了,有待查证)5、随机数生成算法:自行选择。其中,ECDSA和ECDH密码算法须采用我局指定的椭圆曲线和参数。",
+        "options": "A: DH\nB: ECDSA\nC: ECDH\nD: CPK",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20225,
+            "name": "DH",
+            "isAnswer": 0
+          },
+          {
+            "id": 20226,
+            "name": "ECDSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 20227,
+            "name": "ECDH",
+            "isAnswer": 1
+          },
+          {
+            "id": 20228,
+            "name": "CPK",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5915,
+        "mark": "Q05915",
+        "name": "建设一个信息系统,完成所需要使用的密码产品进行选型是在信息安全管理的 阶段完成。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材p14,在信息安全管理的计划阶段,就应完成所需使用的信息安全产品的选型,在制定密码应用方案时,也应完成所有使用的密码产品选型。结合P13的图1-4。",
+        "options": "A: 计划\nB: 实施\nC: 检查\nD: 改进",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20229,
+            "name": "计划",
+            "isAnswer": 1
+          },
+          {
+            "id": 20230,
+            "name": "实施",
+            "isAnswer": 0
+          },
+          {
+            "id": 20231,
+            "name": "检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 20232,
+            "name": "改进",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5916,
+        "mark": "Q05916",
+        "name": "在开展密码应用安全性评估前,需要对密码应用方案进行评估,那么对密码应用方案进行评估目前主要依照的标准是 。() ",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材p15, GM/T 0054-2018《信息系统密码应用基本要求》",
+        "options": "A: GM/T 0039-2015\nB: GM/T 0054-2018\nC: GM/T 0028-2014\nD: ISO/IEC 17799",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20233,
+            "name": "GM/T 0039-2015",
+            "isAnswer": 0
+          },
+          {
+            "id": 20234,
+            "name": "GM/T 0054-2018",
+            "isAnswer": 1
+          },
+          {
+            "id": 20235,
+            "name": "GM/T 0028-2014",
+            "isAnswer": 0
+          },
+          {
+            "id": 20236,
+            "name": "ISO/IEC 17799",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5917,
+        "mark": "Q05917",
+        "name": "通过凯撒密码加密i am evaluator文本,其中秘钥K=(1,5),那么以下加密文本正确的是 。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材p17, 凯撒密码加解密算法。",
+        "options": "A: q iu mditcibwz\nB: k co gxcnwcvqt\nC: n fr jafqzfytw\nD: m eq izepyexsv",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20237,
+            "name": "q iu mditcibwz",
+            "isAnswer": 0
+          },
+          {
+            "id": 20238,
+            "name": "k co gxcnwcvqt",
+            "isAnswer": 0
+          },
+          {
+            "id": 20239,
+            "name": "n fr jafqzfytw",
+            "isAnswer": 1
+          },
+          {
+            "id": 20240,
+            "name": "m eq izepyexsv",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5918,
+        "mark": "Q05918",
+        "name": "截至2020年3月,关于密码方面的已经发布()项国家标准",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书P142",
+        "options": "A: 25\nB: 26\nC: 28\nD: 30",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20241,
+            "name": "25",
+            "isAnswer": 0
+          },
+          {
+            "id": 20242,
+            "name": "26",
+            "isAnswer": 0
+          },
+          {
+            "id": 20243,
+            "name": "28",
+            "isAnswer": 1
+          },
+          {
+            "id": 20244,
+            "name": "30",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5919,
+        "mark": "Q05919",
+        "name": "有限域GF(2^8)在密码学上面广泛使用,关于它的多项式运算,正确的有",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 多项式的系数只能是0或1\nB: 合并同类项“加法”即“⊕”,对系数进行异或操作,如x^4+x^4=0\nC: 减法就等于加法(即无所谓的减法),或者负系数。所以,x^4–x^4就等于x^4+x^4,-x^3就是x^3。\nD: 乘法:先进行多项式相乘,然后将结果模不可约多项式x^8+x^4+x^3+x+1",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20245,
+            "name": "多项式的系数只能是0或1",
+            "isAnswer": 1
+          },
+          {
+            "id": 20246,
+            "name": "合并同类项“加法”即“⊕”,对系数进行异或操作,如x^4+x^4=0",
+            "isAnswer": 1
+          },
+          {
+            "id": 20247,
+            "name": "减法就等于加法(即无所谓的减法),或者负系数。所以,x^4–x^4就等于x^4+x^4,-x^3就是x^3。",
+            "isAnswer": 1
+          },
+          {
+            "id": 20248,
+            "name": "乘法:先进行多项式相乘,然后将结果模不可约多项式x^8+x^4+x^3+x+1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5920,
+        "mark": "Q05920",
+        "name": "我国自主设计的商用密码中, 已成为国际标准。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教程P3原文。",
+        "options": "A: SM1\nB: SM2\nC: SM3\nD: SM9",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20249,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 20250,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 20251,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 20252,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5921,
+        "mark": "Q05921",
+        "name": "密码管理基础设施作为一个相对独立的组件,主要为 提供运维管理、新信任管理、设备管理、秘钥管理等功能。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教程P5图1-1。",
+        "options": "A: 密码应用层\nB: 密码服务层\nC: 密码支撑层\nD: 密码资源层",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20253,
+            "name": "密码应用层",
+            "isAnswer": 1
+          },
+          {
+            "id": 20254,
+            "name": "密码服务层",
+            "isAnswer": 1
+          },
+          {
+            "id": 20255,
+            "name": "密码支撑层",
+            "isAnswer": 1
+          },
+          {
+            "id": 20256,
+            "name": "密码资源层",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5922,
+        "mark": "Q05922",
+        "name": "Aes算法能够抵抗()分析方法。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P29。",
+        "options": "A: 差分分析\nB: 线性分析\nC: 代数攻击\nD: 密文攻击",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20257,
+            "name": "差分分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 20258,
+            "name": "线性分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 20259,
+            "name": "代数攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 20260,
+            "name": "密文攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5923,
+        "mark": "Q05923",
+        "name": "下列选项属于弗纳姆密码机特点的是___。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "弗纳姆密码机的特点是加解密和通信两个过程一体化和固定长度的短密钥循环使用。双循环纸带产生密钥是莫尔豪斯加密系统的特点。",
+        "options": "A: 双循环纸带产生密钥\nB: 加解密和通信两个过程一体化\nC: 固定长度的短密钥循环使用\nD: 可产生不重复的纯随机密钥",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20261,
+            "name": "双循环纸带产生密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 20262,
+            "name": "加解密和通信两个过程一体化",
+            "isAnswer": 1
+          },
+          {
+            "id": 20263,
+            "name": "固定长度的短密钥循环使用",
+            "isAnswer": 1
+          },
+          {
+            "id": 20264,
+            "name": "可产生不重复的纯随机密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5924,
+        "mark": "Q05924",
+        "name": "密标委主要负责()方面的工作",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P142",
+        "options": "A: 密码技术\nB: 产品\nC: 系统\nD: 管理",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20265,
+            "name": "密码技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 20266,
+            "name": "产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 20267,
+            "name": "系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 20268,
+            "name": "管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5925,
+        "mark": "Q05925",
+        "name": "为了实现其最强的安全性,总以最强的攻击能力实现最低的攻击目标。因此目前数字签名的安全性定义一般是指适应性选择消息攻击下的签名存在行不可伪造(Existential Unforgeability Against Adaptive Chosen Messages Attacks,EUF-CMA),简称 为EUF-CMA。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20269,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20270,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5926,
+        "mark": "Q05926",
+        "name": "要求使用商用密码进行保护的关键基础设施,运营者应当使用商用密码进行保护,必须委托商用密码检测机构开展商用密码应用安全性评估。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "见密码法第二十七条",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20271,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20272,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5927,
+        "mark": "Q05927",
+        "name": "关键信息基础设施的运营者采购涉及商用密码安全的产品和服务,可能影响国家安全的,只需要通过密码管理部门的安全审查即可。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "见密码法第二十七条",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20273,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20274,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5928,
+        "mark": "Q05928",
+        "name": "杂凑算法是加密算法和数字签名算法结合产生的一种新算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教程P2,杂凑算法实现任意长消息压缩为固定长摘要的功能,加密算法是实现明文到密文的变换,数字签名实现类似于手写签名的功能",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20275,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20276,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5929,
+        "mark": "Q05929",
+        "name": "在MD5、SHA-1、SHA-2和国密SM3中所都采用了海绵结构()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P48。都采用的结构是M-D结构。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20277,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20278,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5930,
+        "mark": "Q05930",
+        "name": "密码协议的安全性对密码应用至关重要,密码协议不安全,即使密码算法再安全,密码应用仍是不安全的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码协议的安全性对密码应用至关重要。一方面,由交互规则的安全性决定,另一方面所使用密码算法的安全性决定的。密码协议不安全,即使密码算法再安全,密码应用仍是不安全的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20279,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20280,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5931,
+        "mark": "Q05931",
+        "name": "密码标准体系框架从技术、管理、应用、服务四个维度对密码标准进行刻画。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P144",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20281,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20282,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5932,
+        "mark": "Q05932",
+        "name": "求3 关于模26的乘法逆元",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "知道什么是乘法逆元,其实此题可以用代入法做。只有 3*9=27 mod 26 =1, 所以只有9满足条件。\n用正规的方法,可以使用扩张的欧几里得算法求解。根据贝祖公式,存在整数x和y,3x + 26y = gcd(3,26)=1 因为 2=26-3*8, 1=3-2*1, 所以 1 = 3-(26-3*8)*1=3*9+(-1)*26,所以 x=9,y=-1. X=9就是答案。\nhttps://www.toutiao.com/video/7000760735580029481/?channel=&source=search_tab",
+        "options": "A: 8\nB: 9\nC: 11\nD: 7",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20283,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 20284,
+            "name": "9",
+            "isAnswer": 1
+          },
+          {
+            "id": 20285,
+            "name": "11",
+            "isAnswer": 0
+          },
+          {
+            "id": 20286,
+            "name": "7",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5933,
+        "mark": "Q05933",
+        "name": "在分组密码算法中,根据分组数据块链接的组合模式不同,可分为不同的工作模式,其中,加密过程为串行化加密,解密过程可并行化解密的模式是 。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材p33, CBC模式性质。",
+        "options": "A: 电码本模式(ECB)\nB: 密文分组链接模式(CBC)\nC: 密文反馈模式(CFB)\nD: 计数器模式(CTR)",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20287,
+            "name": "电码本模式(ECB)",
+            "isAnswer": 0
+          },
+          {
+            "id": 20288,
+            "name": "密文分组链接模式(CBC)",
+            "isAnswer": 1
+          },
+          {
+            "id": 20289,
+            "name": "密文反馈模式(CFB)",
+            "isAnswer": 0
+          },
+          {
+            "id": 20290,
+            "name": "计数器模式(CTR)",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5934,
+        "mark": "Q05934",
+        "name": "杂凑算法有多种构造方式,常用的结构(M-D结构),我国使用该结构的密码算法是()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材p49, 密码杂凑算法的结构描述。",
+        "options": "A: SM2\nB: SM3\nC: SM9\nD: SM4",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20291,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 20292,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 20293,
+            "name": "SM9",
+            "isAnswer": 0
+          },
+          {
+            "id": 20294,
+            "name": "SM4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5935,
+        "mark": "Q05935",
+        "name": "GM/T0104-2021《云服务器密码机技术规范》中所指云服务器密码机是一种( )密码产品。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书第三章服务器密码机。",
+        "options": "A: 纯软件\nB: 支持虚拟化的硬件\nC: 利用云上计算资源直接构建的\nD: 由多台硬件密码机构建而成的",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20295,
+            "name": "纯软件",
+            "isAnswer": 0
+          },
+          {
+            "id": 20296,
+            "name": "支持虚拟化的硬件",
+            "isAnswer": 1
+          },
+          {
+            "id": 20297,
+            "name": "利用云上计算资源直接构建的",
+            "isAnswer": 0
+          },
+          {
+            "id": 20298,
+            "name": "由多台硬件密码机构建而成的",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5936,
+        "mark": "Q05936",
+        "name": "当发生在密钥超过使用期限、已泄露或存在泄露风险时,一般需要进行( )。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GB/39786的附录B:秘钥生存周期管理的e)秘钥更新",
+        "options": "A: 密钥更新\nB: 密钥归档\nC: 密钥恢复\nD: 密钥撤销",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20299,
+            "name": "密钥更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 20300,
+            "name": "密钥归档",
+            "isAnswer": 0
+          },
+          {
+            "id": 20301,
+            "name": "密钥恢复",
+            "isAnswer": 0
+          },
+          {
+            "id": 20302,
+            "name": "密钥撤销",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5937,
+        "mark": "Q05937",
+        "name": "以下不属于在2018年称为国际算法的是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书P142",
+        "options": "A: SM4\nB: SM3\nC: SM2数字签名算法\nD: ZUC",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20303,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 20304,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 20305,
+            "name": "SM2数字签名算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 20306,
+            "name": "ZUC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5938,
+        "mark": "Q05938",
+        "name": "密评人员在对关键设备进行现场检查时,测评工具接入被测信息系统条件不成熟,测评方应该( )。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM-T 0116-2021《信息系统密码应用测评过程指南》6.2.3。",
+        "options": "A: 与被测单位协商、配合,生成必要的离线数据\nB: 告知被测单位风险后,接入被测系统获取真实数据\nC: 模拟被测信息系统搭建测评环境获取测评数据\nD: 将该测评项做不适用处理",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20307,
+            "name": "与被测单位协商、配合,生成必要的离线数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 20308,
+            "name": "告知被测单位风险后,接入被测系统获取真实数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 20309,
+            "name": "模拟被测信息系统搭建测评环境获取测评数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 20310,
+            "name": "将该测评项做不适用处理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5939,
+        "mark": "Q05939",
+        "name": "以下属于公钥密码算法的是 () ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教材p29, 图1-5",
+        "options": "A: SM2\nB: SM3\nC: DES\nD: RSA",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20311,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 20312,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 20313,
+            "name": "DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 20314,
+            "name": "RSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5940,
+        "mark": "Q05940",
+        "name": "在有限域的椭圆曲线上面经常遇到求模的运算,以下计算正确的有",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "做为选择题,可以带进去验证。这里主要是为了给大家总结求模的方式。\nA,可以用扩展欧几里得算法求。扩展欧几里得算法本质就是凑14和凑11. 14x + 11y = gcd(14,11)=1 凑出来一个算式。则x就是14的逆元。先辗转相除,14=11+3,11=3*3+2,3=2*1+1。 这样就有了 3-2*1=1这个等式了 将3=14-11,和 2=11-3*(14-11)代入。注意,只需要替换一个3,3*3里面的另外一个3可以是系数。1=4*14-5*11 所以x=4\nB,13/14 mod 11,就等于 13*4 mod 11 (就是除以14,等于乘以14的逆元)\nC,-31=11*(-3)+2 所以 mod11=2是对的。注意,如果要求mod为正,那就是2,不过不要求,可以是-9. 不同的编程语言对这个结果有不同的处理。有些是2,有些是-9.\nD,1=15-2*7=(67-52)-2*(52-3*15)=67-52-2*(52-((67-52)*3)=7*67-9*52=7*67-9*(119-67)=16*67-9*119 所以x=16",
+        "options": "A: 14关于模11的乘法逆元是4\nB: (13/14)mode 11 = 8 (是14分之13)\nC: (-31) mod 11 = 2 (是负的31)\nD: m*x=1 mod n, 如果m=67,n=119,则x=16",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20315,
+            "name": "14关于模11的乘法逆元是4",
+            "isAnswer": 1
+          },
+          {
+            "id": 20316,
+            "name": "(13/14)mode 11 = 8 (是14分之13)",
+            "isAnswer": 1
+          },
+          {
+            "id": 20317,
+            "name": "(-31) mod 11 = 2 (是负的31)",
+            "isAnswer": 1
+          },
+          {
+            "id": 20318,
+            "name": "m*x=1 mod n, 如果m=67,n=119,则x=16",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5941,
+        "mark": "Q05941",
+        "name": "ZUC(祖冲之秘钥算法)是我国发布的商用密码算法中的序列密码算法,该算法主要用对数据的 等保护。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教程P35图1-1。",
+        "options": "A: 完整性\nB: 保密性\nC: 可用性\nD: 可靠性",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20319,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20320,
+            "name": "保密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20321,
+            "name": "可用性",
+            "isAnswer": 0
+          },
+          {
+            "id": 20322,
+            "name": "可靠性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5942,
+        "mark": "Q05942",
+        "name": "与RSA算法相比,SM2算法具有 优势。()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教程P45,与RSA算法相比,SM2算法具有的优势。",
+        "options": "A: 安全性高\nB: 秘钥短\nC: 私钥产生简单\nD: 签名速度快",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20323,
+            "name": "安全性高",
+            "isAnswer": 1
+          },
+          {
+            "id": 20324,
+            "name": "秘钥短",
+            "isAnswer": 1
+          },
+          {
+            "id": 20325,
+            "name": "私钥产生简单",
+            "isAnswer": 1
+          },
+          {
+            "id": 20326,
+            "name": "签名速度快",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5943,
+        "mark": "Q05943",
+        "name": "认证鉴别类产品主要是指提供身份鉴别等功能的产品 ,如()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p152。证书认证系统是证书管理类产品,服务器密码机是数据加解密类产品。 ",
+        "options": "A: 证书认证系统\nB: 服务器密码机\nC: 认证网关\nD: 签名验签服务器",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20327,
+            "name": "证书认证系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 20328,
+            "name": "服务器密码机",
+            "isAnswer": 0
+          },
+          {
+            "id": 20329,
+            "name": "认证网关",
+            "isAnswer": 1
+          },
+          {
+            "id": 20330,
+            "name": "签名验签服务器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5944,
+        "mark": "Q05944",
+        "name": "IPSec 协议实际上是一套协议集合,它为网络层上的通信数据提供一整套的安全体系,包括()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P75。",
+        "options": "A: IKE\nB: AH\nC: ESP\nD: 握手协议",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20331,
+            "name": "IKE",
+            "isAnswer": 1
+          },
+          {
+            "id": 20332,
+            "name": "AH",
+            "isAnswer": 1
+          },
+          {
+            "id": 20333,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 20334,
+            "name": "握手协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5945,
+        "mark": "Q05945",
+        "name": "密标委目前设有总体工作组、基础工作组、应用工作组和测评工作组,分别从()等方面开展工作",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P142",
+        "options": "A: 密码标准体系规划\nB: 通用基础密码标准建立\nC: 行业应用密码标准建立\nD: 产品检测和系统测评标准建立",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20335,
+            "name": "密码标准体系规划",
+            "isAnswer": 1
+          },
+          {
+            "id": 20336,
+            "name": "通用基础密码标准建立",
+            "isAnswer": 1
+          },
+          {
+            "id": 20337,
+            "name": "行业应用密码标准建立",
+            "isAnswer": 1
+          },
+          {
+            "id": 20338,
+            "name": "产品检测和系统测评标准建立",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5946,
+        "mark": "Q05946",
+        "name": "GM/T 0054-2018《信息系统密码应用基本要求》的合规性相关要求,标准总体要求规定了( )应当符合商用密码管理的相关规定。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P243",
+        "options": "A: 密码算法\nB: 密码技术\nC: 密码产品\nD: 密码服务",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20339,
+            "name": "密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 20340,
+            "name": "密码技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 20341,
+            "name": "密码产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 20342,
+            "name": "密码服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5947,
+        "mark": "Q05947",
+        "name": "ECDHE在TLS协议中被使用,当建立连接的时候,客户端和服务端都会动态的生成各自的公钥-私钥对。公钥随后用TLS证书签名(用于认证),并在双方之间交换。ECDHE中的E(Ephemeral)代表算法的密钥交换过程是临时的,而不是静态的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20343,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20344,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5948,
+        "mark": "Q05948",
+        "name": "信息安全风险评估是对风险进行分析、评估和处置风险的过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教程P11,信息安全风险评估的定义,是确认和认识信息系统安全风险,为处理风险提供科学依据。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20345,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20346,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5949,
+        "mark": "Q05949",
+        "name": "对信息系统进行密码应用安全评估后,同时还需要对信息系统进行网络安全等级保护测评。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教程P16,密码应用安全性评估和网络安全等级保护测评监管单位不一致(密评是密码管理局监管,等保的网安在监管。),但达到三级(密评和等保),做等保测评的同时也需要做密码测评。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20347,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20348,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5950,
+        "mark": "Q05950",
+        "name": "密钥撤销一般针对公钥证书所对应的密钥。当证书到期后,密钥自然撤销;也可以按需进行密钥撤销,撤销后的密钥不再具备使用效力。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GB/39786的附录B:秘钥生存周期管理的g)秘钥撤销。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20349,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20350,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5951,
+        "mark": "Q05951",
+        "name": "商密型号为 SRJ1806的密码机属于认证鉴别类。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P155产品型号。 ",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20351,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20352,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5952,
+        "mark": "Q05952",
+        "name": "密码标准体系框架中技术维包括密码基础类、基础设施类、密码产品类、应用支撑类、密码应用类、密码检测类和密码管理类。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P145",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20353,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20354,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5953,
+        "mark": "Q05953",
+        "name": "在我国密码分为核心密码、普通密码和商用密码,其中普通密码用于保护不属于国家秘密的信息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码法。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20355,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20356,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5954,
+        "mark": "Q05954",
+        "name": "ECDSA,它是数字签名算法(DSA)使用椭圆曲线作为离散对数问题的一个变体,为了验证签名,我们需要的参数有:Alice的公钥Ha ,截取后的哈希值z ,签名 (r,s).关于验证的流程不正确的说法是:",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "应该是 r =Xp mod n 时候, 签名有效。 其实签名值 (r,s)中,r就是代表P的横坐标。而S是一个计算值。 S=k^(-1)*(z+rdA) mod n, dA是Alice的私钥。\nhttps://zhuanlan.zhihu.com/p/55911409",
+        "options": "A: 需要计算整数u1=S^(-1) * z mod n (S^(-1)代表s的逆)\nB: 需要计算整数u2=S^(-1) * r mod n (S^(-1)代表s的逆)\nC: 需要计算点P = u1G+u2Ha\nD: 当s = Xp mod n 时, 签名验证通过 (Xp代表P点的横坐标)",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20357,
+            "name": "需要计算整数u1=S^(-1) * z mod n (S^(-1)代表s的逆)",
+            "isAnswer": 0
+          },
+          {
+            "id": 20358,
+            "name": "需要计算整数u2=S^(-1) * r mod n (S^(-1)代表s的逆)",
+            "isAnswer": 0
+          },
+          {
+            "id": 20359,
+            "name": "需要计算点P = u1G+u2Ha",
+            "isAnswer": 0
+          },
+          {
+            "id": 20360,
+            "name": "当s = Xp mod n 时, 签名验证通过 (Xp代表P点的横坐标)",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5955,
+        "mark": "Q05955",
+        "name": "发生核心密码、普通密码泄密案件的,由____、密码管理部门建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》第三十三条规定,违反本法第十四条规定 ,未按照要求使用核心密码 、普通密码的,由密码管理部门责令改正或者停止违法行为 ,给予警告 :情节严重的 ,由密码管理部门建议有关国家机关 、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。",
+        "options": "A: 保密行政管理部门\nB: 省部密码管理部门\nC: 公安部门\nD: 国家网信部门",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20361,
+            "name": "保密行政管理部门",
+            "isAnswer": 1
+          },
+          {
+            "id": 20362,
+            "name": "省部密码管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 20363,
+            "name": "公安部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 20364,
+            "name": "国家网信部门",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5956,
+        "mark": "Q05956",
+        "name": "GM/T 0024中规定主密钥长度为( ),由预主密钥、客户端随机数、服务端随机数、常量字符串,经PRF计算生成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0024 SSL VPN技术规范,P21:GM/T 0024中规定主密钥长度为48,由预主密钥、客户端随机数、服务端随机数、常量字符串,经PRF计算生成",
+        "options": "A: 32 字节\nB: 48 字节\nC: 64 字节\nD: 128字节",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20365,
+            "name": "32 字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 20366,
+            "name": "48 字节",
+            "isAnswer": 1
+          },
+          {
+            "id": 20367,
+            "name": "64 字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 20368,
+            "name": "128字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5957,
+        "mark": "Q05957",
+        "name": "在SSL VPN协议中,()实现了服务端和客户端之间的身份鉴别。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书81页。",
+        "options": "A: 握手协议\nB: 密码规格变更协议\nC: 报警协议\nD: 记录层协议",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20369,
+            "name": "握手协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 20370,
+            "name": "密码规格变更协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 20371,
+            "name": "报警协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 20372,
+            "name": "记录层协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5958,
+        "mark": "Q05958",
+        "name": "()针对密码报文、交互流程、调用接口等方面进行规范,包括通用支撑和典型支撑两个层次。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书P147",
+        "options": "A: 密码基础类\nB: 基础设施类\nC: 密码产品类\nD: 密码支撑类",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20373,
+            "name": "密码基础类",
+            "isAnswer": 0
+          },
+          {
+            "id": 20374,
+            "name": "基础设施类",
+            "isAnswer": 0
+          },
+          {
+            "id": 20375,
+            "name": "密码产品类",
+            "isAnswer": 0
+          },
+          {
+            "id": 20376,
+            "name": "密码支撑类",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5959,
+        "mark": "Q05959",
+        "name": "2018年设置了()体现了密码管理在网络安全等级保护工作中的重要作用。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书113页",
+        "options": "A: 密码管理印章\nB: 密码管理规章\nC: 密码管理\nD: 密码管理专章",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20377,
+            "name": "密码管理印章",
+            "isAnswer": 0
+          },
+          {
+            "id": 20378,
+            "name": "密码管理规章",
+            "isAnswer": 0
+          },
+          {
+            "id": 20379,
+            "name": "密码管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 20380,
+            "name": "密码管理专章",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5960,
+        "mark": "Q05960",
+        "name": "如果要在ECC算法中使用椭圆曲线,首先我们需要一个定义在有限域中的椭圆曲线的循环子群,必须需要的参数有:",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "椭圆曲线基本知识。一共需要6个参数(p,a,b,G,n,h), 知道了n和h,则大N=h*n就知道了",
+        "options": "A: 一个质数P用于描述有限域的大小\nB: 椭圆曲线方程的参数a和 b\nC: 一个用于生成循环子群的基点G\nD: 子群的阶数n,子群的协因子h ( h=N/n ,其中N是椭圆曲线群的阶数)",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20381,
+            "name": "一个质数P用于描述有限域的大小",
+            "isAnswer": 1
+          },
+          {
+            "id": 20382,
+            "name": "椭圆曲线方程的参数a和 b",
+            "isAnswer": 1
+          },
+          {
+            "id": 20383,
+            "name": "一个用于生成循环子群的基点G",
+            "isAnswer": 1
+          },
+          {
+            "id": 20384,
+            "name": "子群的阶数n,子群的协因子h ( h=N/n ,其中N是椭圆曲线群的阶数)",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5961,
+        "mark": "Q05961",
+        "name": "《密码法》所称密码,是指采用特定变换的方法对信息等进行___、___的技术、产品和服务。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《密码法》第二条规定,本法所称密码,是指采用特定变换的方法对信息等进行加密保护、安全认证的技术、产品和服务。",
+        "options": "A: 加密保护\nB: 安全认证\nC: 身份验证\nD: 安全检测",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20385,
+            "name": "加密保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 20386,
+            "name": "安全认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 20387,
+            "name": "身份验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 20388,
+            "name": "安全检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5962,
+        "mark": "Q05962",
+        "name": "违反《密码法》第十四条规定,未按照要求使用核心密码、普通密码的,由密码管理部门责令改正或者停止违法行为,给予警告;情节严重的,由密码管理部门建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予___或者___。TZG ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《密码法》第三十三条规定,违反本法第十四条规定,未按照要求使用核心密码、普通密码的,由密码管理部门责令改正或者停止违法行为,给予警告;情节严重的,由密码管理部门建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。",
+        "options": "A: 警告\nB: 处分\nC: 处理\nD: 罚款",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20389,
+            "name": "警告",
+            "isAnswer": 0
+          },
+          {
+            "id": 20390,
+            "name": "处分",
+            "isAnswer": 1
+          },
+          {
+            "id": 20391,
+            "name": "处理",
+            "isAnswer": 1
+          },
+          {
+            "id": 20392,
+            "name": "罚款",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5963,
+        "mark": "Q05963",
+        "name": "以下属于基础设施类标准的是( )。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书146。",
+        "options": "A: GM/T 0014-2012\nB: GM/T 0015-2012\nC: GM/T 0016-2012\nD: GM/T 0017-2012",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20393,
+            "name": "GM/T 0014-2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 20394,
+            "name": "GM/T 0015-2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 20395,
+            "name": "GM/T 0016-2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 20396,
+            "name": "GM/T 0017-2012",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5964,
+        "mark": "Q05964",
+        "name": "基础设施类标准主要针对密码基础设施进行规范,包括哪些方面()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P146",
+        "options": "A: 证书认证系统密码协议\nB: 数字证书格式s\nC: 证书认证系统密码及相关安全技术\nD: 安全协议和服务接口",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20397,
+            "name": "证书认证系统密码协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 20398,
+            "name": "数字证书格式s",
+            "isAnswer": 1
+          },
+          {
+            "id": 20399,
+            "name": "证书认证系统密码及相关安全技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 20400,
+            "name": "安全协议和服务接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5965,
+        "mark": "Q05965",
+        "name": "以下()属于密码防伪类产品。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书153页",
+        "options": "A: 电子印章系统\nB: 时间戳服务器\nC: ATM\nD: 证书认证密钥管理系统",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20401,
+            "name": "电子印章系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 20402,
+            "name": "时间戳服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 20403,
+            "name": "ATM",
+            "isAnswer": 0
+          },
+          {
+            "id": 20404,
+            "name": "证书认证密钥管理系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5966,
+        "mark": "Q05966",
+        "name": "ECDSA签名算法里面,签名值(r,s),其实r和s都是一个大的整数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20405,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20406,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5967,
+        "mark": "Q05967",
+        "name": "全同态加密算法需要同时支持加法和求模的同态操作才可完成对任意可有效计算函数的同态操作",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P27见密文计算。全同态加密算法需要同时支持加法和乘法的同态操作才可完成对任意可有效计算函数的同态操作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20407,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20408,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5968,
+        "mark": "Q05968",
+        "name": "密码协议的安全性对密码应用至关重要,密码协议不安全,即使密码算法再安全,密码应用仍是不安全的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码协议的安全性对密码应用至关重要。一方面,由交互规则的安全性决定,另一方面所使用密码算法的安全性决定的。密码协议不安全,即使密码算法再安全,密码应用仍是不安全的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20409,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20410,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5969,
+        "mark": "Q05969",
+        "name": "GM/T 0008-2012《安全芯片密码检测准则》是密码检测类标准。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书148",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20411,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20412,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5970,
+        "mark": "Q05970",
+        "name": "密码基础类标准主要是对密码技术进行规范,它是体系框架内的基础性规范,主要包括密码术语与标识标准、密码算法标准、密码设计与使用标准等。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P145",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20413,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20414,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5971,
+        "mark": "Q05971",
+        "name": "时间戳服务器是一款基于PKI技术的时间戳权威系统。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书153页。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20415,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20416,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5972,
+        "mark": "Q05972",
+        "name": "签名验签服务器在()组成上与服务器密码机基本类似。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书190页。",
+        "options": "A: 软件\nB: 硬件\nC: 固件\nD: 软/硬件",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20417,
+            "name": "软件",
+            "isAnswer": 0
+          },
+          {
+            "id": 20418,
+            "name": "硬件",
+            "isAnswer": 0
+          },
+          {
+            "id": 20419,
+            "name": "固件",
+            "isAnswer": 0
+          },
+          {
+            "id": 20420,
+            "name": "软/硬件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5973,
+        "mark": "Q05973",
+        "name": "经国家标准化管理委员会和国家密码管理局批准,成立“密码行业标准化技术委员会”(以下简称“密标委”)。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2010-10-1\nB: 2011-10-1\nC: 2015-10-1\nD: 2016-10-1",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20421,
+            "name": "2010-10-1",
+            "isAnswer": 0
+          },
+          {
+            "id": 20422,
+            "name": "2011-10-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 20423,
+            "name": "2015-10-1",
+            "isAnswer": 0
+          },
+          {
+            "id": 20424,
+            "name": "2016-10-1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5974,
+        "mark": "Q05974",
+        "name": "以下属于密码产品板卡的是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码产品板卡如智能IC卡、智能密码钥匙、密码卡。白皮书P150",
+        "options": "A: 密码卡\nB: 算法芯片\nC: 服务器密码机\nD: 动态口令认证系统",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20425,
+            "name": "密码卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 20426,
+            "name": "算法芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 20427,
+            "name": "服务器密码机",
+            "isAnswer": 0
+          },
+          {
+            "id": 20428,
+            "name": "动态口令认证系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5975,
+        "mark": "Q05975",
+        "name": "计算通过不可约多项式X8+X4+X3+X+1构造的GF(28)上,元素(83)H的乘法逆元为()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "①将元素(83)H转换为二进制数据为(10000011)2②将二进制数据(10000011)2转换为给定有限域上的多项式:X7+X+1③利用欧几里得扩展算法求解以上多项式在指定有限域上的逆多项式X7④将多项式X7用二进制数据表示为:(10000000)2⑤将二进制数据(10000000)2转换为十六进制(80)H⑥元素(83)H在给定有限域上的乘法逆元为(80)H。欧几里得扩展算法:(注:此处的扩展欧几里得算法过程中所涉及运算模2加法)\nQ(X) A1(X) A2(X) A3(X) B1(X) B2(X) B3(X) \n—— 1 0 X8+X4+X3+X+1 0 1 X7+X+1 \nX 0 1 X7+X+1 1 X X4+X3+X2+1 \nX3+X2+1 1 X X4+X3+X2+1 X3+X2+1 X4+X3+X+1 X \nX3+X2+X X3+X2+1 X4+X3+X+1 X X6+X2+X+1 X7 1",
+        "options": "A: (87)H \nB: (80)H\nC: (69)H\nD: (85)H",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20429,
+            "name": "(87)H ",
+            "isAnswer": 0
+          },
+          {
+            "id": 20430,
+            "name": "(80)H",
+            "isAnswer": 1
+          },
+          {
+            "id": 20431,
+            "name": "(69)H",
+            "isAnswer": 0
+          },
+          {
+            "id": 20432,
+            "name": "(85)H",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5976,
+        "mark": "Q05976",
+        "name": "逆向分析工具属于以下哪种工具()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书322. 工具有通用测评工具,工具管理平台,专用测评工具。专用工具就是跟密码,算法,密码协议,随机性相关的。而通用就是网络协议,端口扫描。逆向分析。渗透测试等。跟密码相关的才是专用。",
+        "options": "A: 通用测评工具\nB: 工具管理平台\nC: 专用工具\nD: 密码应用检测工具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20433,
+            "name": "通用测评工具",
+            "isAnswer": 1
+          },
+          {
+            "id": 20434,
+            "name": "工具管理平台",
+            "isAnswer": 0
+          },
+          {
+            "id": 20435,
+            "name": "专用工具",
+            "isAnswer": 0
+          },
+          {
+            "id": 20436,
+            "name": "密码应用检测工具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5977,
+        "mark": "Q05977",
+        "name": "下列属于非对称算法的是()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "sm2是非对称,RC4为序列密码,AES、SM4为分组密码。",
+        "options": "A: SM4\nB: AES\nC: RC4\nD: SM2",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20437,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 20438,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 20439,
+            "name": "RC4",
+            "isAnswer": 0
+          },
+          {
+            "id": 20440,
+            "name": "SM2",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5978,
+        "mark": "Q05978",
+        "name": "为了更好地适配于数字认证系统,除了最为基本的签名验签和数字证书验证服务外,签名验签服务器还需要支持初始化、__________等功能。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书191。",
+        "options": "A: 与CA连接\nB: 应用管理\nC: 证书管理\nD: 备份和恢复",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20441,
+            "name": "与CA连接",
+            "isAnswer": 1
+          },
+          {
+            "id": 20442,
+            "name": "应用管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 20443,
+            "name": "证书管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 20444,
+            "name": "备份和恢复",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5979,
+        "mark": "Q05979",
+        "name": "以下( )是分组密码的缺点。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "分组密码的优缺点分别是,优点:明文信息良好的打散性;对插入的敏感性;不需要密钥同步;较强的适用性。缺点:加密速度慢;错误扩散和传播",
+        "options": "A: 加密速度慢\nB: 错误扩散和传播\nC: 需要密钥同步\nD: 加密速度快",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20445,
+            "name": "加密速度慢",
+            "isAnswer": 0
+          },
+          {
+            "id": 20446,
+            "name": "错误扩散和传播",
+            "isAnswer": 1
+          },
+          {
+            "id": 20447,
+            "name": "需要密钥同步",
+            "isAnswer": 1
+          },
+          {
+            "id": 20448,
+            "name": "加密速度快",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5980,
+        "mark": "Q05980",
+        "name": "2018年生效的新版《中华人民共和国标准化法》对()等不同管理级别上的标准做了更为清晰的界定。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书P149",
+        "options": "A: 国家标准\nB: 行业标准\nC: 团体标准\nD: 国际标准",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20449,
+            "name": "国家标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 20450,
+            "name": "行业标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 20451,
+            "name": "团体标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 20452,
+            "name": "国际标准",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5981,
+        "mark": "Q05981",
+        "name": "利用欧几里得算法求解1234mod4321与4321mod1234的乘法逆元 ()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: -1082\nB: 3239\nC: 1082\nD: 309",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20453,
+            "name": "-1082",
+            "isAnswer": 0
+          },
+          {
+            "id": 20454,
+            "name": "3239",
+            "isAnswer": 1
+          },
+          {
+            "id": 20455,
+            "name": "1082",
+            "isAnswer": 0
+          },
+          {
+            "id": 20456,
+            "name": "309",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5982,
+        "mark": "Q05982",
+        "name": "商用密码应用安全性测评机构能力要求包括()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "C错误在要求不小于200平方米",
+        "options": "A: 注册资金500万元以上\nB: 成立年限2年以上,从事信息安全系统相关工作年限一年以上\nC: 实验室清洁整齐,工作场地不小于150平方米\nD: 测评人员应签订正式合同的员工,具有本科以上学历和密码相关经验,且通过“商用密码应用性测评人员考核”的测评人员不少于10人",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20457,
+            "name": "注册资金500万元以上",
+            "isAnswer": 1
+          },
+          {
+            "id": 20458,
+            "name": "成立年限2年以上,从事信息安全系统相关工作年限一年以上",
+            "isAnswer": 1
+          },
+          {
+            "id": 20459,
+            "name": "实验室清洁整齐,工作场地不小于150平方米",
+            "isAnswer": 0
+          },
+          {
+            "id": 20460,
+            "name": "测评人员应签订正式合同的员工,具有本科以上学历和密码相关经验,且通过“商用密码应用性测评人员考核”的测评人员不少于10人",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5983,
+        "mark": "Q05983",
+        "name": "智能密码钥匙应用测评中,验证智能密码钥匙的口令长度可以是()个字符。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p270。见智能IC卡/智能密码钥匙应用测评验证智能密码钥匙的口令长度不小于6个字符,错误口令登录验证次数不大于10 次。",
+        "options": "A: 4\nB: 5\nC: 6\nD: 7",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20461,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 20462,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 20463,
+            "name": "6",
+            "isAnswer": 1
+          },
+          {
+            "id": 20464,
+            "name": "7",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5984,
+        "mark": "Q05984",
+        "name": "金融数据密码机在软/硬件组成上与服务器密码机基本类似,主要用于金融领域内的数据安全保护,提供PIN加密、PIN转加密、MAC产生、MAC校验、数据加解密、签名验证及密钥管理等金融业务相关功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书191。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20465,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20466,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5985,
+        "mark": "Q05985",
+        "name": "基础设施类标准:主要针对通用密码技术进行规范,包括:证书认证系统密码协议、数字证书格式、证书认证系统密码及相关安全技术等。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P145,基础设施类标准:主要针对密码基础措施进行规范,包括:证书认证系统密码协议、数字证书格式、证书认证系统密码及相关安全技术等。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20467,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20468,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5986,
+        "mark": "Q05986",
+        "name": "商用密码产品是指实现密码运算、密钥管理等密码相关功能的硬件、软件、固件或其他组合。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书P150",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20469,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20470,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5987,
+        "mark": "Q05987",
+        "name": "ECDSA签名算法里面,ESCDA处理的实际上是消息的哈希值,而不是消息本身。哈希函数是可选择的,但这个哈希函数必须是一个密码学安全的哈希函数。消息的哈希值需要截取一个固定的长度Ln,这个长度是由选择的哈希函数决定的。截取后的哈希值是一个整数,我们记为Z。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "Ln的长度是跟选择的椭圆曲线的G点的阶相等的。ECDSA签名算法里面,ESCDA处理的实际上是消息的哈希值,而不是消息本身。哈希函数是可选择的,但这个哈希函数必须是一个密码学安全的哈希函数。消息的哈希值需要截取一个固定的长度Ln,这个长度是n(子群的阶)的二进制位数。截取后的哈希值是一个整数,我们记为Z。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20471,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20472,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5988,
+        "mark": "Q05988",
+        "name": "密码杂凑算法对定长的信息进行压缩,输出定长的消息摘要或杂凑值()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码杂凑算法对任意长度的信息进行压缩,输出定长的消息摘要或杂凑值。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20473,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20474,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5989,
+        "mark": "Q05989",
+        "name": "密码模块安全____级的密码模块应有效防止电压、温度超出模块正常运行范围对密码模块安全性的破坏,能够通过环境失效测试EFT或具备环境失效保护EFP确保不会因环境异常而破坏模块的安全性。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码模块应有效防止电压、温度超出模块正常运行范围对密码模块安全性的破坏,能够通过环境失效测试EFT或具备环境失效保护EFP确保不会因环境异常而破坏模块的安全性。",
+        "options": "A: 一\nB: 二\nC: 三\nD: 四",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20475,
+            "name": "一",
+            "isAnswer": 0
+          },
+          {
+            "id": 20476,
+            "name": "二",
+            "isAnswer": 0
+          },
+          {
+            "id": 20477,
+            "name": "三",
+            "isAnswer": 1
+          },
+          {
+            "id": 20478,
+            "name": "四",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5990,
+        "mark": "Q05990",
+        "name": "()是信息系统密码应用的起点,它直接决定着信息系统的密码应用能否合规、正确、有效地部署实施。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》P240",
+        "options": "A: 密码应用方案设计\nB: 密码检测方案设计\nC: 密码管理方案设计\nD: 密码产品方案设计",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20479,
+            "name": "密码应用方案设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 20480,
+            "name": "密码检测方案设计",
+            "isAnswer": 0
+          },
+          {
+            "id": 20481,
+            "name": "密码管理方案设计",
+            "isAnswer": 0
+          },
+          {
+            "id": 20482,
+            "name": "密码产品方案设计",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5991,
+        "mark": "Q05991",
+        "name": "密码应用方案需依照______,结合信息系统的实际情况进行设计,并保证其具有总体性、科学性、完备性和可行性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材P240A",
+        "options": "A: 《信息系统密码应用基本要求》\nB: 《密码应用基本要求》\nC: 《信息系统基本要求》\nD: 《信息系统等级保护基本要求》",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20483,
+            "name": "《信息系统密码应用基本要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 20484,
+            "name": "《密码应用基本要求》",
+            "isAnswer": 0
+          },
+          {
+            "id": 20485,
+            "name": "《信息系统基本要求》",
+            "isAnswer": 0
+          },
+          {
+            "id": 20486,
+            "name": "《信息系统等级保护基本要求》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5992,
+        "mark": "Q05992",
+        "name": "SM4算法在进行密钥扩展过程中,总共会产生______轮密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 16\nB: 32\nC: 8\nD: 64",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20487,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 20488,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 20489,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 20490,
+            "name": "64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5993,
+        "mark": "Q05993",
+        "name": "维吉利亚密码是古典密码体制比较有代表性的一种密码,其密码体制采用的是()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《古典密码体制》",
+        "options": "A: 置换密码\nB: 单表代换密码\nC: 多表代换密码\nD: 序列密码",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20491,
+            "name": "置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 20492,
+            "name": "单表代换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 20493,
+            "name": "多表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 20494,
+            "name": "序列密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5994,
+        "mark": "Q05994",
+        "name": "下列几种加密方案是基于格理论的是()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《格理论》",
+        "options": "A: ECC\nB: RSA\nC: AES\nD: Regev",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20495,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 20496,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 20497,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 20498,
+            "name": "Regev",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5995,
+        "mark": "Q05995",
+        "name": "电子认证服务提供者应当制定、公布符合国家有关规定的电子认证业务规则,并向_____备案。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《电子认证服务》",
+        "options": "A: 工商行政管理部门\nB: 检察院\nC: 国务院信息产业主管部门\nD: 法院",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20499,
+            "name": "工商行政管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 20500,
+            "name": "检察院",
+            "isAnswer": 0
+          },
+          {
+            "id": 20501,
+            "name": "国务院信息产业主管部门",
+            "isAnswer": 1
+          },
+          {
+            "id": 20502,
+            "name": "法院",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5996,
+        "mark": "Q05996",
+        "name": "动态令牌认证系统是由()和密钥管理系统系统组成",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "教材P152",
+        "options": "A: 动态令牌\nB: 认证系统\nC: 认证网关\nD: 服务器密码机",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20503,
+            "name": "动态令牌",
+            "isAnswer": 0
+          },
+          {
+            "id": 20504,
+            "name": "认证系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 20505,
+            "name": "认证网关",
+            "isAnswer": 0
+          },
+          {
+            "id": 20506,
+            "name": "服务器密码机",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5997,
+        "mark": "Q05997",
+        "name": "金融数据密码机主要用于金融领域内的数据安全保护,提供的金融业务相关的功能有()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "其实金融数据密码机就是通用密码机为金融行业做定制化,那么通用密码机能具备的功能他都具备。金融数据密码机在软硬件组成上与服务器密码机基本类似,主要用于金融领域内的数据安全保护,提供PIN加密、PIN转加密、MAC产生、MAC校验、数据加解密、签名验证、及密钥管理等金融业务相关功能。金融数据密码机除用于金融行业实际业务外,还可以提供基本的密码运算服务,为通用业务提供密码计算服务,例如,电子商务行业数字签名的生成和验证,动态令牌、时间戳服务器的数字签名生成等.",
+        "options": "A: PIN加密,PIN转加密\nB: MAC产生,MAC校验\nC: 数据加解密,签名验证\nD: 密钥管理",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20507,
+            "name": "PIN加密,PIN转加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 20508,
+            "name": "MAC产生,MAC校验",
+            "isAnswer": 1
+          },
+          {
+            "id": 20509,
+            "name": "数据加解密,签名验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 20510,
+            "name": "密钥管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5998,
+        "mark": "Q05998",
+        "name": "以下哪些安全域是必选检测项目()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书p171。在密码模块检测中,除“物理安全”(对软件密码模块可选)和“其他攻击的缓解”两个安全域外,其他的安全域都是必选检测项目,不能只选部分安全域做检测。",
+        "options": "A: 密码模块规格\nB: 物理安全\nC: 运行环境\nD: 自测试",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20511,
+            "name": "密码模块规格",
+            "isAnswer": 1
+          },
+          {
+            "id": 20512,
+            "name": "物理安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 20513,
+            "name": "运行环境",
+            "isAnswer": 1
+          },
+          {
+            "id": 20514,
+            "name": "自测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5999,
+        "mark": "Q05999",
+        "name": "密码应用方案设计应遵循以下原则:()",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》P240",
+        "options": "A: 总体性原则\nB: 科学性原则\nC: 完备性原则\nD: 可行性原则",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20515,
+            "name": "总体性原则",
+            "isAnswer": 1
+          },
+          {
+            "id": 20516,
+            "name": "科学性原则",
+            "isAnswer": 1
+          },
+          {
+            "id": 20517,
+            "name": "完备性原则",
+            "isAnswer": 1
+          },
+          {
+            "id": 20518,
+            "name": "可行性原则",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6000,
+        "mark": "Q06000",
+        "name": "密码应用方案包括__。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "教材P241",
+        "options": "A: 密码应用解决方案\nB: 密码应用实施方案\nC: 密码应用应急处置方案\nD: 密码应用归档",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20519,
+            "name": "密码应用解决方案",
+            "isAnswer": 1
+          },
+          {
+            "id": 20520,
+            "name": "密码应用实施方案",
+            "isAnswer": 1
+          },
+          {
+            "id": 20521,
+            "name": "密码应用应急处置方案",
+            "isAnswer": 1
+          },
+          {
+            "id": 20522,
+            "name": "密码应用归档",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6001,
+        "mark": "Q06001",
+        "name": "信息安全的基本定义有很多,通用的CIA是指()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "信息安全的基本含义有多种定义,其中最为通用的定义是“CIA”,即信息安全的主要目标是保障信息的保密性(Confidentiality)、完整性(Integrity)和可用性(Availability)。",
+        "options": "A: 真实性\nB: 机密性\nC: 可用性\nD: 完整性",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20523,
+            "name": "真实性",
+            "isAnswer": 0
+          },
+          {
+            "id": 20524,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20525,
+            "name": "可用性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20526,
+            "name": "完整性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6002,
+        "mark": "Q06002",
+        "name": "以下()是分组密码的优点。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "分组密码的优缺点分别是,优点:明文信息良好的打散性;对插入的敏感性;不需要密钥同步;较强的适用性。缺点:加密速度慢;错误扩散和传播。",
+        "options": "A: 良好的扩散性\nB: 对插入的敏感程度高\nC: 不需要密钥同步\nD: 加密速度快",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20527,
+            "name": "良好的扩散性",
+            "isAnswer": 1
+          },
+          {
+            "id": 20528,
+            "name": "对插入的敏感程度高",
+            "isAnswer": 1
+          },
+          {
+            "id": 20529,
+            "name": "不需要密钥同步",
+            "isAnswer": 1
+          },
+          {
+            "id": 20530,
+            "name": "加密速度快",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6003,
+        "mark": "Q06003",
+        "name": "分组密码算法中,CTR模式具有下面哪些性质()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "题主要考察CTR模式的加解密过程以及性质,CTR模式通过将逐次累加的计数器值进行加密来生成密钥流。《密码法》需要注意的是,该模式下的消息长度可以不是分组长度的整数倍,即在加密前不需要进行填充操作。为保证每次每个分组的密钥流都是不同的,每次加密用到的计数器值都互不相同,即用同一个密钥加密不同消息,要保证一个计数器值只能用一次。CTR模式具有如下性质:①支持加密和解密并行计算,可事先生成密钥流,进行加密和解密准备。②只用到了分组密码算法的分组加密操作。③错误密文中的对应比特只会影响解密后明文中的对应比特,即错误不会传播",
+        "options": "A: 支持加密和解密并行计算,可事先生成密钥流,进行加密和解密准备\nB: 只用到分组密码算法的分组加密操作\nC: 错误密文中的对应比特只会影响解密后明文中的对应比特\nD: 消息长度可以不是分组长度的整数倍,即加密前不需要进行填充",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20531,
+            "name": "支持加密和解密并行计算,可事先生成密钥流,进行加密和解密准备",
+            "isAnswer": 1
+          },
+          {
+            "id": 20532,
+            "name": "只用到分组密码算法的分组加密操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 20533,
+            "name": "错误密文中的对应比特只会影响解密后明文中的对应比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 20534,
+            "name": "消息长度可以不是分组长度的整数倍,即加密前不需要进行填充",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6004,
+        "mark": "Q06004",
+        "name": "商用密码产品按功能可以划分为以下哪几类()?",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "白皮书教材P151",
+        "options": "A: 密码算法类\nB: 数据加解密类\nC: 认证鉴别类\nD: 证书管理类\nE: 密钥管理类\nF: 密码防伪类和综合类",
+        "answer": "ABCDEF",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20535,
+            "name": "密码算法类",
+            "isAnswer": 1
+          },
+          {
+            "id": 20536,
+            "name": "数据加解密类",
+            "isAnswer": 1
+          },
+          {
+            "id": 20537,
+            "name": "认证鉴别类",
+            "isAnswer": 1
+          },
+          {
+            "id": 20538,
+            "name": "证书管理类",
+            "isAnswer": 1
+          },
+          {
+            "id": 20539,
+            "name": "密钥管理类",
+            "isAnswer": 1
+          },
+          {
+            "id": 20540,
+            "name": "密码防伪类和综合类",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6005,
+        "mark": "Q06005",
+        "name": "采用密码技术实现的电子门禁系统应遵循GM/T0036-2014要求",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0036-2014的全称是采用非接触卡的门禁系统密码应用技术指南",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20541,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20542,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6006,
+        "mark": "Q06006",
+        "name": "一般而言,安全等级越高的密码模块,安全策略越复杂,即安全等级高的密码模块需要运行在安全的环境下。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书p169。安全等级越高的密码模块,安全策略越简单,即安全等级高的密码模块可以运行在相对不太安全的环境下。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20543,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20544,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6007,
+        "mark": "Q06007",
+        "name": "密码应用解决方案应符合内容全面、思路清晰、重点突出、资料翔实、数据可靠、方法正确等要求;密码应用实施方案应符合任务目标明晰、计划科学合理、配套措施完备等要求;密码应用应急处置方案应符合针对性强、安全事件识别准确、处置措施合理有效等要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》P241",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20545,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20546,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6008,
+        "mark": "Q06008",
+        "name": "商用密码应用方案设计是信息系统密码应用的起点,它直接决定着信息系统的密码应用能否合规、正确、有效地部署实施。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教材P240",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20547,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20548,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6009,
+        "mark": "Q06009",
+        "name": "在工作中为了效率更高,密钥可以交给他人使用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20549,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20550,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6010,
+        "mark": "Q06010",
+        "name": "C=KxMmod26的密钥空间大小为13。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "是对合密钥，密钥大小空间应为12",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20551,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20552,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6011,
+        "mark": "Q06011",
+        "name": "AES是Feistel结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "AES结构",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20553,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20554,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6012,
+        "mark": "Q06012",
+        "name": "密码法规定普通级密码不能加密国家秘密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码法",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20555,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 20556,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6013,
+        "mark": "Q06013",
+        "name": "密码算法类产品主要是指提供基础密码运算功能的产品,如密码芯片。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教材P151。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20557,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 20558,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6014,
+        "mark": "Q06014",
+        "name": "在IPSECVPN协议中,SM4分组密码算法的属性值是_____",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "Ipsec协议中,SM4的算法标识为129,某些老的产品是127.然后SM3是20.SM2是2.",
+        "options": "A: 128\nB: 20\nC: 129\nD: 2",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20559,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 20560,
+            "name": "20",
+            "isAnswer": 0
+          },
+          {
+            "id": 20561,
+            "name": "129",
+            "isAnswer": 1
+          },
+          {
+            "id": 20562,
+            "name": "2",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6015,
+        "mark": "Q06015",
+        "name": "2018年2月8日,GM/T0054-2018《信息系统密码应用基本要求》由国家密码管理局发布并实施。该标准由____组成",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "白皮书p243。见4.2.1标准介绍",
+        "options": "A: 9个正文章节和1个资料性附录\nB: 5个正文章节和2个资料性附录\nC: 5个正文章节和1个资料性附录\nD: 9个正文章节和2个资料性附录",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20563,
+            "name": "9个正文章节和1个资料性附录",
+            "isAnswer": 0
+          },
+          {
+            "id": 20564,
+            "name": "5个正文章节和2个资料性附录",
+            "isAnswer": 0
+          },
+          {
+            "id": 20565,
+            "name": "5个正文章节和1个资料性附录",
+            "isAnswer": 0
+          },
+          {
+            "id": 20566,
+            "name": "9个正文章节和2个资料性附录",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 6016,
+        "mark": "Q06016",
+        "name": "置换密码又叫()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《置换密码》。",
+        "options": "A: 代替密码\nB: 替换密码\nC: 换位密码\nD: 序列密码",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20567,
+            "name": "代替密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 20568,
+            "name": "替换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 20569,
+            "name": "换位密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 20570,
+            "name": "序列密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6017,
+        "mark": "Q06017",
+        "name": "从密码学的角度来看,凯撒加密法属于“_____”加密。()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《凯撒加密法》。",
+        "options": "A: 单字母表替换\nB: 单字母表代换\nC: 多字母表替换\nD: 多字母表代换",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20571,
+            "name": "单字母表替换",
+            "isAnswer": 0
+          },
+          {
+            "id": 20572,
+            "name": "单字母表代换",
+            "isAnswer": 1
+          },
+          {
+            "id": 20573,
+            "name": "多字母表替换",
+            "isAnswer": 0
+          },
+          {
+            "id": 20574,
+            "name": "多字母表代换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6018,
+        "mark": "Q06018",
+        "name": "对DES的三种主要攻击方法包括强力攻击、差分密码分析和()",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "DES算法。",
+        "options": "A: 字典攻击\nB: 穷尽密钥搜索攻击\nC: 线性密码分析\nD: 查表攻击",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 20575,
+            "name": "字典攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 20576,
+            "name": "穷尽密钥搜索攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 20577,
+            "name": "线性密码分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 20578,
+            "name": "查表攻击",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

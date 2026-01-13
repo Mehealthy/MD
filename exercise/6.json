@@ -1,0 +1,6329 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 1001,
+        "mark": "Q01001",
+        "name": "下列分组密码认证模式中，使用密钥最少的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "OMAC需要1个密钥、XCBC需要3个密钥，TMAC需要2个密钥，EMAC需要一个密钥和一个衍生密钥",
+        "options": "A: OMAC\nB: TMAC\nC: XCBC\nD: EMAC",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3487,
+            "name": "OMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3488,
+            "name": "TMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3489,
+            "name": "XCBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3490,
+            "name": "EMAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1002,
+        "mark": "Q01002",
+        "name": "底层采用SM4算法的生日界安全分组密码工作模式，抵抗密钥恢复攻击的强度接近于（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM4算法是对称分组密码算法，采用128位密钥和128位分组长度。生日攻击是一种密码分析攻击方法，目标是找到两个相同的加密或哈希值，从而破解密钥或进行其他攻击。生日攻击利用生日悖论的概念，即在大约2^(n/2)个尝试中，相同的随机函数输出值有较高的概率。对于128位的SM4算法，如果考虑生日攻击的强度，那么它的强度接近于2^64。这是因为128位密钥的生日攻击强度是2^(n/2)，即2^64。也就是说，对于SM4算法来说，需要进行2^64次操作才有可能找到两个相同的加密文或哈希值。",
+        "options": "A: 2^32\nB: 2^64\nC: 2^128\nD: 2^256",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3491,
+            "name": "2^32",
+            "isAnswer": 0
+          },
+          {
+            "id": 3492,
+            "name": "2^64",
+            "isAnswer": 1
+          },
+          {
+            "id": 3493,
+            "name": "2^128",
+            "isAnswer": 0
+          },
+          {
+            "id": 3494,
+            "name": "2^256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1003,
+        "mark": "Q01003",
+        "name": "采用SM4算法的CBC-MAC，其输出的标签无法支持（ ）比特长度。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "采用SM4算法的CBC-MAC是一种基于分组密码的消息认证码算法。在CBC-MAC中，使用SM4算法对消息进行处理，生成一个标签作为消息的认证码。SM4算法的分组长度为128位，而CBC-MAC的输出标签长度通常与分组长度相同。因此，对于采用SM4算法的CBC-MAC，其输出的标签长度不会大于128比特。",
+        "options": "A: 32\nB: 64\nC: 128\nD: 256",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3495,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 3496,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 3497,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 3498,
+            "name": "256",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1004,
+        "mark": "Q01004",
+        "name": "CTR是一种分组密码（ ）模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密\nB: 认证\nC: 认证加密\nD: 杂凑",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3499,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 3500,
+            "name": "认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 3501,
+            "name": "认证加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 3502,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1005,
+        "mark": "Q01005",
+        "name": "OFB是一种分组密码（ ）模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密\nB: 认证\nC: 认证加密\nD: 杂凑",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3503,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 3504,
+            "name": "认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 3505,
+            "name": "认证加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 3506,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1006,
+        "mark": "Q01006",
+        "name": "Enc-then-MAC是一种（ ）模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密\nB: 认证\nC: 认证加密\nD: 杂凑",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3507,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 3508,
+            "name": "认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 3509,
+            "name": "认证加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 3510,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "mark": "Q01007",
+        "name": "下列分组密码工作模式，能够保护数据完整性的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CTR\nB: OFB\nC: CBC-MAC\nD: ECB",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3511,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 3512,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3513,
+            "name": "CBC-MAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3514,
+            "name": "ECB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1008,
+        "mark": "Q01008",
+        "name": "下列分组密码工作模式，能够保护数据机密性的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: EMAC\nB: CMAC\nC: PMAC\nD: CTR",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3515,
+            "name": "EMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3516,
+            "name": "CMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3517,
+            "name": "PMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3518,
+            "name": "CTR",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1009,
+        "mark": "Q01009",
+        "name": "下列不属于对称密码体制的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组密码认证模式\nB: 分组密码加密模式\nC: 分组密码认证加密模式\nD: 数字签名",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3519,
+            "name": "分组密码认证模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3520,
+            "name": "分组密码加密模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3521,
+            "name": "分组密码认证加密模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3522,
+            "name": "数字签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1010,
+        "mark": "Q01010",
+        "name": "在量子攻击下，根据Grover算法，采用SM4的分组密码CTR模式抵抗密钥恢复攻击的强度大约是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM4的密钥长度为128位，因此，在量子攻击下，采用CTR模式的SM4抵抗密钥恢复攻击的强度大约是2^64。这是因为Grover算法能够在2^64次计算内找到一个128位密钥的最佳解。",
+        "options": "A: 2^32\nB: 2^64\nC: 2^96\nD: 2^128",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3523,
+            "name": "2^32",
+            "isAnswer": 0
+          },
+          {
+            "id": 3524,
+            "name": "2^64",
+            "isAnswer": 1
+          },
+          {
+            "id": 3525,
+            "name": "2^96",
+            "isAnswer": 0
+          },
+          {
+            "id": 3526,
+            "name": "2^128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1011,
+        "mark": "Q01011",
+        "name": "如果泄漏了CBC-MAC的链接值，会导致如下情况发生（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥被恢复\nB: CBC-MAC被伪造（消息、标签）\nC: 生成标签错误\nD: 无任何问题",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3527,
+            "name": "密钥被恢复",
+            "isAnswer": 0
+          },
+          {
+            "id": 3528,
+            "name": "CBC-MAC被伪造（消息、标签）",
+            "isAnswer": 1
+          },
+          {
+            "id": 3529,
+            "name": "生成标签错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 3530,
+            "name": "无任何问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1012,
+        "mark": "Q01012",
+        "name": "下列分组密码工作模式，能够保护数据机密性的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CTR\nB: OMAC\nC: GCM\nD: OFB",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3531,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3532,
+            "name": "OMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3533,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3534,
+            "name": "OFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1013,
+        "mark": "Q01013",
+        "name": "下列分组密码工作模式，能够保护数据完整性的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CTR\nB: OMAC\nC: GCM\nD: OFB",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3535,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 3536,
+            "name": "OMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3537,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3538,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "mark": "Q01014",
+        "name": "关于DES加密算法和AES加密算法的说法中错误的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: DES是一个分组算法，数据分组长度为64比特位\nB: AES是一个分组密码算法，数据分组长度为128比特位\nC: DES和AES均为对称密钥加密算法\nD: DES和AES密钥长度为128比特位（16字节）",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3539,
+            "name": "DES是一个分组算法，数据分组长度为64比特位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3540,
+            "name": "AES是一个分组密码算法，数据分组长度为128比特位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3541,
+            "name": "DES和AES均为对称密钥加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3542,
+            "name": "DES和AES密钥长度为128比特位（16字节）",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1015,
+        "mark": "Q01015",
+        "name": "SM4的解密和加密使用相同的算法， 只是将（）的使用次序反过来。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 明文\nB: 密文\nC: 轮密钥\nD: 密钥",
+        "answer": "C",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3543,
+            "name": "明文",
+            "isAnswer": 0
+          },
+          {
+            "id": 3544,
+            "name": "密文",
+            "isAnswer": 0
+          },
+          {
+            "id": 3545,
+            "name": "轮密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3546,
+            "name": "密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1016,
+        "mark": "Q01016",
+        "name": "DES算法密钥是64位，其中密钥有效位为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 32比特\nB: 56比特\nC: 64比特\nD: 128比特",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3547,
+            "name": "32比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3548,
+            "name": "56比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 3549,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3550,
+            "name": "128比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1017,
+        "mark": "Q01017",
+        "name": "下述（ ）密码算法是分组密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IDEA是块加密，与DES一样，IDEA也处理64位明文块。但是，其密钥更长，共128位。和DES一样，IDEA是可逆的，即可以用相同的算法加密和解密。\nA5算法是GSM 系统中要使用的序列密码加密算法之一，用于加密手机终端基站之间的传输的语音和数据，目前已被攻破。",
+        "options": "A: SHA-1\nB: A5\nC: IDEA\nD: RSA",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3551,
+            "name": "SHA-1",
+            "isAnswer": 0
+          },
+          {
+            "id": 3552,
+            "name": "A5",
+            "isAnswer": 0
+          },
+          {
+            "id": 3553,
+            "name": "IDEA",
+            "isAnswer": 1
+          },
+          {
+            "id": 3554,
+            "name": "RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1018,
+        "mark": "Q01018",
+        "name": "AES在整体结构上采用的是（ ）结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "高级加密标准(AES,Advanced Encryption tandard)为分组密码，明密文分组长度都是128位 (16字节8位)，密钥的长度可以使用128位、192位或256位。在设计上，AES末采用DES算法的Feistel结构，而是采用了SP结构。",
+        "options": "A: Square\nB: Feistel\nC: Sponge\nD: SP",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3555,
+            "name": "Square",
+            "isAnswer": 0
+          },
+          {
+            "id": 3556,
+            "name": "Feistel",
+            "isAnswer": 0
+          },
+          {
+            "id": 3557,
+            "name": "Sponge",
+            "isAnswer": 0
+          },
+          {
+            "id": 3558,
+            "name": "SP",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1019,
+        "mark": "Q01019",
+        "name": "下列分组密码工作模式中，加解密均支持并行计算的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "CTR 模式具有如下性质：\n① 支持加密和解密并行计算，可事先生成密钥流，进行加密和解密准备。\n② 只用到了分组密码算法的分组加密操作。\n③ 错误密文中的对应比特只会影响解密后明文中的对应比特，即错误不会传播",
+        "options": "A: CBC\nB: OFB\nC: CFB\nD: CTR",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3559,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3560,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3561,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3562,
+            "name": "CTR",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1020,
+        "mark": "Q01020",
+        "name": "GCM是一种分组密码（ ）模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密\nB: 认证\nC: 认证加密\nD: 杂凑",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3563,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 3564,
+            "name": "认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 3565,
+            "name": "认证加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 3566,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "mark": "Q01021",
+        "name": "某业务员发起了 “从A账户向B账户转账1亿元” 的转账请求数据并进行加密传输，攻击者将捕获的密文分组数据进行对调，将原转账请求内容改为了“从B账户向A账户转账1亿元”，以下加密模式可能会导致该问题发生的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CBC\nB: ECB\nC: CTR\nD: CFB",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3567,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3568,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3569,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 3570,
+            "name": "CFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1022,
+        "mark": "Q01022",
+        "name": "CCM是CTR工作模式和CBC-MAC消息鉴别码以（ ）的形式进行结合。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: MAC-then-Encrypt\nB: Encrypt-then-MAC\nC: Encrypt-and-MAC\nD: Hash-then-Encrypt",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3571,
+            "name": "MAC-then-Encrypt",
+            "isAnswer": 1
+          },
+          {
+            "id": 3572,
+            "name": "Encrypt-then-MAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3573,
+            "name": "Encrypt-and-MAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3574,
+            "name": "Hash-then-Encrypt",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1023,
+        "mark": "Q01023",
+        "name": "分组密码的短块加密方法主要有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "分组密码一次只能对一个固定长度的明文（密文）块进行加（解）密。当最后一次要处理的数据小于分组长度时，就要进行特殊处理。这里把长度小于分组长度的数据称为短块。短块因为不足一个分组，所以不能直接进行加解密，必须采用合适的技术手段解决短块加解密问题。比如，要加密33个字节，前面32个字节是16的整数倍，可以直接加密，剩下的1个字节就不能直接加密了，因为不足一个分组长度了。对于短块的处理，通常有3种技术方法：（1）填充技术填充技术就是用无用的数据填充短块，使之成为标准块（长度为一个分组的数据块）。填充的方式可以自定义，比如填0、填充的数据长度值、随机数等。严格来讲，为了确保加密强度，填充的数据应是随机数。但是收信者如何知道哪些数字是填充的呢？这就需要增加指示信息了，通常是用最后8位作为填充指示符，比如最后一个字节存放填充的数据的长度。值得注意的是，填充可能引起存储器溢出，因而可能不适合文件和数据块加密。填充加密后，密文长度就跟明文长度不一样了。（2）密文挪用技术这种技术不需要引入新数据，只需把短块和前面分组的部分密文组成一个分组后进行加密。密文挪用法也需要指示挪用位数的指示符，否则收信者不知道挪用了多少位，从而不能正确解密。密文挪用法的优点是不引起数据扩展，也就是密文长度同明文长度是一致的；缺点是控制稍复杂。（3）序列加密对于最后一块短块数据，直接使用密钥K与短块数据模2相加。序列加密技术的优点是简单，但是如果短块太短，则加密强度不高。",
+        "options": "A: 填充法\nB: 序列密码加密法\nC: 输出反馈模式\nD: 密文挪用技术",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3575,
+            "name": "填充法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3576,
+            "name": "序列密码加密法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3577,
+            "name": "输出反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3578,
+            "name": "密文挪用技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1024,
+        "mark": "Q01024",
+        "name": "DES 算法的主要缺点有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥比较短\nB: 存在弱密钥\nC: 算法为对称运算\nD: 存在互补对称性",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3579,
+            "name": "密钥比较短",
+            "isAnswer": 1
+          },
+          {
+            "id": 3580,
+            "name": "存在弱密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3581,
+            "name": "算法为对称运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 3582,
+            "name": "存在互补对称性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1025,
+        "mark": "Q01025",
+        "name": "以下（ ）是DES的工作模式。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: 非对称反馈模式\nD: OFB",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3583,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3584,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3585,
+            "name": "非对称反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3586,
+            "name": "OFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1026,
+        "mark": "Q01026",
+        "name": "以下算法属于分组密码算法的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "Blowfish算法是一个64位分组及可变密钥长度的对称密钥分组密码算法，\n类似于DES，IDEA算法也是一种数据块加密算法，\nRC4（来自Rivest Cipher 4的缩写）是一种流加密算法，密钥长度可变。\nRC5分组密码算法是1994由麻萨诸塞技术研究所的Ronald L. Rivest教授发明的，并由RSA实验室分析。它是参数可变的分组密码算法",
+        "options": "A: IDEA\nB: RC4\nC: Blowfish\nD: RC5",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3587,
+            "name": "IDEA",
+            "isAnswer": 1
+          },
+          {
+            "id": 3588,
+            "name": "RC4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3589,
+            "name": "Blowfish",
+            "isAnswer": 1
+          },
+          {
+            "id": 3590,
+            "name": "RC5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1027,
+        "mark": "Q01027",
+        "name": "以下关于分组密码正确说法的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SM4加密算法与密钥扩展算法都采用 32 轮非线性迭代结构 （非平衡 Feistel 结构）。 SPN 结构的代表算法 包括AES、Serpent 、韩国加密标准ARIA 等",
+        "options": "A: 分组密码的结构一般可以分为两种： Feistel网络结构和SP网络结构\nB: DES算法是Feistel结构的一个代表，AES算法、SM4算法是 SP结构的代表\nC: 分组密码由加密算法、解密算法和密钥扩展算法三部分组成\nD: Feistel网络解密过程与其加密过程实质是相同的，而SP网络密码可以更快的得到扩散，但加、解密过程通常不相似",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3591,
+            "name": "分组密码的结构一般可以分为两种： Feistel网络结构和SP网络结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 3592,
+            "name": "DES算法是Feistel结构的一个代表，AES算法、SM4算法是 SP结构的代表",
+            "isAnswer": 0
+          },
+          {
+            "id": 3593,
+            "name": "分组密码由加密算法、解密算法和密钥扩展算法三部分组成",
+            "isAnswer": 1
+          },
+          {
+            "id": 3594,
+            "name": "Feistel网络解密过程与其加密过程实质是相同的，而SP网络密码可以更快的得到扩散，但加、解密过程通常不相似",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "mark": "Q01028",
+        "name": "以下分组密码的工作模式类似于流密码的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CFB\nB: CBC\nC: CTR\nD: OFB",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3595,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3596,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3597,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3598,
+            "name": "OFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1029,
+        "mark": "Q01029",
+        "name": "CTR加密模式在使用中必须保证计数器的唯一性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "为保证每次每个分组的密钥流都是\n不同的，每次加密用到的计数器值都互不相同，即用同一个密钥加密不同消息，\n要保证一个计数器值只能用一次。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3599,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3600,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1030,
+        "mark": "Q01030",
+        "name": "计数器可以被认为是一种Nonce生成方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3601,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3602,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1031,
+        "mark": "Q01031",
+        "name": "简单地说，分组密码的SP结构就是顺序地执行两个或多个基本密码系统，使最后结果的密码强度高于每个密码系统的结果。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "分组密码的SP结构是指将两个或多个基本密码系统按顺序应用，以提高整体密码系统的强度。在SP结构中，数据会经过代换 (Substitution) 和置换 (Permutation) 等操作，以实现混淆和扩散的效果。代换操作通常使用非线性的S盒(Substitution Box) 来替换输入数据的一部分，以增加密码系统的非线性性质。置换操作则通过重新排列和重组数据，使得输入的每一位都能对最终输出产生影响，以增加密码系统的扩散性质。通过顺序地应用这些代换和置换操作，SP结构可以增强密码系统的安全性和抗攻击能力。每个基本密码系统的结果作为下一个密码系统的输入，使得整体密码系统的强度高于每个密码系统单独应用时的结果。因此，分组密码的SP结构可以提供更高的密码强度，以满足对安全性要求更高的应用场景。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3603,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3604,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1032,
+        "mark": "Q01032",
+        "name": "AES分组密码算法采用的总体结构类型为Feistel结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3605,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3606,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1033,
+        "mark": "Q01033",
+        "name": "三重DES算法的有效密钥长度为192位。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3607,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3608,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1034,
+        "mark": "Q01034",
+        "name": "对称密码体制的特征是加密密钥和解密密钥完全相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3609,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3610,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "mark": "Q01035",
+        "name": "序列密码的安全性主要基于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密算法\nB: 密钥序列生成算法\nC: 解密算法\nD: 鉴别方法",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3611,
+            "name": "加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3612,
+            "name": "密钥序列生成算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3613,
+            "name": "解密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3614,
+            "name": "鉴别方法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1036,
+        "mark": "Q01036",
+        "name": "初始状态为(00...0)的线性反馈移位寄存器初始状态是(  ) 。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "初始状态全为0，LFSR输出也全为0",
+        "options": "A: 不能确定\nB: 1\nC: 0\nD: 无穷大",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3615,
+            "name": "不能确定",
+            "isAnswer": 0
+          },
+          {
+            "id": 3616,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 3617,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 3618,
+            "name": "无穷大",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1037,
+        "mark": "Q01037",
+        "name": "初始状态为(11…1)的线性反馈移位寄存器输出序列的周期是(  )。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "LFSR的输出序列会在经过2^n - 1个时钟周期后重复。不同的LFSR结构和反馈多项式可能具有不同的周期长度。因此，在具体应用中，需要根据LFSR的参数来确定其周期长度。",
+        "options": "A: 不能确定\nB: 1\nC: 0\nD: 无穷大",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3619,
+            "name": "不能确定",
+            "isAnswer": 1
+          },
+          {
+            "id": 3620,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 3621,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 3622,
+            "name": "无穷大",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1038,
+        "mark": "Q01038",
+        "name": "ZUC-128算法是一个面向字的序列密码，密钥长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ZUC 算法密钥长度为 128 比特，由 128 比特种子密钥和 128 比特初始向量共同作用产生 32 比特位宽的密钥流。",
+        "options": "A: 64比特\nB: 128比特\nC: 256比特\nD: 1024比特",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3623,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3624,
+            "name": "128比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 3625,
+            "name": "256比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3626,
+            "name": "1024比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1039,
+        "mark": "Q01039",
+        "name": "ZUC-128算法是一个面向字的序列密码，初始向量的长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "和 128 比特初始向量共同作用产生 32 比特位宽的密钥流。",
+        "options": "A: 64比特\nB: 128比特\nC: 256比特\nD: 1024比特",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3627,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3628,
+            "name": "128比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 3629,
+            "name": "256比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3630,
+            "name": "1024比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1040,
+        "mark": "Q01040",
+        "name": "ZUC-128主算法一次输出的密钥流长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 32比特\nB: 64比特\nC: 128比特\nD: 256比特",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3631,
+            "name": "32比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 3632,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3633,
+            "name": "128比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 3634,
+            "name": "256比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1041,
+        "mark": "Q01041",
+        "name": "SM3密码杂凑函数的迭代结构是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3密码杂凑算法采用Merkle-Damgard结构，消息分组长度为512b，摘要长度256b。压缩函数状态256b，共64步操作步骤。",
+        "options": "A: Feistle迭代结构\nB: SP结构\nC: MD结构\nD: Sponge结构",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3635,
+            "name": "Feistle迭代结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 3636,
+            "name": "SP结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 3637,
+            "name": "MD结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 3638,
+            "name": "Sponge结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1042,
+        "mark": "Q01042",
+        "name": "SHA-3密码杂凑函数的结构是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "MD5、SHA-1、SHA-2 和我国的 SM3 都采用了 M-D 模型，SHA-3 采用的\n是海绵结构。",
+        "options": "A: Feistel结构\nB: SP结构\nC: MD结构\nD: Sponge结构",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3639,
+            "name": "Feistel结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 3640,
+            "name": "SP结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 3641,
+            "name": "MD结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 3642,
+            "name": "Sponge结构",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1043,
+        "mark": "Q01043",
+        "name": "线性移位反馈寄存器输出序列的周期与（）有关。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "移位寄存器的级数 初始状态 线性反馈逻辑",
+        "options": "A: 初始状态\nB: 初始状态唯一决定\nC: 结构常数\nD: 反馈函数",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3643,
+            "name": "初始状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 3644,
+            "name": "初始状态唯一决定",
+            "isAnswer": 0
+          },
+          {
+            "id": 3645,
+            "name": "结构常数",
+            "isAnswer": 1
+          },
+          {
+            "id": 3646,
+            "name": "反馈函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1044,
+        "mark": "Q01044",
+        "name": "ZUC算法是一个序列密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3647,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3648,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1045,
+        "mark": "Q01045",
+        "name": "ZUC算法是中国自主设计的密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3649,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3650,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1046,
+        "mark": "Q01046",
+        "name": "ZUC算法是一个基于字设计的序列密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "“ZUC算法是一个面向32位字设计的序列密码算法。 它需要一个128位的初始密钥和一个128位的初始 向量作为输入,输出一串32位字的密钥流。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3651,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3652,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1047,
+        "mark": "Q01047",
+        "name": "ZUC算法是一个自同步序列密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3653,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3654,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1048,
+        "mark": "Q01048",
+        "name": "ZUC算法的全称为祖冲之算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3655,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3656,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1049,
+        "mark": "Q01049",
+        "name": "ZUC算法LFSR部分可以产生素域上的m序列作为算法的源序列。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3657,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3658,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1050,
+        "mark": "Q01050",
+        "name": "ZUC算法的非线性函数F的设计借鉴了分组密码的设计思想。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3659,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3660,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1051,
+        "mark": "Q01051",
+        "name": "ZUC算法LFSR部分移位寄存器每个单元为32比特的字。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "根据GM/T 0001.1-2012中4.2.1，LFSR包括16个31比特寄存器单元变量。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3661,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3662,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1052,
+        "mark": "Q01052",
+        "name": "ZUC算法初始化过程中非线性函数F的输出直接参与到LFSR的反馈运算中。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "在ZUC算法的初始化过程中，非线性函数F的输出并不直接参与到LFSR（Linear Feedback Shift Register）的反馈运算中。初始化过程主要包括两个阶段：初始化密钥和伪随机序列的生成。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3663,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3664,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1053,
+        "mark": "Q01053",
+        "name": "ZUC算法非线性函数F部分两个线性变换L1和L2的矩阵均为MDS矩阵。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ZUC算法中的非线性函数F确实使用了两个线性变换L1和L2，这两个变换的矩阵都是MDS（Maximum Distance Separable）矩阵。MDS矩阵是一种特殊类型的方阵，它具有最大距离可分离性，即任意两列之间的汉明距离都最大化。这样设计的目的是增加算法的安全性和抗攻击性。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3665,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3666,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1054,
+        "mark": "Q01054",
+        "name": "ZUC算法非线性函数F部分仅使用3个S-盒。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "通过在非线性函数F中使用MDS矩阵作为线性变换的矩阵，可以提高算法的扩散性和抗线性攻击能力。MDS矩阵的特性使得变换后的输出具有良好的随机性和不可逆性，增强了算法的密码学强度。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3667,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3668,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1055,
+        "mark": "Q01055",
+        "name": "ZUC算法非线性函数F部分使用的S-盒其中之一基于有限域逆函数构造，与AES算法的S-盒类似。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3669,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3670,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1056,
+        "mark": "Q01056",
+        "name": "ZUC算法是一个分组密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "序列密码",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3671,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3672,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1057,
+        "mark": "Q01057",
+        "name": "ZUC算法2016年被发布为国家标准。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3673,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3674,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1058,
+        "mark": "Q01058",
+        "name": "ZUC算法LFSR部分使用环上LFSR，因而实现代价较高。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ZUC的LFSR是基于素域的",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3675,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3676,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1059,
+        "mark": "Q01059",
+        "name": "ZUC算法比特重组层BR抽取的4个32比特字全部参与于非线性函数F的运算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ZUC算法的非线性函数F的运算过程中，并不是所有的4个32比特字都参与运算。在ZUC算法中，非线性函数F的运算过程中，只有部分比特字参与运算，具体是根据算法设计和参数选择来确定的。因此，不是全部4个32比特字都参与非线性函数F的运算",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3677,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3678,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1060,
+        "mark": "Q01060",
+        "name": "ZUC算法是一个同步序列密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ZUC算法是一个基于字设计的同步序列密码算法",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3679,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3680,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1061,
+        "mark": "Q01061",
+        "name": "ZUC算法密钥产生阶段非线性函数F的运算结果直接作为密钥流输出。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥生成阶段，F函数的输出要再经过一次异或才作为密钥流输出",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3681,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3682,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1062,
+        "mark": "Q01062",
+        "name": "以ZUC算法为核心的128EIA-3算法为MAC算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GB-T33133.3-2021祖冲之序列密码算法完整性算法，文件中有 ",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3683,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3684,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1063,
+        "mark": "Q01063",
+        "name": "ZUC算法非线性函数F部分使用的S-盒均具有较低代数免疫度，严重影响算法的安全性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3685,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3686,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1064,
+        "mark": "Q01064",
+        "name": "ZUC算法非线性函数F部分两个线性变换L1和L2的设计使用了右循环移位运算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3687,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3688,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1065,
+        "mark": "Q01065",
+        "name": "ZUC算法密钥流产生阶段每一拍产生31比特长的密钥流。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "32比特",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3689,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3690,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1066,
+        "mark": "Q01066",
+        "name": "ZUC算法存在碰撞型弱密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3691,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3692,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1067,
+        "mark": "Q01067",
+        "name": "ZUC算法在整体结构上与Grain128算法类似。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3693,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3694,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1068,
+        "mark": "Q01068",
+        "name": "ZUC算法在整体结构上与SNOW3G算法类似。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3695,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3696,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1069,
+        "mark": "Q01069",
+        "name": "ZUC算法非线性函数F部分两个记忆单元的长度均为31比特。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "为32比特",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3697,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3698,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1070,
+        "mark": "Q01070",
+        "name": "ZUC算法密钥载入时需要使用16个15比特长的常数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3699,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3700,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1071,
+        "mark": "Q01071",
+        "name": "ZUC算法LFSR部分产生的二元序列具有很低的线性复杂度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ZUC 算法的 LFSR 设计首次采用素域 GF(231 - 1) 的 m 序列。该类序列周期长、统计特性好，且在特征为 2 的有限域上是非线性的，其具有线性结构弱、比特关系符合率低等优点。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3701,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3702,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1072,
+        "mark": "Q01072",
+        "name": "ZUC算法LFSR部分产生的二元序列具有较大周期。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ZUC 算法的 LFSR 设计首次采用素域 GF(231 - 1) 的 m 序列。该类序列周期长、统计特性好，且在特征为 2 的有限域上是非线性的，其具有线性结构弱、比特关系符合率低等优点。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3703,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3704,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1073,
+        "mark": "Q01073",
+        "name": "以下属于序列密码算法的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "RC5和RC6都是分组密码",
+        "options": "A: ZUC\nB: RC5\nC: RC6\nD: RC4",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3705,
+            "name": "ZUC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3706,
+            "name": "RC5",
+            "isAnswer": 0
+          },
+          {
+            "id": 3707,
+            "name": "RC6",
+            "isAnswer": 0
+          },
+          {
+            "id": 3708,
+            "name": "RC4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1074,
+        "mark": "Q01074",
+        "name": "ZUC算法是中国国家密码管理局发布的一种流密码算法，是中国的国家密码标准之一。ZUC算法的驱动部分采用了带进位的线性反馈移位寄存器。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "LFSR（线性反馈移位寄存器）不带进位；在LFSR的结果中，多项式中的\"+\"都是模2加，就是异或运算，所以是没有进位的概念；",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3709,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3710,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1075,
+        "mark": "Q01075",
+        "name": "ZUC算法初始化轮数为32。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3711,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3712,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1076,
+        "mark": "Q01076",
+        "name": "ZUC算法密钥载入时两个记忆单元的值均设置为0。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3713,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3714,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1077,
+        "mark": "Q01077",
+        "name": "ZUC算法比特重组BR层主要使用了右移位操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "LFSR使用了右移一位的操作",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3715,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3716,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1078,
+        "mark": "Q01078",
+        "name": "ZUC-128算法的密钥长度为128比特，IV值长度也为128比特。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ki和iv都是8比特",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3717,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3718,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1079,
+        "mark": "Q01079",
+        "name": "以ZUC算法为核心算法的保密性和完整性算法在（ ）年成为3GPP LTE标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "2011年9月，ZUC算法正式通过3GPP SA全会通过。",
+        "options": "A: 2009\nB: 2010\nC: 2011\nD: 2012",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3719,
+            "name": "2009",
+            "isAnswer": 0
+          },
+          {
+            "id": 3720,
+            "name": "2010",
+            "isAnswer": 0
+          },
+          {
+            "id": 3721,
+            "name": "2011",
+            "isAnswer": 1
+          },
+          {
+            "id": 3722,
+            "name": "2012",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1080,
+        "mark": "Q01080",
+        "name": "ZUC算法是一个（ ）密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组\nB: 序列\nC: 公钥\nD: 杂凑",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3723,
+            "name": "分组",
+            "isAnswer": 0
+          },
+          {
+            "id": 3724,
+            "name": "序列",
+            "isAnswer": 1
+          },
+          {
+            "id": 3725,
+            "name": "公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 3726,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1081,
+        "mark": "Q01081",
+        "name": "ZUC算法的LFSR部分采用（ ）产生算法的源序列。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 线性移位寄存器\nB: 带进位反馈移位寄存器\nC: 非线性反馈移位寄存器\nD: T-函数",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3727,
+            "name": "线性移位寄存器",
+            "isAnswer": 1
+          },
+          {
+            "id": 3728,
+            "name": "带进位反馈移位寄存器",
+            "isAnswer": 0
+          },
+          {
+            "id": 3729,
+            "name": "非线性反馈移位寄存器",
+            "isAnswer": 0
+          },
+          {
+            "id": 3730,
+            "name": "T-函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1082,
+        "mark": "Q01082",
+        "name": "ZUC算法的LFSR部分中移位寄存器总长度为（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "有16个31比特的寄存器组成。",
+        "options": "A: 480\nB: 496\nC: 512\nD: 528",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3731,
+            "name": "480",
+            "isAnswer": 0
+          },
+          {
+            "id": 3732,
+            "name": "496",
+            "isAnswer": 1
+          },
+          {
+            "id": 3733,
+            "name": "512",
+            "isAnswer": 0
+          },
+          {
+            "id": 3734,
+            "name": "528",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1083,
+        "mark": "Q01083",
+        "name": "ZUC算法比特重组部分从寄存器单元抽取（ ）比特供非线性函数和密钥导出函数使用。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "中层的比特重组从LFSR的寄存器单元中抽取128比特组成4个32比特字X0、X1、X2、X3。中层的比特重组从LFSR的寄存器单元中抽取128比特组成4个32比特字X0、X1、X2、X3。",
+        "options": "A: 64\nB: 128\nC: 192\nD: 256",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3735,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 3736,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 3737,
+            "name": "192",
+            "isAnswer": 0
+          },
+          {
+            "id": 3738,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1084,
+        "mark": "Q01084",
+        "name": "ZUC算法密钥流产生阶段每一拍产生（ ）比特长的密钥流。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "生成密钥流时， zuc算法采用 1 28 比特的初始密钥和 1 28 比特的 IV作为输入参数，共同决定 LFSR 里寄存器的初始状态。随着电路时钟的变化， LFSR 的状态被比特重组之后输入非线性函数 F，每一拍时钟输出一个 32 比特的密钥流 Z。随后，密钥流与明文按位异或生成密文。生成密钥流时， zuc算法采用 1 28 比特的初始密钥和 1 28 比特的 IV作为输入参数，共同决定 LFSR 里寄存器的初始状态。随着电路时钟的变化， LFSR 的状态被比特重组之后输入非线性函数 F，每一拍时钟输出一个 32 比特的密钥流 Z。随后，密钥流与明文按位异或生成密文。",
+        "options": "A: 1\nB: 8\nC: 16\nD: 32",
+        "answer": "D",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3739,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 3740,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3741,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3742,
+            "name": "32",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1085,
+        "mark": "Q01085",
+        "name": "ZUC算法LFSR部分产生二元源序列的周期约为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "m序列是最长线性反馈移位寄存器序列的简称。它是由带线性反馈的移存器产生的周期最长的序列。一般来说，在二元域上，一个n级线性反馈移存器可能产生的最长周期等于(2n -1)。这里的LFSR是在有限域GF（231-1）上定义的，因此，其输出的m序列的周期为(231-1)16-1，约等于2496，这是相当大的。",
+        "options": "A: 2^{128}\nB: 2^{256}\nC: 2^{496}\nD: 2^{512}",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3743,
+            "name": "2^{128}",
+            "isAnswer": 0
+          },
+          {
+            "id": 3744,
+            "name": "2^{256}",
+            "isAnswer": 0
+          },
+          {
+            "id": 3745,
+            "name": "2^{496}",
+            "isAnswer": 1
+          },
+          {
+            "id": 3746,
+            "name": "2^{512}",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1086,
+        "mark": "Q01086",
+        "name": "ZUC算法LFSR部分由16个（ ）比特的字单元变量构成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 16\nC: 32\nD: 31",
+        "answer": "D",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3747,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3748,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3749,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 3750,
+            "name": "31",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1087,
+        "mark": "Q01087",
+        "name": "ZUC算法的非线性函数F没有采用（ ）运算。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》P35，异或、循环移位、模2^{32}的加法运算",
+        "options": "A: 模2^{31}-1的加法\nB: 模2^{32}的加法\nC: 比特级异或\nD: 左循环移位",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3751,
+            "name": "模2^{31}-1的加法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3752,
+            "name": "模2^{32}的加法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3753,
+            "name": "比特级异或",
+            "isAnswer": 0
+          },
+          {
+            "id": 3754,
+            "name": "左循环移位",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1088,
+        "mark": "Q01088",
+        "name": "ZUC算法的非线性函数F的设计采用了4个（ ）比特的S盒。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4×4\nB: 8×8\nC: 16×16\nD: 32×32",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3755,
+            "name": "4×4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3756,
+            "name": "8×8",
+            "isAnswer": 1
+          },
+          {
+            "id": 3757,
+            "name": "16×16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3758,
+            "name": "32×32",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1089,
+        "mark": "Q01089",
+        "name": "ZUC算法非线性函数F部分包含2个（ ）比特的记忆单元。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 16\nC: 32\nD: 64",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3759,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3760,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3761,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 3762,
+            "name": "64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1090,
+        "mark": "Q01090",
+        "name": "ZUC算法驱动部分的设计使用了模（ ）的环上的LFSR。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《GB/T33133.1-2016祖冲之序列密码算法》第1部分：算法描述。5.2.2",
+        "options": "A: 2^{31}\nB: 2^{31}-1\nC: 2^{32}\nD: 2^{32}-1",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3763,
+            "name": "2^{31}",
+            "isAnswer": 0
+          },
+          {
+            "id": 3764,
+            "name": "2^{31}-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 3765,
+            "name": "2^{32}",
+            "isAnswer": 0
+          },
+          {
+            "id": 3766,
+            "name": "2^{32}-1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1091,
+        "mark": "Q01091",
+        "name": "ZUC算法密钥载入时两个记忆单元的值设置为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 全1比特串\nB: 全0比特串\nC: 随机比特串\nD: 种子密钥",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3767,
+            "name": "全1比特串",
+            "isAnswer": 0
+          },
+          {
+            "id": 3768,
+            "name": "全0比特串",
+            "isAnswer": 1
+          },
+          {
+            "id": 3769,
+            "name": "随机比特串",
+            "isAnswer": 0
+          },
+          {
+            "id": 3770,
+            "name": "种子密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1092,
+        "mark": "Q01092",
+        "name": "ZUC算法初始化轮数为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 65\nB: 64\nC: 35\nD: 32",
+        "answer": "D",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3771,
+            "name": "65",
+            "isAnswer": 0
+          },
+          {
+            "id": 3772,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 3773,
+            "name": "35",
+            "isAnswer": 0
+          },
+          {
+            "id": 3774,
+            "name": "32",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1093,
+        "mark": "Q01093",
+        "name": "ZUC算法初始化过程中非线性函数F的输出需要（ ）参与到LFSR的反馈运算中。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "LFSR包括16个31比特寄存器单元s0s15~。LFSR的运行模式有两种：初始化模式和工作模式。",
+        "options": "A: 左移一位\nB: 右移一位\nC: 循环左移一位\nD: 循环右移一位",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3775,
+            "name": "左移一位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3776,
+            "name": "右移一位",
+            "isAnswer": 1
+          },
+          {
+            "id": 3777,
+            "name": "循环左移一位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3778,
+            "name": "循环右移一位",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1094,
+        "mark": "Q01094",
+        "name": "ZUC算法在（ ）年被发布为国家标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "初始化模式下，LFSR接收一个31比特字u，u由非线性函数F的32比特输出W舍弃最低位（右移一位）得到。",
+        "options": "A: 2009\nB: 2011\nC: 2012\nD: 2016",
+        "answer": "D",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3779,
+            "name": "2009",
+            "isAnswer": 0
+          },
+          {
+            "id": 3780,
+            "name": "2011",
+            "isAnswer": 0
+          },
+          {
+            "id": 3781,
+            "name": "2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 3782,
+            "name": "2016",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1095,
+        "mark": "Q01095",
+        "name": "ZUC算法非线性函数F部分共使用（ ）个8比特S-盒。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2\nB: 4\nC: 6\nD: 8",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3783,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 3784,
+            "name": "4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3785,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 3786,
+            "name": "8",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1096,
+        "mark": "Q01096",
+        "name": "以ZUC算法为核心的128EEA-3算法为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 保密性算法\nB: 公钥算法\nC: 完整性算法\nD: 签名算法",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3787,
+            "name": "保密性算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3788,
+            "name": "公钥算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3789,
+            "name": "完整性算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3790,
+            "name": "签名算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1097,
+        "mark": "Q01097",
+        "name": "以ZUC算法为核心的128EIA-3算法为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 保密性算法\nB: 公钥算法\nC: 完整性算法\nD: 签名算法",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3791,
+            "name": "保密性算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3792,
+            "name": "公钥算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3793,
+            "name": "完整性算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3794,
+            "name": "签名算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1098,
+        "mark": "Q01098",
+        "name": "ZUC算法在（ ）年被发布为国家密码行业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2009\nB: 2011\nC: 2012\nD: 2016",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3795,
+            "name": "2009",
+            "isAnswer": 0
+          },
+          {
+            "id": 3796,
+            "name": "2011",
+            "isAnswer": 0
+          },
+          {
+            "id": 3797,
+            "name": "2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 3798,
+            "name": "2016",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1099,
+        "mark": "Q01099",
+        "name": "ZUC算法驱动部分LFSR反馈系数不包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《GB/T33133.1-2016祖冲之序列密码算法》第1部分：算法描述。5.1图1 无2^{12}。在ZUC算法中，驱动部分使用了3个线性反馈移位寄存器（LFSR）进行密钥流生成。其中，反馈系数决定了每个LFSR的运行方式。根据ZUC算法的规范，LFSR1使用2^{15}、LFSR2使用2^{17}、LFSR3使用2^{21}作为反馈系数。",
+        "options": "A: 2^{12}\nB: 2^{15}\nC: 2^{17}\nD: 2^{21}",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3799,
+            "name": "2^{12}",
+            "isAnswer": 1
+          },
+          {
+            "id": 3800,
+            "name": "2^{15}",
+            "isAnswer": 0
+          },
+          {
+            "id": 3801,
+            "name": "2^{17}",
+            "isAnswer": 0
+          },
+          {
+            "id": 3802,
+            "name": "2^{21}",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1100,
+        "mark": "Q01100",
+        "name": "ZUC算法驱动部分LFSR的抽头位置不包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: s15\nB: s10\nC: s7\nD: s0",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3803,
+            "name": "s15",
+            "isAnswer": 0
+          },
+          {
+            "id": 3804,
+            "name": "s10",
+            "isAnswer": 0
+          },
+          {
+            "id": 3805,
+            "name": "s7",
+            "isAnswer": 1
+          },
+          {
+            "id": 3806,
+            "name": "s0",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1101,
+        "mark": "Q01101",
+        "name": "ZUC算法比特重组BR层从上层LFSR寄存器单元抽取位置不包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: s0\nB: s5\nC: s9\nD: s12",
+        "answer": "D",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3807,
+            "name": "s0",
+            "isAnswer": 0
+          },
+          {
+            "id": 3808,
+            "name": "s5",
+            "isAnswer": 0
+          },
+          {
+            "id": 3809,
+            "name": "s9",
+            "isAnswer": 0
+          },
+          {
+            "id": 3810,
+            "name": "s12",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1102,
+        "mark": "Q01102",
+        "name": "ZUC算法比特重组BR层主要使用了软件实现友好的（ ）操作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "算法里是拼接，题目里说的是软件实现友好的XX，软件实现一般异或比较方便",
+        "options": "A: 比特级异或\nB: 字符串连接\nC: 比特级AND\nD: 比特级OR",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3811,
+            "name": "比特级异或",
+            "isAnswer": 1
+          },
+          {
+            "id": 3812,
+            "name": "字符串连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 3813,
+            "name": "比特级AND",
+            "isAnswer": 0
+          },
+          {
+            "id": 3814,
+            "name": "比特级OR",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1103,
+        "mark": "Q01103",
+        "name": "ZUC算法非线性函数F部分使用的两个线性变换 L1，L2的设计与（ ）算法线性扩散层的设计思想相同/类似。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM4\nB: AES\nC: PRESENT\nD: PRINCE",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3815,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3816,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3817,
+            "name": "PRESENT",
+            "isAnswer": 0
+          },
+          {
+            "id": 3818,
+            "name": "PRINCE",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1104,
+        "mark": "Q01104",
+        "name": "ZUC算法非线性函数F部分包含（ ）个记忆单元。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2\nB: 4\nC: 6\nD: 8",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3819,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 3820,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3821,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 3822,
+            "name": "8",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1105,
+        "mark": "Q01105",
+        "name": "ZUC算法密钥载入过程中除了装入种子密钥，还要使用（ ）个设定的15比特常数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 12\nC: 16\nD: 20",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3823,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3824,
+            "name": "12",
+            "isAnswer": 0
+          },
+          {
+            "id": 3825,
+            "name": "16",
+            "isAnswer": 1
+          },
+          {
+            "id": 3826,
+            "name": "20",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1106,
+        "mark": "Q01106",
+        "name": "ZUC算法非线性函数F部分所使用的S盒之一与（）算法的S盒仿射等价。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: PRINCE\nB: AES\nC: DES\nD: PRESENT",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3827,
+            "name": "PRINCE",
+            "isAnswer": 0
+          },
+          {
+            "id": 3828,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 3829,
+            "name": "DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3830,
+            "name": "PRESENT",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1107,
+        "mark": "Q01107",
+        "name": "ZUC算法非线性函数F部分使用的两个线性变换 L1，L2的设计采用了（ ）运算。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 右循环移位\nB: 左循环移位\nC: 比特串联结\nD: 有限域乘法",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3831,
+            "name": "右循环移位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3832,
+            "name": "左循环移位",
+            "isAnswer": 1
+          },
+          {
+            "id": 3833,
+            "name": "比特串联结",
+            "isAnswer": 0
+          },
+          {
+            "id": 3834,
+            "name": "有限域乘法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1108,
+        "mark": "Q01108",
+        "name": "ZUC算法非线性函数F部分输入、输出长度分别为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》P35",
+        "options": "A: 96， 96\nB: 96， 64\nC: 96， 32\nD: 32， 32",
+        "answer": "C",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3835,
+            "name": "96， 96",
+            "isAnswer": 0
+          },
+          {
+            "id": 3836,
+            "name": "96， 64",
+            "isAnswer": 0
+          },
+          {
+            "id": 3837,
+            "name": "96， 32",
+            "isAnswer": 1
+          },
+          {
+            "id": 3838,
+            "name": "32， 32",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1109,
+        "mark": "Q01109",
+        "name": "以ZUC算法为核心，成为3GPP LTE标准的算法为（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》P35",
+        "options": "A: 128EEA-3\nB: 128EIA-3\nC: 128UEA-3\nD: 128UIA-3",
+        "answer": "AB",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3839,
+            "name": "128EEA-3",
+            "isAnswer": 1
+          },
+          {
+            "id": 3840,
+            "name": "128EIA-3",
+            "isAnswer": 1
+          },
+          {
+            "id": 3841,
+            "name": "128UEA-3",
+            "isAnswer": 0
+          },
+          {
+            "id": 3842,
+            "name": "128UIA-3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1110,
+        "mark": "Q01110",
+        "name": "3GPP LTE算法标准的3个核心算法为（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》P35",
+        "options": "A: ZUC\nB: DES\nC: AES\nD: SNOW 3G",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3843,
+            "name": "ZUC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3844,
+            "name": "DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3845,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 3846,
+            "name": "SNOW 3G",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1111,
+        "mark": "Q01111",
+        "name": "ZUC算法结构的核心部分包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: LFSR\nB: 比特重组BR\nC: 非线性函数F\nD: Feistel网络",
+        "answer": "ABC",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3847,
+            "name": "LFSR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3848,
+            "name": "比特重组BR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3849,
+            "name": "非线性函数F",
+            "isAnswer": 1
+          },
+          {
+            "id": 3850,
+            "name": "Feistel网络",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1112,
+        "mark": "Q01112",
+        "name": "ZUC算法中使用到的运算包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 模2^{31}-1的加法\nB: 模2^{32}的加法\nC: 右循环移位\nD: 左循环移位",
+        "answer": "ABD",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3851,
+            "name": "模2^{31}-1的加法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3852,
+            "name": "模2^{32}的加法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3853,
+            "name": "右循环移位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3854,
+            "name": "左循环移位",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1113,
+        "mark": "Q01113",
+        "name": "ZUC算法非线性函数F部分使用的非线性运算包括（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》P36，非线性函数F从中层的BR接收3个字作为输入，经过内部的异或、循环位移和2^{32}的加法运算。",
+        "options": "A: S-盒变换\nB: 模2^{32}的加法\nC: 模2^{31}-1的加法\nD: 比特串异或运算",
+        "answer": "AB",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3855,
+            "name": "S-盒变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 3856,
+            "name": "模2^{32}的加法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3857,
+            "name": "模2^{31}-1的加法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3858,
+            "name": "比特串异或运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1114,
+        "mark": "Q01114",
+        "name": "ZUC算法非线性函数F部分使用的两个线性变换 L1，L2采用（ ）运算设计，降低了实现代价。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 右循环移位\nB: 左循环移位\nC: 比特串异或运算\nD: 有限域乘法",
+        "answer": "BC",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3859,
+            "name": "右循环移位",
+            "isAnswer": 0
+          },
+          {
+            "id": 3860,
+            "name": "左循环移位",
+            "isAnswer": 1
+          },
+          {
+            "id": 3861,
+            "name": "比特串异或运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 3862,
+            "name": "有限域乘法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1115,
+        "mark": "Q01115",
+        "name": "ZUC算法密钥装载时LFSR中需要装入（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 种子密钥\nB: 初始向量\nC: 16个15比特常数\nD: 15个15比特常数",
+        "answer": "ABC",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3863,
+            "name": "种子密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3864,
+            "name": "初始向量",
+            "isAnswer": 1
+          },
+          {
+            "id": 3865,
+            "name": "16个15比特常数",
+            "isAnswer": 1
+          },
+          {
+            "id": 3866,
+            "name": "15个15比特常数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1116,
+        "mark": "Q01116",
+        "name": "关于ZUC算法初始化过程描述正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 迭代64轮\nB: 初始化完成后直接输出密钥流\nC: 迭代32轮\nD: 非线性函数的输出会参与LFSR的反馈运算",
+        "answer": "CD",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3867,
+            "name": "迭代64轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 3868,
+            "name": "初始化完成后直接输出密钥流",
+            "isAnswer": 0
+          },
+          {
+            "id": 3869,
+            "name": "迭代32轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 3870,
+            "name": "非线性函数的输出会参与LFSR的反馈运算",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1117,
+        "mark": "Q01117",
+        "name": "关于ZUC算法非线性函数F部分使用S盒描述正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在GM T 0001.1-2012祖冲之序列密码算法：第1部分：算法描述中找到“非线性函数F”部分，S为32比特的盒变换，在到附录A中找出定义：32比特S盒由4个8X8的S和并置而成。答案B：采用8比特S盒，D：使用4个S盒。",
+        "options": "A: 仅使用2个S盒\nB: 采用8比特S盒\nC: 采用4比特S盒\nD: 使用4个S盒",
+        "answer": "BD",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3871,
+            "name": "仅使用2个S盒",
+            "isAnswer": 0
+          },
+          {
+            "id": 3872,
+            "name": "采用8比特S盒",
+            "isAnswer": 1
+          },
+          {
+            "id": 3873,
+            "name": "采用4比特S盒",
+            "isAnswer": 0
+          },
+          {
+            "id": 3874,
+            "name": "使用4个S盒",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1118,
+        "mark": "Q01118",
+        "name": "关于ZUC算法描述正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A:3GPP标准ZUC为核心的128-EEA3和128-EIA3，美国的AES，欧洲SNOW 3G\nBCD：ZUC算法在设计中引入了素数域运算、比特重组、最优扩散的线性变换等先进理念和技术，体现了序列密码设计上的发展趋势。通过对其三层结构的综合运用，ZUC算法具有很高的理论安全性，能够有效抵抗目前己知的攻击方法，具有较高的安全冗余，并且算法速度快，软/硬件实现性能都比较好。\n白皮书P37页",
+        "options": "A: 3GPP LTE唯一标准\nB: 基于素域上的LFSR设计\nC: 算法结构新颖\nD: 算法软硬件实现性能良好",
+        "answer": "BCD",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 3875,
+            "name": "3GPP LTE唯一标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 3876,
+            "name": "基于素域上的LFSR设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 3877,
+            "name": "算法结构新颖",
+            "isAnswer": 1
+          },
+          {
+            "id": 3878,
+            "name": "算法软硬件实现性能良好",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1119,
+        "mark": "Q01119",
+        "name": "流密码的强度主要取决于密钥流生成器的设计。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3879,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3880,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1120,
+        "mark": "Q01120",
+        "name": "一个同步流密码具有很高的密码强度主要取决于（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥流生成器的设计\nB: 密钥长度\nC: 明文长度\nD: 密钥复杂度",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3881,
+            "name": "密钥流生成器的设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 3882,
+            "name": "密钥长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 3883,
+            "name": "明文长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 3884,
+            "name": "密钥复杂度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1121,
+        "mark": "Q01121",
+        "name": "序列密码也称为（ ），它是对称密码算法的一种。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 非对称密码\nB: 公钥密码\nC: 流密码\nD: 古典密码",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3885,
+            "name": "非对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 3886,
+            "name": "公钥密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 3887,
+            "name": "流密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 3888,
+            "name": "古典密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1122,
+        "mark": "Q01122",
+        "name": "如果序列密码所使用的是真正随机方式的、与消息流长度相同的密钥流，则此时的序列密码就是（ ）密码体制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称\nB: 非对称\nC: 古典\nD: 一次一密",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3889,
+            "name": "对称",
+            "isAnswer": 0
+          },
+          {
+            "id": 3890,
+            "name": "非对称",
+            "isAnswer": 0
+          },
+          {
+            "id": 3891,
+            "name": "古典",
+            "isAnswer": 0
+          },
+          {
+            "id": 3892,
+            "name": "一次一密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1123,
+        "mark": "Q01123",
+        "name": "以下是序列密码或流密码算法的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2算法\nB: SM3算法\nC: SM4算法\nD: ZUC算法",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3893,
+            "name": "SM2算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3894,
+            "name": "SM3算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3895,
+            "name": "SM4算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3896,
+            "name": "ZUC算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1124,
+        "mark": "Q01124",
+        "name": "下列不属于序列密码的是（  ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: DES\nB: ZUC\nC: AES\nD: ECC",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3897,
+            "name": "DES",
+            "isAnswer": 1
+          },
+          {
+            "id": 3898,
+            "name": "ZUC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3899,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 3900,
+            "name": "ECC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1125,
+        "mark": "Q01125",
+        "name": "RC4是一个典型的基于（ ）数组变换的序列密码。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 线性\nB: 非线性\nC: 同步\nD: 异步",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3901,
+            "name": "线性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3902,
+            "name": "非线性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3903,
+            "name": "同步",
+            "isAnswer": 0
+          },
+          {
+            "id": 3904,
+            "name": "异步",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1126,
+        "mark": "Q01126",
+        "name": "m序列是（ ）移位寄存器序列的简称。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 最长线性\nB: 最短线性\nC: 最长非线性\nD: 最短非线性",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3905,
+            "name": "最长线性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3906,
+            "name": "最短线性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3907,
+            "name": "最长非线性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3908,
+            "name": "最短非线性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1127,
+        "mark": "Q01127",
+        "name": "以下密码算法不属于序列密算法的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ZUC\nB: RC4\nC: A5\nD: IDEA",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3909,
+            "name": "ZUC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3910,
+            "name": "RC4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3911,
+            "name": "A5",
+            "isAnswer": 0
+          },
+          {
+            "id": 3912,
+            "name": "IDEA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1128,
+        "mark": "Q01128",
+        "name": "序列密码算法有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ZUC\nB: RC4\nC: AES\nD: DES",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3913,
+            "name": "ZUC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3914,
+            "name": "RC4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3915,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3916,
+            "name": "DES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1129,
+        "mark": "Q01129",
+        "name": "基于祖冲之算法的完整性算法工作流程中的步骤有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "见标准GM/T 0001.3一2012 5.2算法工作流程，没有函数扩展",
+        "options": "A: 初始化\nB: 函数扩展\nC: 产生密钥流\nD: 计算MAC",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3917,
+            "name": "初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 3918,
+            "name": "函数扩展",
+            "isAnswer": 0
+          },
+          {
+            "id": 3919,
+            "name": "产生密钥流",
+            "isAnswer": 1
+          },
+          {
+            "id": 3920,
+            "name": "计算MAC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1130,
+        "mark": "Q01130",
+        "name": "下列属于序列密码算法的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RC4\nB: A5\nC: SEAL\nD: SNOW2.0",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3921,
+            "name": "RC4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3922,
+            "name": "A5",
+            "isAnswer": 1
+          },
+          {
+            "id": 3923,
+            "name": "SEAL",
+            "isAnswer": 1
+          },
+          {
+            "id": 3924,
+            "name": "SNOW2.0",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1131,
+        "mark": "Q01131",
+        "name": "自同步序列密码的特性是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "自同步序列密码的特点：自同步、有限的错误传播。",
+        "options": "A: 自同步序列\nB: 有限的错误传播\nC: 加解密速度较快\nD: 消除明文统计特性",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3925,
+            "name": "自同步序列",
+            "isAnswer": 1
+          },
+          {
+            "id": 3926,
+            "name": "有限的错误传播",
+            "isAnswer": 1
+          },
+          {
+            "id": 3927,
+            "name": "加解密速度较快",
+            "isAnswer": 0
+          },
+          {
+            "id": 3928,
+            "name": "消除明文统计特性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1132,
+        "mark": "Q01132",
+        "name": "一个同步流密码具有很高的密码强度主要取决于（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥流生成器的设计\nB: 密钥长度\nC: 明文长度\nD: 密钥复杂度",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3929,
+            "name": "密钥流生成器的设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 3930,
+            "name": "密钥长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 3931,
+            "name": "明文长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 3932,
+            "name": "密钥复杂度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1133,
+        "mark": "Q01133",
+        "name": "ZUC-256的设计目标是针对（ ）的应用环境下提供256比特的安全性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 3G\nB: 4G\nC: 5G\nD: 2G",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3933,
+            "name": "3G",
+            "isAnswer": 0
+          },
+          {
+            "id": 3934,
+            "name": "4G",
+            "isAnswer": 0
+          },
+          {
+            "id": 3935,
+            "name": "5G",
+            "isAnswer": 1
+          },
+          {
+            "id": 3936,
+            "name": "2G",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1134,
+        "mark": "Q01134",
+        "name": "我国（ ）被采纳为新一代宽带无线移动通信系统(LTE)国际标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ZUC算法\nB: SM2算法\nC: SM3算法\nD: SM4算法",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3937,
+            "name": "ZUC算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3938,
+            "name": "SM2算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3939,
+            "name": "SM3算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3940,
+            "name": "SM4算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1135,
+        "mark": "Q01135",
+        "name": "通过祖冲之序列密码算法，能实现信息的（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "包括加密算法123-eea3 和完整性保护算法128-eia3",
+        "options": "A: 机密性\nB: 完整性\nC: 真实性\nD: 不可否认性",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3941,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3942,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3943,
+            "name": "真实性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3944,
+            "name": "不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1136,
+        "mark": "Q01136",
+        "name": "采用Feistel结构的密码算法的加解密过程具有相似性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3945,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3946,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1137,
+        "mark": "Q01137",
+        "name": "SHA-1生成的杂凑值的长度为160比特bit。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3947,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3948,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1138,
+        "mark": "Q01138",
+        "name": "SHA-1的输入消息分组长度为218比特bit。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3949,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3950,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1139,
+        "mark": "Q01139",
+        "name": "SHA-1的输出值的长度为152比特bit。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3951,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3952,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1140,
+        "mark": "Q01140",
+        "name": "SHA-256的输入消息以512比特bit的分组为单位处理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3953,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3954,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1141,
+        "mark": "Q01141",
+        "name": "SHA-256的输出为256bit的杂凑值。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3955,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3956,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1142,
+        "mark": "Q01142",
+        "name": "SM3密码杂凑算法和SHA-256的消息字介入方式相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3957,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3958,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1143,
+        "mark": "Q01143",
+        "name": "SM3密码杂凑算法和SHA-256都是MD结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3959,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3960,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1144,
+        "mark": "Q01144",
+        "name": "SM3密码杂凑算法和SHA-256的压缩函数完全相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "结构相似，函数不同",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3961,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3962,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1145,
+        "mark": "Q01145",
+        "name": "根据目前公开的分析结果，SM3密码杂凑算法的安全性高于SHA-1。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3963,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3964,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1146,
+        "mark": "Q01146",
+        "name": "SM3密码杂凑算法中的P置换是线性运算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3965,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3966,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1147,
+        "mark": "Q01147",
+        "name": "SM3密码杂凑算法一共有2个置换函数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3967,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3968,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1148,
+        "mark": "Q01148",
+        "name": "SM3密码杂凑算法的消息扩展过程一共生成128个消息字。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "扩展生成132个消息字。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3969,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3970,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1149,
+        "mark": "Q01149",
+        "name": "生日攻击是一种密码学攻击手段，基于概率论中生日问题的数学原理。SM3密码杂凑算法可以抵抗生日攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3971,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3972,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1150,
+        "mark": "Q01150",
+        "name": "SM3密码杂凑算法的布尔函数输出2个字。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3973,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3974,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1151,
+        "mark": "Q01151",
+        "name": "SM3密码杂凑算法的轮函数每次更新2个字。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3975,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3976,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1152,
+        "mark": "Q01152",
+        "name": "SM3密码杂凑算法的前16轮使用全异或的布尔函数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3977,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3978,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1153,
+        "mark": "Q01153",
+        "name": "SM3密码杂凑算法可以用来加解密数据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3979,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3980,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1154,
+        "mark": "Q01154",
+        "name": "SM3密码杂凑算法不是单向函数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3981,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3982,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1155,
+        "mark": "Q01155",
+        "name": "SM3密码杂凑算法的字长为16比特。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "一个字长32比特",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3983,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3984,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1156,
+        "mark": "Q01156",
+        "name": "SM3密码杂凑算法的前16轮采用非线性的布尔函数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "异或为线性操作",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3985,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3986,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1157,
+        "mark": "Q01157",
+        "name": "SM3密码杂凑算法不能用来做数据完整性检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 3987,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3988,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1158,
+        "mark": "Q01158",
+        "name": "下列选项中可能涉及密码杂凑运算的是(  )。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数据完整性保护也有两种基本方法：一般通过消息鉴别码（MAC）或数字签名机制来实现完整性保护。",
+        "options": "A: 消息机密性\nB: 消息完整性\nC: 消息鉴别码\nD: 数字签名",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3989,
+            "name": "消息机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3990,
+            "name": "消息完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3991,
+            "name": "消息鉴别码",
+            "isAnswer": 1
+          },
+          {
+            "id": 3992,
+            "name": "数字签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1159,
+        "mark": "Q01159",
+        "name": "密码杂凑算法的基本安全属性有（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 抗碰撞攻击\nB: 抗原像攻击\nC: 抗第二原像攻击\nD: 抗多个碰撞攻击",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3993,
+            "name": "抗碰撞攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3994,
+            "name": "抗原像攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3995,
+            "name": "抗第二原像攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3996,
+            "name": "抗多个碰撞攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1160,
+        "mark": "Q01160",
+        "name": "以下算法采用不可逆的数学运算的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "杂凑算法的不可逆性",
+        "options": "A: RC4\nB: IDEA\nC: DES\nD: MD5",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3997,
+            "name": "RC4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3998,
+            "name": "IDEA",
+            "isAnswer": 0
+          },
+          {
+            "id": 3999,
+            "name": "DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 4000,
+            "name": "MD5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1161,
+        "mark": "Q01161",
+        "name": "关于杂凑函数下列描述有错误的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 杂凑函数的输入长度固定\nB: 杂凑函数的输出长度固定\nC: 杂凑函数可用于数字签名方案\nD: 杂凑函数可用于消息完整性机制",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4001,
+            "name": "杂凑函数的输入长度固定",
+            "isAnswer": 1
+          },
+          {
+            "id": 4002,
+            "name": "杂凑函数的输出长度固定",
+            "isAnswer": 0
+          },
+          {
+            "id": 4003,
+            "name": "杂凑函数可用于数字签名方案",
+            "isAnswer": 0
+          },
+          {
+            "id": 4004,
+            "name": "杂凑函数可用于消息完整性机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1162,
+        "mark": "Q01162",
+        "name": "MD5算法主要包括的步骤有（  ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 附加填充位\nB: 初始化链接变量\nC: 分组处理\nD: 执行步函数",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4005,
+            "name": "附加填充位",
+            "isAnswer": 1
+          },
+          {
+            "id": 4006,
+            "name": "初始化链接变量",
+            "isAnswer": 1
+          },
+          {
+            "id": 4007,
+            "name": "分组处理",
+            "isAnswer": 1
+          },
+          {
+            "id": 4008,
+            "name": "执行步函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1163,
+        "mark": "Q01163",
+        "name": "SM3密码杂凑算法消息字的存储采用小端形式，左边为低有效位，右边为高有效位。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "大端存储。GM/T 0004的5.3章最后一句话。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4009,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 4010,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1164,
+        "mark": "Q01164",
+        "name": "SM3密码杂凑算法的消息填充方式和SHA-256基本相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4011,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 4012,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1165,
+        "mark": "Q01165",
+        "name": "SM3密码杂凑算法中没有使用循环移位运算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4013,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 4014,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1166,
+        "mark": "Q01166",
+        "name": "SM3密码杂凑算法的消息分组长度是256比特。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T 0004的5.2章，512比特的消息分组。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4015,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 4016,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1167,
+        "mark": "Q01167",
+        "name": "下面（ ）不是杂凑函数的主要应用。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 文件完整性验证\nB: 数字签名\nC: 数据加密\nD: 身份鉴别协议",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4017,
+            "name": "文件完整性验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 4018,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 4019,
+            "name": "数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 4020,
+            "name": "身份鉴别协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1168,
+        "mark": "Q01168",
+        "name": "SHA-1接收任何长度的输入消息，并产生长度为（ ）位的杂凑值。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 64\nB: 160\nC: 512\nD: 128",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4021,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 4022,
+            "name": "160",
+            "isAnswer": 1
+          },
+          {
+            "id": 4023,
+            "name": "512",
+            "isAnswer": 0
+          },
+          {
+            "id": 4024,
+            "name": "128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1169,
+        "mark": "Q01169",
+        "name": "如果杂凑函数的函数值为64位，则对其进行生日攻击的代价为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "生日悖论公式为：代价 ≈ √(2^(n+1))，其中n为哈希值的位数。\n将n代入64，代价 ≈ √(2^(64+1)) ≈ 2^32",
+        "options": "A: 2^16\nB: 2^32\nC: 2^48\nD: 2^64",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4025,
+            "name": "2^16",
+            "isAnswer": 0
+          },
+          {
+            "id": 4026,
+            "name": "2^32",
+            "isAnswer": 1
+          },
+          {
+            "id": 4027,
+            "name": "2^48",
+            "isAnswer": 0
+          },
+          {
+            "id": 4028,
+            "name": "2^64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1170,
+        "mark": "Q01170",
+        "name": "对于一个给定的杂凑函数H，其单向性是指（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对于给定的杂凑函数H，找到满足 H(x)=h 的 x 在计算上是不可行的\nB: 对于给定的分组 x，找到满足 x ≠ y 且 H(x)=H(y)的 y 在计算上是不可行的\nC: 找到任何满足 H(x)=H(y)的(x，y)在计算上是不可行的\nD: 以上说法都不对",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4029,
+            "name": "对于给定的杂凑函数H，找到满足 H(x)=h 的 x 在计算上是不可行的",
+            "isAnswer": 1
+          },
+          {
+            "id": 4030,
+            "name": "对于给定的分组 x，找到满足 x ≠ y 且 H(x)=H(y)的 y 在计算上是不可行的",
+            "isAnswer": 0
+          },
+          {
+            "id": 4031,
+            "name": "找到任何满足 H(x)=H(y)的(x，y)在计算上是不可行的",
+            "isAnswer": 0
+          },
+          {
+            "id": 4032,
+            "name": "以上说法都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1171,
+        "mark": "Q01171",
+        "name": "MD5算法输出报文杂凑值的长度为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 120\nB: 128\nC: 144\nD: 160",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 4033,
+            "name": "120",
+            "isAnswer": 0
+          },
+          {
+            "id": 4034,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 4035,
+            "name": "144",
+            "isAnswer": 0
+          },
+          {
+            "id": 4036,
+            "name": "160",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1172,
+        "mark": "Q01172",
+        "name": "SM3密码杂凑算法的杂凑值长度是消息分组长度的一半。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "杂凑值长度256比特，消息分组长度512比特。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4037,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 4038,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1173,
+        "mark": "Q01173",
+        "name": "SM3是（）算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组密码\nB: 公钥密码\nC: 数字签名\nD: 密码杂凑函数",
+        "answer": "D",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4039,
+            "name": "分组密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 4040,
+            "name": "公钥密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 4041,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 4042,
+            "name": "密码杂凑函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1174,
+        "mark": "Q01174",
+        "name": "SM3密码杂凑算法的链接变量长度为（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 128\nB: 224\nC: 256\nD: 512",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4043,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 4044,
+            "name": "224",
+            "isAnswer": 0
+          },
+          {
+            "id": 4045,
+            "name": "256",
+            "isAnswer": 1
+          },
+          {
+            "id": 4046,
+            "name": "512",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1175,
+        "mark": "Q01175",
+        "name": "SM3密码杂凑算法的压缩函数一共（）轮。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 32\nB: 64\nC: 80\nD: 120",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4047,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 4048,
+            "name": "64",
+            "isAnswer": 1
+          },
+          {
+            "id": 4049,
+            "name": "80",
+            "isAnswer": 0
+          },
+          {
+            "id": 4050,
+            "name": "120",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1176,
+        "mark": "Q01176",
+        "name": "SM3密码杂凑算法采用（）结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: MD结构\nB: Sponge结构\nC: HAIFA结构\nD: 宽管道结构",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4051,
+            "name": "MD结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 4052,
+            "name": "Sponge结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 4053,
+            "name": "HAIFA结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 4054,
+            "name": "宽管道结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1177,
+        "mark": "Q01177",
+        "name": "SM3密码杂凑算法的压缩函数一共有（）种不同的布尔函数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P52书上提到布尔函数FF和GG",
+        "options": "A: 2\nB: 3\nC: 4\nD: 5",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4055,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 4056,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4057,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4058,
+            "name": "5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1178,
+        "mark": "Q01178",
+        "name": "SM3密码杂凑算法的压缩函数的输入一共有（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "压缩函数CF（V，B），其中V为256比特，B为512比特，共768比特。",
+        "options": "A: 256\nB: 512\nC: 768\nD: 1024",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4059,
+            "name": "256",
+            "isAnswer": 0
+          },
+          {
+            "id": 4060,
+            "name": "512",
+            "isAnswer": 0
+          },
+          {
+            "id": 4061,
+            "name": "768",
+            "isAnswer": 1
+          },
+          {
+            "id": 4062,
+            "name": "1024",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1179,
+        "mark": "Q01179",
+        "name": "SM3密码杂凑算法输入的最大消息长度不超过（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2^32\nB: 2^64\nC: 2^128\nD: 任意长度",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4063,
+            "name": "2^32",
+            "isAnswer": 0
+          },
+          {
+            "id": 4064,
+            "name": "2^64",
+            "isAnswer": 1
+          },
+          {
+            "id": 4065,
+            "name": "2^128",
+            "isAnswer": 0
+          },
+          {
+            "id": 4066,
+            "name": "任意长度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1180,
+        "mark": "Q01180",
+        "name": "SM3密码杂凑算法的消息分组长度为（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0004的5.2章，512比特的消息分组。",
+        "options": "A: 256\nB: 512\nC: 768\nD: 1024",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4067,
+            "name": "256",
+            "isAnswer": 0
+          },
+          {
+            "id": 4068,
+            "name": "512",
+            "isAnswer": 1
+          },
+          {
+            "id": 4069,
+            "name": "768",
+            "isAnswer": 0
+          },
+          {
+            "id": 4070,
+            "name": "1024",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1181,
+        "mark": "Q01181",
+        "name": "SM3密码杂凑算法（ ）年公开发布的。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3是中华人民共和国政府采用的一种密码散列函数标准，由国家密码管理局于2010年12月17日发布。",
+        "options": "A: 2010\nB: 2012\nC: 2015\nD: 2016",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4071,
+            "name": "2010",
+            "isAnswer": 1
+          },
+          {
+            "id": 4072,
+            "name": "2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 4073,
+            "name": "2015",
+            "isAnswer": 0
+          },
+          {
+            "id": 4074,
+            "name": "2016",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1182,
+        "mark": "Q01182",
+        "name": "SM3密码杂凑算法（ ）年被批准成为行业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2010\nB: 2012\nC: 2015\nD: 2016",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4075,
+            "name": "2010",
+            "isAnswer": 0
+          },
+          {
+            "id": 4076,
+            "name": "2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 4077,
+            "name": "2015",
+            "isAnswer": 0
+          },
+          {
+            "id": 4078,
+            "name": "2016",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1183,
+        "mark": "Q01183",
+        "name": "SM3密码杂凑算法（ ）年被批准成为国家标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GB/T 32905-2016",
+        "options": "A: 2010\nB: 2012\nC: 2015\nD: 2016",
+        "answer": "D",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4079,
+            "name": "2010",
+            "isAnswer": 0
+          },
+          {
+            "id": 4080,
+            "name": "2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 4081,
+            "name": "2015",
+            "isAnswer": 0
+          },
+          {
+            "id": 4082,
+            "name": "2016",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1184,
+        "mark": "Q01184",
+        "name": "SM3密码杂凑算法最少填充（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3填充时首先将一个比特“1”添加到消息的末尾。\n然后，添加k个“0”，其中k是满足消息长度L + 1 + k ≡ 448 mod 512的最小的非负整数。\n最后，添加一个64位比特串，该比特串是原始消息长度L的二进制表示‌。当L=447时，k为0，此时填充比特最少，为1+64=65比特",
+        "options": "A: 1\nB: 32\nC: 64\nD: 65",
+        "answer": "D",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4083,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4084,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 4085,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 4086,
+            "name": "65",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1185,
+        "mark": "Q01185",
+        "name": "SM3密码杂凑算法最多填充（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3填充时首先将一个比特“1”添加到消息的末尾。\n然后，添加k个“0”，其中k是满足消息长度L + 1 + k ≡ 448 mod 512的最小的非负整数。\n最后，添加一个64位比特串，该比特串是原始消息长度L的二进制表示‌。L=448时，填充的0最多，为511比特，再加上1+64比特，最大576比特",
+        "options": "A: 64\nB: 256\nC: 512\nD: 576",
+        "answer": "D",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4087,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 4088,
+            "name": "256",
+            "isAnswer": 0
+          },
+          {
+            "id": 4089,
+            "name": "512",
+            "isAnswer": 0
+          },
+          {
+            "id": 4090,
+            "name": "576",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1186,
+        "mark": "Q01186",
+        "name": "SM3密码杂凑算法填充后消息的最短长度是（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3填充时首先将一个比特“1”添加到消息的末尾。\n然后，添加k个“0”，其中k是满足消息长度L + 1 + k ≡ 448 mod 512的最小的非负整数。\n最后，添加一个64位比特串，该比特串是原始消息长度L的二进制表示‌。当L=447时，k为0，此时填充后的消息长度最短，为447+1=64=512比特",
+        "options": "A: 0\nB: 256\nC: 512\nD: 1024",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4091,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 4092,
+            "name": "256",
+            "isAnswer": 0
+          },
+          {
+            "id": 4093,
+            "name": "512",
+            "isAnswer": 1
+          },
+          {
+            "id": 4094,
+            "name": "1024",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1187,
+        "mark": "Q01187",
+        "name": "SM3密码杂凑算法字的存储采用（ ）方式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "大端存储。GM/T 0004的5.3章最后一句话。",
+        "options": "A: 大端\nB: 小端\nC: 大小端混合\nD: 其他",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4095,
+            "name": "大端",
+            "isAnswer": 1
+          },
+          {
+            "id": 4096,
+            "name": "小端",
+            "isAnswer": 0
+          },
+          {
+            "id": 4097,
+            "name": "大小端混合",
+            "isAnswer": 0
+          },
+          {
+            "id": 4098,
+            "name": "其他",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1188,
+        "mark": "Q01188",
+        "name": "对输入为448比特的消息，SM3密码杂凑算法生成杂凑值时需要调用（ ）次压缩函数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4099,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4100,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 4101,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4102,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1189,
+        "mark": "Q01189",
+        "name": "SM3密码杂凑算法P0和P1置换中有（ ）个异或操作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P0和P1加起来，4个，p0和p1各有两个异或",
+        "options": "A: 2\nB: 3\nC: 4\nD: 5",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4103,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 4104,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 4105,
+            "name": "4",
+            "isAnswer": 1
+          },
+          {
+            "id": 4106,
+            "name": "5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1190,
+        "mark": "Q01190",
+        "name": "SM3密码杂凑算法的字长是（ ）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 16\nC: 32\nD: 64",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4107,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 4108,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 4109,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 4110,
+            "name": "64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1191,
+        "mark": "Q01191",
+        "name": "SM3密码杂凑算法链接变量一共（ ）个消息字。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GMT 0004-2012",
+        "options": "A: 4\nB: 6\nC: 8\nD: 16",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4111,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4112,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 4113,
+            "name": "8",
+            "isAnswer": 1
+          },
+          {
+            "id": 4114,
+            "name": "16",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1192,
+        "mark": "Q01192",
+        "name": "SM3密码杂凑算法的布尔函数的输入有（）个消息字。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2\nB: 3\nC: 4\nD: 5",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4115,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 4116,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 4117,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 4118,
+            "name": "5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1193,
+        "mark": "Q01193",
+        "name": "SM3密码杂凑算法的消息扩展过程一共生成（ ）消息字。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "扩展生成132个消息字。GM/T 0004的5.3.2章。",
+        "options": "A: 64\nB: 128\nC: 132\nD: 256",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4119,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 4120,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 4121,
+            "name": "132",
+            "isAnswer": 1
+          },
+          {
+            "id": 4122,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1194,
+        "mark": "Q01194",
+        "name": "SM3密码杂凑算法不能用于（ ）方面。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 消息源真实性鉴别\nB: 加解密数据\nC: 密钥生成\nD: 随机数生成",
+        "answer": "B",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4123,
+            "name": "消息源真实性鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 4124,
+            "name": "加解密数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 4125,
+            "name": "密钥生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 4126,
+            "name": "随机数生成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1195,
+        "mark": "Q01195",
+        "name": "SM3密码杂凑算法压缩函数中与当前内部状态进行计算时使用的操作是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T 0004的5.3章倒数第二句话。",
+        "options": "A: 异或\nB: 模加\nC: 与运算\nD: 或运算",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4127,
+            "name": "异或",
+            "isAnswer": 1
+          },
+          {
+            "id": 4128,
+            "name": "模加",
+            "isAnswer": 0
+          },
+          {
+            "id": 4129,
+            "name": "与运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 4130,
+            "name": "或运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1196,
+        "mark": "Q01196",
+        "name": "SM3密码杂凑算法的初始值IV一共（ ）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 128\nC: 256\nD: 512",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4131,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 4132,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 4133,
+            "name": "256",
+            "isAnswer": 1
+          },
+          {
+            "id": 4134,
+            "name": "512",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1197,
+        "mark": "Q01197",
+        "name": "SM3密码杂凑算法的P置换中有1比特输入差分，输出差分至少有（ ）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 9",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4135,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4136,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 4137,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 4138,
+            "name": "9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1198,
+        "mark": "Q01198",
+        "name": "SM3密码杂凑算法的输入消息为“abc”，填充后的消息中，一共有（ ）个全“0”消息字。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "\"abc\"（本身24bit）填充为512bit，一个消息字32bit，一共16个消息字。除了第一个消息字非0和最后一个消息字非0，其他14个消息字都是全0",
+        "options": "A: 8\nB: 10\nC: 12\nD: 14",
+        "answer": "D",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4139,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 4140,
+            "name": "10",
+            "isAnswer": 0
+          },
+          {
+            "id": 4141,
+            "name": "12",
+            "isAnswer": 0
+          },
+          {
+            "id": 4142,
+            "name": "14",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 1199,
+        "mark": "Q01199",
+        "name": "SM3密码杂凑算法的输入消息为“abcd”，填充后的消息中，一共有（ ）个非“0”32比特字。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "（32+32+32）/32=3",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4143,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4144,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 4145,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 4146,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1200,
+        "mark": "Q01200",
+        "name": "SM3密码杂凑算法最少填充（ ）比特“0”。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3填充时首先将一个比特“1”添加到消息的末尾。\n然后，添加k个“0”，其中k是满足消息长度L + 1 + k ≡ 448 mod 512的最小的非负整数。\n最后，添加一个64位比特串，该比特串是原始消息长度L的二进制表示‌。当L=447时，k为0",
+        "options": "A: 0\nB: 1\nC: 63\nD: 64",
+        "answer": "A",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 4147,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 4148,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 4149,
+            "name": "63",
+            "isAnswer": 0
+          },
+          {
+            "id": 4150,
+            "name": "64",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

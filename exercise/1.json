@@ -1,0 +1,6979 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 1,
+        "mark": "Q00001",
+        "name": "党的二十大主题是：高举中国特色社会主义伟大旗帜，全面贯彻新时代中国特色社会主义思想，弘扬伟大建党精神，自信自强、守正创新，（）、勇毅前行，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴而团结奋斗。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 踔厉奋发\nB: 奋勇向前\nC: 赓续前向\nD: 奋楫争先",
+        "answer": "A",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 1,
+            "name": "踔厉奋发",
+            "isAnswer": 1
+          },
+          {
+            "id": 2,
+            "name": "奋勇向前",
+            "isAnswer": 0
+          },
+          {
+            "id": 3,
+            "name": "赓续前向",
+            "isAnswer": 0
+          },
+          {
+            "id": 4,
+            "name": "奋楫争先",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "mark": "Q00002",
+        "name": "中国共产党第二十次全国代表大会，是在全党全国各族人民迈上全面建设社会主义现代化国家新征程、向（）奋斗目标进军的关键时刻召开的一次十分重要的大会。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 第一个百年\nB: 第二个百年\nC: 第三个百年\nD: 第四个百年",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 5,
+            "name": "第一个百年",
+            "isAnswer": 0
+          },
+          {
+            "id": 6,
+            "name": "第二个百年",
+            "isAnswer": 1
+          },
+          {
+            "id": 7,
+            "name": "第三个百年",
+            "isAnswer": 0
+          },
+          {
+            "id": 8,
+            "name": "第四个百年",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "mark": "Q00003",
+        "name": "党的二十大报告指出，面对突如其来的新冠肺炎疫情，我们坚持人民至上、（），坚持动态清零不动摇，开展抗击疫情人民战争、总体战、阻击战，最大限度保护了人民生命安全和身体健康，统筹疫情防控和经济社会发展取得重大积极成果。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 精神至上\nB: 原则至上\nC: 自信至上\nD: 生命至上",
+        "answer": "D",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 9,
+            "name": "精神至上",
+            "isAnswer": 0
+          },
+          {
+            "id": 10,
+            "name": "原则至上",
+            "isAnswer": 0
+          },
+          {
+            "id": 11,
+            "name": "自信至上",
+            "isAnswer": 0
+          },
+          {
+            "id": 12,
+            "name": "生命至上",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "mark": "Q00004",
+        "name": "党的二十大报告指出，我们经过接续奋斗，实现了小康这个中华民族的千年梦想，近（）农村贫困人口实现脱贫，九百六十多万贫困人口实现易地搬迁。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 百万\nB: 千万\nC: 一亿\nD: 十亿",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 13,
+            "name": "百万",
+            "isAnswer": 0
+          },
+          {
+            "id": 14,
+            "name": "千万",
+            "isAnswer": 0
+          },
+          {
+            "id": 15,
+            "name": "一亿",
+            "isAnswer": 1
+          },
+          {
+            "id": 16,
+            "name": "十亿",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "mark": "Q00005",
+        "name": "党的二十大报告指出，我国国内生产总值从五十四万亿元增长到一百一十四万亿元，我国经济总量占世界经济的比重达百分之十八点五，提高七点二个百分点，稳居世界（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 第一\nB: 第二\nC: 第三\nD: 第四",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 17,
+            "name": "第一",
+            "isAnswer": 0
+          },
+          {
+            "id": 18,
+            "name": "第二",
+            "isAnswer": 1
+          },
+          {
+            "id": 19,
+            "name": "第三",
+            "isAnswer": 0
+          },
+          {
+            "id": 20,
+            "name": "第四",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "mark": "Q00006",
+        "name": "党的二十大报告指出，我国基础研究和原始创新不断加强，一些关键核心技术实现突破，战略性新兴产业发展壮大，进入（）国家行列。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 实践型\nB: 发展型\nC: 科研型\nD: 创新型",
+        "answer": "D",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 21,
+            "name": "实践型",
+            "isAnswer": 0
+          },
+          {
+            "id": 22,
+            "name": "发展型",
+            "isAnswer": 0
+          },
+          {
+            "id": 23,
+            "name": "科研型",
+            "isAnswer": 0
+          },
+          {
+            "id": 24,
+            "name": "创新型",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "mark": "Q00007",
+        "name": "党的二十大报告指出，我国成为一百四十多个国家和地区的主要贸易伙伴，货物贸易总额居（），吸引外资和对外投资居世界前列，形成更大范围、更宽领域、更深层次对外开放格局。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 世界第一\nB: 世界第二\nC: 世界第三\nD: 世界第四",
+        "answer": "A",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 25,
+            "name": "世界第一",
+            "isAnswer": 1
+          },
+          {
+            "id": 26,
+            "name": "世界第二",
+            "isAnswer": 0
+          },
+          {
+            "id": 27,
+            "name": "世界第三",
+            "isAnswer": 0
+          },
+          {
+            "id": 28,
+            "name": "世界第四",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "mark": "Q00008",
+        "name": "党的二十大报告指出，贯彻（），以坚定的意志品质维护国家主权、安全、发展利益，国家安全得到全面加强。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 新时代国家安全观\nB: 总体国家安全观\nC: 国家安全体系\nD: 国家安全教育",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 29,
+            "name": "新时代国家安全观",
+            "isAnswer": 0
+          },
+          {
+            "id": 30,
+            "name": "总体国家安全观",
+            "isAnswer": 1
+          },
+          {
+            "id": 31,
+            "name": "国家安全体系",
+            "isAnswer": 0
+          },
+          {
+            "id": 32,
+            "name": "国家安全教育",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "mark": "Q00009",
+        "name": "党的二十大报告指出，全面准确推进“一国两制”实践，坚持“一国两制”、“港人治港”、“澳人治澳”、（）的方针。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 区域自治\nB: 全面自治\nC: 高度自治\nD: 基本自治",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 33,
+            "name": "区域自治",
+            "isAnswer": 0
+          },
+          {
+            "id": 34,
+            "name": "全面自治",
+            "isAnswer": 0
+          },
+          {
+            "id": 35,
+            "name": "高度自治",
+            "isAnswer": 1
+          },
+          {
+            "id": 36,
+            "name": "基本自治",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "mark": "Q00010",
+        "name": "党的二十大报告指出，“打虎”、“拍蝇”、（）多管齐下，反腐败斗争取得压倒性胜利并全面巩固，消除了党、国家、军队内部存在的严重隐患。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 打蚊\nB: 猎狐\nC: 除蚁\nD: 捕狼",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 37,
+            "name": "打蚊",
+            "isAnswer": 0
+          },
+          {
+            "id": 38,
+            "name": "猎狐",
+            "isAnswer": 1
+          },
+          {
+            "id": 39,
+            "name": "除蚁",
+            "isAnswer": 0
+          },
+          {
+            "id": 40,
+            "name": "捕狼",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "mark": "Q00011",
+        "name": "党的二十大报告指出，中国共产党为什么能，中国特色社会主义为什么好，归根到底是马克思主义行，是（）的马克思主义行。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 中国化时代化\nB: 时代化理论化\nC: 理论化现代化\nD: 中国化现代化",
+        "answer": "A",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 41,
+            "name": "中国化时代化",
+            "isAnswer": 1
+          },
+          {
+            "id": 42,
+            "name": "时代化理论化",
+            "isAnswer": 0
+          },
+          {
+            "id": 43,
+            "name": "理论化现代化",
+            "isAnswer": 0
+          },
+          {
+            "id": 44,
+            "name": "中国化现代化",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "mark": "Q00012",
+        "name": "党的二十大报告指出，未来（）是全面建设社会主义现代化国家开局起步的关键时期。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 三年\nB: 五年\nC: 十年\nD: 二十年",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 45,
+            "name": "三年",
+            "isAnswer": 0
+          },
+          {
+            "id": 46,
+            "name": "五年",
+            "isAnswer": 1
+          },
+          {
+            "id": 47,
+            "name": "十年",
+            "isAnswer": 0
+          },
+          {
+            "id": 48,
+            "name": "二十年",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "mark": "Q00013",
+        "name": "党的二十大报告指出，我国发展进入战略机遇和风险挑战并存、不确定难预料因素增多的时期，各种“黑天鹅”、“（）”事件随时可能发生。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 黄犀牛\nB: 红天鹅\nC: 灰犀牛\nD: 白天鹅",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 49,
+            "name": "黄犀牛",
+            "isAnswer": 0
+          },
+          {
+            "id": 50,
+            "name": "红天鹅",
+            "isAnswer": 0
+          },
+          {
+            "id": 51,
+            "name": "灰犀牛",
+            "isAnswer": 1
+          },
+          {
+            "id": 52,
+            "name": "白天鹅",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "mark": "Q00014",
+        "name": "党的二十大报告指出，完善个人所得税制度，规范（），规范财富积累机制，保护合法收入，调节过高收入，取缔非法收入。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 收入来源\nB: 收入分配秩序\nC: 法律法规\nD: 薪资水平",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 53,
+            "name": "收入来源",
+            "isAnswer": 0
+          },
+          {
+            "id": 54,
+            "name": "收入分配秩序",
+            "isAnswer": 1
+          },
+          {
+            "id": 55,
+            "name": "法律法规",
+            "isAnswer": 0
+          },
+          {
+            "id": 56,
+            "name": "薪资水平",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "mark": "Q00015",
+        "name": "党的二十大报告指出，我们要推进（），坚持山水林田湖草沙一体化保护和系统治理，统筹产业结构调整、污染治理、生态保护、应对气候变化，协同推进降碳、减污、扩绿、增长，推进生态优先、节约集约、绿色低碳发展。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 美丽中国建设\nB: 生态环境整治\nC: 乡村振兴\nD: 环境保护",
+        "answer": "A",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 57,
+            "name": "美丽中国建设",
+            "isAnswer": 1
+          },
+          {
+            "id": 58,
+            "name": "生态环境整治",
+            "isAnswer": 0
+          },
+          {
+            "id": 59,
+            "name": "乡村振兴",
+            "isAnswer": 0
+          },
+          {
+            "id": 60,
+            "name": "环境保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "mark": "Q00016",
+        "name": "党的二十大报告指出，如期实现建军一百年奋斗目标，加快把人民军队建成世界一流军队，是全面建设社会主义现代化国家的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 方针政策\nB: 战略要求\nC: 使命\nD: 安全保障",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 61,
+            "name": "方针政策",
+            "isAnswer": 0
+          },
+          {
+            "id": 62,
+            "name": "战略要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 63,
+            "name": "使命",
+            "isAnswer": 0
+          },
+          {
+            "id": 64,
+            "name": "安全保障",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "mark": "Q00017",
+        "name": "党的二十大报告指出，我们对新时代党和国家事业发展作出科学完整的战略部署，提出实现中华民族伟大复兴的中国梦，以（）推进中华民族伟大复兴，统揽伟大斗争、伟大工程、伟大事业、伟大梦想，明确“五位一体”总体布局和“四个全面”战略布局。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 创新式发展\nB: 中国式发展\nC: 全面现代化\nD: 中国式现代化",
+        "answer": "D",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 65,
+            "name": "创新式发展",
+            "isAnswer": 0
+          },
+          {
+            "id": 66,
+            "name": "中国式发展",
+            "isAnswer": 0
+          },
+          {
+            "id": 67,
+            "name": "全面现代化",
+            "isAnswer": 0
+          },
+          {
+            "id": 68,
+            "name": "中国式现代化",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "mark": "Q00018",
+        "name": "党的二十大报告指出，我们全面加强党的领导，明确中国特色社会主义最本质的特征是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 坚持马克思主义\nB: 坚持人民民主专政\nC: 中国共产党领导\nD: 密切联系群众",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 69,
+            "name": "坚持马克思主义",
+            "isAnswer": 0
+          },
+          {
+            "id": 70,
+            "name": "坚持人民民主专政",
+            "isAnswer": 0
+          },
+          {
+            "id": 71,
+            "name": "中国共产党领导",
+            "isAnswer": 1
+          },
+          {
+            "id": 72,
+            "name": "密切联系群众",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "mark": "Q00019",
+        "name": "党的二十大报告指出，（）是社会主义民主政治的本质属性，是最广泛、最真实、最管用的民主。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 全方位人民民主\nB: 全覆盖人民民主\nC: 全参与人民民主\nD: 全过程人民民主",
+        "answer": "D",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 73,
+            "name": "全方位人民民主",
+            "isAnswer": 0
+          },
+          {
+            "id": 74,
+            "name": "全覆盖人民民主",
+            "isAnswer": 0
+          },
+          {
+            "id": 75,
+            "name": "全参与人民民主",
+            "isAnswer": 0
+          },
+          {
+            "id": 76,
+            "name": "全过程人民民主",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "mark": "Q00020",
+        "name": "党的二十大报告指出，着力推进（），推动经济实现质的有效提升和量的合理增长。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 共同富裕\nB: 全面乡村振兴\nC: 城乡融合和区域协调发展\nD: 基层民主建设",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 77,
+            "name": "共同富裕",
+            "isAnswer": 0
+          },
+          {
+            "id": 78,
+            "name": "全面乡村振兴",
+            "isAnswer": 0
+          },
+          {
+            "id": 79,
+            "name": "城乡融合和区域协调发展",
+            "isAnswer": 1
+          },
+          {
+            "id": 80,
+            "name": "基层民主建设",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "mark": "Q00021",
+        "name": "党的二十大报告指出，十年来，我们深入贯彻（）的发展思想，在幼有所育、学有所教、劳有所得、病有所医、老有所养、住有所居、弱有所扶上持续用力，人民生活全方位改善。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 人民至上\nB: 以人民为中心\nC: 以发展为中心\nD: 深化改革",
+        "answer": "B",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 81,
+            "name": "人民至上",
+            "isAnswer": 0
+          },
+          {
+            "id": 82,
+            "name": "以人民为中心",
+            "isAnswer": 1
+          },
+          {
+            "id": 83,
+            "name": "以发展为中心",
+            "isAnswer": 0
+          },
+          {
+            "id": 84,
+            "name": "深化改革",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "mark": "Q00022",
+        "name": "党的二十大报告指出，我们党作为世界上最大的马克思主义执政党，要始终赢得人民拥护、巩固长期执政地位，必须时刻保持（）的清醒和坚定。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 解决大党独有难题\nB: 赶考\nC: 为民造福，执政为民\nD: 全心全意为人民服务",
+        "answer": "A",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 85,
+            "name": "解决大党独有难题",
+            "isAnswer": 1
+          },
+          {
+            "id": 86,
+            "name": "赶考",
+            "isAnswer": 0
+          },
+          {
+            "id": 87,
+            "name": "为民造福，执政为民",
+            "isAnswer": 0
+          },
+          {
+            "id": 88,
+            "name": "全心全意为人民服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "mark": "Q00023",
+        "name": "党的二十大报告指出，全面从严治党永远在路上，党的自我革命永远在路上，决不能有（）的情绪，必须持之以恒推进全面从严治党，深入推进新时代党的建设新的伟大工程，以党的自我革命引领社会革命。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 疲劳厌战\nB: 松劲歇脚\nC: 松劲歇脚、疲劳厌战\nD: 疲劳厌战、松劲歇脚",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 89,
+            "name": "疲劳厌战",
+            "isAnswer": 0
+          },
+          {
+            "id": 90,
+            "name": "松劲歇脚",
+            "isAnswer": 0
+          },
+          {
+            "id": 91,
+            "name": "松劲歇脚、疲劳厌战",
+            "isAnswer": 1
+          },
+          {
+            "id": 92,
+            "name": "疲劳厌战、松劲歇脚",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "mark": "Q00024",
+        "name": "党的二十大报告指出，十年来，我们完善外交总体布局，积极建设覆盖全球的伙伴关系网络，推动构建（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 现代国际关系\nB: 人类命运共同体\nC: 多边外交关系\nD: 新型国际关系",
+        "answer": "D",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 93,
+            "name": "现代国际关系",
+            "isAnswer": 0
+          },
+          {
+            "id": 94,
+            "name": "人类命运共同体",
+            "isAnswer": 0
+          },
+          {
+            "id": 95,
+            "name": "多边外交关系",
+            "isAnswer": 0
+          },
+          {
+            "id": 96,
+            "name": "新型国际关系",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "mark": "Q00025",
+        "name": "党的二十大报告指出，必须更好发挥法治固根本、稳预期、利长远的保障作用，在（）上全面建设社会主义现代化国家。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 人治轨道\nB: 德治轨道\nC: 法治轨道\nD: 政治轨道",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 97,
+            "name": "人治轨道",
+            "isAnswer": 0
+          },
+          {
+            "id": 98,
+            "name": "德治轨道",
+            "isAnswer": 0
+          },
+          {
+            "id": 99,
+            "name": "法治轨道",
+            "isAnswer": 1
+          },
+          {
+            "id": 100,
+            "name": "政治轨道",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "mark": "Q00026",
+        "name": "党的二十大报告指出，要加快发展方式（），深入推进环境污染防治，提升生态系统多样性、稳定性、持续性，积极稳妥推进碳达峰碳中和。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 平稳转型\nB: 智能转型\nC: 绿色转型\nD: 快速转型",
+        "answer": "C",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 101,
+            "name": "平稳转型",
+            "isAnswer": 0
+          },
+          {
+            "id": 102,
+            "name": "智能转型",
+            "isAnswer": 0
+          },
+          {
+            "id": 103,
+            "name": "绿色转型",
+            "isAnswer": 1
+          },
+          {
+            "id": 104,
+            "name": "快速转型",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "mark": "Q00027",
+        "name": "党的二十大报告指出，我们开展了史无前例的反腐败斗争，以“得罪千百人、不负十四亿”的使命担当祛疴治乱，不敢腐、（）、一体推进。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 不可腐\nB: 不能腐\nC: 不想腐\nD: 不愿腐",
+        "answer": "BC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 105,
+            "name": "不可腐",
+            "isAnswer": 0
+          },
+          {
+            "id": 106,
+            "name": "不能腐",
+            "isAnswer": 1
+          },
+          {
+            "id": 107,
+            "name": "不想腐",
+            "isAnswer": 1
+          },
+          {
+            "id": 108,
+            "name": "不愿腐",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "mark": "Q00028",
+        "name": "党的二十大报告指出，教育、科技、人才是全面建设社会主义现代化国家的（）支撑。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 基础性\nB: 总领性\nC: 战略性\nD: 决定性",
+        "answer": "AC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 109,
+            "name": "基础性",
+            "isAnswer": 1
+          },
+          {
+            "id": 110,
+            "name": "总领性",
+            "isAnswer": 0
+          },
+          {
+            "id": 111,
+            "name": "战略性",
+            "isAnswer": 1
+          },
+          {
+            "id": 112,
+            "name": "决定性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "mark": "Q00029",
+        "name": "党的二十大报告指出，坚守中华文化立场，提炼展示中华文明的精神标识和文化精髓，加快构建中国话语和中国叙事体系，讲好中国故事、传播好中国声音，展现（）的中国形象。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可信\nB: 可爱\nC: 可敬\nD: 可靠",
+        "answer": "ABC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 113,
+            "name": "可信",
+            "isAnswer": 1
+          },
+          {
+            "id": 114,
+            "name": "可爱",
+            "isAnswer": 1
+          },
+          {
+            "id": 115,
+            "name": "可敬",
+            "isAnswer": 1
+          },
+          {
+            "id": 116,
+            "name": "可靠",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "mark": "Q00030",
+        "name": "党的二十大报告指出，“（）”方针是实现两岸统一的最佳方式，对两岸同胞和中华民族最有利。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 和平统一\nB: 一国两制\nC: 和平共处\nD: 保持现状",
+        "answer": "AB",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 117,
+            "name": "和平统一",
+            "isAnswer": 1
+          },
+          {
+            "id": 118,
+            "name": "一国两制",
+            "isAnswer": 1
+          },
+          {
+            "id": 119,
+            "name": "和平共处",
+            "isAnswer": 0
+          },
+          {
+            "id": 120,
+            "name": "保持现状",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "mark": "Q00031",
+        "name": "党的二十大报告指出，加快建设贸易强国，营造（）一流营商环境。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 市场化\nB: 法治化\nC: 国际化\nD: 区域化",
+        "answer": "ABC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 121,
+            "name": "市场化",
+            "isAnswer": 1
+          },
+          {
+            "id": 122,
+            "name": "法治化",
+            "isAnswer": 1
+          },
+          {
+            "id": 123,
+            "name": "国际化",
+            "isAnswer": 1
+          },
+          {
+            "id": 124,
+            "name": "区域化",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "mark": "Q00032",
+        "name": "党的二十大报告指出，健全总揽全局、协调各方的党的领导制度体系，完善党中央重大决策部署落实机制，确保全党在（）上同党中央保持高度一致，确保党的团结统一。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 政治立场\nB: 政治方向\nC: 政治原则\nD: 政治道路",
+        "answer": "ABCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 125,
+            "name": "政治立场",
+            "isAnswer": 1
+          },
+          {
+            "id": 126,
+            "name": "政治方向",
+            "isAnswer": 1
+          },
+          {
+            "id": 127,
+            "name": "政治原则",
+            "isAnswer": 1
+          },
+          {
+            "id": 128,
+            "name": "政治道路",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "mark": "Q00033",
+        "name": "党的二十大报告指出，坚持（），树立选人用人正确导向，选拔忠诚干净担当的高素质专业化干部，选优配强各级领导班子，加强干部斗争精神和斗争本领养成，激励干部敢于担当、积极作为。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 德才兼备\nB: 以德为先\nC: 五湖四海\nD: 任人唯贤",
+        "answer": "ABCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 129,
+            "name": "德才兼备",
+            "isAnswer": 1
+          },
+          {
+            "id": 130,
+            "name": "以德为先",
+            "isAnswer": 1
+          },
+          {
+            "id": 131,
+            "name": "五湖四海",
+            "isAnswer": 1
+          },
+          {
+            "id": 132,
+            "name": "任人唯贤",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "mark": "Q00034",
+        "name": "党的二十大报告指出，锲而不舍落实中央八项规定精神，持续深化纠治“四风”，重点纠治（）、（），坚决破除特权思想和特权行为。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 享乐主义\nB: 形式主义\nC: 官僚主义\nD: 躺平主义",
+        "answer": "BC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 133,
+            "name": "享乐主义",
+            "isAnswer": 0
+          },
+          {
+            "id": 134,
+            "name": "形式主义",
+            "isAnswer": 1
+          },
+          {
+            "id": 135,
+            "name": "官僚主义",
+            "isAnswer": 1
+          },
+          {
+            "id": 136,
+            "name": "躺平主义",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "mark": "Q00035",
+        "name": "党的二十大报告指出，广大青年要坚定不移听党话、跟党走，怀抱梦想又脚踏实地，敢想敢为又善作善成，立志做（）、能吃苦、肯奋斗的新时代好青年，让青春在全面建设社会主义现代化国家的火热实践中绽放绚丽之花。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 有理想\nB: 敢担当\nC: 有决心\nD: 有信念",
+        "answer": "AB",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 137,
+            "name": "有理想",
+            "isAnswer": 1
+          },
+          {
+            "id": 138,
+            "name": "敢担当",
+            "isAnswer": 1
+          },
+          {
+            "id": 139,
+            "name": "有决心",
+            "isAnswer": 0
+          },
+          {
+            "id": 140,
+            "name": "有信念",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "mark": "Q00036",
+        "name": "党的二十大报告指出，加快军事理论现代化、军队组织形态现代化、军事人员现代化、武器装备现代化，提高捍卫（）战略能力，有效履行新时代人民军队使命任务。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 国家主权\nB: 安全\nC: 发展利益\nD: 人民权利",
+        "answer": "ABC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 141,
+            "name": "国家主权",
+            "isAnswer": 1
+          },
+          {
+            "id": 142,
+            "name": "安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 143,
+            "name": "发展利益",
+            "isAnswer": 1
+          },
+          {
+            "id": 144,
+            "name": "人民权利",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "mark": "Q00037",
+        "name": "党的二十大报告指出，加快发展方式绿色转型。推动经济社会发展（）是实现高质量发展的关键环节。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 绿色化\nB: 节能化\nC: 节约化\nD: 低碳化",
+        "answer": "AD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 145,
+            "name": "绿色化",
+            "isAnswer": 1
+          },
+          {
+            "id": 146,
+            "name": "节能化",
+            "isAnswer": 0
+          },
+          {
+            "id": 147,
+            "name": "节约化",
+            "isAnswer": 0
+          },
+          {
+            "id": 148,
+            "name": "低碳化",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "mark": "Q00038",
+        "name": "党的二十大报告指出，坚持（），持续深入打好蓝天、碧水、净土保卫战。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 精准治污\nB: 合理治污\nC: 科学治污\nD: 依法治污",
+        "answer": "ACD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 149,
+            "name": "精准治污",
+            "isAnswer": 1
+          },
+          {
+            "id": 150,
+            "name": "合理治污",
+            "isAnswer": 0
+          },
+          {
+            "id": 151,
+            "name": "科学治污",
+            "isAnswer": 1
+          },
+          {
+            "id": 152,
+            "name": "依法治污",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "mark": "Q00039",
+        "name": "党的二十大报告指出，强化社会治安整体防控，推进扫黑除恶常态化，依法严惩群众反映强烈的各类违法犯罪活动。发展壮大群防群治力量，营造见义勇为社会氛围，建设（）的社会治理共同体。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 人人参与\nB: 人人有责\nC: 人人尽责\nD: 人人享有",
+        "answer": "BCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 153,
+            "name": "人人参与",
+            "isAnswer": 0
+          },
+          {
+            "id": 154,
+            "name": "人人有责",
+            "isAnswer": 1
+          },
+          {
+            "id": 155,
+            "name": "人人尽责",
+            "isAnswer": 1
+          },
+          {
+            "id": 156,
+            "name": "人人享有",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "mark": "Q00040",
+        "name": "党的二十大报告指出，坚持（）一体建设，全面推进科学立法、严格执法、公正司法、全民守法，全面推进国家各方面工作法治化。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 法治国家\nB: 法治政府\nC: 法治社会\nD: 法治人民",
+        "answer": "ABC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 157,
+            "name": "法治国家",
+            "isAnswer": 1
+          },
+          {
+            "id": 158,
+            "name": "法治政府",
+            "isAnswer": 1
+          },
+          {
+            "id": 159,
+            "name": "法治社会",
+            "isAnswer": 1
+          },
+          {
+            "id": 160,
+            "name": "法治人民",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "mark": "Q00041",
+        "name": "党的二十大报告指出，弘扬以伟大建党精神为源头的中国共产党人精神谱系，用好红色资源，深入开展社会主义核心价值观宣传教育，深化（）教育，着力培养担当民族复兴大任的时代新人。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 爱国主义\nB: 集体主义\nC: 社会主义\nD: 安全主义",
+        "answer": "ABC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 161,
+            "name": "爱国主义",
+            "isAnswer": 1
+          },
+          {
+            "id": 162,
+            "name": "集体主义",
+            "isAnswer": 1
+          },
+          {
+            "id": 163,
+            "name": "社会主义",
+            "isAnswer": 1
+          },
+          {
+            "id": 164,
+            "name": "安全主义",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "mark": "Q00042",
+        "name": "党的二十大报告指出，我们要实现好、维护好、发展好最广大人民根本利益，紧紧抓住人民最关心最直接最现实的利益问题，坚持（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 尽力而为\nB: 量力而行\nC: 深入群众\nD: 深入基层",
+        "answer": "ABCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 165,
+            "name": "尽力而为",
+            "isAnswer": 1
+          },
+          {
+            "id": 166,
+            "name": "量力而行",
+            "isAnswer": 1
+          },
+          {
+            "id": 167,
+            "name": "深入群众",
+            "isAnswer": 1
+          },
+          {
+            "id": 168,
+            "name": "深入基层",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "mark": "Q00043",
+        "name": "“六个必须坚持”是指，必须坚持人民至上、必须坚持（）、必须坚持守正创新、必须坚持（）、必须坚持系统观念、必须坚持胸怀天下。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 自信自强\nB: 自信自立\nC: 问题导向\nD: 问题意识",
+        "answer": "BC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 169,
+            "name": "自信自强",
+            "isAnswer": 0
+          },
+          {
+            "id": 170,
+            "name": "自信自立",
+            "isAnswer": 1
+          },
+          {
+            "id": 171,
+            "name": "问题导向",
+            "isAnswer": 1
+          },
+          {
+            "id": 172,
+            "name": "问题意识",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "mark": "Q00044",
+        "name": "“四个全面”战略布局是指,（）、（）、（）、全面从严治党。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 全面建设社会主义现代化国家\nB: 全面建成社会主义现代化国家\nC: 全面深化改革\nD: 全面依法治国",
+        "answer": "ACD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 173,
+            "name": "全面建设社会主义现代化国家",
+            "isAnswer": 1
+          },
+          {
+            "id": 174,
+            "name": "全面建成社会主义现代化国家",
+            "isAnswer": 0
+          },
+          {
+            "id": 175,
+            "name": "全面深化改革",
+            "isAnswer": 1
+          },
+          {
+            "id": 176,
+            "name": "全面依法治国",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "mark": "Q00045",
+        "name": "党的二十大报告指出，我们坚持绿水青山就是金山银山的理念，污染防治攻坚向纵深推进，（）发展迈出坚实步伐，生态环境保护发生历史性、转折性、全局性变化。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 绿色\nB: 节能\nC: 循环\nD: 低碳",
+        "answer": "ACD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 177,
+            "name": "绿色",
+            "isAnswer": 1
+          },
+          {
+            "id": 178,
+            "name": "节能",
+            "isAnswer": 0
+          },
+          {
+            "id": 179,
+            "name": "循环",
+            "isAnswer": 1
+          },
+          {
+            "id": 180,
+            "name": "低碳",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "mark": "Q00046",
+        "name": "党的二十大报告指出，经过不懈努力，党找到了自我革命这一跳出治乱兴衰历史周期率的第二个答案，（）能力显著增强，管党治党宽松软状况得到根本扭转，风清气正的党内政治生态不断形成和发展，确保党永远不变质、不变色、不变味。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 自我净化\nB: 自我完善\nC: 自我革新\nD: 自我提高",
+        "answer": "ABCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 181,
+            "name": "自我净化",
+            "isAnswer": 1
+          },
+          {
+            "id": 182,
+            "name": "自我完善",
+            "isAnswer": 1
+          },
+          {
+            "id": 183,
+            "name": "自我革新",
+            "isAnswer": 1
+          },
+          {
+            "id": 184,
+            "name": "自我提高",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "mark": "Q00047",
+        "name": "党的二十大报告指出，我们必须坚持解放思想、实事求是、与时俱进、求真务实，一切从实际出发，着眼解决新时代改革开放和社会主义现代化建设的实际问题，不断回答（），作出符合中国实际和时代要求的正确回答，得出符合客观规律的科学认识，形成与时俱进的理论成果，更好指导中国实践。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 中国之问\nB: 世界之问\nC: 人民之问\nD: 时代之问",
+        "answer": "ABCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 185,
+            "name": "中国之问",
+            "isAnswer": 1
+          },
+          {
+            "id": 186,
+            "name": "世界之问",
+            "isAnswer": 1
+          },
+          {
+            "id": 187,
+            "name": "人民之问",
+            "isAnswer": 1
+          },
+          {
+            "id": 188,
+            "name": "时代之问",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "mark": "Q00048",
+        "name": "党的二十大报告指出，我们必须坚定（），坚持古为今用、推陈出新，把马克思主义思想精髓同中华优秀传统文化精华贯通起来、同人民群众日用而不觉的共同价值观念融通起来。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 道路自信\nB: 历史自信\nC: 文化自信\nD: 制度自信",
+        "answer": "BC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 189,
+            "name": "道路自信",
+            "isAnswer": 0
+          },
+          {
+            "id": 190,
+            "name": "历史自信",
+            "isAnswer": 1
+          },
+          {
+            "id": 191,
+            "name": "文化自信",
+            "isAnswer": 1
+          },
+          {
+            "id": 192,
+            "name": "制度自信",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "mark": "Q00049",
+        "name": "党的二十大报告指出，我们必须增强（），坚持（），做到居安思危、未雨绸缪，准备经受风高浪急甚至惊涛骇浪的重大考验。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 忧患意识\nB: 安全意识\nC: 底线意识\nD: 底线思维",
+        "answer": "AD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 193,
+            "name": "忧患意识",
+            "isAnswer": 1
+          },
+          {
+            "id": 194,
+            "name": "安全意识",
+            "isAnswer": 0
+          },
+          {
+            "id": 195,
+            "name": "底线意识",
+            "isAnswer": 0
+          },
+          {
+            "id": 196,
+            "name": "底线思维",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "mark": "Q00050",
+        "name": "党的二十大报告指出，增强全党全国各族人民的志气、骨气、底气，不信邪、不怕鬼、不怕压，知难而进、迎难而上，统筹（）和（），全力战胜前进道路上各种困难和挑战，依靠顽强斗争打开事业发展新天地。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 发展\nB: 创新\nC: 安全\nD: 改革",
+        "answer": "AC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 197,
+            "name": "发展",
+            "isAnswer": 1
+          },
+          {
+            "id": 198,
+            "name": "创新",
+            "isAnswer": 0
+          },
+          {
+            "id": 199,
+            "name": "安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 200,
+            "name": "改革",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "mark": "Q00051",
+        "name": "“四个意识”是指，政治意识、（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "“四个意识”是指政治意识、大局意识、核心意识、看齐意识。其中，政治意识是根本。\n\n政治意识要求从政治上看待、分析和处理问题，具体表现为坚定政治信仰，坚持正确的政治方向，站稳政治立场，保持政治清醒和政治定力，增强政治敏锐性和政治鉴别力；严肃党内政治生活，严守政治纪律和政治规矩；在研究制定政策时把握政治方向，谋划推进工作时贯彻政治要求，解决矛盾问题时注意政治影响；发展党员、选人用人时要突出政治标准；对各类组织要加强政治领导、政治引领，对各类人才要加强政治吸纳等。",
+        "options": "A: 大局意识\nB: 忧患意识\nC: 核心意识\nD: 看齐意识",
+        "answer": "ACD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 201,
+            "name": "大局意识",
+            "isAnswer": 1
+          },
+          {
+            "id": 202,
+            "name": "忧患意识",
+            "isAnswer": 0
+          },
+          {
+            "id": 203,
+            "name": "核心意识",
+            "isAnswer": 1
+          },
+          {
+            "id": 204,
+            "name": "看齐意识",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "mark": "Q00052",
+        "name": "党的二十大报告指出，深入实施（），优化重大生产力布局，构建优势互补、高质量发展的区域经济布局和国土空间体系。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "党的二十大报告指出，深入实施区域协调发展战略、区域重大战略、主体功能区战略、新型城镇化战略，优化重大生产力布局，构建优势互补、高质量发展的区域经济布局和国土空间体系。",
+        "options": "A: 区域协调发展战略\nB: 区域重大战略\nC: 主体功能区战略\nD: 新型城镇化战略",
+        "answer": "ABCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 205,
+            "name": "区域协调发展战略",
+            "isAnswer": 1
+          },
+          {
+            "id": 206,
+            "name": "区域重大战略",
+            "isAnswer": 1
+          },
+          {
+            "id": 207,
+            "name": "主体功能区战略",
+            "isAnswer": 1
+          },
+          {
+            "id": 208,
+            "name": "新型城镇化战略",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "mark": "Q00053",
+        "name": "党的二十大报告指出，我们要坚持教育优先发展、科技自立自强、人才引领驱动，加快建设（），坚持为党育人、为国育才，全面提高人才自主培养质量，着力造就拔尖创新人才，聚天下英才而用之。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "党的二十大报告指出，我们要坚持教育优先发展、科技自立自强、人才引领驱动，加快建设教育强国、科技强国、人才强国",
+        "options": "A: 教育强国\nB: 科技强国\nC: 人才强国\nD: 数字强国",
+        "answer": "ABC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 209,
+            "name": "教育强国",
+            "isAnswer": 1
+          },
+          {
+            "id": 210,
+            "name": "科技强国",
+            "isAnswer": 1
+          },
+          {
+            "id": 211,
+            "name": "人才强国",
+            "isAnswer": 1
+          },
+          {
+            "id": 212,
+            "name": "数字强国",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "mark": "Q00054",
+        "name": "“四个伟大”是指，为了实现中华民族伟大复兴，中国共产党团结带领中国人民，自信自强、守正创新，统揽（）、（）、伟大事业、（），创造了新时代中国特色社会主义的伟大成就。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "“四个伟大”是指，为了实现中华民族伟大复兴，中国共产党团结带领中国人民，自信自强、守正创新，统揽伟大斗争、伟大工程、伟大事业、伟大梦想，创造了新时代中国特色社会主义的伟大成就。",
+        "options": "A: 伟大斗争\nB: 伟大工程\nC: 伟大理想\nD: 伟大梦想",
+        "answer": "ABD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 213,
+            "name": "伟大斗争",
+            "isAnswer": 1
+          },
+          {
+            "id": 214,
+            "name": "伟大工程",
+            "isAnswer": 1
+          },
+          {
+            "id": 215,
+            "name": "伟大理想",
+            "isAnswer": 0
+          },
+          {
+            "id": 216,
+            "name": "伟大梦想",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "mark": "Q00055",
+        "name": "“三个务必”是指，务必不忘初心、牢记使命；务必谦虚谨慎、（）；务必敢于斗争、（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "“三个务必”是指，务必不忘初心、牢记使命；务必谦虚谨慎、艰苦奋斗；务必敢于斗争、善于斗争。",
+        "options": "A: 戒骄戒躁\nB: 艰苦奋斗\nC: 善于斗争\nD: 勇于斗争",
+        "answer": "BC",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 217,
+            "name": "戒骄戒躁",
+            "isAnswer": 0
+          },
+          {
+            "id": 218,
+            "name": "艰苦奋斗",
+            "isAnswer": 1
+          },
+          {
+            "id": 219,
+            "name": "善于斗争",
+            "isAnswer": 1
+          },
+          {
+            "id": 220,
+            "name": "勇于斗争",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "mark": "Q00056",
+        "name": "党的二十大报告指出，我们要健全人民当家作主制度体系，扩大人民有序政治参与，保证人民依法实行（）、民主管理、民主监督，发挥人民群众积极性、主动性、创造性，巩固和发展生动活泼、安定团结的政治局面。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "二十大报告指出，我们要健全人民当家作主制度体系，扩大人民有序政治参与，保证人民依法实行主选举、民主协商、民主决策、民主管理、民主监督",
+        "options": "A: 民主参政\nB: 民主选举\nC: 民主协商\nD: 民主决策",
+        "answer": "BCD",
+        "categoryId": 2,
+        "category": "二十大",
+        "optionsList": [
+          {
+            "id": 221,
+            "name": "民主参政",
+            "isAnswer": 0
+          },
+          {
+            "id": 222,
+            "name": "民主选举",
+            "isAnswer": 1
+          },
+          {
+            "id": 223,
+            "name": "民主协商",
+            "isAnswer": 1
+          },
+          {
+            "id": 224,
+            "name": "民主决策",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "mark": "Q00057",
+        "name": "（）是我国密码工作最重要、最根本、最核心的原则。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "坚持党的领导是我国密码工作最重要、最根本、最核心的原则。\n\n这一原则不仅是密码法的基本原则，也是密码工作的优良传统和宝贵经验。坚持党的绝对领导主要体现在密码工作的重大事项向中央报告，密码工作的重大决策由中央决定，坚决贯彻执行中央关于密码工作的方针政策，落实中央确定的密码工作领导和管理体制。",
+        "options": "A: 坚持总体国家安全观\nB: 坚持中央密码工作\n领导机构的统一领\n导\nC: 坚持党的领导\nD: 坚持集中统一领导",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 225,
+            "name": "坚持总体国家安全观",
+            "isAnswer": 0
+          },
+          {
+            "id": 226,
+            "name": "坚持中央密码工作\n领导机构的统一领\n导",
+            "isAnswer": 0
+          },
+          {
+            "id": 227,
+            "name": "坚持党的领导",
+            "isAnswer": 1
+          },
+          {
+            "id": 228,
+            "name": "坚持集中统一领导",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "mark": "Q00058",
+        "name": "（）年，中央机构编制委员会批准成立国家密码管理局。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "2005年，中央机构编制委员会批准成立国家密码管理局。\n\n国家密码管理局的成立标志着我国在密码管理方面迈出了重要的一步。作为国家密码工作的重要组成部分，该局负责组织贯彻落实党和国家关于密码工作的方针政策和法律法规，研究提出解决密码工作发展中重大问题的建议，拟订密码工作发展规划等职责。",
+        "options": "A: 1999\nB: 2005\nC: 2008\nD: 2018",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 229,
+            "name": "1999",
+            "isAnswer": 0
+          },
+          {
+            "id": 230,
+            "name": "2005",
+            "isAnswer": 1
+          },
+          {
+            "id": 231,
+            "name": "2008",
+            "isAnswer": 0
+          },
+          {
+            "id": 232,
+            "name": "2018",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "mark": "Q00059",
+        "name": "2018年，国家密码管理局与（），一个机构两块牌子，列入中共中央直属机关的下属机构序列。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "中央密码工作领导小组办公室是中共中央直属机构，与国家密码管理局实际上是一个机构两块牌子",
+        "options": "A: 中央保密委员会办公室\nB: 国家保密局\nC: 中央密码工作领导小组办公室\nD: 国务院信息化工作办公室",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 233,
+            "name": "中央保密委员会办公室",
+            "isAnswer": 0
+          },
+          {
+            "id": 234,
+            "name": "国家保密局",
+            "isAnswer": 0
+          },
+          {
+            "id": 235,
+            "name": "中央密码工作领导小组办公室",
+            "isAnswer": 1
+          },
+          {
+            "id": 236,
+            "name": "国务院信息化工作办公室",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "mark": "Q00060",
+        "name": "关于国家密码管理局的主要职责，下列说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "组织贯彻落实党和国家关于密码工作的方针政策和法律法规：国家密码管理局负责将党和国家关于密码工作的方针政策和法律法规落实到实际工作中，确保密码工作的发展方向和政策导向与党和国家的要求保持一致。\n拟订密码工作发展规划：国家密码管理局负责起草密码工作法规并负责密码法规的解释，组织拟订密码相关标准，以推动密码工作的规范化和标准化。\n依法履行密码行政管理职能：国家密码管理局管理密码科研、生产、装备（销售）、检测认证及使用，查处密码泄密事件和违法违规研制、使用密码行为，负责有关密码的涉外事宜。\n对密码工作部门实施业务领导：国家密码管理局对密码工作机构实施业务领导，确保密码工作的统一性和协调性。\n指导密码专业教育和学术交流：国家密码管理局指导密码专业教育和密码学术交流，组织密码专业人才教育培训，对高等院校、科研机构、学术团体开展密码基础理论与应用技术研究、交流进行指导。\n承办中央密码工作领导小组日常工作：国家密码管理局作为中央密码工作领导小组办公室，承担着中央密码工作领导小组的日常工作，是中共中央直属机关的下属机构序列。",
+        "options": "A: 组织贯彻落实党和国家关于密码工作的方针政策和法律法规\nB: 指导密码专业教育和密码学术交流\nC: 承办中央保密委员会的部分工作\nD: 起草密码工作法规并负责密码法规的解释",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 237,
+            "name": "组织贯彻落实党和国家关于密码工作的方针政策和法律法规",
+            "isAnswer": 0
+          },
+          {
+            "id": 238,
+            "name": "指导密码专业教育和密码学术交流",
+            "isAnswer": 0
+          },
+          {
+            "id": 239,
+            "name": "承办中央保密委员会的部分工作",
+            "isAnswer": 1
+          },
+          {
+            "id": 240,
+            "name": "起草密码工作法规并负责密码法规的解释",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "mark": "Q00061",
+        "name": "（）年，中央决定在我国大力发展商用密码，加强对商用密码的管理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1980\nB: 1988\nC: 1990\nD: 1996",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 241,
+            "name": "1980",
+            "isAnswer": 0
+          },
+          {
+            "id": 242,
+            "name": "1988",
+            "isAnswer": 0
+          },
+          {
+            "id": 243,
+            "name": "1990",
+            "isAnswer": 0
+          },
+          {
+            "id": 244,
+            "name": "1996",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "mark": "Q00062",
+        "name": "商用密码检测、认证机构应当依法取得相关资质，下列具有商用密码认证资质的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "商用密码产品认证中心是负责实施商用密码产品认证的权威机构。\n国家密码管理局商用密码检测中心作为商用密码产品认证的重要组成部分，发挥着关键作用。该中心不仅提供认证服务，还承担着商用密码技术研究、标准制定和推广应用等职责。通过其专业的检测和评估，确保了商用密码产品的安全性和可靠性。",
+        "options": "A: 豪符密码检测技术\n（成都）有限责任公司\nB: 鼎铉商用密码测评\n技术（深圳）有限公司\nC: 智巡密码（上海）检测技术有限公司\nD: 以上都没有",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 245,
+            "name": "豪符密码检测技术\n（成都）有限责任公司",
+            "isAnswer": 0
+          },
+          {
+            "id": 246,
+            "name": "鼎铉商用密码测评\n技术（深圳）有限公司",
+            "isAnswer": 0
+          },
+          {
+            "id": 247,
+            "name": "智巡密码（上海）检测技术有限公司",
+            "isAnswer": 0
+          },
+          {
+            "id": 248,
+            "name": "以上都没有",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "mark": "Q00063",
+        "name": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，以下（）不属于国家密码管理局负责审批的行政许可事项。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，国家密码管理局负责审批的行政许可事项包括：\n\n商用密码技术审查鉴定\n\n商用密码检测机构资质认定\n\n电子认证服务使用密码许可\n\n电子政务电子认证服务机构资质认定",
+        "options": "A: 商用密码科研成果审查鉴定\nB: 商用密码产品质量检测机构资质认定\nC: 商用密码科研单位审批\nD: 电子政务电子认证服务资质认定",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 249,
+            "name": "商用密码科研成果审查鉴定",
+            "isAnswer": 0
+          },
+          {
+            "id": 250,
+            "name": "商用密码产品质量检测机构资质认定",
+            "isAnswer": 0
+          },
+          {
+            "id": 251,
+            "name": "商用密码科研单位审批",
+            "isAnswer": 1
+          },
+          {
+            "id": 252,
+            "name": "电子政务电子认证服务资质认定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "mark": "Q00064",
+        "name": "党的十八大以来，国务院取消了多项由国家密码管理局负责实施的行政许可事项，目前下列（）还属于行政许可事项。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，国家密码管理局负责审批的行政许可事项包括：\n\n商用密码技术审查鉴定\n\n商用密码检测机构资质认定\n\n电子认证服务使用密码许可\n\n电子政务电子认证服务机构资质认定",
+        "options": "A: 商用密码产品生产单位审批\nB: 商用密码产品销售单位许可\nC: 外商投资企业使用境外密码产品审批\nD: 商用密码科研成果审查鉴定",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 253,
+            "name": "商用密码产品生产单位审批",
+            "isAnswer": 0
+          },
+          {
+            "id": 254,
+            "name": "商用密码产品销售单位许可",
+            "isAnswer": 0
+          },
+          {
+            "id": 255,
+            "name": "外商投资企业使用境外密码产品审批",
+            "isAnswer": 0
+          },
+          {
+            "id": 256,
+            "name": "商用密码科研成果审查鉴定",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "mark": "Q00065",
+        "name": "推进密码应用需要密码管理部门和相关部门密切配合，分工负责，统筹协调，具体应当（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "推进密码应用需要密码管理部门和相关部门密切配合，分工负责，统筹协调。具体应当：\n\n加强顶层制度设计：确保密码应用的规范性和安全性，制定统一的标准和政策。\n\n健全协调工作机制：各部门之间应建立有效的沟通与协作机制，确保信息共享、风险评估、应急处置等环节的顺畅运行。\n\n形成有力的保障机制：提供必要的资源和支持，包括技术、人员、资金等方面的保障，以推动密码应用的深入实施。",
+        "options": "A: 加强顶层制度设计\nB: 强调密码管理部门的权力\nC: 健全协调工作机制\nD: 形成有力的保障机制",
+        "answer": "ACD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 257,
+            "name": "加强顶层制度设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 258,
+            "name": "强调密码管理部门的权力",
+            "isAnswer": 0
+          },
+          {
+            "id": 259,
+            "name": "健全协调工作机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 260,
+            "name": "形成有力的保障机制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "mark": "Q00066",
+        "name": "新时期我国商用密码发展的主要任务包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "新时期我国商用密码发展的主要任务包括推进密码法治建设、加强科技创新与产业融合、提升应用安全性和深化国际合作等方面。以下是对这些方面的详细介绍：\n\n推进密码法治建设\n\n完善法律法规体系：新修订的《商用密码管理条例》已于2023年7月1日正式施行，这标志着我国商用密码法律体系的进一步完善。该条例深入贯彻习近平法治思想，全面落实《中华人民共和国密码法》要求，为新时代商用密码高质量发展提供了有力法治保障。\n加强政策引导与支持：政府应继续出台相关政策，鼓励和支持商用密码技术的研发和应用，推动商用密码与经济社会各领域的深度融合。\n加强科技创新与产业融合\n\n促进科技创新：建立健全商用密码科技创新促进机制，支持商用密码科学技术自主创新，鼓励和支持密码相关学科和专业建设，加强知识产权保护，推动商用密码科技成果转化和产业化应用。\n推动产业融合：加快商用密码与云计算、大数据、人工智能等新兴技术的融合，形成新的增长点和竞争优势，推动数字经济安全和发展。\n提升应用安全性\n\n强化关键信息基础设施保护：明确关键信息基础设施商用密码应用“三同步一评估”要求，即同步规划、同步建设、同步运行商用密码保障系统，定期开展商用密码应用安全性评估。\n提升密码应用水平：在金融、社保、交通、公安、能源、水利、教育、税务、卫生健康、广播电视、电子政务、工业和信息化等领域深化商用密码应用，提升数据资源的核心技术作用。\n深化国际合作\n\n参与国际标准制定：积极参与国际密码标准的制定工作，提升我国在国际密码领域的话语权和影响力。\n加强跨境合作：与其他国家在商用密码领域开展合作，共同应对网络安全挑战，推动构建网络空间命运共同体。",
+        "options": "A: 深化商用密码管理改革\nB: 强化商用密码专控管理\nC: 强化商用密码自主创新\nD: 推进商用密码合规正确有效应用",
+        "answer": "ACD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 261,
+            "name": "深化商用密码管理改革",
+            "isAnswer": 1
+          },
+          {
+            "id": 262,
+            "name": "强化商用密码专控管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 263,
+            "name": "强化商用密码自主创新",
+            "isAnswer": 1
+          },
+          {
+            "id": 264,
+            "name": "推进商用密码合规正确有效应用",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "mark": "Q00067",
+        "name": "数字中国建设“2522”的整体框架是指（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字中国建设的“2522”整体框架是一个全面而系统的规划，旨在推动我国在数字时代的现代化进程。\n1. 夯实数字基础设施和数据资源体系两大基础**\n  \n2. 推进数字技术与经济、政治、文化、社会、生态文明建设五位一体深度融合\n3. 强化数字技术创新体系和数字安全屏障两大能力\n   \n4. 优化数字化发展国内国际两个环境\n  ",
+        "options": "A: 夯实数字基础设施和数据资源体系“两大基础”\nB: 推进数字技术与经济、政治、文化、社会、生态文明建设五位一体深度融合\nC: 强化数字技术创新体系和数字安全屏障两大能力\nD: 优化数字化发展国内国际两个环境",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 265,
+            "name": "夯实数字基础设施和数据资源体系“两大基础”",
+            "isAnswer": 1
+          },
+          {
+            "id": 266,
+            "name": "推进数字技术与经济、政治、文化、社会、生态文明建设五位一体深度融合",
+            "isAnswer": 1
+          },
+          {
+            "id": 267,
+            "name": "强化数字技术创新体系和数字安全屏障两大能力",
+            "isAnswer": 1
+          },
+          {
+            "id": 268,
+            "name": "优化数字化发展国内国际两个环境",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "mark": "Q00068",
+        "name": "《区域全面经济伙伴关系协定》（RCEP）于2022年1月1日正式对中国生效，以下关于RCEP的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 重申密码技术作为主要应用场景的电子签名的法律效力\nB: 各缔约国应就网络安全相关的事项开展合作\nC: 各缔约国对于计算设施的使用或位置可能有各自的措施，包括寻求保证通信安全和保密的要求\nD: 不得将强制要求数据本地化作为其他缔约国在一国领土内进行商业行为的条件",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 269,
+            "name": "重申密码技术作为主要应用场景的电子签名的法律效力",
+            "isAnswer": 1
+          },
+          {
+            "id": 270,
+            "name": "各缔约国应就网络安全相关的事项开展合作",
+            "isAnswer": 1
+          },
+          {
+            "id": 271,
+            "name": "各缔约国对于计算设施的使用或位置可能有各自的措施，包括寻求保证通信安全和保密的要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 272,
+            "name": "不得将强制要求数据本地化作为其他缔约国在一国领土内进行商业行为的条件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "mark": "Q00069",
+        "name": "根据《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》，以下（）方面中涉及密码技术和应用。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据安全\nB: 数字货币\nC: 数据标准\nD: 网络基础设施",
+        "answer": "ABD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 273,
+            "name": "数据安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 274,
+            "name": "数字货币",
+            "isAnswer": 1
+          },
+          {
+            "id": 275,
+            "name": "数据标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 276,
+            "name": "网络基础设施",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "mark": "Q00070",
+        "name": "按照《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，其中涉及密码领域的许可事项包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，国家密码管理局负责审批的行政许可事项包括： 商用密码技术审查鉴定 商用密码检测机构资质认定 电子认证服务使用密码许可 电子政务电子认证服务机构资质认定",
+        "options": "A: 商用密码科研成果审查鉴定\nB: 商用密码产品质量检测机构资质认定\nC: 电子认证服务使用密码许可\nD: 电子政务电子认证服务资质认定",
+        "answer": "ABCD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 277,
+            "name": "商用密码科研成果审查鉴定",
+            "isAnswer": 1
+          },
+          {
+            "id": 278,
+            "name": "商用密码产品质量检测机构资质认定",
+            "isAnswer": 1
+          },
+          {
+            "id": 279,
+            "name": "电子认证服务使用密码许可",
+            "isAnswer": 1
+          },
+          {
+            "id": 280,
+            "name": "电子政务电子认证服务资质认定",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "mark": "Q00071",
+        "name": "根据国家发展改革委、商务部联合发布的《市场准入负面清单（2022年版）》，以下需国家密码局许可的事项有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，国家密码管理局负责审批的行政许可事项包括： 商用密码技术审查鉴定 商用密码检测机构资质认定 电子认证服务使用密码许可 电子政务电子认证服务机构资质认定",
+        "options": "A: 商用密码科研成果审查鉴定\nB: 商用密码产品质量检测机构资质认定\nC: 电子认证服务许可\nD: 电子认证服务使用密码许可",
+        "answer": "CD",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 281,
+            "name": "商用密码科研成果审查鉴定",
+            "isAnswer": 0
+          },
+          {
+            "id": 282,
+            "name": "商用密码产品质量检测机构资质认定",
+            "isAnswer": 0
+          },
+          {
+            "id": 283,
+            "name": "电子认证服务许可",
+            "isAnswer": 1
+          },
+          {
+            "id": 284,
+            "name": "电子认证服务使用密码许可",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "mark": "Q00072",
+        "name": "根据《“十四五”推进国家政务信息化规划》，在加强网络安全保障方面包括推进密码应用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 285,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 286,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "mark": "Q00073",
+        "name": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，国家密码管理局负责的行政许可事项有四项。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "根据《法律、行政法规、国务院决定设定的行政许可事项清单（2023年版）》，国家密码管理局负责审批的行政许可事项包括： 商用密码技术审查鉴定 商用密码检测机构资质认定 电子认证服务使用密码许可 电子政务电子认证服务机构资质认定",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 287,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 288,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "mark": "Q00074",
+        "name": "《“十四五”数字经济发展规划》的五大保障措施明确强化监测评估，其中包括商用密码应用安全性评估。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 289,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 290,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 75,
+        "mark": "Q00075",
+        "name": "《密码法》所称密码，是指采用（）对信息等进行加密保护、安全认证的技术、产品和服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法第二条明确指出了密码的定义，即采用特定变换的方法对信息等进行加密保护、安全认证的技术、产品和服务。",
+        "options": "A: 数学变换的方法\nB: 移位变换的方法\nC: 特定变换的方法\nD: 点乘运算的方法",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 291,
+            "name": "数学变换的方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 292,
+            "name": "移位变换的方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 293,
+            "name": "特定变换的方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 294,
+            "name": "点乘运算的方法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "mark": "Q00076",
+        "name": "《密码法》所称密码，是指采用特定变换的方法对信息等进行（）的技术、产品和服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法第二条明确指出了密码的定义，即采用特定变换的方法对信息等进行加密保护、安全认证的技术、产品和服务。",
+        "options": "A: 加密保护、安全认证\nB: 加密保护\nC: 安全认证\nD: 匿名保护",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 295,
+            "name": "加密保护、安全认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 296,
+            "name": "加密保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 297,
+            "name": "安全认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 298,
+            "name": "匿名保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "mark": "Q00077",
+        "name": "下列哪项不属于《密码法》规范的密码（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法第二条明确指出了密码的定义，即采用特定变换的方法对信息等进行加密保护、安全认证的技术、产品和服务。",
+        "options": "A: 基于格的密码\nB: 支付宝登录口令\nC: 抗量子密码\nD: 税票防伪标识符的加密算法",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 299,
+            "name": "基于格的密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 300,
+            "name": "支付宝登录口令",
+            "isAnswer": 1
+          },
+          {
+            "id": 301,
+            "name": "抗量子密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 302,
+            "name": "税票防伪标识符的加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "mark": "Q00078",
+        "name": "根据《密码法》，密码工作坚持（），遵循统一领导、分级负责，创新发展、服务大局，依法管理、保障安全的原则。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》明确了密码工作的基本原则，即坚持总体国家安全观，这一原则要求在密码工作中始终把国家安全放在首位，确保国家秘密信息的安全。同时，密码工作还应遵循统一领导、分级负责的原则，这意味着密码工作需要在中央的统一领导下进行，同时各级地方和部门要根据自身的职责和权限，承担起相应的责任。",
+        "options": "A: 总体国家安全观\nB: 整体国家安全观\nC: 综合国家安全观\nD: 安全发展观",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 303,
+            "name": "总体国家安全观",
+            "isAnswer": 1
+          },
+          {
+            "id": 304,
+            "name": "整体国家安全观",
+            "isAnswer": 0
+          },
+          {
+            "id": 305,
+            "name": "综合国家安全观",
+            "isAnswer": 0
+          },
+          {
+            "id": 306,
+            "name": "安全发展观",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "mark": "Q00079",
+        "name": "根据《密码法》，坚持中国共产党对密码工作的领导。（）对全国密码工作实行统一领导，制定国家密码工作重大方针政策，统筹协调国家密码重大事项和重要工作，推进国家密码法治建设。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "中央密码工作领导小组作为我国密码工作的核心领导机构，承担着对全国密码工作的集中统一领导职责。该领导小组的成立标志着我国密码工作进入了一个新的发展阶段，其任务包括制定国家密码工作的重大方针政策、统筹协调国家密码重大事项和重要工作、推进国家密码法治建设等。\n\n中央密码工作领导小组通过法律形式确立了密码工作的领导体制，为密码工作沿着正确方向发展提供根本保证。在《中华人民共和国密码法》中明确了中央密码工作领导小组的职责和地位，这一举措有助于加强密码工作的法治化、规范化管理。",
+        "options": "A: 中央国家机关\nB: 国家密码管理部门\nC: 全国人大常委会\nD: 中央密码工作领导机构",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 307,
+            "name": "中央国家机关",
+            "isAnswer": 0
+          },
+          {
+            "id": 308,
+            "name": "国家密码管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 309,
+            "name": "全国人大常委会",
+            "isAnswer": 0
+          },
+          {
+            "id": 310,
+            "name": "中央密码工作领导机构",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "mark": "Q00080",
+        "name": "根据《密码法》，（）负责管理全国的密码工作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家密码管理部门和中央密码工作领导机构在职能上相互配合，共同确保国家密码工作的统一领导和有效管理。\n\n国家密码管理局作为国家密码管理部门，负责具体执行密码工作的行政管理职能，包括制定密码法规、规划密码发展、管理密码科研生产等。而中央密码工作领导小组则作为密码工作的最高决策机构，负责制定密码工作的重大方针政策和统筹协调国家密码重大事项。两者通过紧密合作，确保了国家密码工作的统一性和高效性。\n\n此外，国家密码管理局还承担着指导地方密码管理部门的职责，与中央密码工作领导小组共同构成了全国范围内的密码工作管理体系。这种分级负责的管理体制有助于加强密码工作的法治化、规范化管理，推动密码工作沿着正确方向发展。",
+        "options": "A: 国家安全部门\nB: 国务院公安部门\nC: 国家网信部门\nD: 国家密码管理部门",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 311,
+            "name": "国家安全部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 312,
+            "name": "国务院公安部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 313,
+            "name": "国家网信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 314,
+            "name": "国家密码管理部门",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "mark": "Q00081",
+        "name": "根据《密码法》，国家对密码实行（）管理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家对密码实行分类管理，分为核心密码、普通密码和商用密码。这种分类管理方式是确保密码安全保密的基本策略，也是长期密码工作经验的科学总结。以下是具体阐述：\n\n核心密码：用于保护绝密级信息，属于国家秘密的最高级别。其使用受到严格的法律和行政规定，仅限于特定的国家机关和授权单位使用。\n普通密码：用于保护机密级信息，也属于国家秘密，但密级略低于核心密码。同样受到严格的管理和控制，确保只有授权人员才能访问和使用。\n商用密码：用于保护不属于国家秘密的信息，如企业和个人数据等。公民、法人和其他组织可以依法使用商用密码来保护网络与信息安全。",
+        "options": "A: 统一\nB: 统筹\nC: 分类\nD: 有效",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 315,
+            "name": "统一",
+            "isAnswer": 0
+          },
+          {
+            "id": 316,
+            "name": "统筹",
+            "isAnswer": 0
+          },
+          {
+            "id": 317,
+            "name": "分类",
+            "isAnswer": 1
+          },
+          {
+            "id": 318,
+            "name": "有效",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "mark": "Q00082",
+        "name": "根据《密码法》，国家对密码实行分类管理，将密码分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家对密码实行分类管理，分为核心密码、普通密码和商用密码。这种分类管理方式是确保密码安全保密的基本策略，也是长期密码工作经验的科学总结。以下是具体阐述：\n\n核心密码：用于保护绝密级信息，属于国家秘密的最高级别。其使用受到严格的法律和行政规定，仅限于特定的国家机关和授权单位使用。\n普通密码：用于保护机密级信息，也属于国家秘密，但密级略低于核心密码。同样受到严格的管理和控制，确保只有授权人员才能访问和使用。\n商用密码：用于保护不属于国家秘密的信息，如企业和个人数据等。公民、法人和其他组织可以依法使用商用密码来保护网络与信息安全。",
+        "options": "A: 核心密码和商用密码\nB: 普通密码和商用密码\nC: 军用密码和民用密码\nD: 核心密码、普通密码和商用密码",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 319,
+            "name": "核心密码和商用密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 320,
+            "name": "普通密码和商用密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 321,
+            "name": "军用密码和民用密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 322,
+            "name": "核心密码、普通密码和商用密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "mark": "Q00083",
+        "name": "根据《密码法》，以下哪类密码需要实行严格统一管理（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家对密码实行分类管理，分为核心密码、普通密码和商用密码。这种分类管理方式是确保密码安全保密的基本策略，也是长期密码工作经验的科学总结。以下是具体阐述：\n\n核心密码：用于保护绝密级信息，属于国家秘密的最高级别。其使用受到严格的法律和行政规定，仅限于特定的国家机关和授权单位使用。\n普通密码：用于保护机密级信息，也属于国家秘密，但密级略低于核心密码。同样受到严格的管理和控制，确保只有授权人员才能访问和使用。\n商用密码：用于保护不属于国家秘密的信息，如企业和个人数据等。公民、法人和其他组织可以依法使用商用密码来保护网络与信息安全。",
+        "options": "A: 核心密码\nB: 商用密码产品\nC: 商用密码技术\nD: 商用密码服务",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 323,
+            "name": "核心密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 324,
+            "name": "商用密码产品",
+            "isAnswer": 0
+          },
+          {
+            "id": 325,
+            "name": "商用密码技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 326,
+            "name": "商用密码服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "mark": "Q00084",
+        "name": "根据《密码法》规定，核心密码、普通密码用于保护国家秘密信息，核心密码保护信息的最高密级为（），普通密码保护信息的最高密级为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家对密码实行分类管理，分为核心密码、普通密码和商用密码。这种分类管理方式是确保密码安全保密的基本策略，也是长期密码工作经验的科学总结。以下是具体阐述：\n\n核心密码：用于保护绝密级信息，属于国家秘密的最高级别。其使用受到严格的法律和行政规定，仅限于特定的国家机关和授权单位使用。\n普通密码：用于保护机密级信息，也属于国家秘密，但密级略低于核心密码。同样受到严格的管理和控制，确保只有授权人员才能访问和使用。\n商用密码：用于保护不属于国家秘密的信息，如企业和个人数据等。公民、法人和其他组织可以依法使用商用密码来保护网络与信息安全。",
+        "options": "A: 机密级，绝密级\nB: 机密级，秘密级\nC: 绝密级，机密级\nD: 绝密级，秘密级",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 327,
+            "name": "机密级，绝密级",
+            "isAnswer": 0
+          },
+          {
+            "id": 328,
+            "name": "机密级，秘密级",
+            "isAnswer": 0
+          },
+          {
+            "id": 329,
+            "name": "绝密级，机密级",
+            "isAnswer": 1
+          },
+          {
+            "id": 330,
+            "name": "绝密级，秘密级",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "mark": "Q00085",
+        "name": "关于《密码法》，下列说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 本法所称的密码并非由数字、字母和符号组成的登录或支付密码\nB: 县级以上的人民政府应当将密码工作所需经费列入本级财政预算\nC: 采用日常监管和随机抽查相结合的商用密码事中事后监管制度\nD: 核心密码、普通密码和商用密码用于保护属于国家秘密的信息",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 331,
+            "name": "本法所称的密码并非由数字、字母和符号组成的登录或支付密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 332,
+            "name": "县级以上的人民政府应当将密码工作所需经费列入本级财政预算",
+            "isAnswer": 0
+          },
+          {
+            "id": 333,
+            "name": "采用日常监管和随机抽查相结合的商用密码事中事后监管制度",
+            "isAnswer": 0
+          },
+          {
+            "id": 334,
+            "name": "核心密码、普通密码和商用密码用于保护属于国家秘密的信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "mark": "Q00086",
+        "name": "根据目前我国法律规范，有关商用密码的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "互联网企业可以依法使用商用密码保护重要数据（这里的重要数据没有明确数据内容或归属）\n商用密码用来保护不属于国家秘密的信息",
+        "options": "A: 互联网企业可以依法使用商用密码保护重要数据\nB: 商用密码不能用来保护国家秘密级信息\nC: 国家对商用密码实行严格统一管理\nD: 国家对商用密码实行分类分级管理",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 335,
+            "name": "互联网企业可以依法使用商用密码保护重要数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 336,
+            "name": "商用密码不能用来保护国家秘密级信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 337,
+            "name": "国家对商用密码实行严格统一管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 338,
+            "name": "国家对商用密码实行分类分级管理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "mark": "Q00087",
+        "name": "依据《密码法》规定，关于商用密码产品的使用，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码管理条例》第十五条明确规定，境外组织或者个人在中国境内使用密码产品或者含有密码技术的设备，必须报经国家密码管理机构批准。这一规定旨在确保商用密码的使用符合国家安全和社会公共利益的要求，防止未经授权的密码技术被用于非法目的。\n境外组织、个人使用商用密码产品，需要向所在地省、市、自治区密码管理局提交申请材料",
+        "options": "A: 我国公民可以依法使用商用密码产品\nB: 境外组织在我国境内使用商用密码产品需要报经国家密码管理局批准\nC: 我国公民使用商用密码产品需报经国家密码管理局批准\nD: 境外个人在我国境内使用商用密码需要报经国家密码管理局批准",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 339,
+            "name": "我国公民可以依法使用商用密码产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 340,
+            "name": "境外组织在我国境内使用商用密码产品需要报经国家密码管理局批准",
+            "isAnswer": 0
+          },
+          {
+            "id": 341,
+            "name": "我国公民使用商用密码产品需报经国家密码管理局批准",
+            "isAnswer": 0
+          },
+          {
+            "id": 342,
+            "name": "境外个人在我国境内使用商用密码需要报经国家密码管理局批准",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "mark": "Q00088",
+        "name": "根据《密码法》，关于商用密码的使用，下列说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "商用密码保护范围是不属于国家秘密的信息",
+        "options": "A: 公民可以使用商用密码保护个人信息\nB: 关键信息基础设施运营者只能使用商用密码保护国家秘密\nC: 重要数据处理者可以使用商用密码保护重要数据\nD: 企业可以使用商用密码保护商业秘密",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 343,
+            "name": "公民可以使用商用密码保护个人信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 344,
+            "name": "关键信息基础设施运营者只能使用商用密码保护国家秘密",
+            "isAnswer": 1
+          },
+          {
+            "id": 345,
+            "name": "重要数据处理者可以使用商用密码保护重要数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 346,
+            "name": "企业可以使用商用密码保护商业秘密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "mark": "Q00089",
+        "name": "根据《密码法》规定，公民、法人和其他组织可以依法使用（）保护网络与信息安全。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 核心密码\nB: 普通密码\nC: 商用密码\nD: 民用密码",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 347,
+            "name": "核心密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 348,
+            "name": "普通密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 349,
+            "name": "商用密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 350,
+            "name": "民用密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "mark": "Q00090",
+        "name": "根据《密码法》，国家加强密码（）和队伍建设，对在密码工作中作出（）的组织和个人，按照国家有关规定给予表彰和奖励。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 人才培养，突出贡献\nB: 教育培训，突出成绩\nC: 人员素质，卓越贡献\nD: 教育培训，突出贡献",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 351,
+            "name": "人才培养，突出贡献",
+            "isAnswer": 1
+          },
+          {
+            "id": 352,
+            "name": "教育培训，突出成绩",
+            "isAnswer": 0
+          },
+          {
+            "id": 353,
+            "name": "人员素质，卓越贡献",
+            "isAnswer": 0
+          },
+          {
+            "id": 354,
+            "name": "教育培训，突出贡献",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "mark": "Q00091",
+        "name": "根据《密码法》，国家采取多种形式加强密码安全教育，将密码安全教育纳入（），增强公民、法人和其他组织的密码安全意识。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 9年义务教育体系和国民教育体系\nB: 国民教育体系和公务员教育培训体系\nC: 公务员教育体系和成人教育体系\nD: 成人教育体系和九年义务教育体系",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 355,
+            "name": "9年义务教育体系和国民教育体系",
+            "isAnswer": 0
+          },
+          {
+            "id": 356,
+            "name": "国民教育体系和公务员教育培训体系",
+            "isAnswer": 1
+          },
+          {
+            "id": 357,
+            "name": "公务员教育体系和成人教育体系",
+            "isAnswer": 0
+          },
+          {
+            "id": 358,
+            "name": "成人教育体系和九年义务教育体系",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "mark": "Q00092",
+        "name": "根据《密码法》，县级以上人民政府应当将密码工作纳入本级国民经济和社会发展规划，所需经费列入（）财政预算。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码原文：第十一条　县级以上人民政府应当将密码工作纳入本级国民经济和社会发展规划，所需经费列入本级财政预算。",
+        "options": "A: 中央\nB: 上级\nC: 本级\nD: 下级",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 359,
+            "name": "中央",
+            "isAnswer": 0
+          },
+          {
+            "id": 360,
+            "name": "上级",
+            "isAnswer": 0
+          },
+          {
+            "id": 361,
+            "name": "本级",
+            "isAnswer": 1
+          },
+          {
+            "id": 362,
+            "name": "下级",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "mark": "Q00093",
+        "name": "根据《密码法》，任何组织或者个人不得窃取他人加密保护的信息或者非法侵入他人的（）系统。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 加密\nB: 密码保障\nC: 密码技术\nD: 密钥管理",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 363,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 364,
+            "name": "密码保障",
+            "isAnswer": 1
+          },
+          {
+            "id": 365,
+            "name": "密码技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 366,
+            "name": "密钥管理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 94,
+        "mark": "Q00094",
+        "name": "根据《密码法》，密码管理部门根据工作需要会同有关部门建立核心密码、普通密码的（）和应急处置等协作机制，确保核心密码、普通密码安全管理的协同联动和有序高效。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码管理部门根据工作需要会同有关部门建立核心密码、普通密码的安全监测预警、安全风险评估、信息通报、重大事项会商和应急处置等协作机制，确保核心密码、普通密码安全管理的协同联动和有序高效。\n\n《中华人民共和国密码法》是为了规范密码应用和管理，促进密码事业发展，保障网络与信息安全，维护国家安全和社会公共利益，保护公民、法人和其他组织的合法权益而制定的法律。它规定了密码工作的基本原则、管理体制、分类管理、科研生产、检测认证等方面的制度安排。",
+        "options": "A: 安全监测预警、安全风险评估、信息通报、重大事项会商\nB: 安全监测预警、安全风险评估、重大事项会商\nC: 安全监测预警、信息共享、重大事项会商\nD: 安全风险评估、事件报告、重大事项会商",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 367,
+            "name": "安全监测预警、安全风险评估、信息通报、重大事项会商",
+            "isAnswer": 1
+          },
+          {
+            "id": 368,
+            "name": "安全监测预警、安全风险评估、重大事项会商",
+            "isAnswer": 0
+          },
+          {
+            "id": 369,
+            "name": "安全监测预警、信息共享、重大事项会商",
+            "isAnswer": 0
+          },
+          {
+            "id": 370,
+            "name": "安全风险评估、事件报告、重大事项会商",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "mark": "Q00095",
+        "name": "根据《密码法》，密码工作机构发现影响核心密码、普通密码安全的重大问题时，应该（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，密码工作机构发现影响核心密码、普通密码安全的重大问题时，应该立即采取应对措施，并及时向保密行政管理部门、密码管理部门报告。\n\n这一规定是为了确保在发现安全问题时，能够迅速采取行动，防止问题扩大或产生严重后果。同时，通过向相关部门报告，可以协同开展调查和处置工作，指导有关密码工作机构及时消除安全隐患。",
+        "options": "A: 立即采取措施\nB: 及时向保密行政管理部门报告\nC: 及时向密码管理部门报告\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 371,
+            "name": "立即采取措施",
+            "isAnswer": 0
+          },
+          {
+            "id": 372,
+            "name": "及时向保密行政管理部门报告",
+            "isAnswer": 0
+          },
+          {
+            "id": 373,
+            "name": "及时向密码管理部门报告",
+            "isAnswer": 0
+          },
+          {
+            "id": 374,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 96,
+        "mark": "Q00096",
+        "name": "根据《密码法》，密码管理部门因工作需要，按照国家有关规定，可以提请有关部门对（）有关物品和人员提供免检等便利。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 商用密码\nB: 核心密码、普通密码\nC: 核心密码\nD: 普通密码",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 375,
+            "name": "商用密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 376,
+            "name": "核心密码、普通密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 377,
+            "name": "核心密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 378,
+            "name": "普通密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "mark": "Q00097",
+        "name": "根据《密码法》，密码管理部门因工作需要，按照国家有关规定，可以提请（）等部门对核心密码、普通密码有关物品和人员提供免检等便利，有关部门应当予以协助。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 公安\nB: 交通运输\nC: 海关\nD: 以上都对",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 379,
+            "name": "公安",
+            "isAnswer": 0
+          },
+          {
+            "id": 380,
+            "name": "交通运输",
+            "isAnswer": 0
+          },
+          {
+            "id": 381,
+            "name": "海关",
+            "isAnswer": 0
+          },
+          {
+            "id": 382,
+            "name": "以上都对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "mark": "Q00098",
+        "name": "根据《密码法》，密码管理部门和密码工作机构应当建立健全严格的监督和安全审查制度，对其工作人员遵守法律和纪律等情况进行监督，并依法采取必要措施，定期或者不定期组织开展（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 全方位大检查\nB: 安全审查\nC: 安全检查\nD: 安全评估",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 383,
+            "name": "全方位大检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 384,
+            "name": "安全审查",
+            "isAnswer": 1
+          },
+          {
+            "id": 385,
+            "name": "安全检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 386,
+            "name": "安全评估",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "mark": "Q00099",
+        "name": "根据《密码法》，国家鼓励商用密码技术的研究开发、学术交流、成果转化和推广应用，健全（）的商用密码市场体系，鼓励和促进商用密码产业发展。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 统一、开放、竞争\n、有序\nB: 和谐、繁荣\nC: 稳健高效、开放包容\nD: 低风险、高收益",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 387,
+            "name": "统一、开放、竞争\n、有序",
+            "isAnswer": 1
+          },
+          {
+            "id": 388,
+            "name": "和谐、繁荣",
+            "isAnswer": 0
+          },
+          {
+            "id": 389,
+            "name": "稳健高效、开放包容",
+            "isAnswer": 0
+          },
+          {
+            "id": 390,
+            "name": "低风险、高收益",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 100,
+        "mark": "Q00100",
+        "name": "根据《密码法》，各级人民政府及其有关部门应当遵循（），依法平等对待包括外商投资企业在内的商用密码从业单位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 开放原则\nB: 平等原则\nC: 自愿原则\nD: 非歧视原则",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 391,
+            "name": "开放原则",
+            "isAnswer": 0
+          },
+          {
+            "id": 392,
+            "name": "平等原则",
+            "isAnswer": 0
+          },
+          {
+            "id": 393,
+            "name": "自愿原则",
+            "isAnswer": 0
+          },
+          {
+            "id": 394,
+            "name": "非歧视原则",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 101,
+        "mark": "Q00101",
+        "name": "下列说法不符合《密码法》规定的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "非歧视原则是密码法中的一项重要内容。《中华人民共和国密码法》第二十一条第二款明确规定，各级人民政府及其有关部门应当遵循非歧视原则，依法平等对待包括外商投资企业在内的商用密码科研、生产、销售、服务、进出口等单位。这一规定充分体现了国家在密码管理和应用中坚持的公平、公正原则，确保所有市场主体在遵守法律法规的前提下，享有平等的权利和机会。",
+        "options": "A: 各级人民政府及其有关部门鼓励和促进商用密码产业发展\nB: 依法平等对待包括外商投资企业在内的商用密码从业单位\nC: 鼓励在外商投资过程中基于自愿原则和商业规则开展商用密码技术合作\nD: 行政机关及其工作人员可利用行政手段强制转让商用密码技术",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 395,
+            "name": "各级人民政府及其有关部门鼓励和促进商用密码产业发展",
+            "isAnswer": 0
+          },
+          {
+            "id": 396,
+            "name": "依法平等对待包括外商投资企业在内的商用密码从业单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 397,
+            "name": "鼓励在外商投资过程中基于自愿原则和商业规则开展商用密码技术合作",
+            "isAnswer": 0
+          },
+          {
+            "id": 398,
+            "name": "行政机关及其工作人员可利用行政手段强制转让商用密码技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "mark": "Q00102",
+        "name": "根据《密码法》，国家支持社会团体、企业利用自主创新技术制定（）国家标准、行业标准相关技术要求的商用密码团体标准、企业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "这一规定体现了国家对商用密码领域创新的重视，鼓励市场主体在遵循国家标准和行业标准的基础上，通过自主创新提升商用密码的技术要求和应用水平。商用密码团体标准和企业标准由市场主体自主制定，能够更灵活地反映行业需求和技术发展，促进商用密码技术的快速迭代和产业升级。",
+        "options": "A: 低于\nB: 多于\nC: 高于\nD: 相当于",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 399,
+            "name": "低于",
+            "isAnswer": 0
+          },
+          {
+            "id": 400,
+            "name": "多于",
+            "isAnswer": 0
+          },
+          {
+            "id": 401,
+            "name": "高于",
+            "isAnswer": 1
+          },
+          {
+            "id": 402,
+            "name": "相当于",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "mark": "Q00103",
+        "name": "根据《密码法》，国家鼓励商用密码从业单位采用商用密码（）、行业标准，提升商用密码的防护能力，维护用户的合法权益。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GB/T是指推荐性国家标准\nGB 是指强制性国家标准",
+        "options": "A: 创新标准\nB: 强制性国家标准\nC: 国际标准\nD: 推荐性国家标准",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 403,
+            "name": "创新标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 404,
+            "name": "强制性国家标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 405,
+            "name": "国际标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 406,
+            "name": "推荐性国家标准",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "mark": "Q00104",
+        "name": "根据《密码法》，国家鼓励商用密码从业单位（）商用密码检测认证，提升市场竞争力。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《中华人民共和国密码法》，国家鼓励商用密码从业单位自愿接受商用密码检测认证，提升市场竞争力。\n\n《中华人民共和国密码法》旨在规范密码应用和管理，促进密码事业发展，保障网络与信息安全，维护国家安全和社会公共利益，保护公民、法人和其他组织的合法权益。其中，商用密码用于保护不属于国家秘密的信息，广泛应用于金融、电子政务、通信、能源、交通等关键信息基础设施的网络和信息系统，对维护国家安全、促进经济社会发展、保护公民、法人和其他组织合法权益等方面发挥着重要作用。\n\n为了确保商用密码的安全性和有效性，国家推进商用密码检测认证体系建设，制定商用密码检测认证技术规范、规则，鼓励商用密码从业单位自愿接受商用密码检测认证，以提升市场竞争力。同时，对于涉及国家安全、国计民生、社会公共利益的商用密码产品，依法列入网络关键设备和网络安全专用产品目录，由具备资格的机构检测认证合格后，方可销售或者提供。",
+        "options": "A: 积极申请\nB: 自愿接受\nC: 主动申请\nD: 被动接受",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 407,
+            "name": "积极申请",
+            "isAnswer": 0
+          },
+          {
+            "id": 408,
+            "name": "自愿接受",
+            "isAnswer": 1
+          },
+          {
+            "id": 409,
+            "name": "主动申请",
+            "isAnswer": 0
+          },
+          {
+            "id": 410,
+            "name": "被动接受",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "mark": "Q00105",
+        "name": "根据《密码法》规定，商用密码检测、认证机构应当依法取得相关资质，并依照法律、行政法规的规定和商用密码检测认证（）、规则开展商用密码检测认证。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 技术规范\nB: 最佳实践\nC: 实施指南\nD: 工作指南",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 411,
+            "name": "技术规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 412,
+            "name": "最佳实践",
+            "isAnswer": 0
+          },
+          {
+            "id": 413,
+            "name": "实施指南",
+            "isAnswer": 0
+          },
+          {
+            "id": 414,
+            "name": "工作指南",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "mark": "Q00106",
+        "name": "根据《密码法》规定，商用密码检测、认证机构应当对其在商用密码检测认证中所知悉的（）承担保密义务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 国家秘密和商业秘密\nB: 国家秘密或商业秘密\nC: 国家秘密\nD: 商业秘密",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 415,
+            "name": "国家秘密和商业秘密",
+            "isAnswer": 1
+          },
+          {
+            "id": 416,
+            "name": "国家秘密或商业秘密",
+            "isAnswer": 0
+          },
+          {
+            "id": 417,
+            "name": "国家秘密",
+            "isAnswer": 0
+          },
+          {
+            "id": 418,
+            "name": "商业秘密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "mark": "Q00107",
+        "name": "《密码法》明确了商用密码检测认证制度，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《中华人民共和国密码法》，国家鼓励商用密码从业单位自愿接受商用密码检测认证，提升市场竞争力。 《中华人民共和国密码法》旨在规范密码应用和管理，促进密码事业发展，保障网络与信息安全，维护国家安全和社会公共利益，保护公民、法人和其他组织的合法权益。其中，商用密码用于保护不属于国家秘密的信息，广泛应用于金融、电子政务、通信、能源、交通等关键信息基础设施的网络和信息系统，对维护国家安全、促进经济社会发展、保护公民、法人和其他组织合法权益等方面发挥着重要作用。 为了确保商用密码的安全性和有效性，国家推进商用密码检测认证体系建设，制定商用密码检测认证技术规范、规则，鼓励商用密码从业单位自愿接受商用密码检测认证，以提升市场竞争力。同时，对于涉及国家安全、国计民生、社会公共利益的商用密码产品，依法列入网络关键设备和网络安全专用产品目录，由具备资格的机构检测认证合格后，方可销售或者提供。",
+        "options": "A: 目前我国采用的是商用密码产品品种和型号审批\nB: 商用密码服务使用网络关键设备的，实行自愿认证\nC: 对涉及社会公共利益的商用密码产品实行自愿性检测制度\nD: 在商用密码检测认证中，自愿检测认证成为主要方式",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 419,
+            "name": "目前我国采用的是商用密码产品品种和型号审批",
+            "isAnswer": 0
+          },
+          {
+            "id": 420,
+            "name": "商用密码服务使用网络关键设备的，实行自愿认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 421,
+            "name": "对涉及社会公共利益的商用密码产品实行自愿性检测制度",
+            "isAnswer": 0
+          },
+          {
+            "id": 422,
+            "name": "在商用密码检测认证中，自愿检测认证成为主要方式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "mark": "Q00108",
+        "name": "根据《密码法》，涉及（）的商用密码产品，应当依法列入网络关键设备和网络安全专用产品目录，由具备资格的机构检测认证合格后，方可销售或者提供。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，涉及（）的商用密码产品，应当依法列入网络关键设备和网络安全专用产品目录，由具备资格的机构检测认证合格后，方可销售或者提供。\n根据《密码法》规定，涉及国家安全、国计民生、社会公共利益的商用密码产品，应当依法列入网络关键设备和网络安全专用产品目录，由具备资格的机构检测认证合格后，方可销售或者提供。\n\n这一规定的目的是为了维护国家安全和社会公共利益，通过强制性检测认证制度对特定商用密码产品的质量与安全性进行技术把关，规范市场准入。同时，该制度也与《网络安全法》规定的网络关键设备和网络安全专用产品强制性检测认证制度相衔接一致。",
+        "options": "A: 国家安全\nB: 国计民生\nC: 社会公共利益\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 423,
+            "name": "国家安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 424,
+            "name": "国计民生",
+            "isAnswer": 0
+          },
+          {
+            "id": 425,
+            "name": "社会公共利益",
+            "isAnswer": 0
+          },
+          {
+            "id": 426,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "mark": "Q00109",
+        "name": "根据《密码法》，商用密码服务使用（）的，应当经商用密码认证机构对该商用密码服务认证合格。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，商用密码服务使用网络关键设备和网络安全专用产品的，应当经商用密码认证机构对该商用密码服务认证合格。\n\n这一规定的目的是为了维护国家安全和社会公共利益，因为商用密码服务广泛应用于国民经济和社会发展各领域，其质量与安全性直接关系国家安全和社会公共利益。通过强制性认证制度，可以对商用密码服务的质量与安全性进行技术把关，规范市场准入。",
+        "options": "A: 网络关键设备和网络安全专用产品\nB: 关键信息基础设施\nC: 网络关键设备\nD: 网络安全专用产品",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 427,
+            "name": "网络关键设备和网络安全专用产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 428,
+            "name": "关键信息基础设施",
+            "isAnswer": 0
+          },
+          {
+            "id": 429,
+            "name": "网络关键设备",
+            "isAnswer": 0
+          },
+          {
+            "id": 430,
+            "name": "网络安全专用产品",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "mark": "Q00110",
+        "name": "根据《密码法》，商用密码应用安全性评估应当与（）、网络安全等级测评制度相衔接，避免重复评估、测评。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 关键信息基础设施国家安全审查\nB: 网络安全风险评估\nC: 关键信息基础设施安全检测评估\nD: 网络安全检测、认证",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 431,
+            "name": "关键信息基础设施国家安全审查",
+            "isAnswer": 0
+          },
+          {
+            "id": 432,
+            "name": "网络安全风险评估",
+            "isAnswer": 0
+          },
+          {
+            "id": 433,
+            "name": "关键信息基础设施安全检测评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 434,
+            "name": "网络安全检测、认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "mark": "Q00111",
+        "name": "根据《密码法》，关键信息基础设施的运营者采购涉及商用密码的网络产品和服务，可能影响国家安全的，应当按照（）的规定，通过国家网信部门会同国家密码管理部门等有关部门组织的国家安全审查。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 《中华人民共和国行政许可法》\nB: 《中华人民共和国刑法》\nC: 《中华人民共和国网络安全法》\nD: 《中华人民共和国安全生产法》",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 435,
+            "name": "《中华人民共和国行政许可法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 436,
+            "name": "《中华人民共和国刑法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 437,
+            "name": "《中华人民共和国网络安全法》",
+            "isAnswer": 1
+          },
+          {
+            "id": 438,
+            "name": "《中华人民共和国安全生产法》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "mark": "Q00112",
+        "name": "《密码法》规定了关键信息基础设施商用密码使用国家安全审查制度，关于这一制度，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》第二十七条明确指出，关键信息基础设施的运营者采购涉及商用密码的网络产品和服务，可能影响国家安全的，应当按照《中华人民共和国网络安全法》的规定，通过国家网信部门会同国家密码管理部门等有关部门组织的国家安全审查。\n\n这一制度的实施，旨在防止关键信息基础设施因使用的产品和服务存在安全缺陷或隐患而受到攻击、破坏，或者存储的数据资源被窃取、泄露，从而提高关键信息基础设施的安全可控水平，有效保障其安全。同时，这也是维护国家安全和社会公共利益的需要，符合世贸组织规则和国际通行做法。",
+        "options": "A: 该制度是《网络安全法》规定的网络安全审查的一部分\nB: 该制度由国家安全部门单独落实\nC: 该制度设计初衷主要是维护关键信息基础设施运营者的利益\nD: 该制度与《国家安全法》规定的国家安全审查制度是两个独立制度",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 439,
+            "name": "该制度是《网络安全法》规定的网络安全审查的一部分",
+            "isAnswer": 1
+          },
+          {
+            "id": 440,
+            "name": "该制度由国家安全部门单独落实",
+            "isAnswer": 0
+          },
+          {
+            "id": 441,
+            "name": "该制度设计初衷主要是维护关键信息基础设施运营者的利益",
+            "isAnswer": 0
+          },
+          {
+            "id": 442,
+            "name": "该制度与《国家安全法》规定的国家安全审查制度是两个独立制度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "mark": "Q00113",
+        "name": "根据《密码法》，商用密码进口许可清单和出口管制清单由国务院商务主管部门会同国家密码管理部门和（）制定并公布。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，商用密码进口许可清单和出口管制清单由国务院商务主管部门会同国家密码管理部门和海关总署制定并公布。\n\n这一规定旨在维护国家安全和社会公共利益，对涉及国家安全、社会公共利益且具有加密保护功能的商用密码实施进口许可和出口管制。同时，大众消费类产品所采用的商用密码不实行进口许可和出口管制制度",
+        "options": "A: 市场监管部门\nB: 海关总署\nC: 国家网信部门\nD: 国务院公安部门",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 443,
+            "name": "市场监管部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 444,
+            "name": "海关总署",
+            "isAnswer": 1
+          },
+          {
+            "id": 445,
+            "name": "国家网信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 446,
+            "name": "国务院公安部门",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "mark": "Q00114",
+        "name": "根据《密码法》，大众消费类产品所采用的商用密码（）进口许可和出口管制制度。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，商用密码进口许可清单和出口管制清单由国务院商务主管部门会同国家密码管理部门和海关总署制定并公布。\n\n这一规定旨在维护国家安全和社会公共利益，对涉及国家安全、社会公共利益且具有加密保护功能的商用密码实施进口许可和出口管制。同时，大众消费类产品所采用的商用密码不实行进口许可和出口管制制度",
+        "options": "A: 实行\nB: 不实行\nC: 选择实行\nD: 有条件实行",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 447,
+            "name": "实行",
+            "isAnswer": 0
+          },
+          {
+            "id": 448,
+            "name": "不实行",
+            "isAnswer": 1
+          },
+          {
+            "id": 449,
+            "name": "选择实行",
+            "isAnswer": 0
+          },
+          {
+            "id": 450,
+            "name": "有条件实行",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 115,
+        "mark": "Q00115",
+        "name": "根据《密码法》，实施进口许可的商用密码应符合的条件是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，实施进口许可的商用密码应符合以下条件：\n\n涉及国家安全、社会公共利益：商用密码的进口必须确保不会对国家安全和社会公共利益造成损害。这是实施进口许可的首要条件，旨在保护国家的核心利益和社会秩序。\n\n加密保护功能：需要进口的商用密码应具备加密保护功能，这通常意味着它们能够提供一定程度的数据安全性和隐私保护。这种加密功能是商用密码区别于其他类型密码的重要特征。\n\n列入进口许可清单：只有列入国务院商务主管部门会同国家密码管理部门和海关总署制定的《商用密码进口许可清单》中的商用密码，才需要申请进口许可。这一清单会根据国家安全和社会公共利益的需要进行调整。",
+        "options": "A: 涉及国家安全且具有安全认证功能\nB: 涉及社会公共利益且具有安全认证功能\nC: 中国承担国际义务\nD: 涉及国家安全、社会公共利益且具有加密保护功能",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 451,
+            "name": "涉及国家安全且具有安全认证功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 452,
+            "name": "涉及社会公共利益且具有安全认证功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 453,
+            "name": "中国承担国际义务",
+            "isAnswer": 0
+          },
+          {
+            "id": 454,
+            "name": "涉及国家安全、社会公共利益且具有加密保护功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 116,
+        "mark": "Q00116",
+        "name": "根据《密码法》，关于我国商用密码进口许可和出口管制，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "进口许可：\n\n进口《商用密码进口许可清单》所列物项和技术，应向商务部申请办理两用物项和技术进口许可证。\n申请进口许可时，经营者需通过省级商务主管部门向商务部提出申请，填写相关申请表并提交必要的文件，如申请人的身份证明、合同或协议副本、商用密码的技术说明、最终用户和最终用途证明等。\n商务部会同国家密码管理局等有关部门进行审查，并在法定期限内作出许可或不予许可的决定。\n经审查予以许可的，由商务部颁发两用物项和技术进口许可证。\n出口管制：\n\n出口《商用密码出口管制清单》所列物项和技术，应向商务部申请办理两用物项和技术出口许可证。\n出口管制的程序与进口许可类似，也需要提交相应的申请材料，并通过相关部门的审查。\n大众消费类产品的特殊规定：\n\n《密码法》第二十八条规定，大众消费类产品所采用的商用密码不实行进口许可和出口管制制度。这类产品通常是指社会公众可以不受限制地通过常规零售渠道购买、供个人使用、不能轻易改变密码功能的产品或技术。",
+        "options": "A: 大众消费类产品所采用的商用密码进出口需要经过许可\nB: 商用密码进口许可和出口管制采用清单制\nC: 商用密码进出口有白名单制度，列入白名单的国家及地区可以免予许可审批流程\nD: 进口许可和出口管制的商用密码范围和类型一致",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 455,
+            "name": "大众消费类产品所采用的商用密码进出口需要经过许可",
+            "isAnswer": 0
+          },
+          {
+            "id": 456,
+            "name": "商用密码进口许可和出口管制采用清单制",
+            "isAnswer": 1
+          },
+          {
+            "id": 457,
+            "name": "商用密码进出口有白名单制度，列入白名单的国家及地区可以免予许可审批流程",
+            "isAnswer": 0
+          },
+          {
+            "id": 458,
+            "name": "进口许可和出口管制的商用密码范围和类型一致",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "mark": "Q00117",
+        "name": "根据《密码法》，国家密码管理部门对采用商用密码技术从事电子政务电子认证服务的机构进行认定，会同有关部门负责政务活动中使用（）、数据电文的管理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，国家密码管理部门对采用商用密码技术从事电子政务电子认证服务的机构进行认定，会同有关部门负责政务活动中使用电子签名、数据电文的管理。\n\n这一规定旨在确保电子政务活动的安全性和可靠性，通过专业的电子认证服务机构来保障电子签名和数据电文的有效性与合法性。《密码法》第二十九条明确指出了国家密码管理部门的职责，即对采用商用密码技术从事电子政务电子认证服务的机构进行认定，并协同相关部门共同管理政务活动中使用的电子签名和数据电文。",
+        "options": "A: 电子数据\nB: 电子签名\nC: 电子文档\nD: 电子证照",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 459,
+            "name": "电子数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 460,
+            "name": "电子签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 461,
+            "name": "电子文档",
+            "isAnswer": 0
+          },
+          {
+            "id": 462,
+            "name": "电子证照",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 118,
+        "mark": "Q00118",
+        "name": "根据《密码法》，关于商用密码领域的行业协会的功能和作用的表述，错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "商用密码领域的行业协会在《密码法》框架下扮演着重要的角色，其功能和作用主要体现在以下几个方面：\n\n桥梁纽带：作为政府与企业之间的桥梁，行业协会能够及时反映行业诉求和愿望，传递政府的意向和政策。通过这种双向沟通，协会有助于政府更好地了解行业现状，制定更为合理的政策。\n\n行业自律：行业协会承担着推动行业自律的重要职能。通过制定行规行约，引导会员单位遵守法律法规，规范行业行为，维护公平竞争的市场环境。\n\n政策研究：行业协会积极参与密码政策法规的研究、制定和修订工作，为密码管理部门提供决策咨询和技术支持。这有助于确保政策的科学性和合理性，促进行业的健康发展。\n\n标准制定：行业协会还负责组织制定和推广商用密码团体标准。这些标准以市场和创新需求为导向，填补了标准空白，推动了商用密码技术的规范化和产业化进程。\n\n公共服务：行业协会为会员单位提供信息、技术、培训等公共服务。通过举办各类活动，如招商引资、项目策划、展览展示、高峰论坛等，促进行业内的交流与合作，提升会员单位的技术水平和市场竞争力。\n\n人才培养：行业协会注重密码领域专门人才的培养。通过开展职业技能培训和专项技能提升培训，提高从业人员的专业技能水平，满足行业发展的人才需求。\n\n宣传普及：行业协会积极宣传贯彻密码政策法规和技术标准，普及密码知识，提高公众对密码的认识和理解。这对于推动密码技术的广泛应用和保障信息安全具有重要意义。",
+        "options": "A: 为商用密码从业单位提供信息、技术\n、培训等服务\nB: 引导和督促商用密码从业单位依法开展商用密码活动\nC: 通过行业自律公约等方式，加强行业自律，推动行业诚信建设\nD: 对商用密码从业单位提供检测认证服务",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 463,
+            "name": "为商用密码从业单位提供信息、技术\n、培训等服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 464,
+            "name": "引导和督促商用密码从业单位依法开展商用密码活动",
+            "isAnswer": 0
+          },
+          {
+            "id": 465,
+            "name": "通过行业自律公约等方式，加强行业自律，推动行业诚信建设",
+            "isAnswer": 0
+          },
+          {
+            "id": 466,
+            "name": "对商用密码从业单位提供检测认证服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 119,
+        "mark": "Q00119",
+        "name": "《密码法》规定，密码管理部门和有关部门建立统一的商用密码监督管理信息平台，推进事中事后监管与（）相衔接。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》规定，密码管理部门和有关部门建立统一的商用密码监督管理信息平台，推进事中事后监管与社会信用体系相衔接。\n\n这一规定的目的在于强化商用密码从业单位的自律和社会监督，确保商用密码的安全、合规使用，同时促进行业的健康发展。通过与社会信用体系的衔接，可以更好地对商用密码从业单位进行信用评价和管理，提高其违规成本，从而促使其更加重视自身行为规范和商业信誉。",
+        "options": "A: 失信惩戒体系\nB: 社会信用体系\nC: 国家信用体系\nD: 征信体系",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 467,
+            "name": "失信惩戒体系",
+            "isAnswer": 0
+          },
+          {
+            "id": 468,
+            "name": "社会信用体系",
+            "isAnswer": 1
+          },
+          {
+            "id": 469,
+            "name": "国家信用体系",
+            "isAnswer": 0
+          },
+          {
+            "id": 470,
+            "name": "征信体系",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 120,
+        "mark": "Q00120",
+        "name": "根据《密码法》，密码管理部门和有关部门建立（）的商用密码事中事后监管制度。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》规定，密码管理部门和有关部门建立的是日常监管和随机抽查相结合的商用密码事中事后监管制度。\n\n这一制度旨在确保商用密码的安全、合规使用，同时促进商用密码产业的健康发展。在日常监管方面，相关部门会对商用密码从业单位进行常规性的监督检查，以确保其遵守法律法规和标准要求。而在随机抽查方面，则采取“双随机、一公开”的方式，即随机抽取检查对象、随机选派执法检查人员，并及时向社会公开抽查情况及查处结果。",
+        "options": "A: 定期检查\nB: 日常监管和随机抽查相结合\nC: 专项行动\nD: 双随机、不公开",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 471,
+            "name": "定期检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 472,
+            "name": "日常监管和随机抽查相结合",
+            "isAnswer": 1
+          },
+          {
+            "id": 473,
+            "name": "专项行动",
+            "isAnswer": 0
+          },
+          {
+            "id": 474,
+            "name": "双随机、不公开",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 121,
+        "mark": "Q00121",
+        "name": "根据《密码法》，发生核心密码、普通密码泄密案件的，由（）建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》的相关规定，发生核心密码、普通密码泄密案件时，由保密行政管理部门和密码管理部门建议有关国家机关、单位对直接负责的主管人员和其他直接责任人员依法给予处分或者处理。\n\n这一规定的目的是为了强化密码管理的责任意识，确保密码安全。当发生泄密事件时，需要迅速查明原因，追究相关责任人的责任，以防止类似事件的再次发生。通过处分或处理直接负责的主管人员和其他直接责任人员，可以起到警示作用，促使相关人员更加重视密码安全管理工作。",
+        "options": "A: 保密行政管理部门\nB: 密码管理部门\nC: 保密行政管理部门\n、密码管理部门\nD: 国家安全部门",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 475,
+            "name": "保密行政管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 476,
+            "name": "密码管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 477,
+            "name": "保密行政管理部门\n、密码管理部门",
+            "isAnswer": 1
+          },
+          {
+            "id": 478,
+            "name": "国家安全部门",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 122,
+        "mark": "Q00122",
+        "name": "根据《密码法》，商用密码认证机构泄露其在商用密码认证中所知悉的商业秘密，由（）会同密码管理部门责令改正或者停止违法行为，给予警告，没收违法所得。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，商用密码认证机构泄露其在商用密码认证中所知悉的商业秘密，由市场监督管理部门会同密码管理部门责令改正或者停止违法行为，给予警告，没收违法所得。\n\n这一规定旨在强化商用密码认证机构的保密责任，确保商业秘密不被非法泄露，维护市场秩序和公平竞争。同时，也提醒相关机构要严格遵守法律法规，加强内部管理，保障信息安全。",
+        "options": "A: 国家网信部门\nB: 市场监督管理部门\nC: 国务院商务主管部门\nD: 海关总署",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 479,
+            "name": "国家网信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 480,
+            "name": "市场监督管理部门",
+            "isAnswer": 1
+          },
+          {
+            "id": 481,
+            "name": "国务院商务主管部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 482,
+            "name": "海关总署",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 123,
+        "mark": "Q00123",
+        "name": "根据《密码法》和《商用密码管理条例》，关于商用密码检测机构违法开展商用密码检测的行政处罚，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 由密码管理部门进行\nB: 由市场监督管理部门进行\nC: 由市场监督管理部门会同密码管理部门进行\nD: 由市场监督管理部门或者密码管理部门进行",
+        "answer": "C",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 483,
+            "name": "由密码管理部门进行",
+            "isAnswer": 0
+          },
+          {
+            "id": 484,
+            "name": "由市场监督管理部门进行",
+            "isAnswer": 0
+          },
+          {
+            "id": 485,
+            "name": "由市场监督管理部门会同密码管理部门进行",
+            "isAnswer": 1
+          },
+          {
+            "id": 486,
+            "name": "由市场监督管理部门或者密码管理部门进行",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 124,
+        "mark": "Q00124",
+        "name": "关键信息基础设施的运营者违反《密码法》规定，使用未经安全审查或者安全审查未通过的产品或者服务，关于应当承担的法律责任，下列错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 由有关主管部门没收违法产品和违法所得\nB: 由有关主管部门责令停止使用\nC: 由有关主管部门处采购金额一倍以上十倍以下罚款\nD: 由有关主管部门对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 487,
+            "name": "由有关主管部门没收违法产品和违法所得",
+            "isAnswer": 1
+          },
+          {
+            "id": 488,
+            "name": "由有关主管部门责令停止使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 489,
+            "name": "由有关主管部门处采购金额一倍以上十倍以下罚款",
+            "isAnswer": 0
+          },
+          {
+            "id": 490,
+            "name": "由有关主管部门对直接负责的主管人员和其他直接责任人员处一万元以上十万元以下罚款",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 125,
+        "mark": "Q00125",
+        "name": "《密码法》对关键信息基础设施运营者未按照要求使用商用密码规定的法律责任，下列错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 责令改正\nB: 警告\nC: 罚款\nD: 吊销营业执照",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 491,
+            "name": "责令改正",
+            "isAnswer": 0
+          },
+          {
+            "id": 492,
+            "name": "警告",
+            "isAnswer": 0
+          },
+          {
+            "id": 493,
+            "name": "罚款",
+            "isAnswer": 0
+          },
+          {
+            "id": 494,
+            "name": "吊销营业执照",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 126,
+        "mark": "Q00126",
+        "name": "根据《密码法》规定，关键信息基础设施的运营者使用未经安全审查或者安全审查未通过的产品或服务，应承担的法律责任包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 责令停止使用\nB: 警告\nC: 吊销相关资质\nD: 以上都不对",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 495,
+            "name": "责令停止使用",
+            "isAnswer": 1
+          },
+          {
+            "id": 496,
+            "name": "警告",
+            "isAnswer": 0
+          },
+          {
+            "id": 497,
+            "name": "吊销相关资质",
+            "isAnswer": 0
+          },
+          {
+            "id": 498,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 127,
+        "mark": "Q00127",
+        "name": "违反《密码法》规定进出口商用密码的，由（）依法予以处罚。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "违反《密码法》规定进出口商用密码的，由商务部或者海关依法予以行政处罚；构成犯罪的，依法追究刑事责任**。\n\n根据《中华人民共和国密码法》《中华人民共和国出口管制法》和《中华人民共和国海关法》的有关规定，为维护国家安全、社会公共利益，对有关商用密码实施进口许可和出口管制。进口《商用密码进口许可清单》所列物项和技术，应向商务部申请办理两用物项和技术进口许可证；出口《商用密码出口管制清单》所列物项和技术，应向商务部申请办理两用物项和技术出口许可证。\n\n商务部、密码管理部门、海关依法对本公告所列物项和技术的进出口活动进行监督检查。违反商用密码进口许可和出口管制有关规定，进出口商用密码的，由商务部或者海关依法予以行政处罚；构成犯罪的，依法追究刑事责任。",
+        "options": "A: 国务院商务主管部门会同海关\nB: 国务院商务主管部门或者海关\nC: 国务院商务主管部\n门会同密码管理部门\nD: 国务院商务主管部\n门或者密码管理部门",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 499,
+            "name": "国务院商务主管部门会同海关",
+            "isAnswer": 0
+          },
+          {
+            "id": 500,
+            "name": "国务院商务主管部门或者海关",
+            "isAnswer": 1
+          },
+          {
+            "id": 501,
+            "name": "国务院商务主管部\n门会同密码管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 502,
+            "name": "国务院商务主管部\n门或者密码管理部门",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 128,
+        "mark": "Q00128",
+        "name": "根据《密码法》，某单位未经认定从事电子政务电子认证服务，则密码管理部门有权实施的行政处罚包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码法原文",
+        "options": "A: 警告\nB: 没收违法所得\nC: 罚款\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 503,
+            "name": "警告",
+            "isAnswer": 0
+          },
+          {
+            "id": 504,
+            "name": "没收违法所得",
+            "isAnswer": 0
+          },
+          {
+            "id": 505,
+            "name": "罚款",
+            "isAnswer": 0
+          },
+          {
+            "id": 506,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "mark": "Q00129",
+        "name": "《密码法》的正式施行日期是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "2017年7月1日-网络安全法施行\n2019年10月26日-密码法全国人大审议通过\n2020年1月1日-密码法施行\n2023年11月1日测评机构管理办法和商用密码应用安全性评估管理办法施行",
+        "options": "A: 2020年1月1日\nB: 2019年10月26日\nC: 2023年11月1日\nD: 2017年7月1日",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 507,
+            "name": "2020年1月1日",
+            "isAnswer": 1
+          },
+          {
+            "id": 508,
+            "name": "2019年10月26日",
+            "isAnswer": 0
+          },
+          {
+            "id": 509,
+            "name": "2023年11月1日",
+            "isAnswer": 0
+          },
+          {
+            "id": 510,
+            "name": "2017年7月1日",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 130,
+        "mark": "Q00130",
+        "name": "《密码法》规定，我国密码管理体制自上而下分为（）级。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《密码法》赋予了国家、省、市、县四级密码管理部门行政管理职责。国家密码管理部门是指国家密码管理局，负责管理全国的密码工作。县级以上地方各级密码管理部门则负责管理本行政区域的密码工作。",
+        "options": "A: 五\nB: 四\nC: 三\nD: 二",
+        "answer": "B",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 511,
+            "name": "五",
+            "isAnswer": 0
+          },
+          {
+            "id": 512,
+            "name": "四",
+            "isAnswer": 1
+          },
+          {
+            "id": 513,
+            "name": "三",
+            "isAnswer": 0
+          },
+          {
+            "id": 514,
+            "name": "二",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 131,
+        "mark": "Q00131",
+        "name": "（）不属于《密码法》中规定的国家机关和涉及密码工作的单位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "国家密码管理部门\n\n职责范围：国家密码管理部门负责管理全国的密码工作，包括制定国家密码工作的方针政策、规划和标准，指导和监督全国的密码工作。\n领导机制：中央密码工作领导机构对全国密码工作实行统一领导，制定国家密码工作重大方针政策，统筹协调国家密码重大事项和重要工作，推进国家密码法治建设。\n县级以上地方各级密码管理部门\n\n职责范围：县级以上地方各级密码管理部门负责管理本行政区域的密码工作，确保密码工作在本行政区域内的有效实施。\n执行力度：地方密码管理部门需要根据国家密码管理部门的要求和指导，结合本地实际情况，落实密码工作的各项任务。\n从事核心密码、普通密码科研、生产、服务等相关工作机构\n\n职责范围：这些机构负责核心密码和普通密码的科研、生产、服务、检测、装备、使用和销毁等工作，确保核心密码和普通密码的安全和有效应用。\n安全措施：密码工作机构应建立健全安全管理制度，采取严格的保密措施和保密责任制，确保核心密码和普通密码的安全",
+        "options": "A: 某市公安局\nB: 承担密码管理职责的企业\nC: 承担密码管理职责的事业单位\nD: 某市密码管理局",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 515,
+            "name": "某市公安局",
+            "isAnswer": 1
+          },
+          {
+            "id": 516,
+            "name": "承担密码管理职责的企业",
+            "isAnswer": 0
+          },
+          {
+            "id": 517,
+            "name": "承担密码管理职责的事业单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 518,
+            "name": "某市密码管理局",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 132,
+        "mark": "Q00132",
+        "name": "根据《密码法》，以下关于商用密码检测、认证体系和商用密码检测、认证机构管理的表述，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，商用密码认证机构资质纳入《认证认可》条例规定的认证认可制度体系中，由**国务院市场监督管理部门会同国家密码管理局进行管理**。\n\n具体来说，国务院市场监督管理部门在审查商用密码认证机构资质申请时，应当征求国家密码管理部门的意见。此外，商用密码检测、认证机构也应当依法取得相关资质，并依照法律、行政法规的规定和商用密码检测认证技术规范、规则开展商用密码检测认证。",
+        "options": "A: 商用密码检测认证中，自愿检测认证是主要方式\nB: 商用密码检测认证中，强制检测认证是主要方式\nC: 商用密码检测、认证机构资质由国家密码管理局单独管理\nD: 商用密码检测、认证机构可以取得统一的商用密码检测认证机构资质",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 519,
+            "name": "商用密码检测认证中，自愿检测认证是主要方式",
+            "isAnswer": 1
+          },
+          {
+            "id": 520,
+            "name": "商用密码检测认证中，强制检测认证是主要方式",
+            "isAnswer": 0
+          },
+          {
+            "id": 521,
+            "name": "商用密码检测、认证机构资质由国家密码管理局单独管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 522,
+            "name": "商用密码检测、认证机构可以取得统一的商用密码检测认证机构资质",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "mark": "Q00133",
+        "name": "根据《密码法》，商用密码认证机构资质纳入《认证认可》条例规定的认证认可制度体系中，由（）会同国家密码管理局进行管理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，商用密码认证机构资质纳入《认证认可》条例规定的认证认可制度体系中，由国务院市场监督管理部门会同国家密码管理局进行管理**。\n\n具体来说，国务院市场监督管理部门在审查商用密码认证机构资质申请时，应当征求国家密码管理部门的意见。此外，商用密码检测、认证机构也应当依法取得相关资质，并依照法律、行政法规的规定和商用密码检测认证技术规范、规则开展商用密码检测认证。",
+        "options": "A: 市场监管总局\nB: 公安部\nC: 国家互联网信息办公室\nD: 工业和信息化部",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 523,
+            "name": "市场监管总局",
+            "isAnswer": 1
+          },
+          {
+            "id": 524,
+            "name": "公安部",
+            "isAnswer": 0
+          },
+          {
+            "id": 525,
+            "name": "国家互联网信息办公室",
+            "isAnswer": 0
+          },
+          {
+            "id": 526,
+            "name": "工业和信息化部",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "mark": "Q00134",
+        "name": "以下哪个产品或服务没有使用商用密码技术（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 网络密码机：属于商用密码产品，用于保护网络与信息安全。\n\nB. 第一代居民身份证：不属于商用密码产品，因为它没有使用商用密码技术进行加密保护或安全认证。\n\nC. 密码保障系统集成：属于商用密码产品，用于集成和保障各类密码应用的安全。\n\nD. 社会保障卡：属于商用密码产品，通常使用密码技术来保护个人信息和交易安全。",
+        "options": "A: 网络密码机\nB: 第一代居民身份证\nC: 密码保障系统集成\nD: 社会保障卡",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 527,
+            "name": "网络密码机",
+            "isAnswer": 0
+          },
+          {
+            "id": 528,
+            "name": "第一代居民身份证",
+            "isAnswer": 1
+          },
+          {
+            "id": 529,
+            "name": "密码保障系统集成",
+            "isAnswer": 0
+          },
+          {
+            "id": 530,
+            "name": "社会保障卡",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 135,
+        "mark": "Q00135",
+        "name": "根据《密码法》，关于大众消费类产品所采用的商用密码的特点，下列表述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》，大众消费类产品所采用的商用密码具有以下特点：\n\n非限制性：这类商用密码不实行进口许可和出口管制制度。这意味着这些产品可以自由进出口，不受严格的贸易限制。\n\n安全性与可控性：尽管不实行进出口管制，但这些商用密码仍需满足一定的安全标准和要求，以确保其在使用过程中不会对国家安全和社会公共利益造成威胁。\n\n广泛应用性：大众消费类产品所采用的商用密码广泛应用于普通民众的生活和工作中，如手机、电脑等设备的安全保护，以及电子商务中的交易数据加密等。\n\n合规性：使用这些商用密码的产品需要符合国家的相关法规和标准，确保其在法律框架内运行。",
+        "options": "A: 供涉密单位使用\nB: 能轻易改变密码功能\nC: 通过常规零售渠道\n购买会受到一定的限制\nD: 对国家安全带来的风险较小且可控",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 531,
+            "name": "供涉密单位使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 532,
+            "name": "能轻易改变密码功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 533,
+            "name": "通过常规零售渠道\n购买会受到一定的限制",
+            "isAnswer": 0
+          },
+          {
+            "id": 534,
+            "name": "对国家安全带来的风险较小且可控",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 136,
+        "mark": "Q00136",
+        "name": "下列哪一项不属于大众消费类产品所采用的商用密码（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 数字电视智能卡：属于大众消费类产品，通常用于电视信号的解密和认证。 B. 蓝牙模块：蓝牙技术广泛应用于各种消费电子产品中，如耳机、手机等，符合大众消费类产品的定义。 C. 用于知识产权保护的加密狗：虽然用于商业目的，但通常也被视为大众消费类产品，因为它在软件授权管理中被广泛使用。 D. 有线加密电话机：这种设备通常用于特定的安全通信需求，不属于大众消费类产品的范畴。",
+        "options": "A: 数字电视智能卡\nB: 蓝牙模块\nC: 用于知识产权保护的加密狗\nD: 有线加密电话机",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 535,
+            "name": "数字电视智能卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 536,
+            "name": "蓝牙模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 537,
+            "name": "用于知识产权保护的加密狗",
+            "isAnswer": 0
+          },
+          {
+            "id": 538,
+            "name": "有线加密电话机",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 137,
+        "mark": "Q00137",
+        "name": "根据《密码法》，国家密码管理部门对采用密码技术从事电子政务电子认证服务的机构进行认定，关于电子政务电子认证服务机构的认定，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》第二十九条的规定，国家密码管理部门对采用商用密码技术从事电子政务电子认证服务的机构进行认定。这种认定应当采取行政许可的方式，因为《密码法》明确要求对服务机构的电子政务电子认证服务能力进行评估。",
+        "options": "A: 一定程度上与电子认证服务机构存在重复许可\nB: 与电子认证服务机构的审批对象一致\nC: 可适用于电子商务领域的电子认证服务机构\nD: 应当采用行政许可的方式对服务机构的电子政务电子认证服务能力进行评估",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 539,
+            "name": "一定程度上与电子认证服务机构存在重复许可",
+            "isAnswer": 0
+          },
+          {
+            "id": 540,
+            "name": "与电子认证服务机构的审批对象一致",
+            "isAnswer": 0
+          },
+          {
+            "id": 541,
+            "name": "可适用于电子商务领域的电子认证服务机构",
+            "isAnswer": 0
+          },
+          {
+            "id": 542,
+            "name": "应当采用行政许可的方式对服务机构的电子政务电子认证服务能力进行评估",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 138,
+        "mark": "Q00138",
+        "name": "根据《密码法》，关于电子政务电子认证服务机构认定的审批对象，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》和相关法规，电子政务电子认证服务机构的认定对象包括经营性企业和提供公共服务的事业单位。因此，选项D“包括经营性企业和提供公共服务的事业单位”是正确的。",
+        "options": "A: 只有经营性企业\nB: 不包括提供公共服务的事业单位\nC: 只包括提供公共服务的事业单位\nD: 包括经营性企业和提供公共服务的事业单位",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 543,
+            "name": "只有经营性企业",
+            "isAnswer": 0
+          },
+          {
+            "id": 544,
+            "name": "不包括提供公共服务的事业单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 545,
+            "name": "只包括提供公共服务的事业单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 546,
+            "name": "包括经营性企业和提供公共服务的事业单位",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 139,
+        "mark": "Q00139",
+        "name": "根据《密码法》，在保护涉及（）、商业秘密、个人隐私等信息的前提下，密码管理部门和有关部门依法做好商用密码有关信用信息的公开工作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》的规定，在保护涉及国家秘密、商业秘密和个人隐私等信息的前提下，密码管理部门和有关部门应当依法做好商用密码有关信用信息的公开工作。",
+        "options": "A: 国家秘密\nB: 企业信息\nC: 个人信息\nD: 情报信息",
+        "answer": "A",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 547,
+            "name": "国家秘密",
+            "isAnswer": 1
+          },
+          {
+            "id": 548,
+            "name": "企业信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 549,
+            "name": "个人信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 550,
+            "name": "情报信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 140,
+        "mark": "Q00140",
+        "name": "商用密码日常监管实行的“双随机、一公开”方式中，“双随机”指（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "商用密码日常监管实行的“双随机、一公开”方式中，“双随机”指随机抽取检查对象和随机选派执法检查人员。\n\n这种监管方式旨在通过随机性和公平性来避免人为干预和选择性执法，确保监管的公正性和有效性。同时，抽查情况及查处结果会及时向社会公开，以增加透明度并接受社会监督。",
+        "options": "A: 随机抽取检查对象\n、随机选派执法检查人员\nB: 随机抽取密码管理部门、随机选派执法检查人员\nC: 随机抽取密码管理部门、随机抽取检查对象\nD: 随机抽取检查对象\n、随机选派检测认证机构",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 551,
+            "name": "随机抽取检查对象\n、随机选派执法检查人员",
+            "isAnswer": 1
+          },
+          {
+            "id": 552,
+            "name": "随机抽取密码管理部门、随机选派执法检查人员",
+            "isAnswer": 0
+          },
+          {
+            "id": 553,
+            "name": "随机抽取密码管理部门、随机抽取检查对象",
+            "isAnswer": 0
+          },
+          {
+            "id": 554,
+            "name": "随机抽取检查对象\n、随机选派检测认证机构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 141,
+        "mark": "Q00141",
+        "name": "商用密码监管中，密码管理部门不得要求商用密码从业单位向其披露密码相关专有信息，以下哪项不属于这类信息（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 源代码：属于密码相关专有信息，不应向密码管理部门披露。\n\nB. 私钥：同样属于密码相关专有信息，不应向密码管理部门披露。\n\nC. 公钥：通常用于加密和解密过程，不属于密码相关专有信息。在许多情况下，公钥是公开的，不需要特别保护。\n\nD. 算法规范或其他设计细节：这些也属于密码相关专有信息，不应向密码管理部门披露。",
+        "options": "A: 源代码\nB: 私钥\nC: 公钥\nD: 算法规范或其他设计细节",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 555,
+            "name": "源代码",
+            "isAnswer": 0
+          },
+          {
+            "id": 556,
+            "name": "私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 557,
+            "name": "公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 558,
+            "name": "算法规范或其他设计细节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 142,
+        "mark": "Q00142",
+        "name": "根据《密码法》，关键信息基础设施运营者未按照要求使用商用密码导致危害网络安全后果的，对直接负责的主管人员处以罚款，下列不属于“直接负责的主管人员”的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《密码法》的规定，关键信息基础设施的运营者未按照要求使用商用密码导致危害网络安全后果的，对直接负责的主管人员处以罚款。直接负责的主管人员包括在实施违法行为中起决定作用的人、起指挥作用的人以及授意实施违法行为的人。而具体实施违法行为并起较大作用的人不属于“直接负责的主管人员”，因此选项D是正确答案。",
+        "options": "A: 实施违法行为中起决定作用的人\nB: 实施违法行为中起指挥作用的人\nC: 授意实施违法行为的人\nD: 具体实施违法行为并起较大作用的人",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 559,
+            "name": "实施违法行为中起决定作用的人",
+            "isAnswer": 0
+          },
+          {
+            "id": 560,
+            "name": "实施违法行为中起指挥作用的人",
+            "isAnswer": 0
+          },
+          {
+            "id": 561,
+            "name": "授意实施违法行为的人",
+            "isAnswer": 0
+          },
+          {
+            "id": 562,
+            "name": "具体实施违法行为并起较大作用的人",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 143,
+        "mark": "Q00143",
+        "name": "关于密码工作表彰奖励，下列说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A、B和D都是关于密码工作表彰奖励的正确说法，而选项C是错误的。",
+        "options": "A: 对象主要是在服务党和国家工作大局中发挥重要作用以及在密码科技进步中作出重要贡献的相关组织和个人\nB: 坚持精神奖励与物质奖励相结合\nC: 以物质奖励为主\nD: 表彰奖励工作遵循鼓励创新、促进发展、公平公正、严格把关的原则",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 563,
+            "name": "对象主要是在服务党和国家工作大局中发挥重要作用以及在密码科技进步中作出重要贡献的相关组织和个人",
+            "isAnswer": 0
+          },
+          {
+            "id": 564,
+            "name": "坚持精神奖励与物质奖励相结合",
+            "isAnswer": 0
+          },
+          {
+            "id": 565,
+            "name": "以物质奖励为主",
+            "isAnswer": 1
+          },
+          {
+            "id": 566,
+            "name": "表彰奖励工作遵循鼓励创新、促进发展、公平公正、严格把关的原则",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 144,
+        "mark": "Q00144",
+        "name": "下列哪个不属于《密码法》规定的关键信息基础设施的运营者违反商用密码使用要求的情形（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "这里的检测认证指的是产品检测",
+        "options": "A: 关键信息基础设施运营者未按照要求使用商用密码\nB: 关键信息基础设施运营者未按照要求开展商用密码应用安全性评估\nC: 关键信息基础设施运营者使用未经安全审查或者安全审查未通过的产品或服务\nD: 关键信息基础设施运营者未按照要求开展商用密码检测认证",
+        "answer": "D",
+        "categoryId": 3,
+        "category": "中华人民共和国密码法",
+        "optionsList": [
+          {
+            "id": 567,
+            "name": "关键信息基础设施运营者未按照要求使用商用密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 568,
+            "name": "关键信息基础设施运营者未按照要求开展商用密码应用安全性评估",
+            "isAnswer": 0
+          },
+          {
+            "id": 569,
+            "name": "关键信息基础设施运营者使用未经安全审查或者安全审查未通过的产品或服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 570,
+            "name": "关键信息基础设施运营者未按照要求开展商用密码检测认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 145,
+        "mark": "Q00145",
+        "name": "根据《商用密码知识与政策干部读本》，办理《电子认证服务使用密码许可证》，应首先通过安全性审查，对拟开展电子认证服务的机构建设运营的证书认证系统的（）进行审查。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码知识与政策干部读本》142页原文：办理《电子认证服务使用密码许可证》,应首先通过国家密码管理局组织的安全性审查和互联互通测试。其中,安全性审查主要是依据GM/T0034-2014《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》对拟开展电子认证服务的机构建设运营的证书认证系统的功能性能和安全措施进行审查;",
+        "options": "A: 功能性能和互联互通情况\nB: 功能性能和安全措施\nC: 安全措施和互联互通情况\nD: 安全措施",
+        "answer": "B",
+        "categoryId": 4,
+        "category": "商用密码知识与政策干部读本",
+        "optionsList": [
+          {
+            "id": 571,
+            "name": "功能性能和互联互通情况",
+            "isAnswer": 0
+          },
+          {
+            "id": 572,
+            "name": "功能性能和安全措施",
+            "isAnswer": 1
+          },
+          {
+            "id": 573,
+            "name": "安全措施和互联互通情况",
+            "isAnswer": 0
+          },
+          {
+            "id": 574,
+            "name": "安全措施",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 146,
+        "mark": "Q00146",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，商用密码应用安全性评估是指对采用商用密码技术、产品和服务集成建设的网络与信息系统密码应用的（）进行评估。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密评的目标",
+        "options": "A: 合规性\nB: 正确性\nC: 有效性\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 575,
+            "name": "合规性",
+            "isAnswer": 0
+          },
+          {
+            "id": 576,
+            "name": "正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 577,
+            "name": "有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 578,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 147,
+        "mark": "Q00147",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，关于商用密码应用安全性评估，下列说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A选项，商用密码应用安全性评估确实是对采用商用密码技术、产品和服务集成建设的网络和信息系统使用密码的评估。B选项，商用密码应用安全性评估确实涉及对商用密码应用的合规性、正确性、有效性进行评估。D选项，《商用密码应用安全性评估管理办法（试行）》中规定，基础信息网络应当进行商用密码应用安全性评估。因此，C选项的说法是错误的，涉密的关键信息基础设施应该每半年进行一次商用密码应用安全性评估。",
+        "options": "A: 是对采用商用密码技术、产品和服务集成建设的网络和信息系统使用密码的评估\nB: 是对商用密码应用的合规性、正确性、有效性进行评估\nC: 涉密的关键信息基础设施应该每半年进行一次商用密码应用安全性评估\nD: 基础信息网络应当进行商用密码应用安全性评估",
+        "answer": "C",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 579,
+            "name": "是对采用商用密码技术、产品和服务集成建设的网络和信息系统使用密码的评估",
+            "isAnswer": 0
+          },
+          {
+            "id": 580,
+            "name": "是对商用密码应用的合规性、正确性、有效性进行评估",
+            "isAnswer": 0
+          },
+          {
+            "id": 581,
+            "name": "涉密的关键信息基础设施应该每半年进行一次商用密码应用安全性评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 582,
+            "name": "基础信息网络应当进行商用密码应用安全性评估",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 148,
+        "mark": "Q00148",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，下列哪些属于重要领域网络和信息系统（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "重要领域网络和信息系统包括基础信息网络、涉及国计民生和基础信息资源的重要信息系统、重要工业控制系统、面向社会服务的政务信息系统，以及关键信息基础设施、网络安全等级保护第三级及以上信息系统。以下是对这些系统的具体介绍：\n\n基础信息网络：基础信息网络是构成国家信息基础设施的核心，包括电信网、广播电视网和互联网等。这些网络是信息传输的关键渠道，对于保障国家安全、经济发展和社会稳定具有基础性作用。\n\n涉及国计民生和基础信息资源的重要信息系统：这类系统通常关乎国家经济运行、社会稳定和人民生活安全，如金融、能源、交通、教育、医疗等领域的信息系统。它们处理和存储着大量敏感数据，对安全性要求极高。\n\n重要工业控制系统：重要工业控制系统广泛应用于制造业、电力、石化、核设施等关键领域，负责监控和控制生产过程。其安全性直接关系到生产安全和国民经济稳定运行。\n\n面向社会服务的政务信息系统：政务信息系统是政府提供公共服务、实现政务公开透明的重要平台。它们承载着大量政务数据，对于提升政府治理能力和服务水平具有重要意义。\n\n关键信息基础设施：关键信息基础设施是指一旦遭到破坏、丧失功能或者数据泄露，可能严重危害国家安全、国计民生、公共利益的网络设施、信息系统等。这些设施是国家运行和社会发展的生命线。\n\n网络安全等级保护第三级及以上信息系统：根据《网络安全法》和相关法规，网络安全等级保护制度将网络分为不同级别进行保护。第三级及以上信息系统因其重要性和敏感性，需要采取更加严格的安全措施。",
+        "options": "A: 基础信息网络\nB: 面向社会服务的政务信息系统\nC: 重要工业控制系统\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 583,
+            "name": "基础信息网络",
+            "isAnswer": 0
+          },
+          {
+            "id": 584,
+            "name": "面向社会服务的政务信息系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 585,
+            "name": "重要工业控制系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 586,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 149,
+        "mark": "Q00149",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，（）是商用密码应用安全性评估的责任单位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "重要领域网络和信息系统包括基础信息网络、涉及国计民生和基础信息资源的重要信息系统、重要工业控制系统、面向社会服务的政务信息系统，以及关键信息基础设施、网络安全等级保护第三级及以上信息系统。以下是对这些系统的具体介绍：\n\n基础信息网络：基础信息网络是构成国家信息基础设施的核心，包括电信网、广播电视网和互联网等。这些网络是信息传输的关键渠道，对于保障国家安全、经济发展和社会稳定具有基础性作用。\n\n涉及国计民生和基础信息资源的重要信息系统：这类系统通常关乎国家经济运行、社会稳定和人民生活安全，如金融、能源、交通、教育、医疗等领域的信息系统。它们处理和存储着大量敏感数据，对安全性要求极高。\n\n重要工业控制系统：重要工业控制系统广泛应用于制造业、电力、石化、核设施等关键领域，负责监控和控制生产过程。其安全性直接关系到生产安全和国民经济稳定运行。\n\n面向社会服务的政务信息系统：政务信息系统是政府提供公共服务、实现政务公开透明的重要平台。它们承载着大量政务数据，对于提升政府治理能力和服务水平具有重要意义。\n\n关键信息基础设施：关键信息基础设施是指一旦遭到破坏、丧失功能或者数据泄露，可能严重危害国家安全、国计民生、公共利益的网络设施、信息系统等。这些设施是国家运行和社会发展的生命线。\n\n网络安全等级保护第三级及以上信息系统：根据《网络安全法》和相关法规，网络安全等级保护制度将网络分为不同级别进行保护。第三级及以上信息系统因其重要性和敏感性，需要采取更加严格的安全措施。",
+        "options": "A: 涉及国家安全的重要领域网络与信息系统的建设、使用单位\nB: 涉及社会公共利益的重要领域网络与信息系统的建设、使用单位\nC: 涉及国家安全和社会公共利益的重要领域网络与信息系统的管理单位\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 587,
+            "name": "涉及国家安全的重要领域网络与信息系统的建设、使用单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 588,
+            "name": "涉及社会公共利益的重要领域网络与信息系统的建设、使用单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 589,
+            "name": "涉及国家安全和社会公共利益的重要领域网络与信息系统的管理单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 590,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 150,
+        "mark": "Q00150",
+        "name": "依据《商用密码应用安全性评估管理办法（试行）》规定，商用密码应用安全性评估工作由国家密码管理部门认定的（）承担。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "依据《商用密码应用安全性评估管理办法（试行）》规定，商用密码应用安全性评估工作由国家密码管理部门认定的密码测评机构承担。这些机构需要依法取得商用密码检测机构资质，并经国家密码管理局认定后，才能开展相关的评估活动。",
+        "options": "A: 密码测评机构\nB: 密码认证机构\nC: 网络安全服务机构\nD: 数据安全检测、评估机构",
+        "answer": "A",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 591,
+            "name": "密码测评机构",
+            "isAnswer": 1
+          },
+          {
+            "id": 592,
+            "name": "密码认证机构",
+            "isAnswer": 0
+          },
+          {
+            "id": 593,
+            "name": "网络安全服务机构",
+            "isAnswer": 0
+          },
+          {
+            "id": 594,
+            "name": "数据安全检测、评估机构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 151,
+        "mark": "Q00151",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，有关商用密码应用安全性评估标准的制定的说法，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《商用密码应用安全性评估管理办法（试行）》规定，商用密码应用安全性评估标准的制定是由国家标准化管理部门会同国家密码管理部门共同进行的。这一合作机制确保了标准制定的科学性和规范性，有助于推动商用密码应用安全性的全面提升。",
+        "options": "A: 国家标准化管理部门单独制定发布商用密码应用安全性评估国家标准\nB: 国家密码管理部门制定发布商用密码应用安全性评估国家标准、行业标准\nC: 国家标准化管理部门、国家密码管理部门根据各自职责，制定发布商用密码应用安全性评估国家标准、行业标准\nD: 国家标准化管理部门会同国家密码管理部门，制定发布商用密码应用安全性评估国家标准、行业标准",
+        "answer": "D",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 595,
+            "name": "国家标准化管理部门单独制定发布商用密码应用安全性评估国家标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 596,
+            "name": "国家密码管理部门制定发布商用密码应用安全性评估国家标准、行业标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 597,
+            "name": "国家标准化管理部门、国家密码管理部门根据各自职责，制定发布商用密码应用安全性评估国家标准、行业标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 598,
+            "name": "国家标准化管理部门会同国家密码管理部门，制定发布商用密码应用安全性评估国家标准、行业标准",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 152,
+        "mark": "Q00152",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，重要领域网络和信息系统投入运行后，责任单位应当委托测评机构（）商用密码应用安全性评估。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 于30个工作日内开展\nB: 定期开展\nC: 不定期开展\nD: 于3个工作日内开展",
+        "answer": "B",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 599,
+            "name": "于30个工作日内开展",
+            "isAnswer": 0
+          },
+          {
+            "id": 600,
+            "name": "定期开展",
+            "isAnswer": 1
+          },
+          {
+            "id": 601,
+            "name": "不定期开展",
+            "isAnswer": 0
+          },
+          {
+            "id": 602,
+            "name": "于3个工作日内开展",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 153,
+        "mark": "Q00153",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，有关商用密码应用安全性评估程序的说法，以下错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "备案时系统责任单位应当履行的义务",
+        "options": "A: 评估工作应遵循独立、客观、公正的原则\nB: 责任单位应当在系统规划、建设和运行阶段，组织开展商用密码应用安全性评估工作\nC: 测评机构完成商用密码应用安全性评估工作后，应在30个工作日内将评估结果报国家密码管理部门备案\nD: 责任单位完成规划\n、建设、运行和应急评估后，应在30个工作日内将评估结果报国家密码管理部门备案。",
+        "answer": "C",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 603,
+            "name": "评估工作应遵循独立、客观、公正的原则",
+            "isAnswer": 0
+          },
+          {
+            "id": 604,
+            "name": "责任单位应当在系统规划、建设和运行阶段，组织开展商用密码应用安全性评估工作",
+            "isAnswer": 0
+          },
+          {
+            "id": 605,
+            "name": "测评机构完成商用密码应用安全性评估工作后，应在30个工作日内将评估结果报国家密码管理部门备案",
+            "isAnswer": 1
+          },
+          {
+            "id": 606,
+            "name": "责任单位完成规划\n、建设、运行和应急评估后，应在30个工作日内将评估结果报国家密码管理部门备案。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 154,
+        "mark": "Q00154",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，关于商用密码应用安全性评估程序的表述，以下正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《商用密码应用安全性评估管理办法（试行）》，商用密码应用安全性评估未通过的情况下，责任单位应当限期整改并重新组织评估。选项A、C和D中的说法都与该办法的规定不符，因此是错误的。",
+        "options": "A: 关键信息基础设施\n、网络安全等级保护第三级及以上信息系统，每半年至少评估一次\nB: 商用密码应用安全性评估未通过，责任单位应当限期整改并重新组织评估\nC: 测评机构完成商用密码应用安全性评估工作后，应在15个工作日内将评估结果报国家密码管理部门备案\nD: 网络安全等级保护第三级及以上信息系统的责任单位，无需将评估结果报公安部门备案",
+        "answer": "B",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 607,
+            "name": "关键信息基础设施\n、网络安全等级保护第三级及以上信息系统，每半年至少评估一次",
+            "isAnswer": 0
+          },
+          {
+            "id": 608,
+            "name": "商用密码应用安全性评估未通过，责任单位应当限期整改并重新组织评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 609,
+            "name": "测评机构完成商用密码应用安全性评估工作后，应在15个工作日内将评估结果报国家密码管理部门备案",
+            "isAnswer": 0
+          },
+          {
+            "id": 610,
+            "name": "网络安全等级保护第三级及以上信息系统的责任单位，无需将评估结果报公安部门备案",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 155,
+        "mark": "Q00155",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，某企业的大数据系统被认定为网络安全等级保护第三级，则该单位的商用密码应用安全性评估结果除了上报所在地区密码管理部门备案，还应同时报所在地区（）备案。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 人民政府\nB: 网信部门\nC: 工信部门\nD: 公安部门",
+        "answer": "D",
+        "categoryId": 5,
+        "category": "商用密码应用安全性评估管理办法（试行）",
+        "optionsList": [
+          {
+            "id": 611,
+            "name": "人民政府",
+            "isAnswer": 0
+          },
+          {
+            "id": 612,
+            "name": "网信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 613,
+            "name": "工信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 614,
+            "name": "公安部门",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 156,
+        "mark": "Q00156",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，国家密码管理部门根据工作需要，（）对各地区（部门）商用密码应用安全性评估工作开展检查。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《商用密码应用安全性评估管理办法（试行）》，国家密码管理部门根据工作需要，不定期对各地区（部门）商用密码应用安全性评估工作开展检查。",
+        "options": "A: 定期\nB: 不定期\nC: 每年\nD: 每半年",
+        "answer": "B",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 615,
+            "name": "定期",
+            "isAnswer": 0
+          },
+          {
+            "id": 616,
+            "name": "不定期",
+            "isAnswer": 1
+          },
+          {
+            "id": 617,
+            "name": "每年",
+            "isAnswer": 0
+          },
+          {
+            "id": 618,
+            "name": "每半年",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 157,
+        "mark": "Q00157",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，国家密码管理部门对测评机构进行监督检查，并根据需要对测评机构的评估结果进行（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《商用密码应用安全性评估管理办法（试行）》，国家密码管理部门对测评机构进行监督检查，并根据需要对测评机构的评估结果进行抽查。",
+        "options": "A: 定期检查\nB: 专项检查\nC: 不定期检查\nD: 抽查",
+        "answer": "D",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 619,
+            "name": "定期检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 620,
+            "name": "专项检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 621,
+            "name": "不定期检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 622,
+            "name": "抽查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 158,
+        "mark": "Q00158",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，下列哪个企业可能具备申请商用密码应用安全性测评机构的基本条件（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 某事业单位具有专业技术人员和管理人员，通过“商用密码应用安全性测评人员考核”的测评人员数量共8人\nB: 某科技公司产权关系明晰，注册资金600万元\nC: 某科技公司成立2年，从事信息系统安全相关工作半年，无违法记录\nD: 某事业单位具备与从事系统测评相适应的独立、集中、可控的工作环境，测评工作场地150平方米",
+        "answer": "B",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 623,
+            "name": "某事业单位具有专业技术人员和管理人员，通过“商用密码应用安全性测评人员考核”的测评人员数量共8人",
+            "isAnswer": 0
+          },
+          {
+            "id": 624,
+            "name": "某科技公司产权关系明晰，注册资金600万元",
+            "isAnswer": 1
+          },
+          {
+            "id": 625,
+            "name": "某科技公司成立2年，从事信息系统安全相关工作半年，无违法记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 626,
+            "name": "某事业单位具备与从事系统测评相适应的独立、集中、可控的工作环境，测评工作场地150平方米",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 159,
+        "mark": "Q00159",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，对申请成为商用密码应用安全性测评机构的单位在注册资金方面的要求，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 注册资金200万元以上\nB: 注册资金500万元以上\nC: 注册资金800万元以上\nD: 注册资金1000万元以上",
+        "answer": "B",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 627,
+            "name": "注册资金200万元以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 628,
+            "name": "注册资金500万元以上",
+            "isAnswer": 1
+          },
+          {
+            "id": 629,
+            "name": "注册资金800万元以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 630,
+            "name": "注册资金1000万元以上",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 160,
+        "mark": "Q00160",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，申请成为商用密码应用安全性测评机构的单位在测评工作场地方面有要求，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 应不少于50平方米\nB: 应不少于100平方米\nC: 应不少于200平方米\nD: 应不少于300平方米",
+        "answer": "C",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 631,
+            "name": "应不少于50平方米",
+            "isAnswer": 0
+          },
+          {
+            "id": 632,
+            "name": "应不少于100平方米",
+            "isAnswer": 0
+          },
+          {
+            "id": 633,
+            "name": "应不少于200平方米",
+            "isAnswer": 1
+          },
+          {
+            "id": 634,
+            "name": "应不少于300平方米",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 161,
+        "mark": "Q00161",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，对申请成为商用密码应用安全性测评机构的单位在成立年限方面的要求，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 成立年限在1年以上，从事信息系统安全相关工作1年以上\nB: 成立年限在2年以上，从事信息系统安全相关工作1年以上\nC: 成立年限在2年以上，从事信息系统安全相关工作半年以上\nD: 成立年限在3年以上，从事信息系统安全相关工作1年以上",
+        "answer": "B",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 635,
+            "name": "成立年限在1年以上，从事信息系统安全相关工作1年以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 636,
+            "name": "成立年限在2年以上，从事信息系统安全相关工作1年以上",
+            "isAnswer": 1
+          },
+          {
+            "id": 637,
+            "name": "成立年限在2年以上，从事信息系统安全相关工作半年以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 638,
+            "name": "成立年限在3年以上，从事信息系统安全相关工作1年以上",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 162,
+        "mark": "Q00162",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，对申请成为商用密码应用安全性测评机构的单位在测评人员方面的要求，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 具有本科以上学历和密码相关经验\nB: 测评人员的审核以通过培训的测评人员名单为依据\nC: 测评人员可以为申请单位的第三方长期外包人员\nD: 具有硕士以上学历和密码相关经验",
+        "answer": "A",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 639,
+            "name": "具有本科以上学历和密码相关经验",
+            "isAnswer": 1
+          },
+          {
+            "id": 640,
+            "name": "测评人员的审核以通过培训的测评人员名单为依据",
+            "isAnswer": 0
+          },
+          {
+            "id": 641,
+            "name": "测评人员可以为申请单位的第三方长期外包人员",
+            "isAnswer": 0
+          },
+          {
+            "id": 642,
+            "name": "具有硕士以上学历和密码相关经验",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 163,
+        "mark": "Q00163",
+        "name": "根据《商用密码应用安全性评估管理办法（试行）》，对申请成为商用密码应用安全性测评机构的单位在测评技术负责人方面的要求，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 从事商用密码或质量管理相关工作5年以上\nB: 从事商用密码或质量管理相关工作3年以上\nC: 从事商用密码或质量管理相关工作2年以上\nD: 从事商用密码或质量管理相关工作1年以上",
+        "answer": "A",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 643,
+            "name": "从事商用密码或质量管理相关工作5年以上",
+            "isAnswer": 1
+          },
+          {
+            "id": 644,
+            "name": "从事商用密码或质量管理相关工作3年以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 645,
+            "name": "从事商用密码或质量管理相关工作2年以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 646,
+            "name": "从事商用密码或质量管理相关工作1年以上",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 164,
+        "mark": "Q00164",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，对申请成为商用密码应用安全性测评机构的单位在测评人员方面的要求，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "《商用密码应用与安全性评估》附录",
+        "options": "A: 配备测评技术负责人1名，不需要质量负责人\nB: 配备质量负责人1名，不需要测评技术负责人\nC: 配备测评技术负责人与质量负责人各1人\nD: 配备测评技术负责人与质量负责人各2人",
+        "answer": "C",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 647,
+            "name": "配备测评技术负责人1名，不需要质量负责人",
+            "isAnswer": 0
+          },
+          {
+            "id": 648,
+            "name": "配备质量负责人1名，不需要测评技术负责人",
+            "isAnswer": 0
+          },
+          {
+            "id": 649,
+            "name": "配备测评技术负责人与质量负责人各1人",
+            "isAnswer": 1
+          },
+          {
+            "id": 650,
+            "name": "配备测评技术负责人与质量负责人各2人",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 165,
+        "mark": "Q00165",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，申请成为商用密码应用安全性测评机构的单位，有校准要求的仪器设备需按时送至校准实验室进行专门校准，并确保所进行的校准可溯源到（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《商用密码应用安全性测评机构管理办法（试行）》，申请成为商用密码应用安全性测评机构的单位，有校准要求的仪器设备需按时送至校准实验室进行专门校准，并确保所进行的校准可溯源到国际单位制。",
+        "options": "A: 公制\nB: 国际单位制\nC: 米制\nD: 英制",
+        "answer": "B",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 651,
+            "name": "公制",
+            "isAnswer": 0
+          },
+          {
+            "id": 652,
+            "name": "国际单位制",
+            "isAnswer": 1
+          },
+          {
+            "id": 653,
+            "name": "米制",
+            "isAnswer": 0
+          },
+          {
+            "id": 654,
+            "name": "英制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 166,
+        "mark": "Q00166",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，国家密码管理部门会同（）制定测评机构的有关技术与管理规范，组织测评机构业务培训。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 国务院公安部门\nB: 国务院电信主管部门\nC: 国家网信部门\nD: 国家密码管理部门",
+        "answer": "A",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 655,
+            "name": "国务院公安部门",
+            "isAnswer": 1
+          },
+          {
+            "id": 656,
+            "name": "国务院电信主管部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 657,
+            "name": "国家网信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 658,
+            "name": "国家密码管理部门",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 167,
+        "mark": "Q00167",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，重要领域网络和信息系统规划阶段，（）应当依据商用密码应用安全性有关标准，制定商用密码应用建设方案。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 运营单位\nB: 责任单位\nC: 技术支撑单位\nD: 建设单位",
+        "answer": "B",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 659,
+            "name": "运营单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 660,
+            "name": "责任单位",
+            "isAnswer": 1
+          },
+          {
+            "id": 661,
+            "name": "技术支撑单位",
+            "isAnswer": 0
+          },
+          {
+            "id": 662,
+            "name": "建设单位",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 168,
+        "mark": "Q00168",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，申请成为商用密码应用安全性测评机构的单位应当提交的材料不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 从事与普通密码相关工作情况的说明\nB: 开展测评工作所需的软硬件及其他服务保障设施配备情况\nC: 管理制度建设情况\nD: 《商用密码应用安全性测评机构申请表》",
+        "answer": "A",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 663,
+            "name": "从事与普通密码相关工作情况的说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 664,
+            "name": "开展测评工作所需的软硬件及其他服务保障设施配备情况",
+            "isAnswer": 0
+          },
+          {
+            "id": 665,
+            "name": "管理制度建设情况",
+            "isAnswer": 0
+          },
+          {
+            "id": 666,
+            "name": "《商用密码应用安全性测评机构申请表》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 169,
+        "mark": "Q00169",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，通过国家密码管理局初审的商用密码应用安全性测评机构申请单位，应在（）工作日内参加培训、考核和能力评审。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 30个\nB: 45个\nC: 60个\nD: 90个",
+        "answer": "C",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 667,
+            "name": "30个",
+            "isAnswer": 0
+          },
+          {
+            "id": 668,
+            "name": "45个",
+            "isAnswer": 0
+          },
+          {
+            "id": 669,
+            "name": "60个",
+            "isAnswer": 1
+          },
+          {
+            "id": 670,
+            "name": "90个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 170,
+        "mark": "Q00170",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，（）的商用密码应用安全性评估结果应作为项目建设验收的必备材料。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 重要领域网络和信息系统建设完成后\nB: 涉及绝密级的电子政务系统\nC: 涉及秘密级的国家政务系统\nD: 涉及机密级的电子政务系统",
+        "answer": "A",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 671,
+            "name": "重要领域网络和信息系统建设完成后",
+            "isAnswer": 1
+          },
+          {
+            "id": 672,
+            "name": "涉及绝密级的电子政务系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 673,
+            "name": "涉及秘密级的国家政务系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 674,
+            "name": "涉及机密级的电子政务系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 171,
+        "mark": "Q00171",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，商用密码应用安全性测评机构的下列哪项发生变更的，可以不用向国家密码管理局报告（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 甲测评机构的名称从xx信息科技有限公司修改为xxx科技有限公司\nB: 乙测评机构法人由王某变更为李某\nC: 丙测评机构股东因重病将本单位股份转让给其他股东\nD: 丁测评机构因改革裁员辞退技术人员5人，使得原本20人的技术团队变为15人",
+        "answer": "D",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 675,
+            "name": "甲测评机构的名称从xx信息科技有限公司修改为xxx科技有限公司",
+            "isAnswer": 0
+          },
+          {
+            "id": 676,
+            "name": "乙测评机构法人由王某变更为李某",
+            "isAnswer": 0
+          },
+          {
+            "id": 677,
+            "name": "丙测评机构股东因重病将本单位股份转让给其他股东",
+            "isAnswer": 0
+          },
+          {
+            "id": 678,
+            "name": "丁测评机构因改革裁员辞退技术人员5人，使得原本20人的技术团队变为15人",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 172,
+        "mark": "Q00172",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，关于密码管理机构对商用密码应用安全性测评机构开展的监督检查活动，下列符合法律规范要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: F市密码管理局对E市的测评机构开展监督检查\nB: E省密码管理局对C省的测评机构开展监督检查\nC: D省密码管理局对D省的测评机构开展监督检查\nD: E市密码管理局对E市的测评机构开展监督检查",
+        "answer": "C",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 679,
+            "name": "F市密码管理局对E市的测评机构开展监督检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 680,
+            "name": "E省密码管理局对C省的测评机构开展监督检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 681,
+            "name": "D省密码管理局对D省的测评机构开展监督检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 682,
+            "name": "E市密码管理局对E市的测评机构开展监督检查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 173,
+        "mark": "Q00173",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，商用密码应用安全性测评机构测评人员培训、考核工作由（）承担。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 商用密码应用安全性测评机构自己\nB: 国家密码管理局\nC: 国家密码管理局遴选的专门专家组\nD: 国家密码管理局委托的机构",
+        "answer": "D",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 683,
+            "name": "商用密码应用安全性测评机构自己",
+            "isAnswer": 0
+          },
+          {
+            "id": 684,
+            "name": "国家密码管理局",
+            "isAnswer": 0
+          },
+          {
+            "id": 685,
+            "name": "国家密码管理局遴选的专门专家组",
+            "isAnswer": 0
+          },
+          {
+            "id": 686,
+            "name": "国家密码管理局委托的机构",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 174,
+        "mark": "Q00174",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，商用密码应用安全性测评机构应当（）编制商用密码应用安全性评估工作报告，并报送国家密码管理局。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 在年底\nB: 于1月31日之前\nC: 于6月30日之前\nD: 于9月30日之前",
+        "answer": "A",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 687,
+            "name": "在年底",
+            "isAnswer": 1
+          },
+          {
+            "id": 688,
+            "name": "于1月31日之前",
+            "isAnswer": 0
+          },
+          {
+            "id": 689,
+            "name": "于6月30日之前",
+            "isAnswer": 0
+          },
+          {
+            "id": 690,
+            "name": "于9月30日之前",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 175,
+        "mark": "Q00175",
+        "name": "根据《商用密码应用安全性测评机构管理办法（试行）》，符合下列哪项情形的，国家密码管理局应取消其商用密码应用安全性测评机构试点资格（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 测评机构在一次测评行为中出现失误，对测评结果产生影响\nB: 测评机构故意泄露被测评单位工作秘密\nC: 测评机构出具测评报告忘记盖章\nD: 以上都不对",
+        "answer": "B",
+        "categoryId": 7,
+        "category": "商用密码应用安全性测评机构管理办法",
+        "optionsList": [
+          {
+            "id": 691,
+            "name": "测评机构在一次测评行为中出现失误，对测评结果产生影响",
+            "isAnswer": 0
+          },
+          {
+            "id": 692,
+            "name": "测评机构故意泄露被测评单位工作秘密",
+            "isAnswer": 1
+          },
+          {
+            "id": 693,
+            "name": "测评机构出具测评报告忘记盖章",
+            "isAnswer": 0
+          },
+          {
+            "id": 694,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 176,
+        "mark": "Q00176",
+        "name": "根据《商用密码应用安全性测评机构能力评审实施细则（试行）》，国家密码管理局成立由（）专家组成的评审专家组，组织商用密码应用安全性测评机构能力的专家评审。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2名\nB: 3-5名\nC: 5-7名\nD: 10名以上",
+        "answer": "C",
+        "categoryId": 6,
+        "category": "商用密码应用安全性测评机构能力评审实施细则",
+        "optionsList": [
+          {
+            "id": 695,
+            "name": "2名",
+            "isAnswer": 0
+          },
+          {
+            "id": 696,
+            "name": "3-5名",
+            "isAnswer": 0
+          },
+          {
+            "id": 697,
+            "name": "5-7名",
+            "isAnswer": 1
+          },
+          {
+            "id": 698,
+            "name": "10名以上",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 177,
+        "mark": "Q00177",
+        "name": "根据《关于开展商用密码检测认证工作的实施意见》，商用密码认证目录由（）发布。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 市场监管总局\nB: 国家密码管理局\nC: 市场监管总局、国家密码管理局共同\nD: 以上都不对",
+        "answer": "C",
+        "categoryId": 8,
+        "category": "关于开展商用密码检测认证工作的实施意见",
+        "optionsList": [
+          {
+            "id": 699,
+            "name": "市场监管总局",
+            "isAnswer": 0
+          },
+          {
+            "id": 700,
+            "name": "国家密码管理局",
+            "isAnswer": 0
+          },
+          {
+            "id": 701,
+            "name": "市场监管总局、国家密码管理局共同",
+            "isAnswer": 1
+          },
+          {
+            "id": 702,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 178,
+        "mark": "Q00178",
+        "name": "根据《关于开展商用密码检测认证工作的实施意见》，市场监管总局、国家密码管理局联合组建（），协调解决认证实施过程中出现的技术问题，为管理部门提供技术支撑、提出工作建议等。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 商用密码认证监督委员会\nB: 商用密码认证技术委员会\nC: 专门机构\nD: 商用密码认证协调委员会",
+        "answer": "B",
+        "categoryId": 8,
+        "category": "关于开展商用密码检测认证工作的实施意见",
+        "optionsList": [
+          {
+            "id": 703,
+            "name": "商用密码认证监督委员会",
+            "isAnswer": 0
+          },
+          {
+            "id": 704,
+            "name": "商用密码认证技术委员会",
+            "isAnswer": 1
+          },
+          {
+            "id": 705,
+            "name": "专门机构",
+            "isAnswer": 0
+          },
+          {
+            "id": 706,
+            "name": "商用密码认证协调委员会",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 179,
+        "mark": "Q00179",
+        "name": "《关于开展商用密码检测认证工作的实施意见》的制定依据不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 《中华人民共和国产品质量法》\nB: 《中华人民共和国密码法》\nC: 《中华人民共和国认证认可条例》\nD: 《中华人民共和国\n商用密码管理条例\n》",
+        "answer": "D",
+        "categoryId": 8,
+        "category": "关于开展商用密码检测认证工作的实施意见",
+        "optionsList": [
+          {
+            "id": 707,
+            "name": "《中华人民共和国产品质量法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 708,
+            "name": "《中华人民共和国密码法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 709,
+            "name": "《中华人民共和国认证认可条例》",
+            "isAnswer": 0
+          },
+          {
+            "id": 710,
+            "name": "《中华人民共和国\n商用密码管理条例\n》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 180,
+        "mark": "Q00180",
+        "name": "根据《关于开展商用密码检测认证工作的实施意见》，下列有关商用密码检测、认证机构的说法，错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 商用密码认证机构应当委托依法取得商用密码检测相关资质的检测机构开展与认证相关的检测活动\nB: 商用密码检测、认证机构应当按照有关规定报送商用密码检测、认证实施情况及检测、认证证书信息\nC: 商用密码检测、认证机构应当对其在商用密码检测认证中所知悉的国家秘密和商业秘密承担保密义务\nD: 以上均有误",
+        "answer": "B",
+        "categoryId": 8,
+        "category": "关于开展商用密码检测认证工作的实施意见",
+        "optionsList": [
+          {
+            "id": 711,
+            "name": "商用密码认证机构应当委托依法取得商用密码检测相关资质的检测机构开展与认证相关的检测活动",
+            "isAnswer": 0
+          },
+          {
+            "id": 712,
+            "name": "商用密码检测、认证机构应当按照有关规定报送商用密码检测、认证实施情况及检测、认证证书信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 713,
+            "name": "商用密码检测、认证机构应当对其在商用密码检测认证中所知悉的国家秘密和商业秘密承担保密义务",
+            "isAnswer": 0
+          },
+          {
+            "id": 714,
+            "name": "以上均有误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 181,
+        "mark": "Q00181",
+        "name": "《商用密码管理条例》的颁布时间是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1999年10月7日发布，2023年4月14日再次修订公布\nB: 1996年10月7日发布，2023年4月14日再次修订公布\nC: 1999年10月7日发布，2023年4月27日再次修订公布\nD: 1996年10月7日发布，2023年7月1日再次修订公布",
+        "answer": "C",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 715,
+            "name": "1999年10月7日发布，2023年4月14日再次修订公布",
+            "isAnswer": 0
+          },
+          {
+            "id": 716,
+            "name": "1996年10月7日发布，2023年4月14日再次修订公布",
+            "isAnswer": 0
+          },
+          {
+            "id": 717,
+            "name": "1999年10月7日发布，2023年4月27日再次修订公布",
+            "isAnswer": 1
+          },
+          {
+            "id": 718,
+            "name": "1996年10月7日发布，2023年7月1日再次修订公布",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 182,
+        "mark": "Q00182",
+        "name": "为了贯彻落实《密码法》，国家密码管理局起草了《商用密码管理条例（修订草案征求意见稿）》，征求意见的时间开始于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2023年10月26日\nB: 2020年8月20日\nC: 2020年9月19日\nD: 2023年7月1日",
+        "answer": "B",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 719,
+            "name": "2023年10月26日",
+            "isAnswer": 0
+          },
+          {
+            "id": 720,
+            "name": "2020年8月20日",
+            "isAnswer": 1
+          },
+          {
+            "id": 721,
+            "name": "2020年9月19日",
+            "isAnswer": 0
+          },
+          {
+            "id": 722,
+            "name": "2023年7月1日",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 183,
+        "mark": "Q00183",
+        "name": "《商用密码管理条例》修订的考虑因素不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 党的十八大以来，党中央、国务院对商用密码创新发展和行政审批制度改革提出了系列要求\nB: 2019年发布的《密码法》对商用密码管理制度进行了结构性重塑\nC: 1996年，中央决定在我国大力发展商用密码，加强对商用密码的管理\nD: 适应新时代商用密码事业发展需求，依法解决商用密码技术进步和商用密码事业发展中出现的新情况新问题",
+        "answer": "C",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 723,
+            "name": "党的十八大以来，党中央、国务院对商用密码创新发展和行政审批制度改革提出了系列要求",
+            "isAnswer": 0
+          },
+          {
+            "id": 724,
+            "name": "2019年发布的《密码法》对商用密码管理制度进行了结构性重塑",
+            "isAnswer": 0
+          },
+          {
+            "id": 725,
+            "name": "1996年，中央决定在我国大力发展商用密码，加强对商用密码的管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 726,
+            "name": "适应新时代商用密码事业发展需求，依法解决商用密码技术进步和商用密码事业发展中出现的新情况新问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 184,
+        "mark": "Q00184",
+        "name": "2017年12月，国家密码管理局公布《国家密码管理局关于废止和修改部分管理规定的决定》，其中废止的管理规定不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 《商用密码产品销售管理规定》\nB: 《商用密码产品使用管理规定》\nC: 《境外组织和个人在华使用密码产品管理办法》\nD: 《商用密码科研管理规定》",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 727,
+            "name": "《商用密码产品销售管理规定》",
+            "isAnswer": 0
+          },
+          {
+            "id": 728,
+            "name": "《商用密码产品使用管理规定》",
+            "isAnswer": 0
+          },
+          {
+            "id": 729,
+            "name": "《境外组织和个人在华使用密码产品管理办法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 730,
+            "name": "《商用密码科研管理规定》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 185,
+        "mark": "Q00185",
+        "name": "根据《电子认证服务密码管理办法》，采用密码技术为社会公众提供第三方电子认证服务的系统使用（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 核心密码\nB: 普通密码\nC: 商用密码\nD: 核心密码和普通密码",
+        "answer": "C",
+        "categoryId": 10,
+        "category": "电子政务服务密码管理办法",
+        "optionsList": [
+          {
+            "id": 731,
+            "name": "核心密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 732,
+            "name": "普通密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 733,
+            "name": "商用密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 734,
+            "name": "核心密码和普通密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 186,
+        "mark": "Q00186",
+        "name": "根据《电子认证服务密码管理办法》，申请《电子认证服务使用密码许可证》的材料由省、自治区、直辖市密码管理机构受理的，应当自受理申请之日起（）将全部申请材料报送国家密码管理局。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 5个工作日内\nB: 10个工作日内\nC: 20个工作日内\nD: 30个工作日内",
+        "answer": "A",
+        "categoryId": 10,
+        "category": "电子政务服务密码管理办法",
+        "optionsList": [
+          {
+            "id": 735,
+            "name": "5个工作日内",
+            "isAnswer": 1
+          },
+          {
+            "id": 736,
+            "name": "10个工作日内",
+            "isAnswer": 0
+          },
+          {
+            "id": 737,
+            "name": "20个工作日内",
+            "isAnswer": 0
+          },
+          {
+            "id": 738,
+            "name": "30个工作日内",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 187,
+        "mark": "Q00187",
+        "name": "根据《电子认证服务密码管理办法》，国家密码管理局应当对《电子认证服务使用密码许可证》申请人提交的申请材料进行审查，组织对电子认证服务系统进行（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 安全性审查或互联互通测试\nB: 安全性审查和互联互通测试\nC: 技术性审查和互联互通测试\nD: 技术性审查或互联互通测试",
+        "answer": "B",
+        "categoryId": 10,
+        "category": "电子政务服务密码管理办法",
+        "optionsList": [
+          {
+            "id": 739,
+            "name": "安全性审查或互联互通测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 740,
+            "name": "安全性审查和互联互通测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 741,
+            "name": "技术性审查和互联互通测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 742,
+            "name": "技术性审查或互联互通测试",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 188,
+        "mark": "Q00188",
+        "name": "根据《电子认证服务密码管理办法》，电子认证服务提供者变更名称的，应当自变更之日起（），持变更证明文件到所在地的省、自治区、直辖市密码管理机构办理《电子认证服务使用密码许可证》更换手续。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 10日内\nB: 20日内\nC: 30日内\nD: 45日内",
+        "answer": "C",
+        "categoryId": 10,
+        "category": "电子政务服务密码管理办法",
+        "optionsList": [
+          {
+            "id": 743,
+            "name": "10日内",
+            "isAnswer": 0
+          },
+          {
+            "id": 744,
+            "name": "20日内",
+            "isAnswer": 0
+          },
+          {
+            "id": 745,
+            "name": "30日内",
+            "isAnswer": 1
+          },
+          {
+            "id": 746,
+            "name": "45日内",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 189,
+        "mark": "Q00189",
+        "name": "根据《电子认证服务密码管理办法》，对电子认证服务提供者使用密码情况进行监督检查的方式，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 书面审查和现场核查相结合\nB: 只能书面审查\nC: 只能现场核查\nD: 远程检查",
+        "answer": "A",
+        "categoryId": 10,
+        "category": "电子政务服务密码管理办法",
+        "optionsList": [
+          {
+            "id": 747,
+            "name": "书面审查和现场核查相结合",
+            "isAnswer": 1
+          },
+          {
+            "id": 748,
+            "name": "只能书面审查",
+            "isAnswer": 0
+          },
+          {
+            "id": 749,
+            "name": "只能现场核查",
+            "isAnswer": 0
+          },
+          {
+            "id": 750,
+            "name": "远程检查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 190,
+        "mark": "Q00190",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，商用密码进口许可清单、出口管制清单制定的法律依据不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，商用密码进口许可清单、出口管制清单制定的法律依据包括《中华人民共和国密码法》、《中华人民共和国出口管制法》和《中华人民共和国海关法》。不包括《中华人民共和国保守国家秘密法》。",
+        "options": "A: 《中华人民共和国密码法》\nB: 《中华人民共和国出口管制法》\nC: 《中华人民共和国海关法》\nD: 《中华人民共和国保守国家秘密法》",
+        "answer": "D",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 751,
+            "name": "《中华人民共和国密码法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 752,
+            "name": "《中华人民共和国出口管制法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 753,
+            "name": "《中华人民共和国海关法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 754,
+            "name": "《中华人民共和国保守国家秘密法》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 191,
+        "mark": "Q00191",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，我国实行出口管制的加密VPN设备以IPSec/SSLVPN为主要功能的设备，其特征之一是加密通信速率（）以上。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，我国实行出口管制的加密VPN设备以IPSec/SSL VPN为主要功能的设备，其特征之一是加密通信速率10Gbps以上。\n\n这一规定是为了维护国家安全和社会公共利益，确保只有具备较高加密通信速率的设备才能被允许出口。这样的要求有助于保障数据传输的安全性和效率，防止敏感信息在传输过程中被窃取或篡改。",
+        "options": "A: 10Gbps\nB: 20Gbps\nC: 50Gbps\nD: 100Gbps",
+        "answer": "A",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 755,
+            "name": "10Gbps",
+            "isAnswer": 1
+          },
+          {
+            "id": 756,
+            "name": "20Gbps",
+            "isAnswer": 0
+          },
+          {
+            "id": 757,
+            "name": "50Gbps",
+            "isAnswer": 0
+          },
+          {
+            "id": 758,
+            "name": "100Gbps",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 192,
+        "mark": "Q00192",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，我国实行出口管制的密钥管理产品是用于对称密钥或非对称密钥的生成、分发、存储等管理功能的服务端设备，其特征之一是支持管理对象数量（）以上。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，我国实行出口管制的密钥管理产品是用于对称密钥或非对称密钥的生成、分发、存储等管理功能的服务端设备，且支持管理对象数量10000以上。",
+        "options": "A: 5000\nB: 10000\nC: 15000\nD: 20000",
+        "answer": "B",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 759,
+            "name": "5000",
+            "isAnswer": 0
+          },
+          {
+            "id": 760,
+            "name": "10000",
+            "isAnswer": 1
+          },
+          {
+            "id": 761,
+            "name": "15000",
+            "isAnswer": 0
+          },
+          {
+            "id": 762,
+            "name": "20000",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 193,
+        "mark": "Q00193",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，我国对采用密码技术实现数据传输加密保护等功能，含有（）密钥长度基于椭圆曲线的非对称密码算法的传真机实行进口许可。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，我国对采用密码技术实现数据传输加密保护等功能，含有128位以上密钥长度基于椭圆曲线的非对称密码算法的传真机实行进口许可。",
+        "options": "A: 32位以上\nB: 64位以上\nC: 128位以上\nD: 768位以上",
+        "answer": "C",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 763,
+            "name": "32位以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 764,
+            "name": "64位以上",
+            "isAnswer": 0
+          },
+          {
+            "id": 765,
+            "name": "128位以上",
+            "isAnswer": 1
+          },
+          {
+            "id": 766,
+            "name": "768位以上",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 194,
+        "mark": "Q00194",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，商务部应当自收到商用密码进出口许可申请文件之日起会同（）等有关部门进行审查。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，商务部应当自收到商用密码进出口许可申请文件之日起会同国家密码管理局等有关部门进行审查。",
+        "options": "A: 国家密码管理局\nB: 海关\nC: 国家互联网信息办公室\nD: 国家保密局",
+        "answer": "A",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 767,
+            "name": "国家密码管理局",
+            "isAnswer": 1
+          },
+          {
+            "id": 768,
+            "name": "海关",
+            "isAnswer": 0
+          },
+          {
+            "id": 769,
+            "name": "国家互联网信息办公室",
+            "isAnswer": 0
+          },
+          {
+            "id": 770,
+            "name": "国家保密局",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 195,
+        "mark": "Q00195",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，申请经审查予以许可的，由（）颁发两用物项和技术进出口许可证。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，申请经审查予以许可的，由商务部颁发两用物项和技术进出口许可证。",
+        "options": "A: 商务部\nB: 海关\nC: 国家密码管理局\nD: 公安部",
+        "answer": "A",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 771,
+            "name": "商务部",
+            "isAnswer": 1
+          },
+          {
+            "id": 772,
+            "name": "海关",
+            "isAnswer": 0
+          },
+          {
+            "id": 773,
+            "name": "国家密码管理局",
+            "isAnswer": 0
+          },
+          {
+            "id": 774,
+            "name": "公安部",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 196,
+        "mark": "Q00196",
+        "name": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，（）应当自收到两用物项和技术进出口申请表及相关文件之日起会同国家密码管理局等有关部门进行审查，并在法定期限内作出许可或者不予许可的决定。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《关于发布商用密码进口许可清单、出口管制清单和相关管理措施的公告》，申请经审查予以许可的，由商务部颁发两用物项和技术进出口许可证。",
+        "options": "A: 商务部\nB: 海关总署\nC: 市场监管总局\nD: 国家互联网信息办公室",
+        "answer": "A",
+        "categoryId": 11,
+        "category": "商用密码进口许可清单",
+        "optionsList": [
+          {
+            "id": 775,
+            "name": "商务部",
+            "isAnswer": 1
+          },
+          {
+            "id": 776,
+            "name": "海关总署",
+            "isAnswer": 0
+          },
+          {
+            "id": 777,
+            "name": "市场监管总局",
+            "isAnswer": 0
+          },
+          {
+            "id": 778,
+            "name": "国家互联网信息办公室",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 197,
+        "mark": "Q00197",
+        "name": "我国《商用密码管理条例》特别重视商用密码科技创新工作，根据相关规定，下列选项中表述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据《商用密码管理条例》规定，行政机关及其工作人员不得利用行政手段强制转让商用密码技术。",
+        "options": "A: 商用密码不可以通过知识产权进行保护\nB: 外商投资过程中应当基于行政要求，而非商业规则开展商用密码技术合作\nC: 商用密码科学技术成果属于国家秘密，不得发布\nD: 行政机关及其工作人员不得利用行政手段强制转让商用密码技术",
+        "answer": "D",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 779,
+            "name": "商用密码不可以通过知识产权进行保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 780,
+            "name": "外商投资过程中应当基于行政要求，而非商业规则开展商用密码技术合作",
+            "isAnswer": 0
+          },
+          {
+            "id": 781,
+            "name": "商用密码科学技术成果属于国家秘密，不得发布",
+            "isAnswer": 0
+          },
+          {
+            "id": 782,
+            "name": "行政机关及其工作人员不得利用行政手段强制转让商用密码技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 198,
+        "mark": "Q00198",
+        "name": "根据《商用密码管理条例》规定，关于商用密码标准化，下列选项中表述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 商用密码中国标准不能与国外标准转化\nB: 国家密码管理部门独立负责制定商用密码国家标准\nC: 国家密码管理部门应当对商用密码标准的实施进行监督检查\nD: 为促进商用密码技术发展，其他领域的标准如果涉及商用密码，可以不与商用密码行业标准保持协调",
+        "answer": "C",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 783,
+            "name": "商用密码中国标准不能与国外标准转化",
+            "isAnswer": 0
+          },
+          {
+            "id": 784,
+            "name": "国家密码管理部门独立负责制定商用密码国家标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 785,
+            "name": "国家密码管理部门应当对商用密码标准的实施进行监督检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 786,
+            "name": "为促进商用密码技术发展，其他领域的标准如果涉及商用密码，可以不与商用密码行业标准保持协调",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 199,
+        "mark": "Q00199",
+        "name": "根据《商用密码管理条例》规定，关于商用密码检测认证，下列选项中表述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 商用密码涉及网络安全，商用密码活动必须接受商用密码检测认证\nB: 通过商用密码检测认证后，从事商用密码相关活动将不再需要许可\nC: 商用密码检测认证机构应当经国家密码管理部门认定\nD: 商用密码检测认证机构应当取得相应资质",
+        "answer": "D",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 787,
+            "name": "商用密码涉及网络安全，商用密码活动必须接受商用密码检测认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 788,
+            "name": "通过商用密码检测认证后，从事商用密码相关活动将不再需要许可",
+            "isAnswer": 0
+          },
+          {
+            "id": 789,
+            "name": "商用密码检测认证机构应当经国家密码管理部门认定",
+            "isAnswer": 0
+          },
+          {
+            "id": 790,
+            "name": "商用密码检测认证机构应当取得相应资质",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 200,
+        "mark": "Q00200",
+        "name": "根据《商用密码管理条例》规定，取得商用密码认证机构资质，应当符合相应程序，下列选项中表述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 应当向国家密码管理部门提出书面申请\nB: 国家密码管理部门审查资质申请时，应当征求国务院市场监督管理部门意见\nC: 应当向国务院市场监督管理部门提出书面申请\nD: 国务院市场监督管理部门应当独立审查资质申请",
+        "answer": "C",
+        "categoryId": 9,
+        "category": "商用密码管理条例",
+        "optionsList": [
+          {
+            "id": 791,
+            "name": "应当向国家密码管理部门提出书面申请",
+            "isAnswer": 0
+          },
+          {
+            "id": 792,
+            "name": "国家密码管理部门审查资质申请时，应当征求国务院市场监督管理部门意见",
+            "isAnswer": 0
+          },
+          {
+            "id": 793,
+            "name": "应当向国务院市场监督管理部门提出书面申请",
+            "isAnswer": 1
+          },
+          {
+            "id": 794,
+            "name": "国务院市场监督管理部门应当独立审查资质申请",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6399 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 2801,
+        "mark": "Q02801",
+        "name": "根据GM/T 0035.5《射频识别系统密码应用技术要求第5部分：密钥管理技术要求》，射频识别系统中的密钥体制包括（ ）类。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "包括对称密钥体制和非对称密钥体制。",
+        "options": "A: 2\nB: 3\nC: 4\nD: 5",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9599,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 9600,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 9601,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 9602,
+            "name": "5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2802,
+        "mark": "Q02802",
+        "name": "根据GM/T 0035.5《射频识别系统密码应用技术要求第5部分：密钥管理技术要求》，对称密钥体制中密钥类别包括（ ）类。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0035.5\n（表1）",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9603,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 9604,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 9605,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 9606,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2803,
+        "mark": "Q02803",
+        "name": "根据GM/T 0035.5《射频识别系统密码应用技术要求第5部分：密钥管理技术要求》，标签存储的的分散密钥由根密钥和（ ）通过密码算法生成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0035.5\n（表1）",
+        "options": "A: 根密钥\nB: 分散密钥\nC: 分散因子\nD: 标签",
+        "answer": "C",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9607,
+            "name": "根密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9608,
+            "name": "分散密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9609,
+            "name": "分散因子",
+            "isAnswer": 1
+          },
+          {
+            "id": 9610,
+            "name": "标签",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2804,
+        "mark": "Q02804",
+        "name": "根据GM/T 0035.5《射频识别系统密码应用技术要求第5部分：密钥管理技术要求》，分散因子长度不小于（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0035.5\n（5.1）",
+        "options": "A: 2字节\nB: 4字节\nC: 8字节\nD: 16字节",
+        "answer": "B",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9611,
+            "name": "2字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 9612,
+            "name": "4字节",
+            "isAnswer": 1
+          },
+          {
+            "id": 9613,
+            "name": "8字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 9614,
+            "name": "16字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2805,
+        "mark": "Q02805",
+        "name": "根据GM/T 0035.5《射频识别系统密码应用技术要求第5部分：密钥管理技术要求》，标签密钥不可以被（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 注入\nB: 使用\nC: 注销\nD: 读出",
+        "answer": "D",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9615,
+            "name": "注入",
+            "isAnswer": 0
+          },
+          {
+            "id": 9616,
+            "name": "使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 9617,
+            "name": "注销",
+            "isAnswer": 0
+          },
+          {
+            "id": 9618,
+            "name": "读出",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2806,
+        "mark": "Q02806",
+        "name": "根据GM/T 0035.5《射频识别系统密码应用技术要求第5部分：密钥管理技术要求》，哪个不属于密钥管理范围（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 生成\nB: 分发\nC: 注入\nD: 混淆",
+        "answer": "D",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9619,
+            "name": "生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 9620,
+            "name": "分发",
+            "isAnswer": 0
+          },
+          {
+            "id": 9621,
+            "name": "注入",
+            "isAnswer": 0
+          },
+          {
+            "id": 9622,
+            "name": "混淆",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2807,
+        "mark": "Q02807",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，（ ） 负责生成和管理根公钥和根私钥，并自签根公钥证书，同时为发卡机构签发发卡机构公钥证书。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107\n（5.2.3）",
+        "options": "A: 根密钥管理系统\nB: 发卡机构密钥管理系统\nC: 发卡机构的智能IC卡密钥管理系统\nD: 以上都是",
+        "answer": "A",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9623,
+            "name": "根密钥管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9624,
+            "name": "发卡机构密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9625,
+            "name": "发卡机构的智能IC卡密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9626,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2808,
+        "mark": "Q02808",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，（ ）生成发卡机构的公私钥对，并提交相应的公钥请求文件由根密钥管理系统签发发卡机构公钥证书；同时生成和管理具体的IC卡公私钥对，并签发IC卡公钥证书。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107\n（5.2.3）",
+        "options": "A: 根密钥管理系统\nB: 发卡机构密钥管理系统\nC: 发卡机构的智能IC卡密钥管理系统\nD: 以上都是",
+        "answer": "B",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9627,
+            "name": "根密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9628,
+            "name": "发卡机构密钥管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9629,
+            "name": "发卡机构的智能IC卡密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9630,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2809,
+        "mark": "Q02809",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，（）负责生成和管理IC卡业务根密钥和根公钥证书，并签发下级机构证书或者分散生成下级机构业务密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107（5.1）",
+        "options": "A: IC卡清结算系统\nB: IC卡卡管系统\nC: 发卡机构侧的智能IC卡密钥管理系统\nD: 上级机构侧的根密钥管理系统",
+        "answer": "D",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9631,
+            "name": "IC卡清结算系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9632,
+            "name": "IC卡卡管系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9633,
+            "name": "发卡机构侧的智能IC卡密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9634,
+            "name": "上级机构侧的根密钥管理系统",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2810,
+        "mark": "Q02810",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，（）负责从上级机构导入证书和密钥，生成和管理本级机构的IC卡应用密钥和机构证书，并为IC卡发卡和交易提供密钥服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107（5.1）",
+        "options": "A: IC卡清结算系统\nB: IC卡卡管系统\nC: 发卡机构侧的智能IC卡密钥管理系统\nD: 上级机构侧的根密钥管理系统",
+        "answer": "C",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9635,
+            "name": "IC卡清结算系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9636,
+            "name": "IC卡卡管系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9637,
+            "name": "发卡机构侧的智能IC卡密钥管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9638,
+            "name": "上级机构侧的根密钥管理系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2811,
+        "mark": "Q02811",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》那中，（）负责管理IC卡业务数据及为IC卡发卡和交易提供服务的系统，IC卡卡管系统部署 IC卡交易类密钥（电子钱包类密钥或者电子现金密钥），通过这些密钥完成与IC卡的联机认证。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107（5.1）",
+        "options": "A: IC卡清结算系统\nB: IC卡卡管系统\nC: 发卡机构侧的智能IC卡密钥管理系统\nD: 上级机构侧的根密钥管理系统",
+        "answer": "B",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9639,
+            "name": "IC卡清结算系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9640,
+            "name": "IC卡卡管系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9641,
+            "name": "发卡机构侧的智能IC卡密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9642,
+            "name": "上级机构侧的根密钥管理系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2812,
+        "mark": "Q02812",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，下列属于发卡机构公私钥对功能的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107\n（表1续）",
+        "options": "A: 用于脱机数据认 证，根私钥用于自签根公钥证书，并为发卡机构签发发卡机构公钥证书，根公钥用于验证自签根公钥证书和发卡机构公钥证书\nB: 用于脱机数据认 证，发卡机构私钥用于签发IC卡公钥证书，发卡机构公钥用于验证IC卡公钥证书\nC: 用于脱机数据认 证，基于IC卡公私钥对完成交易数据的签名和认证\nD: 用于产生IC卡应用开通密钥，用于与扩展应用相关的安全应用开通密钥报文鉴别码的产生和验证",
+        "answer": "B",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9643,
+            "name": "用于脱机数据认 证，根私钥用于自签根公钥证书，并为发卡机构签发发卡机构公钥证书，根公钥用于验证自签根公钥证书和发卡机构公钥证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 9644,
+            "name": "用于脱机数据认 证，发卡机构私钥用于签发IC卡公钥证书，发卡机构公钥用于验证IC卡公钥证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 9645,
+            "name": "用于脱机数据认 证，基于IC卡公私钥对完成交易数据的签名和认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 9646,
+            "name": "用于产生IC卡应用开通密钥，用于与扩展应用相关的安全应用开通密钥报文鉴别码的产生和验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2813,
+        "mark": "Q02813",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，（）用于产生和管理部分业务根密钥，并分散产生发卡机构业务根密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107（5.2.2）",
+        "options": "A: 发卡机构根密钥管理系统\nB: IC卡卡管系统\nC: 发卡机构侧的智能IC卡密钥管理系统\nD: 上级机构侧的根密钥管理系统",
+        "answer": "D",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9647,
+            "name": "发卡机构根密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9648,
+            "name": "IC卡卡管系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9649,
+            "name": "发卡机构侧的智能IC卡密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9650,
+            "name": "上级机构侧的根密钥管理系统",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2814,
+        "mark": "Q02814",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，智能IC卡管理类密钥不包含下列密钥中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107\n(表1)",
+        "options": "A: 根公私钥对\nB: 应用维护主密钥\nC: 应用开通主密钥\nD: 卡片维护主密钥",
+        "answer": "A",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9651,
+            "name": "根公私钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 9652,
+            "name": "应用维护主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9653,
+            "name": "应用开通主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9654,
+            "name": "卡片维护主密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2815,
+        "mark": "Q02815",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，IC卡业务密钥的对称密钥体系一般都是多级分散结构的，根密钥管理系统产生和管理部分业务根密钥并分散产生（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107（5.2.2）",
+        "options": "A: IC卡密钥\nB: 发卡机构业务根密钥\nC: 应用开通主密钥\nD: 卡片维护主密钥",
+        "answer": "B",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9655,
+            "name": "IC卡密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9656,
+            "name": "发卡机构业务根密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9657,
+            "name": "应用开通主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9658,
+            "name": "卡片维护主密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2816,
+        "mark": "Q02816",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，发卡机构智能IC卡密钥管理系统导入上级机构产生的部分业务根密钥，并产生部分自己独立管理和维护的业务根密钥，再经过一级或者多级分散产生（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0107（5.2.2）",
+        "options": "A: IC卡密钥\nB: 发卡机构业务根密钥\nC: 应用开通主密钥\nD: 卡片维护主密钥",
+        "answer": "A",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9659,
+            "name": "IC卡密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9660,
+            "name": "发卡机构业务根密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9661,
+            "name": "应用开通主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9662,
+            "name": "卡片维护主密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2817,
+        "mark": "Q02817",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，智能IC卡业务密钥中的对称密钥按照用途可分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0107\n(表1)",
+        "options": "A: 管理类密钥\nB: 交易类密钥\nC: 发卡机构公钥\nD: 发卡机构私钥",
+        "answer": "AB",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9663,
+            "name": "管理类密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9664,
+            "name": "交易类密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9665,
+            "name": "发卡机构公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9666,
+            "name": "发卡机构私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2818,
+        "mark": "Q02818",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，下列IC卡业务密钥属于交易类密钥的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0107\n(表1)",
+        "options": "A: 发卡机构主密钥\nB: 安全报文认证(MAC)主密钥\nC: 安全报文加密主密钥\nD: TAC主密钥",
+        "answer": "BCD",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9667,
+            "name": "发卡机构主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9668,
+            "name": "安全报文认证(MAC)主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9669,
+            "name": "安全报文加密主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9670,
+            "name": "TAC主密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2819,
+        "mark": "Q02819",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，下列IC卡业务密钥属于管理类密钥的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0107\n(表1)",
+        "options": "A: 发卡机构主密钥\nB: 卡片主控主密钥\nC: 卡片维护主密钥\nD: 应用主控主密钥",
+        "answer": "ABCD",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9671,
+            "name": "发卡机构主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9672,
+            "name": "卡片主控主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9673,
+            "name": "卡片维护主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9674,
+            "name": "应用主控主密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2820,
+        "mark": "Q02820",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，系统保护密钥又可分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0107\n（表1续后第一段）",
+        "options": "A: 发卡机构主密钥\nB: 卡片主控主密钥\nC: 系统传输保护密钥\nD: 系统存储保护密钥",
+        "answer": "CD",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9675,
+            "name": "发卡机构主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9676,
+            "name": "卡片主控主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9677,
+            "name": "系统传输保护密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9678,
+            "name": "系统存储保护密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2821,
+        "mark": "Q02821",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，以下对已归档密钥的使用要求，说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": " GM/T0107（7.1.7）",
+        "options": "A: 已归档的密钥只能用于证明在归档前进行的交易的合法性\nB: 已归档的密钥不应返回到操作使用中\nC: 已归档密钥不能影响在用的密钥的安全\nD: 已归档的密钥可以重新恢复并加以使用",
+        "answer": "ABC",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9679,
+            "name": "已归档的密钥只能用于证明在归档前进行的交易的合法性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9680,
+            "name": "已归档的密钥不应返回到操作使用中",
+            "isAnswer": 1
+          },
+          {
+            "id": 9681,
+            "name": "已归档密钥不能影响在用的密钥的安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 9682,
+            "name": "已归档的密钥可以重新恢复并加以使用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2822,
+        "mark": "Q02822",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，关于非对称密钥的分发，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0107\n（7.2.37.2.4）",
+        "options": "A: 发卡机构私钥仅存储在智能IC卡密钥管理系统中，无需进行分发\nB: IC卡私钥应分发到数据准备系统及IC卡发卡系统中，分发过程应采用系统传输保护密钥加密后分发\nC: 发卡机构公钥证书和IC卡公钥证书可直接分发到数据准备系统及IC卡发卡系统中\nD: 发卡机构公私钥对应保存在密码模块中",
+        "answer": "ABCD",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9683,
+            "name": "发卡机构私钥仅存储在智能IC卡密钥管理系统中，无需进行分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 9684,
+            "name": "IC卡私钥应分发到数据准备系统及IC卡发卡系统中，分发过程应采用系统传输保护密钥加密后分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 9685,
+            "name": "发卡机构公钥证书和IC卡公钥证书可直接分发到数据准备系统及IC卡发卡系统中",
+            "isAnswer": 1
+          },
+          {
+            "id": 9686,
+            "name": "发卡机构公私钥对应保存在密码模块中",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2823,
+        "mark": "Q02823",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，发卡机构公私钥对不再使用后，应进行密钥归档。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0107\n(7.2.6)",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9687,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9688,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2824,
+        "mark": "Q02824",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，对过期或者已经泄露或者其他原因不再使用的非对称密钥无需进行销毁操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0107\n（7.2.7）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9689,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9690,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2825,
+        "mark": "Q02825",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，IC卡业务密钥可分为对称密钥和非对称密钥，对称密钥按照用途又可以划分为管理类密钥和交易类密钥两种类型。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0107\n（5.2.1）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9691,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9692,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2826,
+        "mark": "Q02826",
+        "name": "GM/T 0107《智能IC卡密钥管理系统基本技术要求》中，IC卡业务密钥的对称密钥主要涉及管理类密钥和交易类密钥，主要作用是保证发卡过程和交易过程的安全。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0107（5.2.2）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 80,
+        "category": "GM-T 0107-2021 智能IC卡密钥管理系统基本技术要求",
+        "optionsList": [
+          {
+            "id": 9693,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9694,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2827,
+        "mark": "Q02827",
+        "name": "在GM/T 0104《云服务器密码机技术规范》中，虚拟密码机的作用是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n（3.6）",
+        "options": "A: 为租户和应用提供密码服务\nB: 提供物理设备的处理器、网络、存储等资源\nC: 进行设备维护\nD: 执行虚拟密码机的创建、启动、关闭、删除、漂移等操作",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9695,
+            "name": "为租户和应用提供密码服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 9696,
+            "name": "提供物理设备的处理器、网络、存储等资源",
+            "isAnswer": 0
+          },
+          {
+            "id": 9697,
+            "name": "进行设备维护",
+            "isAnswer": 0
+          },
+          {
+            "id": 9698,
+            "name": "执行虚拟密码机的创建、启动、关闭、删除、漂移等操作",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2828,
+        "mark": "Q02828",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的宿主机和不同虚拟密码机的远程管理通道和维护通道应采用（）进行保护。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n（5.2.1）",
+        "options": "A: 加密和身份鉴别等技术手段\nB: 虚拟化技术\nC: 网络技术\nD: 冗余备份技术",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9699,
+            "name": "加密和身份鉴别等技术手段",
+            "isAnswer": 1
+          },
+          {
+            "id": 9700,
+            "name": "虚拟化技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 9701,
+            "name": "网络技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 9702,
+            "name": "冗余备份技术",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2829,
+        "mark": "Q02829",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，虚拟密码机可由（）进行集中统一管理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n（5.2.1）",
+        "options": "A: 云平台管理系统\nB: 虚拟密码机所属租户自己的管理系统\nC: 宿主机管理员\nD: 其他虚拟密码机的管理员",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9703,
+            "name": "云平台管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9704,
+            "name": "虚拟密码机所属租户自己的管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9705,
+            "name": "宿主机管理员",
+            "isAnswer": 0
+          },
+          {
+            "id": 9706,
+            "name": "其他虚拟密码机的管理员",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2830,
+        "mark": "Q02830",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，宿主机（）管理和访问虚拟密码机的密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 可以\nB: 不可以\nC: 只能管理，不能访问\nD: 只能访问，不能管理",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9707,
+            "name": "可以",
+            "isAnswer": 0
+          },
+          {
+            "id": 9708,
+            "name": "不可以",
+            "isAnswer": 1
+          },
+          {
+            "id": 9709,
+            "name": "只能管理，不能访问",
+            "isAnswer": 0
+          },
+          {
+            "id": 9710,
+            "name": "只能访问，不能管理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2831,
+        "mark": "Q02831",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机机必须至少支持（）密钥结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n（6.1.2）",
+        "options": "A: 1层\nB: 2层\nC: 3层\nD: 4层",
+        "answer": "C",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9711,
+            "name": "1层",
+            "isAnswer": 0
+          },
+          {
+            "id": 9712,
+            "name": "2层",
+            "isAnswer": 0
+          },
+          {
+            "id": 9713,
+            "name": "3层",
+            "isAnswer": 1
+          },
+          {
+            "id": 9714,
+            "name": "4层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2832,
+        "mark": "Q02832",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的用户密钥包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n（6.1.2）",
+        "options": "A: 签名密钥对和加密密钥对\nB: 签名密钥对和会话密钥对\nC: 加密密钥对和会话密钥对\nD: 只有一个密钥对",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9715,
+            "name": "签名密钥对和加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 9716,
+            "name": "签名密钥对和会话密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 9717,
+            "name": "加密密钥对和会话密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 9718,
+            "name": "只有一个密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2833,
+        "mark": "Q02833",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，宿主机和不同虚拟密码机可采用基于硬件或软件的虚拟化技术进行隔离。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9719,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9720,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2834,
+        "mark": "Q02834",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的随机数发生器应该至少采用（）个独立的物理噪声源芯片。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "云服务器密码机应提供多路随机源，并至少采用两个独立的物理噪声源芯片实现。",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9721,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 9722,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 9723,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 9724,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2835,
+        "mark": "Q02835",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机中使用虚拟密码机的租户/应用和虚拟密码机之间的身份鉴别机制需要满足（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n(6.2)",
+        "options": "A: 单向鉴别\nB: 双向鉴别\nC: 口令鉴别\nD: OAUTH鉴别",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9725,
+            "name": "单向鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 9726,
+            "name": "双向鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 9727,
+            "name": "口令鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 9728,
+            "name": "OAUTH鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2836,
+        "mark": "Q02836",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，下列选项属于虚拟密码机的日志内容的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.4)",
+        "options": "A: 管理员操作行为，包括登录认证、系统配置、密钥管理等操作\nB: 异常事件，包括认证失败、非法访问等异常事件的记录\nC: 硬件部件自检记录\nD: 物理网络检查记录",
+        "answer": "AB",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9729,
+            "name": "管理员操作行为，包括登录认证、系统配置、密钥管理等操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 9730,
+            "name": "异常事件，包括认证失败、非法访问等异常事件的记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 9731,
+            "name": "硬件部件自检记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 9732,
+            "name": "物理网络检查记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2837,
+        "mark": "Q02837",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机宿主机和不同虚拟密码机应提供日志记录、查看和导出功能，日志的存储和操作应满足下列要求中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.4)",
+        "options": "A: 宿主机和不同虚拟密码机的日志记录应独立存储和操作\nB: 宿主机和不同虚拟密码机的日志记录仅能由宿主机和不同虚拟密码机自身的管理员访问\nC: 宜提供关键日志记录的完整性校验或其他防篡改功能\nD: 宿主机和不同虚拟密码机的管理员可以相互访问对方的日志记录",
+        "answer": "ABC",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9733,
+            "name": "宿主机和不同虚拟密码机的日志记录应独立存储和操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 9734,
+            "name": "宿主机和不同虚拟密码机的日志记录仅能由宿主机和不同虚拟密码机自身的管理员访问",
+            "isAnswer": 1
+          },
+          {
+            "id": 9735,
+            "name": "宜提供关键日志记录的完整性校验或其他防篡改功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 9736,
+            "name": "宿主机和不同虚拟密码机的管理员可以相互访问对方的日志记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2838,
+        "mark": "Q02838",
+        "name": "GM/T 0104《云服务器密码机技术规范》中要求虚拟密码机的镜像文件应进行（）保护。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0104\n(5.7.3)",
+        "options": "A: 签名\nB: 加密\nC: 不可否认性\nD: 可信度",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9737,
+            "name": "签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 9738,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9739,
+            "name": "不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 9740,
+            "name": "可信度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2839,
+        "mark": "Q02839",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，下列选项中属于云服务器密码机宿主机自检功能中包含的内容的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.5)",
+        "options": "A: 硬件部件自检\nB: 密码部件自检\nC: 虚拟化功能自检\nD: 所存储数据的完整性检查",
+        "answer": "ABCD",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9741,
+            "name": "硬件部件自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 9742,
+            "name": "密码部件自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 9743,
+            "name": "虚拟化功能自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 9744,
+            "name": "所存储数据的完整性检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2840,
+        "mark": "Q02840",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，关于云服务器密码机的虚拟密码机镜像安全，下列描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.7.3)",
+        "options": "A: 虚拟密码机的镜像文件应进行签名保护\nB: 云服务器密码机应禁止签名验证不通过的虚拟密码机镜像在云服务器密码机中运行\nC: 虚拟密码机的镜像文件无需进行签名保护\nD: 云服务器密码机不需要对虚拟密码机镜像进行验证",
+        "answer": "AB",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9745,
+            "name": "虚拟密码机的镜像文件应进行签名保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 9746,
+            "name": "云服务器密码机应禁止签名验证不通过的虚拟密码机镜像在云服务器密码机中运行",
+            "isAnswer": 1
+          },
+          {
+            "id": 9747,
+            "name": "虚拟密码机的镜像文件无需进行签名保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 9748,
+            "name": "云服务器密码机不需要对虚拟密码机镜像进行验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2841,
+        "mark": "Q02841",
+        "name": "GM/T 0104《云服务器密码机技术规范》中要求虚拟密码机应具备下列状态中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(6.9)",
+        "options": "A: 初始状态\nB: 就绪状态\nC: 关闭状态\nD: 挂起状态",
+        "answer": "ABC",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9749,
+            "name": "初始状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 9750,
+            "name": "就绪状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 9751,
+            "name": "关闭状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 9752,
+            "name": "挂起状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2842,
+        "mark": "Q02842",
+        "name": "GM/T 0104《云服务器密码机技术规范》中要求云服务器密码机宿主机应具备下列状态中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(6.9)",
+        "options": "A: 初始状态\nB: 就绪状态\nC: 关闭状态\nD: 挂起状态",
+        "answer": "AB",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9753,
+            "name": "初始状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 9754,
+            "name": "就绪状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 9755,
+            "name": "关闭状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 9756,
+            "name": "挂起状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2843,
+        "mark": "Q02843",
+        "name": "GM/T 0104《云服务器密码机技术规范》中要求虚拟密码机应当至少支持下列密码算法中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.3)",
+        "options": "A: SM1\nB: SM2\nC: SM3\nD: SM4",
+        "answer": "BCD",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9757,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 9758,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 9759,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 9760,
+            "name": "SM4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2844,
+        "mark": "Q02844",
+        "name": "在GM/T 0104《云服务器密码机技术规范》中，规定虚拟密码机所支持的对称密码工作模式至少包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.3.1)",
+        "options": "A: 输出反馈OFB\nB: 电子密本ECB\nC: 分组密码链接CBC\nD: 密码反馈CFB",
+        "answer": "BC",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9761,
+            "name": "输出反馈OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 9762,
+            "name": "电子密本ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 9763,
+            "name": "分组密码链接CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 9764,
+            "name": "密码反馈CFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2845,
+        "mark": "Q02845",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机中的虚拟密码机自检宜包括以下功能中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.5)",
+        "options": "A: 密码算法正确性检查\nB: 随机数发生器检查\nC: 虚拟网络检查\nD: 所存储密钥和数据的完整性检查",
+        "answer": "ABCD",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9765,
+            "name": "密码算法正确性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 9766,
+            "name": "随机数发生器检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 9767,
+            "name": "虚拟网络检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 9768,
+            "name": "所存储密钥和数据的完整性检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2846,
+        "mark": "Q02846",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务密码机宿主机的初始化包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(5.2.2)",
+        "options": "A: 宿主机密钥的生成（恢复）与安装\nB: 生成管理员\nC: 按照安全机制对密钥进行安全存储和备份\nD: 生成数字证书",
+        "answer": "ABC",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9769,
+            "name": "宿主机密钥的生成（恢复）与安装",
+            "isAnswer": 1
+          },
+          {
+            "id": 9770,
+            "name": "生成管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 9771,
+            "name": "按照安全机制对密钥进行安全存储和备份",
+            "isAnswer": 1
+          },
+          {
+            "id": 9772,
+            "name": "生成数字证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2847,
+        "mark": "Q02847",
+        "name": "GM/T 0104《云服务器密码机技术规范》的检测要求规定了云服务器密码机的通用检测内容和方法，检测应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(10.1)",
+        "options": "A: 外观和结构检查\nB: 提交文档的检查\nC: 功能检测\nD: 性能检测",
+        "answer": "ABCD",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9773,
+            "name": "外观和结构检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 9774,
+            "name": "提交文档的检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 9775,
+            "name": "功能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9776,
+            "name": "性能检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2848,
+        "mark": "Q02848",
+        "name": "GM/T 0104《云服务器密码机技术规范》规定设备的管理检测包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(10.4.6)",
+        "options": "A: 管理操作检测\nB: 管理登录检测\nC: 管理接口检测\nD: 日志审计检测",
+        "answer": "ABCD",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9777,
+            "name": "管理操作检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9778,
+            "name": "管理登录检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9779,
+            "name": "管理接口检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9780,
+            "name": "日志审计检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2849,
+        "mark": "Q02849",
+        "name": "虚拟密码机管理密钥的安全存储可采用以下方式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0104\n(6.1.4)",
+        "options": "A: 采用授权码结合其他密钥分量（如随机数或硬件特征码等）进行加密存储\nB: 在具有微电保护和毁钥触发装置的密钥存储部件上存储\nC: 在智能密码钥匙等外置密码模块上存储\nD: 在运行日志中存储",
+        "answer": "ABC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9781,
+            "name": "采用授权码结合其他密钥分量（如随机数或硬件特征码等）进行加密存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 9782,
+            "name": "在具有微电保护和毁钥触发装置的密钥存储部件上存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 9783,
+            "name": "在智能密码钥匙等外置密码模块上存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 9784,
+            "name": "在运行日志中存储",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2850,
+        "mark": "Q02850",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，宿主机可以管理和访问虚拟密码机的密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "宿主机不能管理和访问虚拟密码机的密钥，虚拟密码机不能管理和访问自身以外的其他虚拟密码机和宿主机的密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9785,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9786,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2851,
+        "mark": "Q02851",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的宿主机和虚拟密码机应具有启动时自检和接收自检指令时自检的功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（5.5）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9787,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9788,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2852,
+        "mark": "Q02852",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，虚拟密码机的作用是执行虚拟密码机的创建、启动、关闭、删除、漂移等操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（9.2）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9789,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9790,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2853,
+        "mark": "Q02853",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，虚拟密码机在初始状态下能提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（6.9）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9791,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9792,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2854,
+        "mark": "Q02854",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，宿主机和不同虚拟密码机应该具有各自完全独立的管理密钥、设备密钥、用户密钥、密钥加密密钥和会话密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（6.7.4）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9793,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9794,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2855,
+        "mark": "Q02855",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的宿主机和虚拟密码机的日志记录应该独立存储和操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（5.4）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9795,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9796,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2856,
+        "mark": "Q02856",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机在逻辑上由一个宿主机和若干个虚拟密码机组成，其中宿主机不向应用提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（5.1）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9797,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9798,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2857,
+        "mark": "Q02857",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的宿主机和不同虚拟密码机的远程管理通道和维护通道彼应相互独立。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（5.2.1）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9799,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9800,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2858,
+        "mark": "Q02858",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，虚拟密码机和租户可以访问宿主机的管理密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（6.1.4）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9801,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9802,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2859,
+        "mark": "Q02859",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机中设备密钥的使用对租户和应用开放。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（6.1.5）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9803,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9804,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2860,
+        "mark": "Q02860",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，宿主机的管理员和维护人员可以登录虚拟密码机，获取信息和访问服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0104\n（5.2.1）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 81,
+        "category": "GM-T 0104-2021 云服务器密码机技术规范",
+        "optionsList": [
+          {
+            "id": 9805,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9806,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2861,
+        "mark": "Q02861",
+        "name": "GM/T 0088 《云服务器密码机管理接口规范》中，云服务器密码机CHSM数据影像包含CHSM内所有VSM中的与用户相关的配置、密钥及敏感信息等，主要用于（）过程。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0088\n(3.3)",
+        "options": "A: CHSM备份\nB: VSM漂移\nC: VSM重置\nD: CHSM漂移",
+        "answer": "D",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9807,
+            "name": "CHSM备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 9808,
+            "name": "VSM漂移",
+            "isAnswer": 0
+          },
+          {
+            "id": 9809,
+            "name": "VSM重置",
+            "isAnswer": 0
+          },
+          {
+            "id": 9810,
+            "name": "CHSM漂移",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2862,
+        "mark": "Q02862",
+        "name": "GM/T 0088 《云服务器密码机管理接口规范》中，虚拟密码机VSM数据影像包含与用户相关的配置、密钥及敏感信息等，主要用于（）过程。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0088\n(3.4)",
+        "options": "A: 云服务器密码机备份CHSM\nB: VSM漂移\nC: VSM重置\nD: VSM升级",
+        "answer": "B",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9811,
+            "name": "云服务器密码机备份CHSM",
+            "isAnswer": 0
+          },
+          {
+            "id": 9812,
+            "name": "VSM漂移",
+            "isAnswer": 1
+          },
+          {
+            "id": 9813,
+            "name": "VSM重置",
+            "isAnswer": 0
+          },
+          {
+            "id": 9814,
+            "name": "VSM升级",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2863,
+        "mark": "Q02863",
+        "name": "GM/T 0088 《云服务器密码机管理接口规范》中，定义了（）之间的通讯协议。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0088\n(1)",
+        "options": "A: 云平台管理系统和云服务器密码机\nB: 租户与云服务器密码机\nC: 租户与VSM\nD: 云服务器密码机与VSM",
+        "answer": "A",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9815,
+            "name": "云平台管理系统和云服务器密码机",
+            "isAnswer": 1
+          },
+          {
+            "id": 9816,
+            "name": "租户与云服务器密码机",
+            "isAnswer": 0
+          },
+          {
+            "id": 9817,
+            "name": "租户与VSM",
+            "isAnswer": 0
+          },
+          {
+            "id": 9818,
+            "name": "云服务器密码机与VSM",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2864,
+        "mark": "Q02864",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API被（）调用。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0088\n(5)",
+        "options": "A: 云服务器密码机\nB: 租户\nC: 云平台管理系统\nD: 业务系统",
+        "answer": "C",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9819,
+            "name": "云服务器密码机",
+            "isAnswer": 0
+          },
+          {
+            "id": 9820,
+            "name": "租户",
+            "isAnswer": 0
+          },
+          {
+            "id": 9821,
+            "name": "云平台管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9822,
+            "name": "业务系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2865,
+        "mark": "Q02865",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API，认证信息包含在http请求的（）中。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0088\n(6.4)",
+        "options": "A: Body\nB: Url\nC: Header\nD: Script",
+        "answer": "C",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9823,
+            "name": "Body",
+            "isAnswer": 0
+          },
+          {
+            "id": 9824,
+            "name": "Url",
+            "isAnswer": 0
+          },
+          {
+            "id": 9825,
+            "name": "Header",
+            "isAnswer": 1
+          },
+          {
+            "id": 9826,
+            "name": "Script",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2866,
+        "mark": "Q02866",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API用于管理（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0088\n(5)",
+        "options": "A: 云服务器密码机CHSM\nB: KVM\nC: 虚拟密码机VSM\nD: API",
+        "answer": "AC",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9827,
+            "name": "云服务器密码机CHSM",
+            "isAnswer": 1
+          },
+          {
+            "id": 9828,
+            "name": "KVM",
+            "isAnswer": 0
+          },
+          {
+            "id": 9829,
+            "name": "虚拟密码机VSM",
+            "isAnswer": 1
+          },
+          {
+            "id": 9830,
+            "name": "API",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2867,
+        "mark": "Q02867",
+        "name": "GM/T 0088 《云服务器密码机管理接口规范》中规定云服务器密码机管理接口API可以使用下列通信协议中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: HTTP\nB: TCP\nC: UDP\nD: TLCP协议",
+        "answer": "AD",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9831,
+            "name": "HTTP",
+            "isAnswer": 1
+          },
+          {
+            "id": 9832,
+            "name": "TCP",
+            "isAnswer": 0
+          },
+          {
+            "id": 9833,
+            "name": "UDP",
+            "isAnswer": 0
+          },
+          {
+            "id": 9834,
+            "name": "TLCP协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2868,
+        "mark": "Q02868",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API，定义的接口采用的http请求方法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PUT\nB: GET\nC: HEAD\nD: POST",
+        "answer": "BD",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9835,
+            "name": "PUT",
+            "isAnswer": 0
+          },
+          {
+            "id": 9836,
+            "name": "GET",
+            "isAnswer": 1
+          },
+          {
+            "id": 9837,
+            "name": "HEAD",
+            "isAnswer": 0
+          },
+          {
+            "id": 9838,
+            "name": "POST",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2869,
+        "mark": "Q02869",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API，在http请求的header中包含的认证信息，包含下列域中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0088\n(6.4)",
+        "options": "A: CHSM-AuthPK\nB: CHSM-SignatureAlg\nC: CHSM-Signature\nD: CHSM-Id",
+        "answer": "ABC",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9839,
+            "name": "CHSM-AuthPK",
+            "isAnswer": 1
+          },
+          {
+            "id": 9840,
+            "name": "CHSM-SignatureAlg",
+            "isAnswer": 1
+          },
+          {
+            "id": 9841,
+            "name": "CHSM-Signature",
+            "isAnswer": 1
+          },
+          {
+            "id": 9842,
+            "name": "CHSM-Id",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2870,
+        "mark": "Q02870",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API中，可获取的虚拟密码机VSM的状态包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0088\n(表1）",
+        "options": "A: 就绪状态normal\nB: 初始状态initial\nC: 错误状态error\nD: 关机状态shutdown",
+        "answer": "ABCD",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9843,
+            "name": "就绪状态normal",
+            "isAnswer": 1
+          },
+          {
+            "id": 9844,
+            "name": "初始状态initial",
+            "isAnswer": 1
+          },
+          {
+            "id": 9845,
+            "name": "错误状态error",
+            "isAnswer": 1
+          },
+          {
+            "id": 9846,
+            "name": "关机状态shutdown",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2871,
+        "mark": "Q02871",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API中，每个接口的输出中都返回的参数包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0088\n(6.5)",
+        "options": "A: requestId请求ID\nB: status状态码\nC: message状态描述\nD: timestamp服务器响应时间",
+        "answer": "BC",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9847,
+            "name": "requestId请求ID",
+            "isAnswer": 0
+          },
+          {
+            "id": 9848,
+            "name": "status状态码",
+            "isAnswer": 1
+          },
+          {
+            "id": 9849,
+            "name": "message状态描述",
+            "isAnswer": 1
+          },
+          {
+            "id": 9850,
+            "name": "timestamp服务器响应时间",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2872,
+        "mark": "Q02872",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》， 允许通过调用云服务器密码机管理接口API，对VSM进行以下那种操作（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0088\n（表2续）",
+        "options": "A: 创建/删除\nB: 启动/停止\nC: 重启\nD: 重置",
+        "answer": "ABCD",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9851,
+            "name": "创建/删除",
+            "isAnswer": 1
+          },
+          {
+            "id": 9852,
+            "name": "启动/停止",
+            "isAnswer": 1
+          },
+          {
+            "id": 9853,
+            "name": "重启",
+            "isAnswer": 1
+          },
+          {
+            "id": 9854,
+            "name": "重置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2873,
+        "mark": "Q02873",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，每个虚拟密码机VSM都有唯一的UUID来标识。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0088\n（4）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9855,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9856,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2874,
+        "mark": "Q02874",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API，由云平台管理系统调用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0088\n（5）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9857,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9858,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2875,
+        "mark": "Q02875",
+        "name": "云根据GM/T 0088《云服务器密码机管理接口规范》，服务器密码机管理接口API，在http请求的 header中包含认证信息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0088\n（6.4）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9859,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9860,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2876,
+        "mark": "Q02876",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机管理接口API，要求每个http请求必须返回状态信息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0088\n（6.5）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9861,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9862,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2877,
+        "mark": "Q02877",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，云服务器密码机的NTP（网络时间协议）服务器地址能够通过云服务器密码机管理接口API进行设置。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0088\n（7.2.5）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 82,
+        "category": "GM-T 0088-2020 云服务器密码机管理接口规范",
+        "optionsList": [
+          {
+            "id": 9863,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9864,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2878,
+        "mark": "Q02878",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，熵源通过对部件、设备或者事件中的不确定性进行采样量化，得到（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.2)",
+        "options": "A: 随机源序列\nB: 模拟序列\nC: 后处理序列\nD: 信号系统",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9865,
+            "name": "随机源序列",
+            "isAnswer": 1
+          },
+          {
+            "id": 9866,
+            "name": "模拟序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 9867,
+            "name": "后处理序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 9868,
+            "name": "信号系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2879,
+        "mark": "Q02879",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器通常包括设计、产品检测以及使用阶段，在（）对熵源或随机源序列进行熵评估。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n（4.1）",
+        "options": "A: 产品检测阶段\nB: 设计阶段\nC: 产品检测及使用阶段\nD: 使用阶段",
+        "answer": "B",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9869,
+            "name": "产品检测阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 9870,
+            "name": "设计阶段",
+            "isAnswer": 1
+          },
+          {
+            "id": 9871,
+            "name": "产品检测及使用阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 9872,
+            "name": "使用阶段",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2880,
+        "mark": "Q02880",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器通常包括设计、产品检测以及使用阶段，在（）对随机源序列或随机数序列进行有效性检验或随机性检验。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.1)",
+        "options": "A: 产品检测阶段\nB: 设计阶段\nC: 产品检测及使用阶段\nD: 使用阶段",
+        "answer": "C",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9873,
+            "name": "产品检测阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 9874,
+            "name": "设计阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 9875,
+            "name": "产品检测及使用阶段",
+            "isAnswer": 1
+          },
+          {
+            "id": 9876,
+            "name": "使用阶段",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2881,
+        "mark": "Q02881",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器产生随机数过程中，（）是由时域不稳定性引起的波相位的快速、短期且具有随机特性的波动。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(3.4)",
+        "options": "A: 相位抖动\nB: 时钟抖动\nC: 随机抖动\nD: 峰值抖动",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9877,
+            "name": "相位抖动",
+            "isAnswer": 1
+          },
+          {
+            "id": 9878,
+            "name": "时钟抖动",
+            "isAnswer": 0
+          },
+          {
+            "id": 9879,
+            "name": "随机抖动",
+            "isAnswer": 0
+          },
+          {
+            "id": 9880,
+            "name": "峰值抖动",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2882,
+        "mark": "Q02882",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，物理熵源输出的熵应当可以被从理论上估计，并且估计值要（）一定的阈值。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.2)",
+        "options": "A: 等于\nB: 大于\nC: 小于\nD: 大于等于",
+        "answer": "B",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9881,
+            "name": "等于",
+            "isAnswer": 0
+          },
+          {
+            "id": 9882,
+            "name": "大于",
+            "isAnswer": 1
+          },
+          {
+            "id": 9883,
+            "name": "小于",
+            "isAnswer": 0
+          },
+          {
+            "id": 9884,
+            "name": "大于等于",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2883,
+        "mark": "Q02883",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，量子随机过程是具有（）的随机现象/过程。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(3.5)",
+        "options": "A: 量子测不准\nB: 量子噪声\nC: 内秉量子随机性\nD: 量子涨落",
+        "answer": "C",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9885,
+            "name": "量子测不准",
+            "isAnswer": 0
+          },
+          {
+            "id": 9886,
+            "name": "量子噪声",
+            "isAnswer": 0
+          },
+          {
+            "id": 9887,
+            "name": "内秉量子随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9888,
+            "name": "量子涨落",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2884,
+        "mark": "Q02884",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，（）是在元器件中，通常情况下不希望出现的，但却内在产生的杂散电子信号。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(3.2)",
+        "options": "A: 辐射噪声\nB: 量化噪声\nC: 传导噪声\nD: 热噪声",
+        "answer": "D",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9889,
+            "name": "辐射噪声",
+            "isAnswer": 0
+          },
+          {
+            "id": 9890,
+            "name": "量化噪声",
+            "isAnswer": 0
+          },
+          {
+            "id": 9891,
+            "name": "传导噪声",
+            "isAnswer": 0
+          },
+          {
+            "id": 9892,
+            "name": "热噪声",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2885,
+        "mark": "Q02885",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，（）是随机数发生器产生随机数的来源。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.2)",
+        "options": "A: 熵源\nB: 后处理\nC: 数字采样\nD: 熵评估",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9893,
+            "name": "熵源",
+            "isAnswer": 1
+          },
+          {
+            "id": 9894,
+            "name": "后处理",
+            "isAnswer": 0
+          },
+          {
+            "id": 9895,
+            "name": "数字采样",
+            "isAnswer": 0
+          },
+          {
+            "id": 9896,
+            "name": "熵评估",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2886,
+        "mark": "Q02886",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，熵源是产生输出的部件、设备或事件。当该输出以某种方法捕获和处理时，产生（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(3.1)",
+        "options": "A: 后处理比特串\nB: 包含熵的比特串\nC: 确定性比特串\nD: 可预测比特串",
+        "answer": "B",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9897,
+            "name": "后处理比特串",
+            "isAnswer": 0
+          },
+          {
+            "id": 9898,
+            "name": "包含熵的比特串",
+            "isAnswer": 1
+          },
+          {
+            "id": 9899,
+            "name": "确定性比特串",
+            "isAnswer": 0
+          },
+          {
+            "id": 9900,
+            "name": "可预测比特串",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2887,
+        "mark": "Q02887",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，非物理熵源由（）提供。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.2)",
+        "options": "A: 存储器\nB: CPU\nC: 代码程序\nD: 随机数发生器所在的运行环境",
+        "answer": "D",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9901,
+            "name": "存储器",
+            "isAnswer": 0
+          },
+          {
+            "id": 9902,
+            "name": "CPU",
+            "isAnswer": 0
+          },
+          {
+            "id": 9903,
+            "name": "代码程序",
+            "isAnswer": 0
+          },
+          {
+            "id": 9904,
+            "name": "随机数发生器所在的运行环境",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2888,
+        "mark": "Q02888",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，下列随机数发生器后处理算法中属于轻量级后处理方法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.4)",
+        "options": "A: 序列密码算法\nB: 冯·诺依曼校正器\nC: 分组密码算法\nD: 杂凑函数",
+        "answer": "B",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9905,
+            "name": "序列密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 9906,
+            "name": "冯·诺依曼校正器",
+            "isAnswer": 1
+          },
+          {
+            "id": 9907,
+            "name": "分组密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 9908,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2889,
+        "mark": "Q02889",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，下列随机数发生器后处理算法中不属于密码函数后处理方法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.4)",
+        "options": "A: AES算法\nB: 杂凑函数\nC: m-LSB\nD: SM4算法",
+        "answer": "C",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9909,
+            "name": "AES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 9910,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 9911,
+            "name": "m-LSB",
+            "isAnswer": 1
+          },
+          {
+            "id": 9912,
+            "name": "SM4算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2890,
+        "mark": "Q02890",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，熵源常用的设计原理包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0103\n(4.2)",
+        "options": "A: 相位抖动原理\nB: 热噪声直接放大原理\nC: 混沌振荡原理\nD: 量子随机过程和其他随机事件等",
+        "answer": "ABCD",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9913,
+            "name": "相位抖动原理",
+            "isAnswer": 1
+          },
+          {
+            "id": 9914,
+            "name": "热噪声直接放大原理",
+            "isAnswer": 1
+          },
+          {
+            "id": 9915,
+            "name": "混沌振荡原理",
+            "isAnswer": 1
+          },
+          {
+            "id": 9916,
+            "name": "量子随机过程和其他随机事件等",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2891,
+        "mark": "Q02891",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，熵源分为（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0103\n(4.2)",
+        "options": "A: 物理熵源\nB: 非物理熵源\nC: 数字熵源\nD: 模拟熵源",
+        "answer": "AB",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9917,
+            "name": "物理熵源",
+            "isAnswer": 1
+          },
+          {
+            "id": 9918,
+            "name": "非物理熵源",
+            "isAnswer": 1
+          },
+          {
+            "id": 9919,
+            "name": "数字熵源",
+            "isAnswer": 0
+          },
+          {
+            "id": 9920,
+            "name": "模拟熵源",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2892,
+        "mark": "Q02892",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，用于产生随机数的量子随机过程一般包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0103\n(3.5)",
+        "options": "A: 单光子路径选择\nB: 相邻光子间时间间隔\nC: 激光相位噪声\nD: 放大自发辐射噪声",
+        "answer": "ABCD",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9921,
+            "name": "单光子路径选择",
+            "isAnswer": 1
+          },
+          {
+            "id": 9922,
+            "name": "相邻光子间时间间隔",
+            "isAnswer": 1
+          },
+          {
+            "id": 9923,
+            "name": "激光相位噪声",
+            "isAnswer": 1
+          },
+          {
+            "id": 9924,
+            "name": "放大自发辐射噪声",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2893,
+        "mark": "Q02893",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器检测模块对随机源序列或随机数序列进行（），以保证随机数发生器的功能正确性及质量安全性。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0103\n(4.5)",
+        "options": "A: 失效检验\nB: 稳定性检验\nC: 随机性检验\nD: 安全性检验",
+        "answer": "AC",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9925,
+            "name": "失效检验",
+            "isAnswer": 1
+          },
+          {
+            "id": 9926,
+            "name": "稳定性检验",
+            "isAnswer": 0
+          },
+          {
+            "id": 9927,
+            "name": "随机性检验",
+            "isAnswer": 1
+          },
+          {
+            "id": 9928,
+            "name": "安全性检验",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2894,
+        "mark": "Q02894",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器后处理算法有很多，其中密码函数后处理方法包括（）等。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0103\n(4.4)",
+        "options": "A: 基于分组密码\nB: 基于杂凑函数\nC: 基于公钥密码\nD: 基于m序列",
+        "answer": "ABD",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9929,
+            "name": "基于分组密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 9930,
+            "name": "基于杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 9931,
+            "name": "基于公钥密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 9932,
+            "name": "基于m序列",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2895,
+        "mark": "Q02895",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器后处理算法有很多，其中密码函数后处理方法不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0103\n(4.4)",
+        "options": "A: 基于分组密码\nB: 基于杂凑函数\nC: 基于公钥密码\nD: 基于m序列",
+        "answer": "C",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9933,
+            "name": "基于分组密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 9934,
+            "name": "基于杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 9935,
+            "name": "基于公钥密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 9936,
+            "name": "基于m序列",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2896,
+        "mark": "Q02896",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器熵源通过对部件、设备或者事件中的不确定性进行采样量化，得到随机源序列。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0103\n（4.2）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9937,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9938,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2897,
+        "mark": "Q02897",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，热噪声又称“相位抖动噪声”",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0103\n（3.2）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9939,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9940,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2898,
+        "mark": "Q02898",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器的后处理模块是可选的，实际应用中应保证后处理的功能正确性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0103\n（4.4）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9941,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9942,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2899,
+        "mark": "Q02899",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器的熵评估必须在随机数发生器内部实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9943,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9944,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2900,
+        "mark": "Q02900",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器的检测模块检测失败时，应根据检测输出做出相应处理，如产生报警信号等。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0103\n（4.5）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9945,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9946,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2901,
+        "mark": "Q02901",
+        "name": "GM/T 0103 《随机数发生器总体框架》中，随机数发生器的后处理模块是可选的，实际中应根据随机源序列的统计特性决定是否选用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 83,
+        "category": "GM-T 0103-2021 随机数发生器总体框架",
+        "optionsList": [
+          {
+            "id": 9947,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9948,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2902,
+        "mark": "Q02902",
+        "name": "GM/T 0105 《软件随机数发生器设计指南》以（）比特的最小熵值为基准来给出软件随机数发生器的参数信息。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 32\nC: 256\nD: 2048",
+        "answer": "C",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9949,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 9950,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 9951,
+            "name": "256",
+            "isAnswer": 1
+          },
+          {
+            "id": 9952,
+            "name": "2048",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2903,
+        "mark": "Q02903",
+        "name": "GM/T 0105《软件随机数发生器设计指南》定义软件随机数发生器是软件密码模块或（）中的随机数发生器部件。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 混合密码模块的软件部件\nB: 硬件密码模块的软件部件\nC: 固件密码模块的软件部件\nD: 特定密码模块的软件部件",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9953,
+            "name": "混合密码模块的软件部件",
+            "isAnswer": 1
+          },
+          {
+            "id": 9954,
+            "name": "硬件密码模块的软件部件",
+            "isAnswer": 0
+          },
+          {
+            "id": 9955,
+            "name": "固件密码模块的软件部件",
+            "isAnswer": 0
+          },
+          {
+            "id": 9956,
+            "name": "特定密码模块的软件部件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2904,
+        "mark": "Q02904",
+        "name": "GM/T 0105《软件随机数发生器设计指南》中规定的软件随机数发生器基本模型不包括以下哪个（）部件。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 熵池\nB: 重启函数\nC: DRNG\nD: 健康测试",
+        "answer": "B",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9957,
+            "name": "熵池",
+            "isAnswer": 0
+          },
+          {
+            "id": 9958,
+            "name": "重启函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 9959,
+            "name": "DRNG",
+            "isAnswer": 0
+          },
+          {
+            "id": 9960,
+            "name": "健康测试",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2905,
+        "mark": "Q02905",
+        "name": "GM/T 0105《软件随机数发生器设计指南》中建议熵池大小应大于等于（） 字节，但不宜超过（）字节。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "如果熵池太小会导致累积的熵不足，如果熵池太大则浪费内存空间。出于以上考虑，熵池大小应大于或等于５１２字节，但不宜超过４０９６字节",
+        "options": "A: 5001024\nB: 1024、4096\nC: 512、4096\nD: 256、4096",
+        "answer": "C",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9961,
+            "name": "5001024",
+            "isAnswer": 0
+          },
+          {
+            "id": 9962,
+            "name": "1024、4096",
+            "isAnswer": 0
+          },
+          {
+            "id": 9963,
+            "name": "512、4096",
+            "isAnswer": 1
+          },
+          {
+            "id": 9964,
+            "name": "256、4096",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2906,
+        "mark": "Q02906",
+        "name": "根据GM/T  0105 《软件随机数发生器设计指南》，以下哪项（）不属于确定性随机数发生器DRNG的组成部分。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "，ＤＲＮＧ主要由内部状态、初始化函数、重播种函数、输出函数、自测试等基本部件组成",
+        "options": "A: 初始化函数\nB: 重播种函数\nC: 输出函数\nD: 熵池",
+        "answer": "D",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9965,
+            "name": "初始化函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 9966,
+            "name": "重播种函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 9967,
+            "name": "输出函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 9968,
+            "name": "熵池",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2907,
+        "mark": "Q02907",
+        "name": "为了保障软件随机数发生器的可靠性， GM/T 0105《软件随机数发生器设计指南》建议随机性来源不少于（）种。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "熵源是软件随机数发生器随机性的来源。由于软件密码模块运行在通用操作系统上，因此其随机性的来源也一般依赖操作系统提供，包括系统时间、特定的系统中断事件、磁盘状态、人机交互输入事件（如按键、鼠标移动等动作）等。为了保障软件随机数发生器的可靠性，建议随机性来源不少于３种。",
+        "options": "A: 2\nB: 3\nC: 4\nD: 5",
+        "answer": "B",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9969,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 9970,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 9971,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 9972,
+            "name": "5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2908,
+        "mark": "Q02908",
+        "name": "根据GM/T  0105 《软件随机数发生器设计指南》，下列哪项（）不属于通用操作系统上随机性来源。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "由于软件密码模块运行在通用操作系统上，因此其随机性的来源也一般依赖操作系统提供，包括系统时间、特定的系统中断事件、磁盘状态、人机交互输入事件（如按键、鼠标移动等动作）等。",
+        "options": "A: 系统中断事件\nB: 鼠标位移\nC: 系统时间\nD: CPU内置硬件随机数发生器",
+        "answer": "D",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9973,
+            "name": "系统中断事件",
+            "isAnswer": 0
+          },
+          {
+            "id": 9974,
+            "name": "鼠标位移",
+            "isAnswer": 0
+          },
+          {
+            "id": 9975,
+            "name": "系统时间",
+            "isAnswer": 0
+          },
+          {
+            "id": 9976,
+            "name": "CPU内置硬件随机数发生器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2909,
+        "mark": "Q02909",
+        "name": "关于GM/T 0105《软件随机数发生器设计指南》中熵估计的说法，不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 为保证随机数实时产出的质量，熵估计模块需要嵌入软件随机数发生器内部\nB: 熵估计采用的是数学算法来计算的\nC: 熵估计是对最小熵的评估\nD: 熵估计的对象是熵源的输出，而非软件随机数发生器最终的输出",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9977,
+            "name": "为保证随机数实时产出的质量，熵估计模块需要嵌入软件随机数发生器内部",
+            "isAnswer": 1
+          },
+          {
+            "id": 9978,
+            "name": "熵估计采用的是数学算法来计算的",
+            "isAnswer": 0
+          },
+          {
+            "id": 9979,
+            "name": "熵估计是对最小熵的评估",
+            "isAnswer": 0
+          },
+          {
+            "id": 9980,
+            "name": "熵估计的对象是熵源的输出，而非软件随机数发生器最终的输出",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2910,
+        "mark": "Q02910",
+        "name": "根据GM/T 0105《软件随机数发生器设计指南》对DRNG输入的nonce要求和描述，不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 当软件RNG的熵源存在故障时，nonce能够在一定程度上提供额外安全保障\nB: nonce应至少具有128比特熵\nC: 时间戳不可以作为nonce\nD: nonce作为DRNG必选输入",
+        "answer": "C",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9981,
+            "name": "当软件RNG的熵源存在故障时，nonce能够在一定程度上提供额外安全保障",
+            "isAnswer": 0
+          },
+          {
+            "id": 9982,
+            "name": "nonce应至少具有128比特熵",
+            "isAnswer": 0
+          },
+          {
+            "id": 9983,
+            "name": "时间戳不可以作为nonce",
+            "isAnswer": 1
+          },
+          {
+            "id": 9984,
+            "name": "nonce作为DRNG必选输入",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2911,
+        "mark": "Q02911",
+        "name": "关于GM/T 0105《软件随机数发生器设计指南》中的说法，不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "健康测试用于监测熵源的状态",
+        "options": "A: 熵池大小应不小于512字节\nB: 扩展函数中，仅使用密码杂凑算法可保证压缩结果的熵是不充足的\nC: 对安全级别二级的密码模块，当距离上一次重播种时间间隔超过60s时需要执行重播种操作\nD: 健康测试用于监测熵源和DRNG的状态",
+        "answer": "D",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9985,
+            "name": "熵池大小应不小于512字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 9986,
+            "name": "扩展函数中，仅使用密码杂凑算法可保证压缩结果的熵是不充足的",
+            "isAnswer": 0
+          },
+          {
+            "id": 9987,
+            "name": "对安全级别二级的密码模块，当距离上一次重播种时间间隔超过60s时需要执行重播种操作",
+            "isAnswer": 0
+          },
+          {
+            "id": 9988,
+            "name": "健康测试用于监测熵源和DRNG的状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2912,
+        "mark": "Q02912",
+        "name": "GM/T 0105《软件随机数发生器设计指南》中规定，基于SM3算法和基于SM4算法的RNG设计中生成的种子的长度分别为（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 440、256\nB: 256、256\nC: 128、256\nD: 440、128",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9989,
+            "name": "440、256",
+            "isAnswer": 1
+          },
+          {
+            "id": 9990,
+            "name": "256、256",
+            "isAnswer": 0
+          },
+          {
+            "id": 9991,
+            "name": "128、256",
+            "isAnswer": 0
+          },
+          {
+            "id": 9992,
+            "name": "440、128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2913,
+        "mark": "Q02913",
+        "name": "GM/T 0105《软件随机数发生器设计指南》对于安全二级和安全一级的密码模块，主要区别在于（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "由于不同级别的密码模块的安全防护要求不相同，本文件针对ＤＲＮＧ重播种机制，从种子的使用时长和使用次数两方面考虑，",
+        "options": "A: DRNG重播种时间间隔\nB: 输出函数被调用次数\nC: 是否包含健康测试\nD: 涉及到的熵源数量",
+        "answer": "AB",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9993,
+            "name": "DRNG重播种时间间隔",
+            "isAnswer": 1
+          },
+          {
+            "id": 9994,
+            "name": "输出函数被调用次数",
+            "isAnswer": 1
+          },
+          {
+            "id": 9995,
+            "name": "是否包含健康测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 9996,
+            "name": "涉及到的熵源数量",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2914,
+        "mark": "Q02914",
+        "name": "以下属于GM/T 0105《软件随机数发生器设计指南》列举的通用熵源类型的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "包括系统时间、特定的系统中断事件、磁盘状态、人机交互输入事件（如按键、鼠标移动等动作）等",
+        "options": "A: 系统时间\nB: 特定的系统中断事件\nC: 磁盘状态\nD: 人机交互输入事件",
+        "answer": "ABCD",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 9997,
+            "name": "系统时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 9998,
+            "name": "特定的系统中断事件",
+            "isAnswer": 1
+          },
+          {
+            "id": 9999,
+            "name": "磁盘状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 10000,
+            "name": "人机交互输入事件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2915,
+        "mark": "Q02915",
+        "name": "下列选项中可以作为GM/T 0105《软件随机数发生器设计指南》中提及的个性化字符串的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "个性化字符串可包含的内容包括但不限于：设备序列号、公钥信息、用户标识、时间戳、网络地址、应用程序标识符、协议版本标识符。",
+        "options": "A: 设备序列号\nB: 公钥信息\nC: 用户标识\nD: 网络地址",
+        "answer": "ABCD",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10001,
+            "name": "设备序列号",
+            "isAnswer": 1
+          },
+          {
+            "id": 10002,
+            "name": "公钥信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 10003,
+            "name": "用户标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 10004,
+            "name": "网络地址",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2916,
+        "mark": "Q02916",
+        "name": "根据GM/T  0105 《软件随机数发生器设计指南》，针对GB/T 37092《信息安全技术 密码模块安全要求》安全等级二级，以下哪些情况需要对 DRNG执行重播种操作（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 距离上一次DRNG重播种时间超过了600秒\nB: 输出函数已被调用2^20次\nC: 距离上一次DRNG重播种时间超过了60秒\nD: 输出函数已被调用2^10次",
+        "answer": "CD",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10005,
+            "name": "距离上一次DRNG重播种时间超过了600秒",
+            "isAnswer": 0
+          },
+          {
+            "id": 10006,
+            "name": "输出函数已被调用2^20次",
+            "isAnswer": 0
+          },
+          {
+            "id": 10007,
+            "name": "距离上一次DRNG重播种时间超过了60秒",
+            "isAnswer": 1
+          },
+          {
+            "id": 10008,
+            "name": "输出函数已被调用2^10次",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2917,
+        "mark": "Q02917",
+        "name": "GM/T 0105《软件随机数发生器设计指南》中建议，除熵输入外，DRNG输入还可以包括（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 个性化字符串\nB: 额外输入\nC: nonce\nD: 设备序列号",
+        "answer": "ABC",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10009,
+            "name": "个性化字符串",
+            "isAnswer": 1
+          },
+          {
+            "id": 10010,
+            "name": "额外输入",
+            "isAnswer": 1
+          },
+          {
+            "id": 10011,
+            "name": "nonce",
+            "isAnswer": 1
+          },
+          {
+            "id": 10012,
+            "name": "设备序列号",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2918,
+        "mark": "Q02918",
+        "name": "GM/T 0105《软件随机数发生器设计指南》规定了基于（ ） 密码算法的确定性随机数发生器（DRNG）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM3\nB: SM2\nC: SM9\nD: SM4",
+        "answer": "AD",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10013,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 10014,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 10015,
+            "name": "SM9",
+            "isAnswer": 0
+          },
+          {
+            "id": 10016,
+            "name": "SM4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2919,
+        "mark": "Q02919",
+        "name": "根据GM/T  0105 《软件随机数发生器设计指南》，以下哪种（）健康测试是必须要做的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "上述三种健康测试方法中，上电健康测试和连续健康测试是应做的",
+        "options": "A: 上电健康测试\nB: 连续健康测试\nC: 周期测试\nD: 按需健康测试",
+        "answer": "AB",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10017,
+            "name": "上电健康测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10018,
+            "name": "连续健康测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10019,
+            "name": "周期测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 10020,
+            "name": "按需健康测试",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2920,
+        "mark": "Q02920",
+        "name": "GM/T 0105《软件随机数发生器设计指南》规定的健康测试包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "健康测试包括上电健康测试、连续健康测试和按需健康测试三种",
+        "options": "A: 随意健康测试\nB: 连续健康测试\nC: 按需健康测试\nD: 上电健康测试",
+        "answer": "BCD",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10021,
+            "name": "随意健康测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 10022,
+            "name": "连续健康测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10023,
+            "name": "按需健康测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10024,
+            "name": "上电健康测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2921,
+        "mark": "Q02921",
+        "name": "GM/T 0105《软件随机数发生器设计指南》规定的关键安全参数包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "包括熵源、熵池和ＤＲＮＧ所涉及的关键安全参数",
+        "options": "A: 熵源产生的熵\nB: DRNG内部状态中的敏感状态信息\nC: DRNG熵输入\nD: DRNG中重播种计数器阈值",
+        "answer": "ABC",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10025,
+            "name": "熵源产生的熵",
+            "isAnswer": 1
+          },
+          {
+            "id": 10026,
+            "name": "DRNG内部状态中的敏感状态信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 10027,
+            "name": "DRNG熵输入",
+            "isAnswer": 1
+          },
+          {
+            "id": 10028,
+            "name": "DRNG中重播种计数器阈值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2922,
+        "mark": "Q02922",
+        "name": "GM/T 0105《软件随机数发生器设计指南》中建议，可以通过以下哪些机制保证熵源的独占性（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "软件随机数发生器本身的机制、熵源本身的机制、运行环境的安全机制",
+        "options": "A: 在同一运行环境 下，熵源可以被多个应用程序同时访问\nB: 熵源同一时刻只能为一个实例提供 熵，当熵源被占用时，将拒绝其他实体的访问\nC: 操作系统通过互斥锁的机制，保证只有一个实体可以访问该熵源\nD: 软件随机数发生器自身的机制保证熵源访问的独占性",
+        "answer": "BCD",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10029,
+            "name": "在同一运行环境 下，熵源可以被多个应用程序同时访问",
+            "isAnswer": 0
+          },
+          {
+            "id": 10030,
+            "name": "熵源同一时刻只能为一个实例提供 熵，当熵源被占用时，将拒绝其他实体的访问",
+            "isAnswer": 1
+          },
+          {
+            "id": 10031,
+            "name": "操作系统通过互斥锁的机制，保证只有一个实体可以访问该熵源",
+            "isAnswer": 1
+          },
+          {
+            "id": 10032,
+            "name": "软件随机数发生器自身的机制保证熵源访问的独占性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2923,
+        "mark": "Q02923",
+        "name": "GM/T 0105《软件随机数发生器设计指南》对于安全二级和安全一级的密码模块中的软件随机数发生器只在重播种时机上有区别，其他方面的要求是一致的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10033,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10034,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2924,
+        "mark": "Q02924",
+        "name": "按照GM/T 0105《软件随机数发生器设计指南》建议， 当选用基于SM4 算法的DRNG实例时， DRNG输出一组随机数据的长度为256比特。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10035,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10036,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2925,
+        "mark": "Q02925",
+        "name": "按照GM/T 0105《软件随机数发生器设计指南》建议， 当选用基于SM3 算法的DRNG实例时， DRNG输出一组随机数据的长度为256比特。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "一种基于ＳＭ３密码杂凑算法的密钥扩展函数（ＳＭ３＿ｄｆ）按附录Ｂ，输出长度可设置为４４０比特。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10037,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10038,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2926,
+        "mark": "Q02926",
+        "name": "根据GM/T 0105《软件随机数发生器设计指南》中说明，DRNG自身安全性依赖于nonce和个性化字符串的保密性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ＤＲＮＧ自身的安全性应不依赖于ｎｏｎｃｅ和个性化字符串的保密性。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10039,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10040,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2927,
+        "mark": "Q02927",
+        "name": "对于GM/T 0105《软件随机数发生器设计指南》中规定的熵源，系统随机数发生器和硬件随机数发生器是可选的，系统熵源是必选的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "与系统或硬件随机数发生器的输出数据（可选）",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10041,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10042,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2928,
+        "mark": "Q02928",
+        "name": "按照GM/T  0105 《软件随机数发生器设计指南》，软件随机数发生器和其他密码模块一样，也分为安全等级一级、二级、三级、四级。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对满足ＧＢ／Ｔ３７０９２—２０１８安全等级一级和安全等级二级密码模块中的软件随机数发生器给出分级方法。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10043,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10044,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2929,
+        "mark": "Q02929",
+        "name": "按照GM/T  0105 《软件随机数发生器设计指南》，对DRNG的自测试可以作为其所在软件密码模块自测试的一部分，也可以单独执行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对ＤＲＮＧ的自测试可以作为其所在软件密码模块自测试的一部分，也可以单独执行。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10045,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10046,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2930,
+        "mark": "Q02930",
+        "name": "根据GM/T 0105《软件随机数发生器设计指南》要求熵源同一时刻只能被一个软件随机数发生器独占访问，以保证软件随机数发生器独占过程中所读取的熵源数据无法被其他实体获取。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "熵源同一时刻只能被一个软件随机数发生器独占访问，以保证软件随机数发生器独占过程中所读取的熵源数据无法被其他实体（",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10047,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10048,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2931,
+        "mark": "Q02931",
+        "name": "GM/T 0105《软件随机数发生器设计指南》中规定，重播种计数器阈值和重播种时间阈值与安全等级有关，不同安全等级的软件随机数发生器，重播种计数器阈值和重播种时间阈值有所不同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 84,
+        "category": "GM-T 0105《软件随机数发生器设计指南》",
+        "optionsList": [
+          {
+            "id": 10049,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10050,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2932,
+        "mark": "Q02932",
+        "name": "在GM/T 0062《密码产品随机数检测要求》中关于随机数检测的不同产品形态类别主要特征描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: A类产品不能独立作为功能产品使用\nB: B类产品用时上电，随机数检测处理能力有限，对上电响应速度有严格要求\nC: C类产品用时上电，随机数检测处理能力有限，对上电响应速度没有严格要求\nD: D类产品长期加电，随机数检测处理能力有限，对上电响应速度没有严格要求",
+        "answer": "ABCD",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10051,
+            "name": "A类产品不能独立作为功能产品使用",
+            "isAnswer": 1
+          },
+          {
+            "id": 10052,
+            "name": "B类产品用时上电，随机数检测处理能力有限，对上电响应速度有严格要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 10053,
+            "name": "C类产品用时上电，随机数检测处理能力有限，对上电响应速度没有严格要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 10054,
+            "name": "D类产品长期加电，随机数检测处理能力有限，对上电响应速度没有严格要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2933,
+        "mark": "Q02933",
+        "name": "GM/T 0062《密码产品随机数检测要求》将随机数检测划分为五个不同产品形态类别，其中A类产品不能独立作为功能产品使用，其典型产品形态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A类产品的主要特征为不能独立作为功能产品使用；典型产品形态为随机数发生器芯片等",
+        "options": "A: 随机数发生器芯片\nB: 智能IC卡\nC: 智能密码钥匙\nD: 服务器密码机",
+        "answer": "A",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10055,
+            "name": "随机数发生器芯片",
+            "isAnswer": 1
+          },
+          {
+            "id": 10056,
+            "name": "智能IC卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 10057,
+            "name": "智能密码钥匙",
+            "isAnswer": 0
+          },
+          {
+            "id": 10058,
+            "name": "服务器密码机",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2934,
+        "mark": "Q02934",
+        "name": "GM/T 0062《密码产品随机数检测要求》将随机数检测划分为五个不同产品形态类别，其中B类产品用时上电，随机数检测处理能力有限，对上电响应速度有严格要求，其典型产品形态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "B类产品的主要特征为用时上电，随机数检测处理能力有限，对上电响应速度有严格要求；典型产品形态为IC卡等",
+        "options": "A: 随机数发生器芯片\nB: 智能IC卡\nC: POS机\nD: 云服务器密码机",
+        "answer": "B",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10059,
+            "name": "随机数发生器芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 10060,
+            "name": "智能IC卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 10061,
+            "name": "POS机",
+            "isAnswer": 0
+          },
+          {
+            "id": 10062,
+            "name": "云服务器密码机",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2935,
+        "mark": "Q02935",
+        "name": "GM/T 0062《密码产品随机数检测要求》将随机数检测划分为五个不同产品形态类别，其中C类产品用时上电，随机数检测处理能力有限，对上电响应速度没有严格要求， 其典型产品形态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "C类产品的主要特征为用时上电，随机数检测处理能力有限，对上电响应速度没有严格要求；典型产品形态为USBKey等。",
+        "options": "A: 随机数发生器芯片\nB: 电子标签\nC: 智能密码钥匙\nD: SSL VPN网关",
+        "answer": "C",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10063,
+            "name": "随机数发生器芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 10064,
+            "name": "电子标签",
+            "isAnswer": 0
+          },
+          {
+            "id": 10065,
+            "name": "智能密码钥匙",
+            "isAnswer": 1
+          },
+          {
+            "id": 10066,
+            "name": "SSL VPN网关",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2936,
+        "mark": "Q02936",
+        "name": "GM/T 0062《密码产品随机数检测要求》将随机数检测划分为五个不同产品形态类别，其中D类产品长期加电，随机数检测处理能力有限，对上电响应速度没有严格要求，典型产品形态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "D类产品的主要特征为长期加电，随机数检测处理能力有限，对上电响应速度没有严格要求；典型产品形态为POS机等。E类产品的主要特征",
+        "options": "A: USB接口芯片\nB: 智能IC卡\nC: POS机\nD: 时间戳服务器",
+        "answer": "C",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10067,
+            "name": "USB接口芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 10068,
+            "name": "智能IC卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 10069,
+            "name": "POS机",
+            "isAnswer": 1
+          },
+          {
+            "id": 10070,
+            "name": "时间戳服务器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2937,
+        "mark": "Q02937",
+        "name": "GM/T 0062《密码产品随机数检测要求》将随机数检测划分为五个不同产品形态类别，其中E类产品长期加电，具有较强的随机数处理能力，对上电响应速度没有要求，其典型产品形态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "E类产品的主要特征为长期加电，具有较强的随机数检测处理能力，对上电响应速度没有要求；典型产品形态为服务器等。",
+        "options": "A: 随机数发生器芯片\nB: 智能IC卡\nC: POS机\nD: 服务器密码机",
+        "answer": "D",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10071,
+            "name": "随机数发生器芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 10072,
+            "name": "智能IC卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 10073,
+            "name": "POS机",
+            "isAnswer": 0
+          },
+          {
+            "id": 10074,
+            "name": "服务器密码机",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2938,
+        "mark": "Q02938",
+        "name": "在GM/T 0062《密码产品随机数检测要求》中，送样检测是由厂家在产品出厂前自行进行的产品随机数功能和质量检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10075,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10076,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2939,
+        "mark": "Q02939",
+        "name": "在GM/T 0062《密码产品随机数检测要求》中，周期检测是产品工作过程中按照一定的时间间隔自动进行的随机数功能检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10077,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10078,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2940,
+        "mark": "Q02940",
+        "name": "在GM/T 0062《密码产品随机数检测要求》中，对（）的随机数使用检测没有要求。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: A类产品\nB: B类产品\nC: C类产品\nD: D类产品",
+        "answer": "A",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10079,
+            "name": "A类产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 10080,
+            "name": "B类产品",
+            "isAnswer": 0
+          },
+          {
+            "id": 10081,
+            "name": "C类产品",
+            "isAnswer": 0
+          },
+          {
+            "id": 10082,
+            "name": "D类产品",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2941,
+        "mark": "Q02941",
+        "name": "在GM/T 0062《密码产品随机数检测要求》中，（）需要对随机数进行周期检测。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: B类产品\nB: C类产品\nC: D类产品\nD: E类产品",
+        "answer": "CD",
+        "categoryId": 85,
+        "category": "GM-T 0062-2018 密码产品随机数检测要求",
+        "optionsList": [
+          {
+            "id": 10083,
+            "name": "B类产品",
+            "isAnswer": 0
+          },
+          {
+            "id": 10084,
+            "name": "C类产品",
+            "isAnswer": 0
+          },
+          {
+            "id": 10085,
+            "name": "D类产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 10086,
+            "name": "E类产品",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2942,
+        "mark": "Q02942",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，关于随机数生成模块的一般模型以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "随机数生成模块有两个输出，一个是随机数序列输出，一个是提供检测的随机源检测输出：",
+        "options": "A: 物理随机源电路利用电路中物理过程的不确定性，并对物理过程中的不确定性进行采样量 化，得到随机源序列\nB: 只有通过物理随机源检测的随机数序列才可以输出\nC: 后处理电路利用一定算法生成符合统计检验的随机数序列\nD: 随机数生成模块不提供随机数序列输出",
+        "answer": "D",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10087,
+            "name": "物理随机源电路利用电路中物理过程的不确定性，并对物理过程中的不确定性进行采样量 化，得到随机源序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 10088,
+            "name": "只有通过物理随机源检测的随机数序列才可以输出",
+            "isAnswer": 0
+          },
+          {
+            "id": 10089,
+            "name": "后处理电路利用一定算法生成符合统计检验的随机数序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 10090,
+            "name": "随机数生成模块不提供随机数序列输出",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2943,
+        "mark": "Q02943",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，随机数生成模块的一般模型不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 物理随机源电路\nB: 物理随机源失效检测电路\nC: DRBG电路\nD: 后处理电路",
+        "answer": "C",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10091,
+            "name": "物理随机源电路",
+            "isAnswer": 0
+          },
+          {
+            "id": 10092,
+            "name": "物理随机源失效检测电路",
+            "isAnswer": 0
+          },
+          {
+            "id": 10093,
+            "name": "DRBG电路",
+            "isAnswer": 1
+          },
+          {
+            "id": 10094,
+            "name": "后处理电路",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2944,
+        "mark": "Q02944",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，对基于混沌原理的物理随机源，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 将随机性噪声作为混沌系统的微小扰动，由于系统的输出受系统中随机噪声的影响，使系统输出序列不可预 测，产生随机序列\nB: 基于混沌动力系统原理实现物理随机源，主要考虑混沌函数的电路实现和随机噪声的实现\nC: 混沌系统包括离散混沌和连续混沌两种\nD: 采样频率需要足够快，保证采到足够多的迭代值",
+        "answer": "D",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10095,
+            "name": "将随机性噪声作为混沌系统的微小扰动，由于系统的输出受系统中随机噪声的影响，使系统输出序列不可预 测，产生随机序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 10096,
+            "name": "基于混沌动力系统原理实现物理随机源，主要考虑混沌函数的电路实现和随机噪声的实现",
+            "isAnswer": 0
+          },
+          {
+            "id": 10097,
+            "name": "混沌系统包括离散混沌和连续混沌两种",
+            "isAnswer": 0
+          },
+          {
+            "id": 10098,
+            "name": "采样频率需要足够快，保证采到足够多的迭代值",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2945,
+        "mark": "Q02945",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，典型的基于相位抖动原理产生物理随机源模型不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "包括振荡源、采样时钟和触发器。",
+        "options": "A: 振荡源\nB: 采样时钟\nC: 比较器\nD: 触发器",
+        "answer": "C",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10099,
+            "name": "振荡源",
+            "isAnswer": 0
+          },
+          {
+            "id": 10100,
+            "name": "采样时钟",
+            "isAnswer": 0
+          },
+          {
+            "id": 10101,
+            "name": "比较器",
+            "isAnswer": 1
+          },
+          {
+            "id": 10102,
+            "name": "触发器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2946,
+        "mark": "Q02946",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，在利用相位抖动原理实现的物理随机源电路设计中，下列操作中不能提高抗干扰能力的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "因此，在设计时应当在物理随机源电路的供电端加人稳压或滤波电路，降低确定性干扰的影响；或者改进振荡器的结构，使其具备抵抗确定性干扰的能力。",
+        "options": "A: 在物理随机源电路的供电端加入稳压电路\nB: 在物理随机源电路的供电端加入滤波电路\nC: 加大电源随机干扰，提高随机性\nD: 改进振荡器的结构",
+        "answer": "C",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10103,
+            "name": "在物理随机源电路的供电端加入稳压电路",
+            "isAnswer": 0
+          },
+          {
+            "id": 10104,
+            "name": "在物理随机源电路的供电端加入滤波电路",
+            "isAnswer": 0
+          },
+          {
+            "id": 10105,
+            "name": "加大电源随机干扰，提高随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10106,
+            "name": "改进振荡器的结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2947,
+        "mark": "Q02947",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，对基于热噪声直接放大原理的物理随机源，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "因此，在任意给定的时间内，噪声电压值高于或低于平均值的概率相同。",
+        "options": "A: 热噪声是一个连续时间的随机白噪 声，在给定频率带宽范围内，具有均匀噪声谱密度的白噪声其输出幅值呈正态分布\nB: 在任意给定的时间内，噪声电压值高于或低于平均值的概率呈线性关系\nC: 电阻的热噪声越 大，噪声的带宽越宽，产生的随机数质量越好\nD: 电阻产生的热噪声幅度，需要满足该噪声经过放大器放大后能够被比较器所识别",
+        "answer": "B",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10107,
+            "name": "热噪声是一个连续时间的随机白噪 声，在给定频率带宽范围内，具有均匀噪声谱密度的白噪声其输出幅值呈正态分布",
+            "isAnswer": 0
+          },
+          {
+            "id": 10108,
+            "name": "在任意给定的时间内，噪声电压值高于或低于平均值的概率呈线性关系",
+            "isAnswer": 1
+          },
+          {
+            "id": 10109,
+            "name": "电阻的热噪声越 大，噪声的带宽越宽，产生的随机数质量越好",
+            "isAnswer": 0
+          },
+          {
+            "id": 10110,
+            "name": "电阻产生的热噪声幅度，需要满足该噪声经过放大器放大后能够被比较器所识别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2948,
+        "mark": "Q02948",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，典型的基于热噪声直接放大原理的物理随机源的模型不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "该原理模型主要由噪声源、噪声放大器和比较器三部分组成。",
+        "options": "A: 反馈电路\nB: 噪声源\nC: 噪声放大器\nD: 比较器",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10111,
+            "name": "反馈电路",
+            "isAnswer": 1
+          },
+          {
+            "id": 10112,
+            "name": "噪声源",
+            "isAnswer": 0
+          },
+          {
+            "id": 10113,
+            "name": "噪声放大器",
+            "isAnswer": 0
+          },
+          {
+            "id": 10114,
+            "name": "比较器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2949,
+        "mark": "Q02949",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，使用分组密码算法作为后处理算法，其输入不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "使用分组密码算法作为后处理算法，其输人包括密钥数据、初始向量和明文/密文数据。",
+        "options": "A: 密钥数据\nB: 初始向量\nC: 明文/密文数据\nD: 摘要",
+        "answer": "D",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10115,
+            "name": "密钥数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 10116,
+            "name": "初始向量",
+            "isAnswer": 0
+          },
+          {
+            "id": 10117,
+            "name": "明文/密文数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 10118,
+            "name": "摘要",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2950,
+        "mark": "Q02950",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，密码函数方法的后处理算法不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于分组密码的后处理算法\nB: 基于杂凑函数的后处理算法\nC: 基于零知识证明的方法\nD: 基于m序列的后处理算法",
+        "answer": "C",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10119,
+            "name": "基于分组密码的后处理算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10120,
+            "name": "基于杂凑函数的后处理算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10121,
+            "name": "基于零知识证明的方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10122,
+            "name": "基于m序列的后处理算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2951,
+        "mark": "Q02951",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，对（）进行检测能够检测到物理随机源失效。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对物理随机源电路部分的最终输出序列进行检测",
+        "options": "A: 物理随机源输出序列\nB: 后处理输出序列\nC: 随机数模块输出序列\nD: 伪随机序列",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10123,
+            "name": "物理随机源输出序列",
+            "isAnswer": 1
+          },
+          {
+            "id": 10124,
+            "name": "后处理输出序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 10125,
+            "name": "随机数模块输出序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 10126,
+            "name": "伪随机序列",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2952,
+        "mark": "Q02952",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，检测到物理源失效后，下列措施不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 产生报警信号\nB: 停止输出随机数\nC: 清除缓存中的随机数\nD: 继续输出随机数",
+        "answer": "D",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10127,
+            "name": "产生报警信号",
+            "isAnswer": 0
+          },
+          {
+            "id": 10128,
+            "name": "停止输出随机数",
+            "isAnswer": 0
+          },
+          {
+            "id": 10129,
+            "name": "清除缓存中的随机数",
+            "isAnswer": 0
+          },
+          {
+            "id": 10130,
+            "name": "继续输出随机数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2953,
+        "mark": "Q02953",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，基于相位抖原理的物理随机源的输出的随机比特序列质量受（）的影响。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 采样时钟的频率\nB: 振荡源输出信号的抖动的标准差\nC: 振荡源的振荡时钟频率\nD: 采样时钟信号的抖动的标准差",
+        "answer": "ABCD",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10131,
+            "name": "采样时钟的频率",
+            "isAnswer": 1
+          },
+          {
+            "id": 10132,
+            "name": "振荡源输出信号的抖动的标准差",
+            "isAnswer": 1
+          },
+          {
+            "id": 10133,
+            "name": "振荡源的振荡时钟频率",
+            "isAnswer": 1
+          },
+          {
+            "id": 10134,
+            "name": "采样时钟信号的抖动的标准差",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2954,
+        "mark": "Q02954",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，典型的基于混沌原理的物理随机源模型包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "包括内部状态电路、反馈电路、采样电路",
+        "options": "A: 内部状态电路\nB: 反馈电路\nC: 采样电路\nD: 振荡源电路",
+        "answer": "ABC",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10135,
+            "name": "内部状态电路",
+            "isAnswer": 1
+          },
+          {
+            "id": 10136,
+            "name": "反馈电路",
+            "isAnswer": 1
+          },
+          {
+            "id": 10137,
+            "name": "采样电路",
+            "isAnswer": 1
+          },
+          {
+            "id": 10138,
+            "name": "振荡源电路",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2955,
+        "mark": "Q02955",
+        "name": "根据GM/T 0078《密码随机数生成模块设计指南》，基于相位抖动原理的物理随机源，主要包括下列方式中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "一种是慢速时钟信号采样带抖动快速振荡信号，、一种是带抖动慢速的时钟信号采样快速振荡信号，",
+        "options": "A: 快速时钟信号采样带抖动慢速振荡信号\nB: 带抖动快速的时钟信号采样慢速振荡信号\nC: 慢速时钟信号采样带抖动快速振荡信号\nD: 带抖动慢速的时钟信号采样快速振荡信号",
+        "answer": "CD",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10139,
+            "name": "快速时钟信号采样带抖动慢速振荡信号",
+            "isAnswer": 0
+          },
+          {
+            "id": 10140,
+            "name": "带抖动快速的时钟信号采样慢速振荡信号",
+            "isAnswer": 0
+          },
+          {
+            "id": 10141,
+            "name": "慢速时钟信号采样带抖动快速振荡信号",
+            "isAnswer": 1
+          },
+          {
+            "id": 10142,
+            "name": "带抖动慢速的时钟信号采样快速振荡信号",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2956,
+        "mark": "Q02956",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，合成的多路物理随机源可以采用相同原理，也可以采用不同原理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "合成的多路物理随机源可以采用相同原理，也可以采用不同原理。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10143,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10144,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2957,
+        "mark": "Q02957",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，每一路物理随机源电路是独立的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "每一路物理随机源电路是独立的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10145,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10146,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2958,
+        "mark": "Q02958",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，轻量级后处理算法包括下列方法中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 冯诺依曼校正器方法\nB: 异或链方法\nC: 奇偶分组方法\nD: m-LSB方法",
+        "answer": "ABCD",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10147,
+            "name": "冯诺依曼校正器方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10148,
+            "name": "异或链方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10149,
+            "name": "奇偶分组方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10150,
+            "name": "m-LSB方法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2959,
+        "mark": "Q02959",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，基于异或链的后处理方法，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "异或链方法通过将物理随机源输出序列经过多级触发器组合得到内部输出序列。该方法需要异或链的级数与物理随机源序列偏差大小正相关。异或链级数越多，则产生随机数的效率越低，。应用中需要至少8级以上的异或链才能有效清除随机序列中存在的偏差。",
+        "options": "A: 异或链方法通过将物理随机源输出序列经过多级触发器组合得到内部输出序列\nB: 该方法需要异或链的级数与物理随机源序列偏差大小正相关\nC: 异或链级数越多，产生随机数效率越低\nD: 在实际应用中，至少8级以上的异或链才能清除随机源序列的偏差",
+        "answer": "ABCD",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10151,
+            "name": "异或链方法通过将物理随机源输出序列经过多级触发器组合得到内部输出序列",
+            "isAnswer": 1
+          },
+          {
+            "id": 10152,
+            "name": "该方法需要异或链的级数与物理随机源序列偏差大小正相关",
+            "isAnswer": 1
+          },
+          {
+            "id": 10153,
+            "name": "异或链级数越多，产生随机数效率越低",
+            "isAnswer": 1
+          },
+          {
+            "id": 10154,
+            "name": "在实际应用中，至少8级以上的异或链才能清除随机源序列的偏差",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2960,
+        "mark": "Q02960",
+        "name": "若用一个理想的比较器来量化噪声，将白噪声输出与平均值作比较，则获得的二进制输出序列将会完美地随机。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 10155,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10156,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2961,
+        "mark": "Q02961",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，随机数生成模块输出的随机数，依据GM/T 0005进行随机性检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10157,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10158,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2962,
+        "mark": "Q02962",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，后处理算法基本原则是不能降低每比特的平均熵，即后处理模块输入n比特，输出m比特，必须保证n≥m，其中n=m的前提是物理随机源输出序列通过GM/T 0005检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "后处理算法基本原则是不能降低每比特的平均熵，即后处理模块输人”比特，输出比特，必须保证”冫，其中的前提是物理随机源输出序列通过GM/T0005检测。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10159,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10160,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2963,
+        "mark": "Q02963",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，冯诺依曼校正器适用于l出现概率固定, 且输出的随机数序列是不相关的随机数生成模块。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10161,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10162,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2964,
+        "mark": "Q02964",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，异或链后处理中，异或链级数越多，则产生随机数的效率越高。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "该方法需要异或链的级数与物理随机源序列偏差大小正相关。异或链级数越多，则产生随机数的效率越低，",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10163,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10164,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2965,
+        "mark": "Q02965",
+        "name": "GM/T 0078 《密码随机数生成模块设计指南》中，基于混沌原理实现物理随机源，需要考虑电路元器件受工艺偏差和寄生效应对的影响，确保电路的稳定工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "基于混沌系统实现物理随机源，要求电路的实现工艺参数准确，才能保证实际电路与参数仿真结果一致。要尽量避免工艺偏差和寄生效应对电路的影响。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 86,
+        "category": "GM-T 0078《密码随机数生成模块设计指南》",
+        "optionsList": [
+          {
+            "id": 10165,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10166,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2966,
+        "mark": "Q02966",
+        "name": "在GM/T 0013《可信计算 可信密码模块接口符合性测试》中，非对称密钥包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 签名密钥\nB: 封装密钥\nC: 迁移密钥\nD: SM4加解密密钥",
+        "answer": "ABC",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10167,
+            "name": "签名密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10168,
+            "name": "封装密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10169,
+            "name": "迁移密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10170,
+            "name": "SM4加解密密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2967,
+        "mark": "Q02967",
+        "name": "在GM/T 0013《可信计算，可信密码模块接口符合性测试》中，为实现规范符合性测试，TCM应具备的能力是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "为实现规范符合性测试，TCM必须具备以下三种能力：a)能够创建静态测试向量；b)能够执行动态测试脚本；c)能够载人和执行来自至少一个其他TCM厂商的TCM数据。",
+        "options": "A: 能够提供静态度量\nB: 能够创建静态测试向量\nC: 能够执行动态测试脚本\nD: 能够载入和执行来自至少一个其他 TCM厂商的TCM数据",
+        "answer": "BCD",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10171,
+            "name": "能够提供静态度量",
+            "isAnswer": 0
+          },
+          {
+            "id": 10172,
+            "name": "能够创建静态测试向量",
+            "isAnswer": 1
+          },
+          {
+            "id": 10173,
+            "name": "能够执行动态测试脚本",
+            "isAnswer": 1
+          },
+          {
+            "id": 10174,
+            "name": "能够载入和执行来自至少一个其他 TCM厂商的TCM数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2968,
+        "mark": "Q02968",
+        "name": "在GM/T 0013《可信计算，可信密码模块接口符合性测试》中，测试向量的目的包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "测试向量的目的就是确保命令参数的格式正确，确保其结构解释正确，确保操作的执行与规范一致。",
+        "options": "A: 确保命令参数的格式正确\nB: 确保命令执行结果正确\nC: 确保命令参数结构解释正确\nD: 确保操作的执行与规范一致",
+        "answer": "ACD",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10175,
+            "name": "确保命令参数的格式正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10176,
+            "name": "确保命令执行结果正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10177,
+            "name": "确保命令参数结构解释正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10178,
+            "name": "确保操作的执行与规范一致",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2969,
+        "mark": "Q02969",
+        "name": "在GM/T 0013《可信计算，可信密码模块接口符合性测试》中，对厂商而言，TCM符合性测试属于白盒测试。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对厂商而言，TCM符合性测试属于白盒测试",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10179,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10180,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2970,
+        "mark": "Q02970",
+        "name": "在GM/T 0013《可信计算，可信密码模块接口符合性测试》中，测试向量必须由厂商静态创建。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "测试向量一般由厂商实现为ＴＣＭ产品的一个模式，静态创建。但这不是必须的，测试向量也可以由评估者在测试时自主开发。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10181,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10182,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2971,
+        "mark": "Q02971",
+        "name": "在GM/T 0013《可信计算，可信密码模块接口符合性测试》中，明确命令依赖关系是测试向量和测试脚本正确执行的根本保证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "明确命令依赖关系是测试向量和测试脚本正确执行的根本保证",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10183,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10184,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2972,
+        "mark": "Q02972",
+        "name": "在GM/T 0013《可信计算，可信密码模块接口符合性测试》中，授权协议命令集合依赖于某个实体的授权。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "此命令集合依赖于某个实体的授权。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10185,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10186,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2973,
+        "mark": "Q02973",
+        "name": "在GM/T 0013《可信计算可信密码模块符合性检测规范》中，基于TCM厂商和评估者的不同能力，本标准建议采取联合（ ）的方式对TCM进行测试",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "基于TCM厂商和评估者的不同能力，本标准建议采取联合测试常量和变量的方式对TCM进行测",
+        "options": "A: 测试常量\nB: 变量\nC: 压力测试\nD: 集成测试",
+        "answer": "AB",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10187,
+            "name": "测试常量",
+            "isAnswer": 1
+          },
+          {
+            "id": 10188,
+            "name": "变量",
+            "isAnswer": 1
+          },
+          {
+            "id": 10189,
+            "name": "压力测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 10190,
+            "name": "集成测试",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2974,
+        "mark": "Q02974",
+        "name": "在GM/T 0013《可信计算可信密码模块符合性检测规范》中，对厂商而言，TCM符合性测试属于（）测试，可以直接对这些命令的执行的中间过程进行测试并展示其测试结果",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对厂商而言，TCM符合性测试属于白盒测试，可以直接对这些命令执行的中间过程进行测试并展示其测试结果。",
+        "options": "A: 黑盒\nB: 白盒\nC: 单元\nD: 集成",
+        "answer": "B",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10191,
+            "name": "黑盒",
+            "isAnswer": 0
+          },
+          {
+            "id": 10192,
+            "name": "白盒",
+            "isAnswer": 1
+          },
+          {
+            "id": 10193,
+            "name": "单元",
+            "isAnswer": 0
+          },
+          {
+            "id": 10194,
+            "name": "集成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2975,
+        "mark": "Q02975",
+        "name": "在GM/T 0013《可信计算可信密码模块符合性检测规范》是以（）为基础，定义了可信密码模块的命令测试向量，并提供有效的测试方法与灵活的测试脚本",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "本标准以《GM/T0011—2012可信计算可信密码支撑平台功能与接口规范》为基础，定义了可信密码模块的命令测试向量，并提供有效的测试方法与灵活的测试脚本。",
+        "options": "A: GM/T 0010《SM2密码算法加密签名消息语法规范》\nB: GM/T 0011《可信计算 可信密码支撑平台功能与接口规范》\nC: GM/T 0012《可信计算 可信密码模块接口规范》\nD: GM/T 0058 《可信计算 TCM服务模块接口规范》",
+        "answer": "B",
+        "categoryId": 87,
+        "category": "GM-T 0013《可信计算 可信密码模块接口符合性测试》",
+        "optionsList": [
+          {
+            "id": 10195,
+            "name": "GM/T 0010《SM2密码算法加密签名消息语法规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 10196,
+            "name": "GM/T 0011《可信计算 可信密码支撑平台功能与接口规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 10197,
+            "name": "GM/T 0012《可信计算 可信密码模块接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 10198,
+            "name": "GM/T 0058 《可信计算 TCM服务模块接口规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2976,
+        "mark": "Q02976",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中的基于椭圆曲线的直接匿名证明系统中，下列中不属于验证方平台功能的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "验证方平台主要是通过验证证明方平台提供的证明数据，认证证明方平台TCM身份，保证证明方平台的确是采用安全芯片TCM作为平台的身份。在验证TCM匿名身份的同时，需要向凭证颁发方请求验证TCM数字身份是否已经被撤销。",
+        "options": "A: 验证证明数据\nB: 认证证明方平台TCM身份\nC: 执行 TCM_ECDAA_Join命令\nD: 请求验证TCM数字身份是否被撤销",
+        "answer": "C",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10199,
+            "name": "验证证明数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 10200,
+            "name": "认证证明方平台TCM身份",
+            "isAnswer": 0
+          },
+          {
+            "id": 10201,
+            "name": "执行 TCM_ECDAA_Join命令",
+            "isAnswer": 1
+          },
+          {
+            "id": 10202,
+            "name": "请求验证TCM数字身份是否被撤销",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2977,
+        "mark": "Q02977",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中的基于椭圆曲线的直接匿名证明系统ECDAA中，不属于凭证颁发方的功能的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "证明方平台主要功能是TCM匿名凭证的申请、TCM匿名身份的证明，证明方平台驱动TCM通过执行TCM-ECDAA」oin命令和相关主机计算向凭证颁发方请求匿名身份凭证",
+        "options": "A: TCM匿名凭证的申请\nB: 初始化ECDAA系统参数\nC: 为TCM安全芯片颁发ECDAA凭证\nD: 验证TCM安全芯片身份是否撤销",
+        "answer": "A",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10203,
+            "name": "TCM匿名凭证的申请",
+            "isAnswer": 1
+          },
+          {
+            "id": 10204,
+            "name": "初始化ECDAA系统参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 10205,
+            "name": "为TCM安全芯片颁发ECDAA凭证",
+            "isAnswer": 0
+          },
+          {
+            "id": 10206,
+            "name": "验证TCM安全芯片身份是否撤销",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2978,
+        "mark": "Q02978",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中，基于椭圆曲线的直接匿名证明系统要求的安全目标包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 不可伪造性\nB: 机密性\nC: 匿名性\nD: 不可关联性",
+        "answer": "ACD",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10207,
+            "name": "不可伪造性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10208,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10209,
+            "name": "匿名性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10210,
+            "name": "不可关联性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2979,
+        "mark": "Q02979",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中的基于椭圆曲线的直接匿名证明系统主要由凭证颁发方、证明方和验证方构成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ECDAA系统主要由凭证颁发方、证明方(Prover)和验证方(Verifier)",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10211,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10212,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2980,
+        "mark": "Q02980",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中的基于椭圆曲线的直接匿名证明系统的基本流程为系统初始化、凭证颁发、证明和验证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10213,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10214,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2981,
+        "mark": "Q02981",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中，TCM芯片匿名证明实现上可选择支持多个并行匿名证明会话或仅支持单个匿名证明会话。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "TCM芯片匿名证明实现上可以选择支持多个并行的匿名证明会话或仅支持单个匿名证明会话。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10215,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10216,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2982,
+        "mark": "Q02982",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中的基于椭圆曲线的直接匿名证明系统ECDAA中，证明方根据ECDAA计算位置不同分为主机和 TCM安全芯片。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "其中证明方根据ECDAA计算位置不同而分为主机和TCM安全芯片，",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10217,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10218,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2983,
+        "mark": "Q02983",
+        "name": "在GM/T 0079《可信计算平台直接匿名证明规范》中的基于椭圆曲线的直接匿名证明系统ECDAA中，TCM安全芯片的匿名身份私钥f只允许保存在TCM安全芯片内部。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "在ECDAA系统中，TCM安全芯片的匿名身份私钥丆只允许保存在TCM芯片内部，",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 88,
+        "category": "GM-T 0079《可信计算平台直接匿名证明规范》",
+        "optionsList": [
+          {
+            "id": 10219,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10220,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2984,
+        "mark": "Q02984",
+        "name": "在GM/T 0012《可信计算可信密码模块接口规范》中,以下（ ）不是该规范中支持的算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "本文件支持中国密码SM2、SM3、SM4算法，",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10221,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 10222,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 10223,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 10224,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2985,
+        "mark": "Q02985",
+        "name": "在GM/T 0012《可信计算可信密码模块接口规范》中,可信密码模块是（ ）的集合。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "TCM是构建可信计算的关键基础部件，它自身能够建立独立、受保护的安全运算环境，是硬件和固件的集合。",
+        "options": "A: 软件\nB: 硬件\nC: 硬件和固件\nD: 固件",
+        "answer": "C",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10225,
+            "name": "软件",
+            "isAnswer": 0
+          },
+          {
+            "id": 10226,
+            "name": "硬件",
+            "isAnswer": 0
+          },
+          {
+            "id": 10227,
+            "name": "硬件和固件",
+            "isAnswer": 1
+          },
+          {
+            "id": 10228,
+            "name": "固件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2986,
+        "mark": "Q02986",
+        "name": "在GM/T 0012《可信计算可信密码模块接口规范》中,以下（ ）不是可信密码模块内部的引擎。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称算法引擎\nB: 非对称算法引擎\nC: 杂凑算法引擎\nD: 管理引擎",
+        "answer": "D",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10229,
+            "name": "对称算法引擎",
+            "isAnswer": 0
+          },
+          {
+            "id": 10230,
+            "name": "非对称算法引擎",
+            "isAnswer": 0
+          },
+          {
+            "id": 10231,
+            "name": "杂凑算法引擎",
+            "isAnswer": 0
+          },
+          {
+            "id": 10232,
+            "name": "管理引擎",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2987,
+        "mark": "Q02987",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,以下（ ）为该标准定义和使用的椭圆曲线。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "0012标准引用的规范性标准GB/TSM2椭圆曲线公钥密码算法，GB-T32918.5-2017信息安全技术SM2椭圆曲线公钥密码算法第5部分：参数定义中SM2算法的推曲线就是P256的",
+        "options": "A: TCM2_ECC_SM2_P 256\nB: TCM2_ECC_BN_P2 56\nC: TCM2_ECC_NIST_P 256\nD: TCM2_ECC_NIST_P 384",
+        "answer": "A",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10233,
+            "name": "TCM2_ECC_SM2_P 256",
+            "isAnswer": 1
+          },
+          {
+            "id": 10234,
+            "name": "TCM2_ECC_BN_P2 56",
+            "isAnswer": 0
+          },
+          {
+            "id": 10235,
+            "name": "TCM2_ECC_NIST_P 256",
+            "isAnswer": 0
+          },
+          {
+            "id": 10236,
+            "name": "TCM2_ECC_NIST_P 384",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2988,
+        "mark": "Q02988",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,以下（ ）是可信密码模块内部的引擎。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称算法引擎\nB: 非对称算法引擎\nC: 杂凑算法引擎\nD: HMAC引擎",
+        "answer": "ABCD",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10237,
+            "name": "对称算法引擎",
+            "isAnswer": 1
+          },
+          {
+            "id": 10238,
+            "name": "非对称算法引擎",
+            "isAnswer": 1
+          },
+          {
+            "id": 10239,
+            "name": "杂凑算法引擎",
+            "isAnswer": 1
+          },
+          {
+            "id": 10240,
+            "name": "HMAC引擎",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2989,
+        "mark": "Q02989",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,非对称算法引擎的是（ ）的单元。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "非对称算法引擎：产生非对称密钥对和执行非对称加/解密、签名运算的单元；",
+        "options": "A: 产生非对称密钥\nB: 执行非对称加/解密\nC: 执行签名运算\nD: 执行验签运算",
+        "answer": "ABC",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10241,
+            "name": "产生非对称密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10242,
+            "name": "执行非对称加/解密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10243,
+            "name": "执行签名运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 10244,
+            "name": "执行验签运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2990,
+        "mark": "Q02990",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,平台配置寄存器PCR中的数据在芯片复位或者掉电之后数据不会丢失。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "用于在进入低电或没电状态前，通知TCM保存当前临时变量到非易失性存储中，以便下次启动时，恢复到当前保存的状态。需要保存的值必须是易失性的。如果保存的值已在非易失性存储介质中，则无需保存。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10245,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10246,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2991,
+        "mark": "Q02991",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,NV（非易失性存储器）中数据在芯片复位或者掉电之后数据不会丢失。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10247,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10248,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2992,
+        "mark": "Q02992",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,对称算法引擎是执行对称密码运算的单元。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对称算法引擎：执行对称密码运算的单元；",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10249,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10250,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2993,
+        "mark": "Q02993",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,TCM2_Startup可以允许成功多次。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "该命令用于TCM初始化，当该命令执行成功后，不再允许成功执行该命令。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10251,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10252,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2994,
+        "mark": "Q02994",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,上电之后，需要先调用TCM2_Startup之后,才能使用其他的功能接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "当TCM需要TCM2-Startup命令时，收到其他命令，或者当不需要此命令时收到了该命令，TCM将返回TCM2RCINITIALIZEO",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10253,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10254,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2995,
+        "mark": "Q02995",
+        "name": "GM/T 0012《可信计算 可信密码模块接口规范》支持（）接口。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4加密\nB: SM4解密\nC: SM2签名\nD: SM2解密",
+        "answer": "ABCD",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10255,
+            "name": "SM4加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10256,
+            "name": "SM4解密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10257,
+            "name": "SM2签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 10258,
+            "name": "SM2解密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2996,
+        "mark": "Q02996",
+        "name": "在GM/T 0012《可信计算 可信密码模块接口规范》中,平台配置寄存器是可信密码模块内部用于存储平台完整性度量值的存储单元。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "可信密码模块内部用于存储平台完整性度量值的存储单元。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 89,
+        "category": "GM-T 0012《可信计算可信密码模块接口规范》",
+        "optionsList": [
+          {
+            "id": 10259,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10260,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2997,
+        "mark": "Q02997",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，评估对象TOE面临的威胁不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 物理破解\nB: 导入\nC: 功能异常\nD: 密钥溢出",
+        "answer": "D",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10261,
+            "name": "物理破解",
+            "isAnswer": 0
+          },
+          {
+            "id": 10262,
+            "name": "导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 10263,
+            "name": "功能异常",
+            "isAnswer": 0
+          },
+          {
+            "id": 10264,
+            "name": "密钥溢出",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2998,
+        "mark": "Q02998",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，评估对象TOE的安全目的不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 安全密钥管理\nB: 安全销毁\nC: 身份标识\nD: 完整性检查",
+        "answer": "B",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10265,
+            "name": "安全密钥管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 10266,
+            "name": "安全销毁",
+            "isAnswer": 1
+          },
+          {
+            "id": 10267,
+            "name": "身份标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 10268,
+            "name": "完整性检查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2999,
+        "mark": "Q02999",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，强制性原发证明依赖于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 选择性原发证明\nB: 标识定时\nC: 安全属性\nD: 无",
+        "answer": "B",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10269,
+            "name": "选择性原发证明",
+            "isAnswer": 0
+          },
+          {
+            "id": 10270,
+            "name": "标识定时",
+            "isAnswer": 1
+          },
+          {
+            "id": 10271,
+            "name": "安全属性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10272,
+            "name": "无",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3000,
+        "mark": "Q03000",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，下列不属于FPT_TST.1（评估对象安全功能TSF检测）中TSF自检程序描述的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "TSF应运行一套自检程序：1)在初始化启动期间；2）在正常工作时周期性地；3）授权用户要求；4）满足以下条件时：先于第一次对功能调用的执行以表明TSF操作的正确性。",
+        "options": "A: 在初始化启动期间运行\nB: 正常工作时周期性运行\nC: 在授权用户要求时运行\nD: 在关闭前运行",
+        "answer": "D",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10273,
+            "name": "在初始化启动期间运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 10274,
+            "name": "正常工作时周期性运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 10275,
+            "name": "在授权用户要求时运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 10276,
+            "name": "在关闭前运行",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

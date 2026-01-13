@@ -1,0 +1,4849 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 11493,
+        "mark": "Q11493",
+        "name": "场景：协议通信中，分析⼯具显⽰以下信息：[Alert] Insecure cipher suite detected.问题：以下哪些措施可以提升安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 禁⽤弱加密算法（如RC4）\nB: 配置⽀持前向安全的加密套件\nC: 使⽤最新版本的协议（如TLS 1.3）\nD: 启⽤证书透明性检查",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39595,
+            "name": "禁⽤弱加密算法（如RC4）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39596,
+            "name": "配置⽀持前向安全的加密套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 39597,
+            "name": "使⽤最新版本的协议（如TLS 1.3）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39598,
+            "name": "启⽤证书透明性检查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11494,
+        "mark": "Q11494",
+        "name": "场景：在密钥交换过程中，协议分析⼯具记录以下错误：[Key Exchange] Weak Diffie-Hellman group detected.问题：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置更强的DH组（如2048位以上）\nB: 更换ECDHE密钥交换算法\nC: 使⽤国密SM2密钥交换\nD: 降低加密算法强度",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39599,
+            "name": "配置更强的DH组（如2048位以上）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39600,
+            "name": "更换ECDHE密钥交换算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39601,
+            "name": "使⽤国密SM2密钥交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 39602,
+            "name": "降低加密算法强度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11495,
+        "mark": "Q11495",
+        "name": "场景：协议通信中，⼯具记录以下⽇志：[Certificate] Revoked certificate detected.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤了已被吊销的证书\nB: 客户端未启⽤证书撤销检查（CRL/OCSP）\nC: ⽹络延迟导致证书检查超时\nD: 服务端未提供完整的证书链",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39603,
+            "name": "使⽤了已被吊销的证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 39604,
+            "name": "客户端未启⽤证书撤销检查（CRL/OCSP）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39605,
+            "name": "⽹络延迟导致证书检查超时",
+            "isAnswer": 0
+          },
+          {
+            "id": 39606,
+            "name": "服务端未提供完整的证书链",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11496,
+        "mark": "Q11496",
+        "name": "场景：在通信过程中，协议分析⼯具记录以下信息：[Alert] Session resumption not supported.问题：以下哪些操作可以提升效率？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置⽀持会话恢复的加密套件\nB: 启⽤TLS会话票据机制\nC: 升级协议版本到TLS 1.3\nD: 使⽤静态会话密钥",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39607,
+            "name": "配置⽀持会话恢复的加密套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 39608,
+            "name": "启⽤TLS会话票据机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39609,
+            "name": "升级协议版本到TLS 1.3",
+            "isAnswer": 1
+          },
+          {
+            "id": 39610,
+            "name": "使⽤静态会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11497,
+        "mark": "Q11497",
+        "name": "场景：协议通信中，⼯具记录以下警告：[Alert] Weak password detected.问题：以下哪些措施可以提升通信安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 强制使⽤复杂密码策略\nB: 启⽤双因素认证（2FA）\nC: 限制登录失败次数\nD: 使⽤基于证书的认证⽅式",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39611,
+            "name": "强制使⽤复杂密码策略",
+            "isAnswer": 1
+          },
+          {
+            "id": 39612,
+            "name": "启⽤双因素认证（2FA）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39613,
+            "name": "限制登录失败次数",
+            "isAnswer": 1
+          },
+          {
+            "id": 39614,
+            "name": "使⽤基于证书的认证⽅式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11498,
+        "mark": "Q11498",
+        "name": "场景：协议分析⼯具记录了以下信息：[Negotiation] Algorithm mismatch during handshake.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅使⽤了不兼容的加密算法\nB: 握⼿协议版本不⽀持\nC: 使⽤了不正确的哈希算法\nD: 密钥⽣成过程中随机性不⾜",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39615,
+            "name": "双⽅使⽤了不兼容的加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39616,
+            "name": "握⼿协议版本不⽀持",
+            "isAnswer": 1
+          },
+          {
+            "id": 39617,
+            "name": "使⽤了不正确的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39618,
+            "name": "密钥⽣成过程中随机性不⾜",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11499,
+        "mark": "Q11499",
+        "name": "场景：在协议分析中，⼯具记录以下错误：[Connection] Replay attack detected.**问题**：以下哪些配置可以缓解此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤防重放攻击功能\nB: 配置会话密钥轮换机制\nC: 检查通信包的序列号完整性\nD: 降低数据加密强度",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39619,
+            "name": "启⽤防重放攻击功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39620,
+            "name": "配置会话密钥轮换机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39621,
+            "name": "检查通信包的序列号完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39622,
+            "name": "降低数据加密强度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11500,
+        "mark": "Q11500",
+        "name": "场景：IPSec协议通信中，协议分析⼯具显⽰以下⽇志：[Negotiation] Phase 1 SA negotiation failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密算法配置不⼀致\nB: 双⽅使⽤了不同的密钥管理策略\nC: ⽹络连接中断\nD: ESP封装未正确设置",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39623,
+            "name": "加密算法配置不⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 39624,
+            "name": "双⽅使⽤了不同的密钥管理策略",
+            "isAnswer": 1
+          },
+          {
+            "id": 39625,
+            "name": "⽹络连接中断",
+            "isAnswer": 1
+          },
+          {
+            "id": 39626,
+            "name": "ESP封装未正确设置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11501,
+        "mark": "Q11501",
+        "name": "场景：在IPSec通信分析中，协议⼯具记录以下⽇志：[Negotiation] Proposal mismatch during Phase 1 SA.问题：以下哪些配置可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 不兼容的哈希算法\nB: 密钥协商协议（IKE）版本不⼀致\nC: ⽹络带宽不⾜\nD: AH协议未启⽤",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39627,
+            "name": "不兼容的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39628,
+            "name": "密钥协商协议（IKE）版本不⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 39629,
+            "name": "⽹络带宽不⾜",
+            "isAnswer": 0
+          },
+          {
+            "id": 39630,
+            "name": "AH协议未启⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11502,
+        "mark": "Q11502",
+        "name": "场景：IPSec通信中，协议分析⼯具发现以下⽇志：[Negotiation] Encryption algorithm not supported.问题：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置双⽅⼀致的加密算法\nB: 更新设备的加密算法库\nC: 更换⽀持的认证算法\nD: 使⽤TLS代替IPSec协议",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39631,
+            "name": "配置双⽅⼀致的加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39632,
+            "name": "更新设备的加密算法库",
+            "isAnswer": 1
+          },
+          {
+            "id": 39633,
+            "name": "更换⽀持的认证算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39634,
+            "name": "使⽤TLS代替IPSec协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11503,
+        "mark": "Q11503",
+        "name": "场景：在IPSec协商过程中，⼯具显⽰以下警告：[Negotiation] Authentication method mismatch.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 双⽅使⽤不同的认证⽅法（如PSK和证书）\nB: AH协议未启⽤完整性保护\nC: ⽹络延迟导致握⼿失败\nD: ESP协议未正确配置",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39635,
+            "name": "双⽅使⽤不同的认证⽅法（如PSK和证书）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39636,
+            "name": "AH协议未启⽤完整性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 39637,
+            "name": "⽹络延迟导致握⼿失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39638,
+            "name": "ESP协议未正确配置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11504,
+        "mark": "Q11504",
+        "name": "场景：某IPSec VPN通信中，协议分析⼯具显⽰以下⽇志：[Negotiation] Phase 1 SA timeout.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽹络连接不稳定\nB: 密钥交换未完成\nC: 使⽤了不⽀持的IKE版本\nD: ESP报文格式不兼容",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39639,
+            "name": "⽹络连接不稳定",
+            "isAnswer": 1
+          },
+          {
+            "id": 39640,
+            "name": "密钥交换未完成",
+            "isAnswer": 1
+          },
+          {
+            "id": 39641,
+            "name": "使⽤了不⽀持的IKE版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39642,
+            "name": "ESP报文格式不兼容",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11505,
+        "mark": "Q11505",
+        "name": "场景：IPSec通信中，协议分析⼯具显⽰以下问题：[IKE] Weak Diffie-Hellman group detected.问题：以下哪些措施可以提升安全性？ ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置更强的DH组（如2048位以上）\nB: 启⽤ECDH替代DH组\nC: 降低会话密钥⻓度\nD: 使⽤静态密钥代替动态协商",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39643,
+            "name": "配置更强的DH组（如2048位以上）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39644,
+            "name": "启⽤ECDH替代DH组",
+            "isAnswer": 1
+          },
+          {
+            "id": 39645,
+            "name": "降低会话密钥⻓度",
+            "isAnswer": 0
+          },
+          {
+            "id": 39646,
+            "name": "使⽤静态密钥代替动态协商",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11506,
+        "mark": "Q11506",
+        "name": "场景：协议分析⼯具显⽰以下⽇志：[Negotiation] SA failed due to invalid lifetime.问题：以下哪些配置可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 确保双⽅的SA⽣命周期配置⼀致\nB: 更新设备的IKE协议版本\nC: 配置更⾼强度的加密算法\nD: 使⽤ESP替代AH协议",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39647,
+            "name": "确保双⽅的SA⽣命周期配置⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 39648,
+            "name": "更新设备的IKE协议版本",
+            "isAnswer": 0
+          },
+          {
+            "id": 39649,
+            "name": "配置更⾼强度的加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39650,
+            "name": "使⽤ESP替代AH协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11507,
+        "mark": "Q11507",
+        "name": "场景：在IPSec协商过程中，协议⼯具记录以下警告：[Negotiation] Pre-shared key mismatch.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅使⽤了不同的PSK\nB: PSK在传输过程中被篡改\nC: ⽹络延迟导致PSK验证失败\nD: ESP报文加密算法配置错误",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39651,
+            "name": "双⽅使⽤了不同的PSK",
+            "isAnswer": 1
+          },
+          {
+            "id": 39652,
+            "name": "PSK在传输过程中被篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 39653,
+            "name": "⽹络延迟导致PSK验证失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39654,
+            "name": "ESP报文加密算法配置错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11508,
+        "mark": "Q11508",
+        "name": "场景：协议分析⼯具显⽰以下⽇志：[Negotiation] Authentication header mismatch.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: AH协议未启⽤完整性校验\nB: 双⽅使⽤了不同的哈希算法\nC: 数据被篡改\nD: ESP协议未启⽤加密功能",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39655,
+            "name": "AH协议未启⽤完整性校验",
+            "isAnswer": 1
+          },
+          {
+            "id": 39656,
+            "name": "双⽅使⽤了不同的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39657,
+            "name": "数据被篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 39658,
+            "name": "ESP协议未启⽤加密功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11509,
+        "mark": "Q11509",
+        "name": "场景：在IPSec通信中，协议⼯具显⽰以下错误：[IKE] Encryption key expired. **问题**：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置定期密钥更新机制\nB: 更换过期的密钥\nC: 使⽤静态密钥避免此问题\nD: 降低会话密钥的⻓度",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39659,
+            "name": "配置定期密钥更新机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39660,
+            "name": "更换过期的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 39661,
+            "name": "使⽤静态密钥避免此问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 39662,
+            "name": "降低会话密钥的⻓度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11510,
+        "mark": "Q11510",
+        "name": "场景：IPSec通信协商失败，⼯具记录以下信息：[Negotiation] Protocol mismatch detected. **问题**：以下哪些协议配置可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤了不同的IKE版本\nB: ESP和AH协议未⼀致启⽤\nC: 数据加密算法配置错误\nD: ⽹络连接中断",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39663,
+            "name": "使⽤了不同的IKE版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39664,
+            "name": "ESP和AH协议未⼀致启⽤",
+            "isAnswer": 1
+          },
+          {
+            "id": 39665,
+            "name": "数据加密算法配置错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 39666,
+            "name": "⽹络连接中断",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11511,
+        "mark": "Q11511",
+        "name": "场景：在Phase 1协商中，协议分析⼯具显⽰以下⽇志： [Negotiation] Invalid identity type. **问题**：以下哪些原因可能导致此问题？ ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 客户端和服务器⾝份验证类型不匹配\nB: IKE配置中⾝份字段设置错误\nC: PSK配置缺失\nD: 密钥协商超时",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39667,
+            "name": "客户端和服务器⾝份验证类型不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39668,
+            "name": "IKE配置中⾝份字段设置错误",
+            "isAnswer": 1
+          },
+          {
+            "id": 39669,
+            "name": "PSK配置缺失",
+            "isAnswer": 0
+          },
+          {
+            "id": 39670,
+            "name": "密钥协商超时",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11512,
+        "mark": "Q11512",
+        "name": "场景：IPSec通信中，协议⼯具记录以下⽇志：[IKE] Replay attack detected. **问题**：以下哪些配置可以缓解此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤防重放攻击功能\nB: 检查ESP序列号完整性\nC: 配置短期会话密钥轮换机制\nD: 降低加密算法强度",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39671,
+            "name": "启⽤防重放攻击功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39672,
+            "name": "检查ESP序列号完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39673,
+            "name": "配置短期会话密钥轮换机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39674,
+            "name": "降低加密算法强度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11513,
+        "mark": "Q11513",
+        "name": "场景：IPSec通信中，协议分析⼯具显⽰以下问题：[Negotiation] Hash algorithm mismatch. **问题**：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置双⽅⼀致的哈希算法\nB: 更新IKE协议版本\nC: 更换加密套件中的签名算法\nD: 使⽤更⾼强度的会话密钥",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39675,
+            "name": "配置双⽅⼀致的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39676,
+            "name": "更新IKE协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39677,
+            "name": "更换加密套件中的签名算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39678,
+            "name": "使⽤更⾼强度的会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11514,
+        "mark": "Q11514",
+        "name": "场景：在Phase 1协商中，协议⼯具记录以下信息：[Negotiation] Lifetime negotiation failed. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 双⽅的SA⽣命周期配置不匹配\nB: 使⽤了错误的加密密钥\nC: PSK验证失败\nD: 数据包丢失",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39679,
+            "name": "双⽅的SA⽣命周期配置不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39680,
+            "name": "使⽤了错误的加密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 39681,
+            "name": "PSK验证失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39682,
+            "name": "数据包丢失",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11515,
+        "mark": "Q11515",
+        "name": "场景：IPSec通信中，协议分析⼯具显⽰以下⽇志：[IKE] Security association expired. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SA⽣命周期到期\nB: 双⽅未启⽤⾃动密钥轮换机制\nC: 使⽤了不⽀持的加密算法\nD: ⽹络连接超时",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39683,
+            "name": "SA⽣命周期到期",
+            "isAnswer": 1
+          },
+          {
+            "id": 39684,
+            "name": "双⽅未启⽤⾃动密钥轮换机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39685,
+            "name": "使⽤了不⽀持的加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39686,
+            "name": "⽹络连接超时",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11516,
+        "mark": "Q11516",
+        "name": "场景：在IPSec通信协商中，协议⼯具记录以下信息： [Negotiation] Invalid SPI detected.**问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SPI值未正确⽣成\nB: 数据包使⽤了过期的SPI值\nC: ⽹络延迟导致SPI校验失败\nD: 双⽅的认证算法不匹配",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39687,
+            "name": "SPI值未正确⽣成",
+            "isAnswer": 1
+          },
+          {
+            "id": 39688,
+            "name": "数据包使⽤了过期的SPI值",
+            "isAnswer": 1
+          },
+          {
+            "id": 39689,
+            "name": "⽹络延迟导致SPI校验失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39690,
+            "name": "双⽅的认证算法不匹配",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11517,
+        "mark": "Q11517",
+        "name": "场景：协议分析⼯具记录以下⽇志：[Negotiation] DH group not supported. **问题**：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置双⽅⽀持的Diffie-Hellman组\nB: 启⽤更⾼强度的加密算法\nC: 使⽤静态密钥替代DH组协商\nD: 检查双⽅的协议版本是否⼀致",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39691,
+            "name": "配置双⽅⽀持的Diffie-Hellman组",
+            "isAnswer": 1
+          },
+          {
+            "id": 39692,
+            "name": "启⽤更⾼强度的加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39693,
+            "name": "使⽤静态密钥替代DH组协商",
+            "isAnswer": 0
+          },
+          {
+            "id": 39694,
+            "name": "检查双⽅的协议版本是否⼀致",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11518,
+        "mark": "Q11518",
+        "name": "场景：协议分析⼯具显⽰以下警告：[Negotiation] Authentication failed during Phase 1. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤了错误的PSK\nB: 客户端和服务器的⾝份验证⽅式不匹配\nC: ⽹络中断导致认证过程失败\nD: ESP协议配置错误",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39695,
+            "name": "使⽤了错误的PSK",
+            "isAnswer": 1
+          },
+          {
+            "id": 39696,
+            "name": "客户端和服务器的⾝份验证⽅式不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39697,
+            "name": "⽹络中断导致认证过程失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39698,
+            "name": "ESP协议配置错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11519,
+        "mark": "Q11519",
+        "name": "场景：协议分析⼯具记录以下⽇志：[Negotiation] No matching IKE policy found. **问题**：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 确保双⽅配置了相同的IKE策略\nB: 更新设备的加密算法库\nC: 启⽤默认的IKE策略匹配功能\nD: 配置⼀致的DH组和认证算法",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39699,
+            "name": "确保双⽅配置了相同的IKE策略",
+            "isAnswer": 1
+          },
+          {
+            "id": 39700,
+            "name": "更新设备的加密算法库",
+            "isAnswer": 0
+          },
+          {
+            "id": 39701,
+            "name": "启⽤默认的IKE策略匹配功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 39702,
+            "name": "配置⼀致的DH组和认证算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11520,
+        "mark": "Q11520",
+        "name": "场景：IPSec通信中，⼯具记录以下信息：[IKE] Phase 1 handshake retransmitted. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽹络不稳定导致握⼿包丢失\nB: 握⼿中的加密算法协商失败\nC: PSK验证未通过\nD: ESP协议未启⽤",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39703,
+            "name": "⽹络不稳定导致握⼿包丢失",
+            "isAnswer": 1
+          },
+          {
+            "id": 39704,
+            "name": "握⼿中的加密算法协商失败",
+            "isAnswer": 1
+          },
+          {
+            "id": 39705,
+            "name": "PSK验证未通过",
+            "isAnswer": 1
+          },
+          {
+            "id": 39706,
+            "name": "ESP协议未启⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11521,
+        "mark": "Q11521",
+        "name": "场景：在IPSec通信中，协议分析⼯具显⽰以下错误：[Negotiation] Authentication header not supported. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: AH协议未启⽤\nB: 双⽅使⽤了不同的哈希算法\nC: 数据包完整性校验失败\nD: ESP协议未正确配置",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39707,
+            "name": "AH协议未启⽤",
+            "isAnswer": 1
+          },
+          {
+            "id": 39708,
+            "name": "双⽅使⽤了不同的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39709,
+            "name": "数据包完整性校验失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39710,
+            "name": "ESP协议未正确配置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11522,
+        "mark": "Q11522",
+        "name": "场景：在Phase 1协商中，⼯具记录以下⽇志：[IKE] No proposal chosen. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密算法和认证算法不匹配\nB: 双⽅未使⽤相同的IKE版本\nC: ⽹络超时导致协商中断\nD: PSK配置错误",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39711,
+            "name": "加密算法和认证算法不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39712,
+            "name": "双⽅未使⽤相同的IKE版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39713,
+            "name": "⽹络超时导致协商中断",
+            "isAnswer": 0
+          },
+          {
+            "id": 39714,
+            "name": "PSK配置错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11523,
+        "mark": "Q11523",
+        "name": "场景：协议⼯具显⽰以下警告：[ESP] Invalid packet detected. **问题**：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据包被篡改\nB: 使⽤了错误的加密密钥\nC: ESP报文格式不兼容\nD: 重放攻击导致数据包被拒绝",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39715,
+            "name": "数据包被篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 39716,
+            "name": "使⽤了错误的加密密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 39717,
+            "name": "ESP报文格式不兼容",
+            "isAnswer": 1
+          },
+          {
+            "id": 39718,
+            "name": "重放攻击导致数据包被拒绝",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11524,
+        "mark": "Q11524",
+        "name": "场景：IPSec通信协商失败，协议⼯具显⽰以下错误：[IKE] Peer identity mismatch detected. **问题**：以下哪些原因可能导致此问题？ ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 客户端和服务器的⾝份验证类型不匹配\nB: 使⽤了⽆效的证书\nC: PSK配置不正确\nD: 数据包未启⽤完整性校验",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39719,
+            "name": "客户端和服务器的⾝份验证类型不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39720,
+            "name": "使⽤了⽆效的证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 39721,
+            "name": "PSK配置不正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 39722,
+            "name": "数据包未启⽤完整性校验",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11525,
+        "mark": "Q11525",
+        "name": "场景：TLS会话中，协议分析⼯具发现以下警告：[Alert] Certificate mismatch detected.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "证书不匹配警告原因分析\n    A. 客户端和服务器的证书不匹配： 在 TLS 通信中，客户端和服务器需要交换数字证书来验证对⽅的⾝   份。如果客户端的证书与服务器的证书不匹配，例如证书的颁发者不同或者证书的公钥不⼀致，就会出 现“ 证书不匹配” 的警告。\nB. 使⽤了错误的主机名进⾏验证： 在 TLS 通信中，证书通常绑定到特定的主机名。如果客户端使⽤错误 的主机名进⾏验证，例如使⽤ IP 地址⽽不是域名，或者使⽤了与证书不匹配的域名，就会出现“ 证书不    匹配” 的警告。测评⼯具指引中提到协议分析⼯具在分析 SSL/TLS 协议时应⽀持提取握⼿阶段协议中传递  的数字证书，并按照 6.1.3 节要求对数字证书进⾏解析，数字证书校验⼯具可以解析数字证书格式内容， 包括使⽤者、颁发者等信息。\nC. ⽹络数据被中间⼈攻击篡改： 中间⼈攻击是指攻击者拦截客户端和服务器之间的通信，并篡改数据   包。攻击者可以伪造证书或者修改证书信息，导致客户端和服务器的证书不匹配。来源中提到协议分析 ⼯具应⽀持对 IPSec 数据包进⾏解析，包括协议类型、数字证书检测等信息。\nD. 使⽤了不同的 TLS 版本： TLS 协议的不同版本使⽤不同的握⼿过程和加密算法。但是，TLS 版本的选 择不会直接导致证书不匹配。只要客户端和服务器使⽤相同的证书，即使使⽤了不同的 TLS 版本，仍然  可以进⾏⾝份验证。 来源中提到了协议分析⼯具能够识别 IPSec、SSL/TLS 等协议的类型和版本。",
+        "options": "A: 客户端和服务器的证书不匹配\nB: 使⽤了错误的主机名进⾏验证\nC: ⽹络数据被中间⼈攻击篡改\nD: 使⽤了不同的TLS版本",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39723,
+            "name": "客户端和服务器的证书不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39724,
+            "name": "使⽤了错误的主机名进⾏验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 39725,
+            "name": "⽹络数据被中间⼈攻击篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 39726,
+            "name": "使⽤了不同的TLS版本",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11526,
+        "mark": "Q11526",
+        "name": "场景：TLS通信握⼿阶段，协议分析⼯具显⽰以下错误：[Alert] Signature algorithm not supported.问题：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "解决 TLS 通信中签名算法不⽀持问题的⽅法\nA. 配置⽀持的签名算法（如 ECDSA）： 在 TLS 协议分析中，协议分析⼯具可以解析“算法套件”信息，   其中包含密钥交换算法、加密算法、完整性校验算法等信息。 签名算法也是 TLS 握⼿过程中协商的⼀部 分。如果客户端和服务器的算法库不⽀持相同的签名算法，就会出现“签名算法不⽀持” 的错误。因此，\n配置双⽅都⽀持的签名算法，例如 SM2，可以解决这个问题。\nB. 更新客户端和服务器的算法库： 如果客户端和服务器的算法库版本过旧，可能不⽀持最新的签名算    法。更新算法库可以添加对新算法的⽀持，从⽽解决兼容性问题。来源 指出，密码应⽤安全性评估测评 ⼯具应根据相关标准文件等的更新⽽及时升级，以确保测评⼯具的准确性。\n    C. 启⽤ TLS 版本⾃动协商功能： TLS 版本协商机制是为了在客户端和服务器之间找到双⽅都⽀持的最⾼ TLS 版本。启⽤ TLS 版本⾃动协商功能并不能保证双⽅⽀持相同的签名算法，因为不同的 TLS 版本可能   ⽀持不同的算法套件。",
+        "options": "A: 配置⽀持的签名算法（如SM2）\nB: 更新客户端和服务器的算法库\nC: 启⽤TLS版本⾃动协商功能\nD: 使⽤默认签名算法",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39727,
+            "name": "配置⽀持的签名算法（如SM2）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39728,
+            "name": "更新客户端和服务器的算法库",
+            "isAnswer": 1
+          },
+          {
+            "id": 39729,
+            "name": "启⽤TLS版本⾃动协商功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 39730,
+            "name": "使⽤默认签名算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11527,
+        "mark": "Q11527",
+        "name": "场景：TLS通信中，协议分析⼯具显⽰以下⽇志：[Handshake] Failed to negotiate elliptic curve.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "TLS通信中椭圆曲线协商失败的原因分析：\nA. 客户端和服务器使⽤了不同的椭圆曲线组: 椭圆曲线密码学 (ECC) 是⼀种非对称加密算法，它依赖于椭 圆曲线上的点进⾏密钥交换和数字签名操作 [outside source]。在 TLS 握⼿过程中，客户端和服务器需要  协商使⽤哪种椭圆曲线和相应的参数。如果双⽅使⽤了不同的椭圆曲线组，则⽆法进⾏密钥交换，导致    协商失败。 协议分析⼯具中提到的 “SM2” 是⼀种椭圆曲线公钥密码算法，它基于特定的椭圆曲线和参\n数。\nC. 加密套件不⽀持椭圆曲线协议: 加密套件是⼀组⽤于 TLS 通信的安全算法，包括密钥交换算法、加密   算法、完整性校验算法等。如果所选的加密套件不⽀持椭圆曲线协议，则⽆法使⽤ ECC 进⾏密钥交换， 导致协商失败。 协议分析⼯具中解析的“算法套件”就包含加密算法、杂凑算法、密钥交换算法等信息。\nB. 使⽤了过时的 TLS 版本: TLS 协议的不同版本⽀持的椭圆曲线和加密套件可能有所不同。但即使使⽤ 了过时的 TLS 版本，只要客户端和服务器⽀持相同的椭圆曲线和加密套件，仍然可以成功协商。\nD. ⽹络延迟导致协商失败: ⽹络延迟可能会影响 TLS 握⼿的效率，但⼀般不会导致椭圆曲线协商失败。 椭圆曲线协商失败通常是由于配置错误或算法不匹配导致的。",
+        "options": "A: 客户端和服务器使⽤了不同的椭圆曲线组\nB: 使⽤了过时的TLS版本\nC: 加密套件不⽀持椭圆曲线协议\nD: ⽹络延迟导致协商失败",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39731,
+            "name": "客户端和服务器使⽤了不同的椭圆曲线组",
+            "isAnswer": 1
+          },
+          {
+            "id": 39732,
+            "name": "使⽤了过时的TLS版本",
+            "isAnswer": 0
+          },
+          {
+            "id": 39733,
+            "name": "加密套件不⽀持椭圆曲线协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 39734,
+            "name": "⽹络延迟导致协商失败",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11528,
+        "mark": "Q11528",
+        "name": "场景：TLS通信中，协议分析⼯具显⽰以下警告：[Alert] Insecure renegotiation detected.问题：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "解决 TLS 通信中不安全重新协商问题的⽅法\nA. 禁⽤ TLS 会话重新协商功能: TLS 重新协商是指在已建立的 TLS 连接中，客户端和服务端重新协商新  的密钥和安全参数的过程。但是，早期的 TLS 重新协商机制存在安全漏洞，可能被攻击者利⽤进⾏中间 ⼈攻击。禁⽤ TLS 重新协商功能可以防⽌攻击者利⽤此漏洞，但同时也可能会影响⼀些需要重新协商的 功能，例如客户端证书认证。\nB. 启⽤安全的重新协商扩展 (RFC 5746): RFC 5746 定义了⼀种安全的 TLS 重新协商扩展，它通过在重新 协商过程中添加额外的加密信息来防⽌攻击者进⾏中间⼈攻击。启⽤此扩展可以解决不安全重新协商问   题，并保持重新协商功能的可⽤性。\nC. 更新到⽀持 TLS 1.3 的版本: TLS 1.3 协议完全移除了重新协商功能，因为它引入了其他机制来实现类   似的功能，例如密钥更新和会话恢复。更新到⽀持 TLS 1.3 的版本可以彻底解决不安全重新协商问题，并 提供更强⼤的安全性和性能。\nD. 启⽤默认的加密算法: 加密算法的选择与 TLS 重新协商的安全性⽆关。不安全的重新协商问题是由于 协议机制本⾝的缺陷造成的，⽽不是加密算法的问题。启⽤默认的加密算法并不能解决这个问题。\n需要注意的是，以上信息来源于外部资源，您可能需要独立验证这些信息。",
+        "options": "A: 禁⽤TLS会话重新协商功能\nB: 启⽤安全的重新协商扩展（RFC 5746）\nC: 更新到⽀持TLS 1.3的版本\nD: 启⽤默认的加密算法",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39735,
+            "name": "禁⽤TLS会话重新协商功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39736,
+            "name": "启⽤安全的重新协商扩展（RFC 5746）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39737,
+            "name": "更新到⽀持TLS 1.3的版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39738,
+            "name": "启⽤默认的加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11529,
+        "mark": "Q11529",
+        "name": "场景：TLS通信中，协议分析⼯具发现以下问题：[Certificate] Missing subject alternative name.问题：以下哪些措施可以解决此问题？ ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "解决TLS通信中缺少SAN问题的⽅法\nA. 配置完整的证书字段，包括SAN: 数字证书校验⼯具可以解析数字证书格式内容，检测数字证书是否 符合相关标准。\n。完整的证书字段包括使⽤者、颁发者、颁发⽇期、截⽌⽇期、签名算法、公钥算法、公钥⻓度、 公钥值等。\nsubject alternative name (SAN) 字段可以包含额外的域名或IP地址，允许证书⽤于多个域名。配置 完整的证书字段，包括SAN，可以确保证书符合最新的标准和规范，并⽀持多个域名。\nB. 更新证书到最新标准: 数字证书校验功能应⽀持数字证书格式检查，可以检查证书是否符合 GM/T 0015《数字证书格式》标准和 RFC 5280 标准。\n。 旧的证书标准可能不⽀持 SAN 字段或其他必要的安全特性。更新证书到最新标准可以确保证书包 含所有必要的字段和安全特性，并符合最新的安全要求。\nC. 使⽤默认配置的证书颁发机构（CA）: 证书颁发机构 (CA) 负责颁发和管理数字证书。默认配置的 CA   可能⽆法满⾜特定的安全需求，例如 SAN 字段或其他⾃定义扩展。 使⽤默认配置的 CA 并不能保证证书 包含 SAN 字段。\nD. 禁⽤证书验证功能: 禁⽤证书验证功能会严重降低TLS通信的安全性，并使通信容易受到中间⼈攻击等 威胁。 这并不能解决缺少 SAN 字段的问题，反⽽会引入更⼤的安全⻛险。",
+        "options": "A: 配置完整的证书字段，包括SAN\nB: 更新证书到最新标准\nC: 使⽤默认配置的证书颁发机构（CA）\nD: 禁⽤证书验证功能",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39739,
+            "name": "配置完整的证书字段，包括SAN",
+            "isAnswer": 1
+          },
+          {
+            "id": 39740,
+            "name": "更新证书到最新标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 39741,
+            "name": "使⽤默认配置的证书颁发机构（CA）",
+            "isAnswer": 0
+          },
+          {
+            "id": 39742,
+            "name": "禁⽤证书验证功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11530,
+        "mark": "Q11530",
+        "name": "场景：TLS会话中，协议分析⼯具显⽰以下警告：[Alert] Revocation check failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "解析 TLS会话吊销检查失败原因分析\nA. 客户端未启⽤CRL或OCSP检查: 数字证书校验⼯具⽀持两种证书撤销状态检查⽅式：CRL 和 OCSP。如 果客户端未启⽤这两种检查⽅式，则⽆法验证证书的吊销状态，导致吊销检查失败。\nB. ⽹络延迟导致吊销状态验证失败: 数字证书状态检查需要通过⽹络连接到 CRL 或 OCSP 服务器获取证 书吊销信息。如果⽹络延迟过⾼，可能会导致⽆法及时获取吊销信息，导致吊销检查失败。\nC. 服务端未提供完整的证书链: 证书链验证是为了确保数字证书的合法性和完整性，需要验证被测数字证 书是否在⼀个由⼀系列可信任证书构成的证书序列中。但证书链的完整性与吊销检查⽆关，即使证书链    不完整，只要吊销检查机制正常⼯作，仍然可以进⾏吊销状态验证。\nD. 使⽤了过期的证书: 数字证书状态检查包括检测数字证书有效期和证书吊销状态。过期证书会在有效 期检查阶段就被识别出来，与吊销检查⽆关。",
+        "options": "A: 客户端未启⽤CRL或OCSP检查\nB: ⽹络延迟导致吊销状态验证失败 服务端未提供完整的证书链\nC: 服务端未提供完整的证书链\nD: 使⽤了过期的证书",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39743,
+            "name": "客户端未启⽤CRL或OCSP检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 39744,
+            "name": "⽹络延迟导致吊销状态验证失败 服务端未提供完整的证书链",
+            "isAnswer": 1
+          },
+          {
+            "id": 39745,
+            "name": "服务端未提供完整的证书链",
+            "isAnswer": 0
+          },
+          {
+            "id": 39746,
+            "name": "使⽤了过期的证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11531,
+        "mark": "Q11531",
+        "name": "以下关于信息系统密码应用等级确定方法的描述中，正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误。根据FAQ3 1.1，信息系统的密码应用等级一般由网络安全等级保护的级别确定，但当信息系统存在高安全保护需求或高安全标准等特殊情况时，其密码应用等级可以高于网络安全等级保护级别。\n选项B正确。根据FAQ3 1.2，对于未完成网络安全等级保护定级备案但有拟定等级的重要信息系统，优先以被测单位拟定等级开展密评，但应尽量保证拟定等级与后期备案等级的一致性。\n选项C正确。根据FAQ3 1.2，对于无拟定等级的重要信息系统，其密码应用等级至少为第三级。\n选项D正确。根据FAQ3 1.3，信息系统存在高安全保护需求或高安全标准等特殊情况时，其密码应用等级可以高于网络安全等级保护级别。",
+        "options": "A: 重要信息系统的密码应用等级必须与网络安全等级保护级别保持一致。\nB: 未完成网络安全等级保护定级备案但有拟定等级的重要信息系统，其密码应用等级可参考拟定等级开展密评，但应尽量保证拟定等级与后期备案等级的一致性。\nC: 对于无拟定等级的重要信息系统，其密码应用等级至少为第三级。\nD: 信息系统存在高安全保护需求或高安全标准等特殊情况时，其密码应用等级可以高于网络安全等级保护级别。",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39747,
+            "name": "重要信息系统的密码应用等级必须与网络安全等级保护级别保持一致。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39748,
+            "name": "未完成网络安全等级保护定级备案但有拟定等级的重要信息系统，其密码应用等级可参考拟定等级开展密评，但应尽量保证拟定等级与后期备案等级的一致性。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39749,
+            "name": "对于无拟定等级的重要信息系统，其密码应用等级至少为第三级。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39750,
+            "name": "信息系统存在高安全保护需求或高安全标准等特殊情况时，其密码应用等级可以高于网络安全等级保护级别。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11532,
+        "mark": "Q11532",
+        "name": "在密评实施中，信息系统密码应用方案中关于“宜”的指标要求，以下描述正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确。根据FAQ3 2，若信息系统未编制密码应用方案或在方案中未对“宜”的指标要求做明确说明，则“宜”的指标要求纳入标准符合性测评范围。\n选项B错误。根据FAQ3 2，即使密码应用方案明确了不适用“宜”的指标要求项，且有对应的风险控制措施说明，并通过了专家评审，密评人员仍需在测评时核实方案中的不适用指标要求项所采用的风险控制措施的适用条件在实际信息系统中是否被满足，以及信息系统实施情况与方案中描述的风险控制措施是否一致。\n选项C正确。根据FAQ3 2，若密码应用方案中明确了不适用“宜”的指标要求项，但未提供风险控制措施，则密评时该指标应纳入标准符合性测评范围。\n选项D正确。根据FAQ3 2，若密码应用方案中明确了不适用“宜”的指标要求项，且有对应的风险控制措施说明，但密评时发现实际情况与方案不符，则该指标应纳入标准符合性测评范围。",
+        "options": "A: 若信息系统未编制密码应用方案或在方案中未对“宜”的指标要求做明确说明，则“宜”的指标要求纳入标准符合性测评范围。\nB: 若密码应用方案中明确了不适用“宜”的指标要求项，且有对应的风险控制措施说明，并通过了专家评审，则密评时该指标可直接判定为“不适用”。\nC: 若密码应用方案中明确了不适用“宜”的指标要求项，但未提供风险控制措施，则密评时该指标应纳入标准符合性测评范围。\nD: 若密码应用方案中明确了不适用“宜”的指标要求项，且有对应的风险控制措施说明，但密评时发现实际情况与方案不符，则该指标应纳入标准符合性测评范围。",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39751,
+            "name": "若信息系统未编制密码应用方案或在方案中未对“宜”的指标要求做明确说明，则“宜”的指标要求纳入标准符合性测评范围。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39752,
+            "name": "若密码应用方案中明确了不适用“宜”的指标要求项，且有对应的风险控制措施说明，并通过了专家评审，则密评时该指标可直接判定为“不适用”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39753,
+            "name": "若密码应用方案中明确了不适用“宜”的指标要求项，但未提供风险控制措施，则密评时该指标应纳入标准符合性测评范围。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39754,
+            "name": "若密码应用方案中明确了不适用“宜”的指标要求项，且有对应的风险控制措施说明，但密评时发现实际情况与方案不符，则该指标应纳入标准符合性测评范围。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11533,
+        "mark": "Q11533",
+        "name": "以下关于商用密码产品合规性判定的描述，正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确。根据FAQ3 4.1，如无特殊情况和安全风险，密码产品的采购合同签订时间如果在商用密码产品认证证书的有效期内，则可判定为产品合规。\n选项B错误。根据FAQ3 3，对于换证的密码产品，需要参考换证前的商用密码产品型号证书中标注的密码模块等级进行判定；对于新发认证证书的密码产品，需要参考《商用密码产品认证目录》中关于密码模块标准适用范围的规定进行判定。\n选项C正确。根据FAQ3 4.2，有些类型的密码产品部署模式为客户端与服务端共同作用，例如，VPN 等密码产品存在客户端和服务端的情况，在测评时应分别判断客户端和服务端的合规性。\n选项D正确。根据FAQ3 4.3，签名验签服务器在产品检测时，依据 GM/T 0029《签名验签服务器技术规范》和 GM/T 0028《密码模块安全技术要求》进行检测，除了检测签名验签服务器的签名验签功能外，也检测各算法的加解密功能、性能。因此，只要认证产品安全等级符合要求且实际测评时确认了和送检产品密码功能的一致性，则使用签名验签服务器进行加解密密码应用时可以把签名验签服务器视为合规的密码产品",
+        "options": "A: 在密评时发现商用密码产品认证证书已过期，但产品采购合同的签订时间在证书有效期内，则可判定该产品合规。\nB: 对于认证证书中未标明密码模块安全等级的密码产品，可直接判定为“密码产品符合一级密码模块”。\nC: VPN产品存在客户端和服务端，测评时需分别判断客户端和服务端的合规性。\nD: 签名验签服务器可以用于数据加解密，但需确认其实际功能与送检产品一致。",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39755,
+            "name": "在密评时发现商用密码产品认证证书已过期，但产品采购合同的签订时间在证书有效期内，则可判定该产品合规。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39756,
+            "name": "对于认证证书中未标明密码模块安全等级的密码产品，可直接判定为“密码产品符合一级密码模块”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39757,
+            "name": "VPN产品存在客户端和服务端，测评时需分别判断客户端和服务端的合规性。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39758,
+            "name": "签名验签服务器可以用于数据加解密，但需确认其实际功能与送检产品一致。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11534,
+        "mark": "Q11534",
+        "name": "关于未使用密码产品，通过代码实现数据机密性完整性保护的判定，以下说法正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确。FAQ3 5指出，对于自研软件实现数据机密性 和完整性保护且无法提供任何安全性证明的情况，由于无法判断其密码模 块安全等级，而且其采用的密码算法或技术实现安全性以及软实现带来的 密钥管理安全性均无法保证，因此判定为“不符合”。\n选项B正确。FAQ3 5指出，对于使用第三方开 源密码库实现数据机密性和完整性保护的情况，如果第三方开源密码库是 经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可 以考虑根据实际核查结果酌情判定为“部分符合”，并给予相应分数。\n选项C正确。FAQ3 5指出，对于使用第三方开 源密码库实现数据机密性和完整性保护的情况，如果第三方开源密码库是 经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可 以考虑根据实际核查结果酌情判定为“部分符合”，并给予相应分数。\n选项D错误。根据FAQ3 5，使用经过长期使用且没有暴露出安全问题的第三方开源密码库，且正确地使用开源密码库，可以考虑根据实际核查结果酌情判定为“部分符合”。",
+        "options": "A: 自行开发的代码实现方式由于无法提供安全性证明，存在安全风险，应判定为“不符合”。\nB: 使用未经过长期使用且未暴露出安全问题的第三方开源密码库，由于安全性无法保证，应判定为“不符合”。\nC: 使用经过长期使用且没有暴露出安全问题的第三方开源密码库，且正确地使用开源密码库，可以考虑根据FAQ3 实际核查结果酌情判定为“部分符合”。\nD: 不管使用何种代码实现方式，都无法判断其密码模块安全等级，因此都应判定为“不符合”。",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39759,
+            "name": "自行开发的代码实现方式由于无法提供安全性证明，存在安全风险，应判定为“不符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39760,
+            "name": "使用未经过长期使用且未暴露出安全问题的第三方开源密码库，由于安全性无法保证，应判定为“不符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39761,
+            "name": "使用经过长期使用且没有暴露出安全问题的第三方开源密码库，且正确地使用开源密码库，可以考虑根据FAQ3 实际核查结果酌情判定为“部分符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39762,
+            "name": "不管使用何种代码实现方式，都无法判断其密码模块安全等级，因此都应判定为“不符合”。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11535,
+        "mark": "Q11535",
+        "name": "以下关于组合密码算法的量化评估和风险判定的描述中，正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确。根据6，当加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。\n选项B错误。根据6，当加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。\n选项C正确。SM4 算法的安全强度高于 DES 算法，根据6，SM4(DES(data))的组合加密方式，其量化评估和风险判定结果应依据 SM4 算法而定。\n选项D错误。根据6，组合算法不应使用同一密钥。",
+        "options": "A: 当加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。\nB: 当加密算法组合使用时，应以所有算法中最弱的算法的安全强度作为评估和判定依据。\nC: SM4(DES(data)) 的组合加密方式，其量化评估和风险判定结果应依据 SM4 算法而定。\nD: 即使组合算法使用了同一密钥，只要某一层加密算法安全强度足够，那么被保护数据就是安全的。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39763,
+            "name": "当加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39764,
+            "name": "当加密算法组合使用时，应以所有算法中最弱的算法的安全强度作为评估和判定依据。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39765,
+            "name": "SM4(DES(data)) 的组合加密方式，其量化评估和风险判定结果应依据 SM4 算法而定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39766,
+            "name": "即使组合算法使用了同一密钥，只要某一层加密算法安全强度足够，那么被保护数据就是安全的。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11536,
+        "mark": "Q11536",
+        "name": "以下关于物理和环境安全层面测评对象的说法，正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误。根据FAQ3 9.1，如果被测信息系统所在的物理机房采用多区域部署或被测信息系统重要资产分布在不同的物理机房中，那么针对该信息系统涉及的所有物理机房均应作为测评对象进行测评。\n选项B正确。根据FAQ3 9.1，如果被测信息系统所在的物理机房采用多区域部署或被测信息系统重要资产分布在不同的物理机房中，那么针对该信息系统涉及的所有物理机房均应作为测评对象进行测评。\n选项C错误。根据FAQ3 9.1，针对被测信息系统部署在被测系统单位管辖范围之外的情况，物理和环境安全层面仍然适用，即需要针对该安全层面进行测评。\n选项D正确。根据FAQ3 9.1，如果被测信息系统所在的IDC机房、运营商机房或云服务提供商机房等经历过商用密码应用安全性评估且相应系统评估结果为“符合”或“基本符合”，则可以复用商用密码应用安全性评估报告中“物理和环境安全”层面的相关测评结论。",
+        "options": "A: 物理和环境安全层面的测评对象仅限于被测信息系统所在的物理机房。\nB: 若被测信息系统重要资产分布在不同的物理机房中，则应将所有涉及的物理机房均作为测评对象。\nC: 若被测系统部署在云平台上，则无需对物理和环境安全层面进行测评。\nD: 若被测系统部署在已通过密评的 IDC 机房中，则可复用 IDC 机房密评报告中“物理和环境安全”层面的相关测评结论。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39767,
+            "name": "物理和环境安全层面的测评对象仅限于被测信息系统所在的物理机房。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39768,
+            "name": "若被测信息系统重要资产分布在不同的物理机房中，则应将所有涉及的物理机房均作为测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39769,
+            "name": "若被测系统部署在云平台上，则无需对物理和环境安全层面进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39770,
+            "name": "若被测系统部署在已通过密评的 IDC 机房中，则可复用 IDC 机房密评报告中“物理和环境安全”层面的相关测评结论。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11537,
+        "mark": "Q11537",
+        "name": "关于设备和计算安全层面测评对象选取粒度的说法，以下正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误。FAQ3 15，针对通用服务器和堡垒机，以“具有相同硬件、软件配置的设备”为粒度确定测评对象。\n选项B正确。FAQ3 15，针对通用服务器和堡垒机，以“具有相同硬件、软件配置的设备”为粒度确定测评对象。\n选项C正确。FAQ3 15，针对整机类密码产品（如IPSec VPN网关、SSL VPN网关、安全认证网关、数据密码机、服务器密码机、签名验签服务器、时间戳服务器、云服务器密码机等）、系统类密码产品（如动态令牌认证系统、证书认证系统、证书认证密钥管理系统等），以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。\n选项D正确。FAQ3 18，对于系统类密码产品，其软件部分所在服务器和所含整机类密码产品应分别作为设备和计算安全层面的测评对象，并单独实施测评。",
+        "options": "A: 对于通用服务器，应以单台服务器为粒度确定测评对象。\nB: 对于堡垒机，应以“具有相同硬件软件配置的设备”为粒度确定测评对象。\nC: 对于IPSec VPN网关，应以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。\nD: 对于系统类密码产品，其软件部分所在服务器和所含整机类密码产品应分别作为测评对象。",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39771,
+            "name": "对于通用服务器，应以单台服务器为粒度确定测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39772,
+            "name": "对于堡垒机，应以“具有相同硬件软件配置的设备”为粒度确定测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39773,
+            "name": "对于IPSec VPN网关，应以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39774,
+            "name": "对于系统类密码产品，其软件部分所在服务器和所含整机类密码产品应分别作为测评对象。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11538,
+        "mark": "Q11538",
+        "name": "以下关于应用和数据安全层面测评对象的说法，正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误。FAQ3 19.1指出，应用和数据安全层面的测评对象应包含关键业务应用，具体参考通过评估的密码应用方案设定的范围确定。如无密码应用方案，应根据网络安全等级保护定级报告描述的范围确定。\n选项B正确。FAQ3 19.1指出，关键业务应用中的关键数据包括但不限于以下数据：鉴别数据、重要业务数据、重要审计数据、个人敏感信息以及法律法规规定的其他重要数据类型。\n选项C错误。FAQ3 19.4指出，备份数据作为生产数据的副本，其密码应用需求与生产数据一致。在测评时，应分别核查原始生产数据和备份数据的密码应用需求是否得到满足。\n选项D正确。FAQ3 19.2指出，密码管理平台是对若干台密码设备的统一调度管理平台，在对云平台密码资源池里的密码设备进行运维管理的同时，建立统一的密码服务接口，面向云平台上的所有应用系统提供密码接口服务，业务逻辑复杂，是云上系统实现密码应用的重要支撑，故应将其作为应用和数据安全层面一个管理类应用系统进行测评。",
+        "options": "A: 应用和数据安全层面的测评对象应包含所有业务应用。\nB: 关键业务应用中的关键数据包括但不限于鉴别数据重要业务数据重要审计数据个人敏感信息以及法律法规规定的其他重要数据类型。\nC: 若信息系统使用了第三方提供的数据异地备份服务，则无需对备份数据进行测评。\nD: 云平台密码资源池的密码管理平台应作为应用和数据安全层面的测评对象。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39775,
+            "name": "应用和数据安全层面的测评对象应包含所有业务应用。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39776,
+            "name": "关键业务应用中的关键数据包括但不限于鉴别数据重要业务数据重要审计数据个人敏感信息以及法律法规规定的其他重要数据类型。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39777,
+            "name": "若信息系统使用了第三方提供的数据异地备份服务，则无需对备份数据进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39778,
+            "name": "云平台密码资源池的密码管理平台应作为应用和数据安全层面的测评对象。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11539,
+        "mark": "Q11539",
+        "name": "以下关于重要数据机密性完整性保护的说法，正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误。FAQ3 21.1指出，仅使用 SM3 算法实现数据存储完整性功能，在安全机制方面存在缺陷。入侵者可在篡改数据后，重新进行 SM3 杂凑运算并覆盖原先的杂凑值。因此，应判定为不符合。\n选项B正确。FAQ3 21.1建议使用合规的密码产品通过HMAC-SM3、基于SM4的MAC（参考GB/T15852.1-2020）或数字签名的方式实现数据存储的完整性。\n选项C错误。FAQ3 21.2指出，不推荐在密码应用中使用 ECB 模式，并且在测评时应告知对方安全风险；若有明显安全风险，应进一步敦促其改正以免影响风险判定结果。但在测评判定时，按照目前测评的现行准则，可判定为符合。\n选项D正确。FAQ3 21.2指出，分组密码的 ECB 模式，因其特殊的工作流程，无法隐蔽数据模式（如使用同一个密钥会导致相同的明文分组产生相同的密文分组），也不能抵抗对分组的重放、嵌入、删除等攻击。",
+        "options": "A: 仅使用 SM3 算法可以实现数据存储完整性保护。\nB: 重要数据存储完整性保护可以使用 HMAC-SM3 算法实现。\nC: SM4-ECB 算法不推荐在密码应用中使用，测评时应判定为“不符合”。\nD: 分组密码的 ECB 模式无法隐蔽数据模式，也不能抵抗对分组的重放嵌入删除等攻击。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39779,
+            "name": "仅使用 SM3 算法可以实现数据存储完整性保护。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39780,
+            "name": "重要数据存储完整性保护可以使用 HMAC-SM3 算法实现。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39781,
+            "name": "SM4-ECB 算法不推荐在密码应用中使用，测评时应判定为“不符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39782,
+            "name": "分组密码的 ECB 模式无法隐蔽数据模式，也不能抵抗对分组的重放嵌入删除等攻击。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11540,
+        "mark": "Q11540",
+        "name": "关于云平台和云上应用的测评，以下说法正确的有？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误。FAQ3 34.1指出，云上应用测评则与一般信息系统测评略有不同，其部分测评结论依赖于云平台测评的结果。\n选项B错误。FAQ3 34.1指出，即使云平台已经通过密评，云上应用仍需进行测评，测评过程中，需要根据云平台测评结论中的“云平台支撑能力说明”给定相应的测评结果。\n选项C正确。FAQ3 34.1指出，云上应用密评时，应重点关注应用本身在各个安全层面的密码应用情况。\n选项D正确。FAQ3 34.1指出，云平台未通过密评（没有开展密评，或未获得“符合”或”基本符合”的结论）；此时，在对云上应用测评时，仍需要对云平台相关的密码应用进行（重新）测评。",
+        "options": "A: 云上应用的测评结论完全依赖于云平台的测评结果。\nB: 若云平台的测评结论为“符合”，则云上应用无需进行测评。\nC: 云上应用的测评应重点关注应用本身在各个安全层面的密码应用情况。\nD: 若云平台未进行测评，则云上应用无法进行测评。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39783,
+            "name": "云上应用的测评结论完全依赖于云平台的测评结果。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39784,
+            "name": "若云平台的测评结论为“符合”，则云上应用无需进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39785,
+            "name": "云上应用的测评应重点关注应用本身在各个安全层面的密码应用情况。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39786,
+            "name": "若云平台未进行测评，则云上应用无法进行测评。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11541,
+        "mark": "Q11541",
+        "name": "以下关于具有认证证书的商用密码产品对应的模块等级的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 3，自2020年7月1日起，已发放的《商用密码产品型号证书》自动失效，换发的认证证书上一律没有标注密码模块安全等级。\nB. 正确。 根据FAQ3 3，对于换证的密码产品，需要密码厂商进一步提供换证前的商用密码产品型号证书，如果商用密码产品型号证书中标注了其符合的密码模块等级，则按此等级进行判定。\nC. 错误。根据FAQ3 3，市场监管总局和国家密码管理局发布的《商用密码产品认证目录》明确规定了密码模块标准适用的密码产品种类，其他种类产品（如安全芯片，密码系统类产品等）则不依据密码模块标准进行检测和认证。\nD. 正确。 根据FAQ3 3，对于换证的密码产品，如果商用密码产品型号证书中未标注其符合的密码模块等级，则按“密码产品符合一级密码模块”进行判定。",
+        "options": "A: 所有商用密码产品认证证书上都会标注密码模块安全等级。\nB: 对于换证的密码产品，如果商用密码产品型号证书中标注了其符合的密码模块等级，则按此等级进行判定。\nC: 对于新发认证证书的密码产品，所有产品都依据密码模块标准进行检测和认证。\nD: 对于换证的密码产品，如果商用密码产品型号证书中未标注其符合的密码模块等级，则按“密码产品符合一级密码模块”进行判定。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39787,
+            "name": "所有商用密码产品认证证书上都会标注密码模块安全等级。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39788,
+            "name": "对于换证的密码产品，如果商用密码产品型号证书中标注了其符合的密码模块等级，则按此等级进行判定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39789,
+            "name": "对于新发认证证书的密码产品，所有产品都依据密码模块标准进行检测和认证。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39790,
+            "name": "对于换证的密码产品，如果商用密码产品型号证书中未标注其符合的密码模块等级，则按“密码产品符合一级密码模块”进行判定。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11542,
+        "mark": "Q11542",
+        "name": "以下关于经认证合格的密码产品“密钥管理安全性”测评的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 错误。根据FAQ3 4.4，信息系统采用经认证合格的密码产品仅仅是密钥管理安全性判定为“符合”的必要条件，还应当对其他内容进行核查。\nB. 正确。 根据FAQ3 4.4，信息系统采用经认证合格的密码产品“密钥管理安全性”判定为“符合”的必要条件之一是该密码产品的安全级别是否满足 GB/T 39786 相应等级的要求。\nC. 错误。根据FAQ3 4.4，当密码产品产生的密钥在该密码产品外部进行管理时，是否进行了相应保护，如密钥在外部数据库中存储/备份/归档时是否进行了机密性和完整性保护，也是判定“密钥管理安全性”的依据之一。\nD. 错误。根据FAQ3 4.4，该密码产品是否按照产品配套的安全策略文档进行部署和使用，信息系统的密钥管理制度是否能够保证该密码产品被正确地部署和使用等，也是判定“密钥管理安全性”的依据之一。",
+        "options": "A: 信息系统采用经认证合格的密码产品可以直接判定“密钥管理安全性”为“符合”。\nB: 密码产品的安全级别是否满足 GB/T 39786 相应等级的要求是判定“密钥管理安全性”为“符合”的必要条件。\nC: 当密码产品产生的密钥在该密码产品外部进行管理时，不需要进行相应保护。\nD: 该密码产品是否按照产品配套的安全策略文档进行部署和使用不需要考虑。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39791,
+            "name": "信息系统采用经认证合格的密码产品可以直接判定“密钥管理安全性”为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39792,
+            "name": "密码产品的安全级别是否满足 GB/T 39786 相应等级的要求是判定“密钥管理安全性”为“符合”的必要条件。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39793,
+            "name": "当密码产品产生的密钥在该密码产品外部进行管理时，不需要进行相应保护。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39794,
+            "name": "该密码产品是否按照产品配套的安全策略文档进行部署和使用不需要考虑。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11543,
+        "mark": "Q11543",
+        "name": "以下关于分期规划改造的信息系统的密码应用安全性评估的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 错误。根据FAQ3 7，对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展系统密评并给出评估结论。\nB. 正确。 根据FAQ3 7，对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展系统密评并给出评估结论。\nC. 错误。根据FAQ3 26，对于分期进行密码保障系统建设的情况，投入运行时间原则上按照第一期建设完成后的上线时间进行确定。",
+        "options": "A: 对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应只针对已完成改造的部分进行测评。\nB: 对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展系统密评并给出评估结论。\nC: 对于分期进行密码保障系统建设的情况，投入运行时间应以最后一期改造完成后的上线时间进行确定。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39795,
+            "name": "对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应只针对已完成改造的部分进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39796,
+            "name": "对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展系统密评并给出评估结论。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39797,
+            "name": "对于分期进行密码保障系统建设的情况，投入运行时间应以最后一期改造完成后的上线时间进行确定。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11544,
+        "mark": "Q11544",
+        "name": "以下关于已有通过评估的密码应用方案，在实际密评时的注意事项的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 8，在实际开展系统密评工作时，可参考通过评估的密码应用方案等文件了解系统业务和密码应用情况。\nB. 错误。根据FAQ3 8，如果在测评时发现实际建设情况与密码应用方案不一致，则应按实际测评时掌握的信息为准得出测评结果。\nC. 正确。 根据FAQ3 8，如果在测评时发现实际建设情况与密码应用方案不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料。\nD. 正确。 根据FAQ3 8，如果在测评时发现实际建设情况与密码应用方案不一致，则应按实际测评时掌握的信息为准得出测评结果。",
+        "options": "A: 密码应用方案评估是在信息系统规划阶段进行的，因此在系统密评阶段不需要参考密码应用方案。\nB: 如果在测评时发现实际建设情况与密码应用方案不一致，则以密码应用方案为准得出测评结果。\nC: 如果在测评时发现实际建设情况与密码应用方案不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料。\nD: 如果在测评时发现实际建设情况与密码应用方案不一致，则应按实际测评时掌握的信息为准得出测评结果。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39798,
+            "name": "密码应用方案评估是在信息系统规划阶段进行的，因此在系统密评阶段不需要参考密码应用方案。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39799,
+            "name": "如果在测评时发现实际建设情况与密码应用方案不一致，则以密码应用方案为准得出测评结果。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39800,
+            "name": "如果在测评时发现实际建设情况与密码应用方案不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39801,
+            "name": "如果在测评时发现实际建设情况与密码应用方案不一致，则应按实际测评时掌握的信息为准得出测评结果。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11545,
+        "mark": "Q11545",
+        "name": "以下关于缺少密码应用方案的合规性判定的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 错误。根据FAQ3 25，对于已建信息系统，其密码应用方案并不追溯到系统最初规划时的方案。\nB. 正确。根据FAQ3 25，对于已建信息系统，其密码应用方案并不追溯到系统最初规划时的方案，该信息系统根据相关标准、密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。\nC. 错误。根据FAQ3 25，对于新建信息系统，除依据 GM/T 0115 进行符合性判定外，还应按照《信息系统密码应用高风险判定指引》进行风险评价。",
+        "options": "A: 所有已建信息系统都必须有系统最初规划时的密码应用方案。\nB: 已建信息系统根据相关标准密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。\nC: 新建信息系统只需要依据 GM/T 0115 进行符合性判定，不需要进行风险评价。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39802,
+            "name": "所有已建信息系统都必须有系统最初规划时的密码应用方案。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39803,
+            "name": "已建信息系统根据相关标准密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39804,
+            "name": "新建信息系统只需要依据 GM/T 0115 进行符合性判定，不需要进行风险评价。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11546,
+        "mark": "Q11546",
+        "name": "以下关于投入运行前未进行密码应用安全性评估的合规性判定的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。 根据FAQ3 26，2020 年 1 月 1 日之前投入运行的信息系统：密评时该项可判定为“不适用”。\nB. 正确。 根据FAQ3 26，2020 年 1 月 1 日之后投入运行的信息系统：如果其建设完成后未进行投入运行前的密码应用安全性评估，则密评时该项判定为“不符合”。\nC. 错误。根据FAQ3 26，对于分期进行密码保障系统建设的情况，投入运行时间原则上按照第一期建设完成后的上线时间进行确定。\nD. 正确。 根据FAQ3 26，信息系统后期依据通过评估的密码应用方案进行了密码应用改造，在重新投入运行前进行了密码应用安全性评估且评估结论为“符合”或“基本符合”，此时投入运行时间可按照密码应用改造后重新上线的时间进行确定，该项可判定为“符合”。",
+        "options": "A: 2020年1月1日之前投入运行的信息系统，密评时“投入运行前进行密码应用安全性评估”测评项可判定为“不适用”。\nB: 2020年1月1日之后投入运行的信息系统，如果其建设完成后未进行投入运行前的密码应用安全性评估，则密评时该项判定为“不符合”。\nC: 对于分期进行密码保障系统建设的情况，投入运行时间一律按照最后一期改造完成后的上线时间进行确定。\nD: 信息系统后期依据通过评估的密码应用方案进行了密码应用改造，在重新投入运行前进行了密码应用安全性评估且评估结论为“符合”或“基本符合”，则该项可判定为“符合”。",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39805,
+            "name": "2020年1月1日之前投入运行的信息系统，密评时“投入运行前进行密码应用安全性评估”测评项可判定为“不适用”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39806,
+            "name": "2020年1月1日之后投入运行的信息系统，如果其建设完成后未进行投入运行前的密码应用安全性评估，则密评时该项判定为“不符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39807,
+            "name": "对于分期进行密码保障系统建设的情况，投入运行时间一律按照最后一期改造完成后的上线时间进行确定。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39808,
+            "name": "信息系统后期依据通过评估的密码应用方案进行了密码应用改造，在重新投入运行前进行了密码应用安全性评估且评估结论为“符合”或“基本符合”，则该项可判定为“符合”。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11547,
+        "mark": "Q11547",
+        "name": "以下关于信息系统密码应用成熟度极低情况下的密码应用管理测评的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 错误。根据FAQ3 27，针对密码应用成熟度很低的情况，在密评时仍需将 GM/T 0115-2021 中管理制度、人员管理、建设运行和应急处置四个方面纳入测评内容。\nB. 正确。 根据FAQ3 27，针对密码应用成熟度很低的情况 ，在密评时仍需将 GM/T 0115-2021 中管理制度、人员管理、建设运行和应急处置四个方面纳入测评内容。\nC. 错误。根据FAQ3 27，如果在被测信息系统基本无密码应用情况下已制定了密码相关制度和操作规程等内容，在系统密码应用建设完成后，需重点关注密码相关制度和操作规程等文件的适用性情况，核实是否与系统实际情况相符。",
+        "options": "A: 对于密码应用成熟度极差的存量信息系统，密码应用管理方面不需要进行测评。\nB: 即使信息系统未部署任何密码产品，也需要将 GM/T 0115-2021 中管理制度人员管理建设运行和应急处置四个方面纳入测评内容。\nC: 如果被测信息系统基本无密码应用情况下已制定了密码相关制度和操作规程等内容，在系统密码应用建设完成后，不需要关注密码相关制度和操作规程等文件的适用性情况。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39809,
+            "name": "对于密码应用成熟度极差的存量信息系统，密码应用管理方面不需要进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39810,
+            "name": "即使信息系统未部署任何密码产品，也需要将 GM/T 0115-2021 中管理制度人员管理建设运行和应急处置四个方面纳入测评内容。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39811,
+            "name": "如果被测信息系统基本无密码应用情况下已制定了密码相关制度和操作规程等内容，在系统密码应用建设完成后，不需要关注密码相关制度和操作规程等文件的适用性情况。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11548,
+        "mark": "Q11548",
+        "name": "以下关于《量化评估规则（2023 版）》中密码使用有效性 D 项判定的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 正确。根据FAQ3 28， 当密码技术为满足信息系统安全需求提供了机密性、完整性、真实性 和/或不可否认性的保护时被正确、有效使用，则“密码使用有效性 D”可判定为符合。\nB. 错误。根据FAQ3 28，在具体量化时，还应进一步考虑密码算法的安全强度，不同安全强度的密码算法在量化评估分值上会有所不同。\nC. 错误。根据FAQ3 28，安全强度越高的算法，在量化评估中得分越高。",
+        "options": "A: 当密码技术为满足信息系统安全需求提供了机密性完整性真实性 和/或不可否认性的保护时被正确有效使用，则“密码使用有效性 D”可判定为符合。\nB: 在量化评估时，不需要考虑密码算法的安全强度。\nC: 使用安全强度小于 80 比特的密码算法，如 DESMD5SHA-1RSA-512，在量化评估时，可获得最高分。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39812,
+            "name": "当密码技术为满足信息系统安全需求提供了机密性完整性真实性 和/或不可否认性的保护时被正确有效使用，则“密码使用有效性 D”可判定为符合。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39813,
+            "name": "在量化评估时，不需要考虑密码算法的安全强度。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39814,
+            "name": "使用安全强度小于 80 比特的密码算法，如 DESMD5SHA-1RSA-512，在量化评估时，可获得最高分。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11549,
+        "mark": "Q11549",
+        "name": "以下关于有缓解措施的高风险判定的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。 根据FAQ3 29，如果被测系统使用了相应的缓解措施，并通过评估确认缓解措施有效，原则上可以酌情降低其风险等级，但还应结合被测系统的实际情况进行分析，确认缓解措施能够有效抵御相关威胁，否则仍然维持其风险等级不变。\nB. 错误。根据FAQ3 29，如果因缓解措施导致风险等级发生改变，将可能造成测评结论发生改变，但测评分数仍保持不变。\nC. 错误。根据29，网络安全等级保护第三级以下系统，在进行密评时，并非不涉及高风险。\nD. 正确。 根据FAQ3 29，根据《中华人民共和国密码法》《贯彻落实网络安全等级保护制度和关键信息基础设施安全保护制度的指导意见》及其他相关政策要求，本着重点保护重要系统的原则，《信息系统密码应用高风险判定指引》将大部分高风险项调整为适用于第三级以上的系统。",
+        "options": "A: 如果被测系统使用了缓解措施，并通过评估确认缓解措施有效，原则上可以酌情降低其风险等级。\nB: 如果被测系统使用了缓解措施，并通过评估确认缓解措施有效，则测评分数也会随之提高。\nC: 网络安全等级保护第三级以下系统，在进行密评时，不涉及高风险。\nD: 《信息系统密码应用高风险判定指引》将大部分高风险项调整为适用于第三级以上的系统。",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39815,
+            "name": "如果被测系统使用了缓解措施，并通过评估确认缓解措施有效，原则上可以酌情降低其风险等级。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39816,
+            "name": "如果被测系统使用了缓解措施，并通过评估确认缓解措施有效，则测评分数也会随之提高。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39817,
+            "name": "网络安全等级保护第三级以下系统，在进行密评时，不涉及高风险。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39818,
+            "name": "《信息系统密码应用高风险判定指引》将大部分高风险项调整为适用于第三级以上的系统。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11550,
+        "mark": "Q11550",
+        "name": "以下关于报告中对于高风险缓解措施的体现的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 正确。 根据FAQ3 30，如果测评报告问题涉及高风险判例中的问题场景，则需要在报告附录 A 中，按照实际评估结果进行填写，针对该测评项判定为不符合，但是在风险分析时针对该安全风险进行缓解措施说明。\nB. 错误。根据FAQ3 30，针对涉及高风险判例的问题场景，需要在风险分析时进行缓解措施说明。\nC. 错误。根据FAQ3 30，针对涉及高风险判例的问题场景，需要在风险分析时将风险等级进行重新评估。",
+        "options": "A: 如果测评报告问题涉及高风险判例中的问题场景，则需要在报告附录 A 中，按照实际评估结果进行填写。\nB: 针对涉及高风险判例的问题场景，不需要在风险分析时进行缓解措施说明。\nC: 针对涉及高风险判例的问题场景，风险等级不需要重新评估。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39819,
+            "name": "如果测评报告问题涉及高风险判例中的问题场景，则需要在报告附录 A 中，按照实际评估结果进行填写。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39820,
+            "name": "针对涉及高风险判例的问题场景，不需要在风险分析时进行缓解措施说明。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39821,
+            "name": "针对涉及高风险判例的问题场景，风险等级不需要重新评估。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11551,
+        "mark": "Q11551",
+        "name": "以下关于应用层身份鉴别是否可以缓解网络层身份鉴别的高风险的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 31，“网络和通信安全”和“应用和数据安全”的身份鉴别指标的测评对象不同。\nB. 正确。 根据FAQ3 31，“网络和通信安全”层面的“身份鉴别”的具体测评对象是客户端与服务器建立的通信信道中的通信实体的身份。\nC. 正确。 根据FAQ3 31，应用层身份鉴别的具体测评对象是关键业务应用的用户。\nD. 错误。根据FAQ3 31，应用层身份鉴别无法完全缓解网络层身份鉴别的高风险，但需要结合“网络和通信安全”层面的身份鉴别机制和“应用和数据安全”层面相关的工作机制，给出合适的风险等级。",
+        "options": "A: “网络和通信安全”“应用和数据安全”的身份鉴别指标的测评对象相同。\nB: “网络和通信安全”层面的“身份鉴别”的具体测评对象是客户端与服务器建立的通信信道中的通信实体的身份。\nC: 应用层身份鉴别的具体测评对象是关键业务应用的用户。\nD: 应用层身份鉴别可以完全缓解网络层身份鉴别的高风险。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39822,
+            "name": "“网络和通信安全”“应用和数据安全”的身份鉴别指标的测评对象相同。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39823,
+            "name": "“网络和通信安全”层面的“身份鉴别”的具体测评对象是客户端与服务器建立的通信信道中的通信实体的身份。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39824,
+            "name": "应用层身份鉴别的具体测评对象是关键业务应用的用户。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39825,
+            "name": "应用层身份鉴别可以完全缓解网络层身份鉴别的高风险。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11552,
+        "mark": "Q11552",
+        "name": "以下关于高风险判定指引中的“适用时”的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 错误。根据FAQ3 32，“适用时”不仅要求存在满足需求的算法或技术，还要求该算法或技术是经检测认证合规的。\nB. 错误。根据FAQ3 32，“适用时”不仅要求存在经检测认证合规的密码产品，还要求该密码产品能够满足应用场景实际需求。\nC. 正确。 根据FAQ3 32，“适用时”，是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品（即密码产品种类在《商用密码产品认证目录》中）且该密码产品能够满足应用场景实际需求，则视为“适用”。\nD. 错误。根据FAQ3 32，若密评时判定为“不适用”，则须在密评报告的风险分析环节详细论述原因。",
+        "options": "A: “适用时”是指针对相应指标的密码应用，只要存在满足应用场景实际需求的密码算法或密码技术，就视为“适用”。\nB: “适用时”是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品，就视为“适用”。\nC: “适用时”是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品且该密码产品能够满足应用场景实际需求，则视为“适用”。\nD: 若密评时判定为“不适用”，则不需要在密评报告的风险分析环节详细论述原因。",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39826,
+            "name": "“适用时”是指针对相应指标的密码应用，只要存在满足应用场景实际需求的密码算法或密码技术，就视为“适用”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39827,
+            "name": "“适用时”是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品，就视为“适用”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39828,
+            "name": "“适用时”是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品且该密码产品能够满足应用场景实际需求，则视为“适用”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39829,
+            "name": "若密评时判定为“不适用”，则不需要在密评报告的风险分析环节详细论述原因。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11553,
+        "mark": "Q11553",
+        "name": "以下关于云平台测评的责任和范围的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 33，云平台系统的密码应用分为两个层面，一是云平台系统为满足自身安全需求所采用的密码技术，二是云租户通过调用云平台提供的密码服务为自身业务应用提供密码保障。\nB. 正确。 根据FAQ3 33，针对云平台自身密码应用的测评（以下简称“云平台测评”），该部分测评的责任主体为云平台的运营者。\nC. 正确。 根据FAQ3 33，针对云上应用系统密码应用的测评（以下简称“云上应用测评”），该部分测评的责任主体为云上应用的运营者。\nD. 错误。根据FAQ3 33，云上应用系统所处的云平台的安全级别应不低于云上应用系统。",
+        "options": "A: 云平台系统的密码应用只有一个层面，即云平台系统为满足自身安全需求所采用的密码技术。\nB: 云平台测评的责任主体为云平台的运营者。\nC: 云上应用测评的责任主体为云上应用的运营者。\nD: 云上应用系统所处的云平台的安全级别必须高于云上应用系统。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39830,
+            "name": "云平台系统的密码应用只有一个层面，即云平台系统为满足自身安全需求所采用的密码技术。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39831,
+            "name": "云平台测评的责任主体为云平台的运营者。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39832,
+            "name": "云上应用测评的责任主体为云上应用的运营者。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39833,
+            "name": "云上应用系统所处的云平台的安全级别必须高于云上应用系统。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11554,
+        "mark": "Q11554",
+        "name": "以下关于云平台和云上应用的测评方式和测评结论复用方式的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 错误。根据FAQ3 34.1，云平台测评除了从物理和环境、网络和通信、设备和计算、应用和数据四个技术层面的密码应用进行测评外，还要兼顾云平台的服务模式，即要分别对云平台支持的每类服务模式（IaaS、PaaS、SaaS）进行密码应用测评。\nB. 正确。 根据FAQ3 34.1，云上应用被完全评估的支撑能力所支撑：此时，云上应用测评对象的测评结论完全被云平台对应对象的测评结论覆盖；如果云平台已经通过密评（即获得“符合”或“基本符合”的结论）且安全等级不低于云上应用，则在云上应用测评时可以复用相关测评对象的测评结论（条件允许时，还应在实际测评时对测评结论加以核实、确认）。\nC. 错误。根据FAQ3 34.1，云上应用被部分评估的支撑能力所支撑时，云上应用测评对象的测评结论需要结合“云平台支撑能力说明”对测评对象进行充分测评并给定结果。\nD. 错误。根据FAQ3 34.1，云上应用系统调用了非云平台提供的支撑能力时，需要进行单独测评；但是要注意该支撑能力与云平台、云上应用进行整合时是否安全，避免可能存在的安全风险。",
+        "options": "A: 云平台测评不需要关注云平台支持的每类服务模式（IaaSPaaSSaaS）进行密码应用测评。\nB: 云上应用被完全评估的支撑能力所支撑时，在云上应用测评时可以复用云平台对应对象的测评结论。\nC: 云上应用被部分评估的支撑能力所支撑时，在云上应用测评时可以完全复用云平台对应对象的测评结论。\nD: 云上应用系统调用了非云平台提供的支撑能力时，在云上应用测评时不需要关注该支撑能力与云平台云上应用进行整合时是否安全。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39834,
+            "name": "云平台测评不需要关注云平台支持的每类服务模式（IaaSPaaSSaaS）进行密码应用测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39835,
+            "name": "云上应用被完全评估的支撑能力所支撑时，在云上应用测评时可以复用云平台对应对象的测评结论。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39836,
+            "name": "云上应用被部分评估的支撑能力所支撑时，在云上应用测评时可以完全复用云平台对应对象的测评结论。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39837,
+            "name": "云上应用系统调用了非云平台提供的支撑能力时，在云上应用测评时不需要关注该支撑能力与云平台云上应用进行整合时是否安全。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11555,
+        "mark": "Q11555",
+        "name": "以下关于面向公众等网站的测评的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 35，面向公众、信息可公开的信息系统，管理员的身份鉴别、传输通道安全等显然需要与一般信息系统一样，遵循相应的测评指标进行测评。\nB. 错误。根据FAQ3 35，对于公众用户而言，仍需要对网站进行身份鉴别（比如防止钓鱼网站）。\nC. 正确。根据FAQ3 35，对于公众用户而言，仍需要对网站进行身份鉴别（比如防止钓鱼网站），并对其内容的完整性进行保护。\nD. 正确。根据FAQ3 35，对于公众用户而言，仍需要对网站进行身份鉴别（比如防止钓鱼网站），并对其内容的完整性进行保护；一般情况下还需要对用户访问网站产生的隐私数据（如访问情况、隐私行为等）进行保护。",
+        "options": "A: 面向公众信息可公开的信息系统，管理员的身份鉴别传输通道安全等不需要进行测评。\nB: 对于公众用户而言，不需要对网站进行身份鉴别。\nC: 对于公众用户而言，需要对其内容的完整性进行保护。\nD: 对于公众用户而言，一般情况下还需要对用户访问网站产生的隐私数据（如访问情况隐私行为等）进行保护。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39838,
+            "name": "面向公众信息可公开的信息系统，管理员的身份鉴别传输通道安全等不需要进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39839,
+            "name": "对于公众用户而言，不需要对网站进行身份鉴别。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39840,
+            "name": "对于公众用户而言，需要对其内容的完整性进行保护。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39841,
+            "name": "对于公众用户而言，一般情况下还需要对用户访问网站产生的隐私数据（如访问情况隐私行为等）进行保护。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11556,
+        "mark": "Q11556",
+        "name": "在判定经认证合格的密码产品的合规性时，以下说法哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 4.1，如无特殊情况和安全风险，密码产品的采购合同签订时间如果在商用密码产品认证证书的有效期内，则可判定为产品合规。\nB. 错误。根据FAQ3 4.2，除了采购合同签订时间外，还需要确认实际部署的密码产品与送检产品密码边界的一致性，以及实际部署的密码产品实现的密码功能与送检产品密码功能的一致性等。\nC. 正确。根据FAQ3 4.1，在测评过程中，如果密评人员发现密码产品依据的相关密码标准已经失效或更新，则有义务告知信息系统单位相关情况，并建议其选用依据最新标准的密码产品。\nD. 错误。根据FAQ3 4.2，对于客户端与服务端共同作用实现密码技术应用的密码产品，需要确认商用密码产品认证证书中的内容是否包括客户端和服务端，确认被测系统中部署的密码产品与送检产品密码边界的一致性，以及确认被测系统中部署的密码产品实现的密码功能与送检产品密码功能的一致性等。",
+        "options": "A: 密码产品的采购合同签订时间如果在商用密码产品认证证书的有效期内，则可判定为产品合规。\nB: 只要密码产品的采购合同签订时间在商用密码产品认证证书的有效期内，则可判定为产品合规，不需要考虑其他因素。\nC: 在测评过程中，如果密评人员发现密码产品依据的相关密码标准已经失效或更新，则有义务告知信息系统单位相关情况，并建议其选用依据最新标准的密码产品。\nD: 对于客户端与服务端共同作用实现密码技术应用的密码产品，只要服务端密码产品合规即可。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39842,
+            "name": "密码产品的采购合同签订时间如果在商用密码产品认证证书的有效期内，则可判定为产品合规。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39843,
+            "name": "只要密码产品的采购合同签订时间在商用密码产品认证证书的有效期内，则可判定为产品合规，不需要考虑其他因素。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39844,
+            "name": "在测评过程中，如果密评人员发现密码产品依据的相关密码标准已经失效或更新，则有义务告知信息系统单位相关情况，并建议其选用依据最新标准的密码产品。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39845,
+            "name": "对于客户端与服务端共同作用实现密码技术应用的密码产品，只要服务端密码产品合规即可。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11557,
+        "mark": "Q11557",
+        "name": "在密评时，如何判定签名验签服务器实现加解密功能的合规性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 4.3，签名验签服务器在产品检测时，依据 GM/T 0029《签名验签服务器技术规范》和 GM/T 0028《密码模块安全技术要求》进行检测，除了检测签名验签服务器的签名验签功能外，也检测各算法的加解密功能、性能。\nB. 正确。根据FAQ3 4.3，签名验签服务器在产品检测时，依据 GM/T 0029《签名验签服务器技术规范》和 GM/T 0028《密码模块安全技术要求》进行检测，除了检测签名验签服务器的签名验签功能外，也检测各算法的加解密功能、性能。\nC. 正确。根据FAQ3 4.3，只要认证产品安全等级符合要求且实际测评时确认了和送检产品密码功能的一致性，则使用签名验签服务器进行加解密密码应用时可以把签名验签服务器视为合规的密码产品。\nD. 错误。根据FAQ3 4.3，只要认证产品安全等级符合要求且实际测评时确认了和送检产品密码功能的一致性，则使用签名验签服务器进行加解密密码应用时可以把签名验签服务器视为合规的密码产品。",
+        "options": "A: 签名验签服务器只能用于签名验签功能，不能用于加解密功能，因此应判定为不符合。\nB: 签名验签服务器在产品检测时，依据 GM/T 0029《签名验签服务器技术规范》和 GM/T 0028《密码模块安全技术要求》进行检测，除了检测签名验签服务器的签名验签功能外，也检测各算法的加解密功能性能，因此可以使用签名验签服务器进行加解密密码应用。\nC: 使用签名验签服务器进行加解密密码应用时，只要认证产品安全等级符合要求，则可判定为合规。\nD: 使用签名验签服务器进行加解密密码应用时，即使认证产品安全等级符合要求，也需要判定为不符合。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39846,
+            "name": "签名验签服务器只能用于签名验签功能，不能用于加解密功能，因此应判定为不符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39847,
+            "name": "签名验签服务器在产品检测时，依据 GM/T 0029《签名验签服务器技术规范》和 GM/T 0028《密码模块安全技术要求》进行检测，除了检测签名验签服务器的签名验签功能外，也检测各算法的加解密功能性能，因此可以使用签名验签服务器进行加解密密码应用。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39848,
+            "name": "使用签名验签服务器进行加解密密码应用时，只要认证产品安全等级符合要求，则可判定为合规。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39849,
+            "name": "使用签名验签服务器进行加解密密码应用时，即使认证产品安全等级符合要求，也需要判定为不符合。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11558,
+        "mark": "Q11558",
+        "name": "以下关于通过代码实现数据机密性完整性保护的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 5，对于自研软件实现数据机密性 和完整性保护且无法提供任何安全性证明的情况，由于无法判断其密码模 块安全等级，而且其采用的密码算法或技术实现安全性以及软实现带来的 密钥管理安全性均无法保证，因此判定为“不符合”。\nB. 错误。根据FAQ3 5，对于自研软件实现数据机密性 和完整性保护且无法提供任何安全性证明的情况，由于无法判断其密码模 块安全等级，而且其采用的密码算法或技术实现安全性以及软实现带来的 密钥管理安全性均无法保证，因此判定为“不符合”。\nC. 正确。根据FAQ3 5，对于使用第三方开源密码库实现数据机密性和完整性保护的情况，如果第三方开源密码库是 经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可以考虑根据实际核查结果酌情判定为“部分符合”，并给予相应分数。\nD. 错误。根据FAQ3 5，对于使用第三方开源密码库实现数据机密性和完整性保护的情况，如果第三方开源密码库是 经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可 以考虑根据实际核查结果酌情判定为“部分符合”，并给予相应分数。",
+        "options": "A: 未使用密码产品，通过开源或自行开发的代码以软件实现密码算法的方式进行数据机密性完整性保护，判定为“不符合”。\nB: 未使用密码产品，通过开源或自行开发的代码以软件实现密码算法的方式进行数据机密性完整性保护，判定为“部分符合”。\nC: 使用第三方开源密码库实现数据机密性和完整性保护，如果第三方开源密码库是经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可以考虑根据实际核查结果酌情判定为“部分符合”，并给予相应分数。\nD: 使用第三方开源密码库实现数据机密性和完整性保护，即使第三方开源密码库是经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，也应判定为“不符合”。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39850,
+            "name": "未使用密码产品，通过开源或自行开发的代码以软件实现密码算法的方式进行数据机密性完整性保护，判定为“不符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39851,
+            "name": "未使用密码产品，通过开源或自行开发的代码以软件实现密码算法的方式进行数据机密性完整性保护，判定为“部分符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39852,
+            "name": "使用第三方开源密码库实现数据机密性和完整性保护，如果第三方开源密码库是经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可以考虑根据实际核查结果酌情判定为“部分符合”，并给予相应分数。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39853,
+            "name": "使用第三方开源密码库实现数据机密性和完整性保护，即使第三方开源密码库是经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，也应判定为“不符合”。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11559,
+        "mark": "Q11559",
+        "name": "以下关于组合密码算法的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 6，当加密算法组合使用时，只要某一层加密算法安全强度足够，且组合算法不使用同一密钥，那么被保护数据就是安全的（其他弱算法的运算可类似看成“未对明文做安全保护”）。\nB. 错误。根据FAQ3 6，当加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。\nC. 正确。根据FAQ3 6，当加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。\nD. 错误。根据FAQ3 6，说法过于绝对，无法直接判定，应当具体情况具体分析。",
+        "options": "A: 加密算法组合使用时，只要某一层加密算法安全强度足够，且组合算法不使用同一密钥，那么被保护数据就是安全的。\nB: 加密算法组合使用时，量化评估和风险判定结果均依据安全强度较低的算法而定。\nC: 加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。\nD: 加密算法组合使用时，不应判定为不符合。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39854,
+            "name": "加密算法组合使用时，只要某一层加密算法安全强度足够，且组合算法不使用同一密钥，那么被保护数据就是安全的。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39855,
+            "name": "加密算法组合使用时，量化评估和风险判定结果均依据安全强度较低的算法而定。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39856,
+            "name": "加密算法组合使用时，量化评估和风险判定结果均依据安全强度较高的算法而定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39857,
+            "name": "加密算法组合使用时，不应判定为不符合。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11560,
+        "mark": "Q11560",
+        "name": "在进行信息系统密评时发现，被测信息系统有通过评估的密码应用方案，且方案中明确了该系统是分期做密码改造。例如，由于经费原因，应用和数据安全层面的身份鉴别指标不做改造但给出了合理的风险缓解措施，且明确在二期建设中进行改造并给出改造的密码应用解决方案。在被测系统按照密码应用方案一期建设要求完成建设后，开展密评。以下说法哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 7，对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展系统密评并给出评估结论，即测评指标和测评对象的选取范围与该系统是否进行分期密码改造无关。\nB. 正确。根据FAQ3 7，对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展系统密评并给出评估结论，即测评指标和测评对象的选取范围与该系统是否进行分期密码改造无关。\nC. 正确。根据FAQ3 7，如果在测评时发现实际建设情况与密码应用方案不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料，但同时应按实际测评时掌握的信息为准，并以实际情况得出测评结果。",
+        "options": "A: 在信息系统按密码应用方案完成一期建设后开展密评时，测评范围应仅限于一期建设内容。\nB: 在信息系统按密码应用方案完成一期建设后开展密评时，测评范围应与该系统是否进行分期密码改造无关。\nC: 即使密码应用方案已经通过评估，在密评时发现实际情况不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料，但同时应按实际测评时掌握的信息为准，并以实际情况得出测评结果。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39858,
+            "name": "在信息系统按密码应用方案完成一期建设后开展密评时，测评范围应仅限于一期建设内容。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39859,
+            "name": "在信息系统按密码应用方案完成一期建设后开展密评时，测评范围应与该系统是否进行分期密码改造无关。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39860,
+            "name": "即使密码应用方案已经通过评估，在密评时发现实际情况不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料，但同时应按实际测评时掌握的信息为准，并以实际情况得出测评结果。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11561,
+        "mark": "Q11561",
+        "name": "以下关于确定物理和环境安全层面的测评对象的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 9.1，物理和环境安全层面的测评对象为被测信息系统所在的物理机房，具体为物理机房的电子门禁系统和视频监控系统。\nB. 错误。根据FAQ3 9.1，针对被测信息系统部署在被测系统单位管辖范围之外的情况，物理和环境安全层面仍然适用，即需要针对该安全层面进行测评。\nC. 正确。根据FAQ3 9.1，如果被测信息系统所在的物理机房采用多区域部署或被测信息系统重要资产分布在不同的物理机房中，那么针对该信息系统涉及的所有物理机房均应作为测评对象进行测评，密评人员需现场取证。\nD. 错误。根据FAQ3 9.1，如果被测信息系统所在的IDC机房、运营商机房或云服务提供商机房等未经历过商用密码应用安全性评估或经历过的相应系统评估结果为“不符合”，则密评人员需现场取证；对于条件不允许的情况，可以通过系统建设方或租赁方要求IDC机房或云服务提供商机房等的运维方提供相关说明文件和证据以支撑测评结论。",
+        "options": "A: 物理和环境安全层面的测评对象为被测信息系统所在的物理机房，具体为物理机房的电子门禁系统和视频监控系统。\nB: 对于系统部署在非被测系统单位管辖范围之内的情况，物理和环境安全层面不适用。\nC: 如果被测信息系统所在的物理机房采用多区域部署或被测信息系统重要资产分布在不同的物理机房中，那么针对该信息系统涉及的所有物理机房均应作为测评对象进行测评。\nD: 如果被测信息系统所在的IDC机房运营商机房或云服务提供商机房等未经历过商用密码应用安全性评估，则密评人员无需现场取证。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39861,
+            "name": "物理和环境安全层面的测评对象为被测信息系统所在的物理机房，具体为物理机房的电子门禁系统和视频监控系统。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39862,
+            "name": "对于系统部署在非被测系统单位管辖范围之内的情况，物理和环境安全层面不适用。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39863,
+            "name": "如果被测信息系统所在的物理机房采用多区域部署或被测信息系统重要资产分布在不同的物理机房中，那么针对该信息系统涉及的所有物理机房均应作为测评对象进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39864,
+            "name": "如果被测信息系统所在的IDC机房运营商机房或云服务提供商机房等未经历过商用密码应用安全性评估，则密评人员无需现场取证。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11562,
+        "mark": "Q11562",
+        "name": "当被测信息系统的机房采用多层门禁措施，且不同门禁采取的物理访问身份鉴别机制不一致时，以下说法哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 9.2，如果存在某个受保护对象只在最外层电子门禁系统的保护下，那么应该以最外层的电子门禁系统作为测评对象。\nB. 正确。根据FAQ3 9.2，如果信息系统所有的受保护对象都在多层门禁的保护范围之内，则可在多层门禁系统中选择密码应用最合规、正确、有效的进行测评，但要注意多层门禁之间的物理区域存在非授权人员访问情形。\nC. 正确。根据FAQ3 9.2，如果受保护对象在多个电子门禁系统的保护下，那么所有提供保护的电子门禁系统都需要测评。",
+        "options": "A: 如果存在某个受保护对象只在最外层电子门禁系统的保护下，那么应该以最外层的电子门禁系统作为测评对象。\nB: 如果信息系统所有的受保护对象都在多层门禁的保护范围之内，则可在多层门禁系统中选择密码应用最合规正确有效的进行测评。\nC: 如果受保护对象在多个电子门禁系统的保护下，那么所有提供保护的电子门禁系统都需要测评。",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39865,
+            "name": "如果存在某个受保护对象只在最外层电子门禁系统的保护下，那么应该以最外层的电子门禁系统作为测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39866,
+            "name": "如果信息系统所有的受保护对象都在多层门禁的保护范围之内，则可在多层门禁系统中选择密码应用最合规正确有效的进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39867,
+            "name": "如果受保护对象在多个电子门禁系统的保护下，那么所有提供保护的电子门禁系统都需要测评。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11563,
+        "mark": "Q11563",
+        "name": "以下关于电子门禁记录数据存储完整性测评的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 错误。根据FAQ3 10，对门禁系统进行密评实施时，按照密评相关标准，需要相关密码厂商提供门禁系统进出记录数据存储完整性保护的相关证据，并提供实现该密码应用的密码产品检测认证合规性的证明。\nB. 正确。根据FAQ3 10，对门禁系统进行密评实施时，按照密评相关标准，需要相关密码厂商提供门禁系统进出记录数据存储完整性保护的相关证据，并提供实现该密码应用的密码产品检测认证合规性的证明。\nC. 正确。根据FAQ3 10，对门禁系统进行密评实施时，按照密评相关标准，需要相关密码厂商提供门禁系统进出记录数据存储完整性保护的相关证据，并提供实现该密码应用的密码产品检测认证合规性的证明。",
+        "options": "A: 对于符合 GM/T 0036-2014《采用非接触卡的门禁系统密码应用技术指南》标准的电子门禁系统，其门禁系统内置的进出记录数据存储的完整性保护可以直接采信产品检测结果。\nB: 对于符合 GM/T 0036-2014《采用非接触卡的门禁系统密码应用技术指南》标准的电子门禁系统，需要相关密码厂商提供门禁系统进出记录数据存储完整性保护的相关证据。\nC: 需要相关密码厂商提供实现该密码应用的密码产品检测认证合规性的证明。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39868,
+            "name": "对于符合 GM/T 0036-2014《采用非接触卡的门禁系统密码应用技术指南》标准的电子门禁系统，其门禁系统内置的进出记录数据存储的完整性保护可以直接采信产品检测结果。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39869,
+            "name": "对于符合 GM/T 0036-2014《采用非接触卡的门禁系统密码应用技术指南》标准的电子门禁系统，需要相关密码厂商提供门禁系统进出记录数据存储完整性保护的相关证据。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39870,
+            "name": "需要相关密码厂商提供实现该密码应用的密码产品检测认证合规性的证明。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11564,
+        "mark": "Q11564",
+        "name": "以下关于确定网络和通信安全层面的测评对象的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 11.1，网络和通信安全层面的测评对象主要是针对跨网络访问的通信信道，这里的跨网络访问指的是从不受保护的网络区域访问被测系统。\nB. 错误。根据FAQ3 11.1，通信主体指的是参与通信的各方，典型的如客户端与服务端；也可以是服务端与服务端，例如，IPSec VPN与IPSec VPN之间。\nC. 正确。根据FAQ3 11.1，可以从通信主体和网络类型两个方面来确定网络和通信安全层面的测评对象。\nD. 错误。根据FAQ3 11.3，这类情况下还需要确定网络边界环境及网络内部的安全性，再行决定。网络和通信安全层面的测评对象的选择，不仅仅以系统属于的网络环境是内网还是外网进行区分，应以系统所在的网络边界环境，以及网络内部通信是否安全作为网络和通信层面是否需要测评的标准。",
+        "options": "A: 网络和通信安全层面的测评对象主要是针对跨网络访问的通信信道，这里的跨网络访问指的是从不受保护的网络区域访问被测系统。\nB: 网络和通信安全层面的测评对象仅限于客户端与服务端之间的通信信道。\nC: 可以从通信主体和网络类型两个方面来确定网络和通信安全层面的测评对象。\nD: 若被测系统为独立的内网系统，且不允许跨网络边界进行远程运维，这种情况下在网络和通信安全层面可认为没有测评对象。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39871,
+            "name": "网络和通信安全层面的测评对象主要是针对跨网络访问的通信信道，这里的跨网络访问指的是从不受保护的网络区域访问被测系统。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39872,
+            "name": "网络和通信安全层面的测评对象仅限于客户端与服务端之间的通信信道。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39873,
+            "name": "可以从通信主体和网络类型两个方面来确定网络和通信安全层面的测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39874,
+            "name": "若被测系统为独立的内网系统，且不允许跨网络边界进行远程运维，这种情况下在网络和通信安全层面可认为没有测评对象。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11565,
+        "mark": "Q11565",
+        "name": "以下关于双活机房之间通信的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 11.4，因重要业务数据、重要个人信息等数据会在双活机房之间进行传输，双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进 行数据通信，均应将该通信信道作为测评对象并参照GM/T 0115《信息系 统密码应用测评要求》进行测评。\nB. 正确。根据FAQ3 11.4，对于双活机房之间的通信链路是物理传输的裸光纤的情况，若不将该通信信道作为网络和通信安全层面的测评对象，则应在密码应用方案中详 细说明该通信链路的实际情况并经自行评估或密评机构审定后按实际情 况处理。其中，通信链路的实际情况包括但不限于自建或租用情况、传输 数据的方式、传输数据的内容、链路的物理位置和节点受控情况等。\nC. 错误。根据FAQ3 11.4，因重要业务数据、重要个人信息等数据会在双活机房之间进行传输，双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进 行数据通信，均应将该通信信道作为测评对象并参照GM/T 0115《信息系 统密码应用测评要求》进行测评。",
+        "options": "A: 双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进行数据通信，均应将该通信信道作为测评对象并参照GM/T 0115《信息系统密码应用测评要求》进行测评。\nB: 对于双活机房之间的通信链路是物理传输的裸光纤的情况，若不将该通信信道作为网络和通信安全层面的测评对象，则应在密码应用方案中详细说明该通信链路的实际情况并经自行评估或密评机构审定后按实际情况处理。\nC: 对于双活机房之间的通信链路是物理传输的裸光纤的情况，可以不将该通信信道作为网络和通信安全层面的测评对象。",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39875,
+            "name": "双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进行数据通信，均应将该通信信道作为测评对象并参照GM/T 0115《信息系统密码应用测评要求》进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39876,
+            "name": "对于双活机房之间的通信链路是物理传输的裸光纤的情况，若不将该通信信道作为网络和通信安全层面的测评对象，则应在密码应用方案中详细说明该通信链路的实际情况并经自行评估或密评机构审定后按实际情况处理。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39877,
+            "name": "对于双活机房之间的通信链路是物理传输的裸光纤的情况，可以不将该通信信道作为网络和通信安全层面的测评对象。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11566,
+        "mark": "Q11566",
+        "name": "以下关于跨网络边界的系统之间的交互的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A. 正确。根据FAQ3 11.5，跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入“网络和通信安全”层面的测评对象 进行测评。\nB. 错误。根据FAQ3 11.5，跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入“网络和通信安全”层面的测评对象 进行测评。\nC. 错误。根据FAQ3 11.5，跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入“网络和通信安全”层面的测评对象 进行测评。",
+        "options": "A: 跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入“网络和通信安全”层面的测评对象进行测评。\nB: 跨网络边界的系统之间的交互所搭建的通信信道，如果通信主体不在其责任范围之内，则该通信信道不需要纳入测评范围。\nC: 如果被测系统与外部系统通过前置机建立通信信道，前置机部署在被测系统内且不归属于被测系统责任单位，此通信信道不需要纳入测评范围。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39878,
+            "name": "跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入“网络和通信安全”层面的测评对象进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39879,
+            "name": "跨网络边界的系统之间的交互所搭建的通信信道，如果通信主体不在其责任范围之内，则该通信信道不需要纳入测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39880,
+            "name": "如果被测系统与外部系统通过前置机建立通信信道，前置机部署在被测系统内且不归属于被测系统责任单位，此通信信道不需要纳入测评范围。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11567,
+        "mark": "Q11567",
+        "name": "以下关于网络和通信安全层面的身份鉴别的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 12，针对网络和通信安全层面的“单向身份鉴别”，由于考虑到客户端不需要对私钥进行密钥管理（无私钥参与密码运算的需求），因此量化评估中D、A、K最高可为D（√）、A（×）、K（√）。\nB. 错误。根据FAQ3 12，针对网络和通信安全层面的“双向身份鉴别”，由于在客户端需要进行私钥运算，如果采用的是通用浏览器，密钥管理上存在安全问题，因此D、A、K最高可为D（√）、A（×）、K（×）。\nC. 正确。根据FAQ3 12，针对网络和通信安全层面的“双向身份鉴别”，由于在客户端需要进行私钥运算，如果采用的是通用浏览器，密钥管理上存在安全问题，因此D、A、K最高可为D（√）、A（×）、K（×）。",
+        "options": "A: 采用合规的SSL VPN安全网关，安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，针对网络和通信安全层面的“单向身份鉴别”，量化评估中DAK最高可为D（√）A（×）K（√）。\nB: 采用合规的SSL VPN安全网关，安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，针对网络和通信安全层面的“双向身份鉴别”，量化评估中DAK最高可为D（√）A（×）K（√）。\nC: 采用合规的SSL VPN安全网关，安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，针对网络和通信安全层面的“双向身份鉴别”，量化评估中DAK最高可为D（√）A（×）K（×）。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39881,
+            "name": "采用合规的SSL VPN安全网关，安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，针对网络和通信安全层面的“单向身份鉴别”，量化评估中DAK最高可为D（√）A（×）K（√）。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39882,
+            "name": "采用合规的SSL VPN安全网关，安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，针对网络和通信安全层面的“双向身份鉴别”，量化评估中DAK最高可为D（√）A（×）K（√）。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39883,
+            "name": "采用合规的SSL VPN安全网关，安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，针对网络和通信安全层面的“双向身份鉴别”，量化评估中DAK最高可为D（√）A（×）K（×）。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11568,
+        "mark": "Q11568",
+        "name": "以下关于网络层安全接入认证和身份鉴别指标的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 13，“身份鉴别”指标适用于两个实体通过不可控的网络（比如互联网）进行通信之前进行的身份鉴别，比如 IPSec VPN 或者 SSL 客户端/服务器的场景。\nB. 正确。根据FAQ3 13，“安全接入认证”指标适用于设备“物理地”从外部接入信息系统的内部网络之前对设备的身份鉴别，接入后，该设备将成为信息系统内部网络的一部分。\nC. 错误。根据FAQ3 13，IPSec VPN 之间或者 SSL 客户端和服务端之间的鉴别都属于“身份鉴别”指标的测评范围。\nD. 正确。根据FAQ3 13，移动智能终端设备接入信息系统网络的场景，对于移动智能终端设备接入的认证属于“安全接入认证”指标的测评范围，该类终端设备经认证接入信息系统网络后则成为网络内的一部分。",
+        "options": "A: “身份鉴别”指标适用于两个实体通过不可控的网络进行通信之前进行的身份鉴别。\nB: “安全接入认证”指标适用于设备“物理地”从外部接入信息系统的内部网络之前对设备的身份鉴别，接入后，该设备将成为信息系统内部网络的一部分。\nC: IPSec VPN 之间或者 SSL 客户端和服务端之间的鉴别都属于“安全接入认证”指标的测评范围。\nD: 移动智能终端设备接入信息系统网络的场景，对于移动智能终端设备接入的认证属于“安全接入认证”指标的测评范围。",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39884,
+            "name": "“身份鉴别”指标适用于两个实体通过不可控的网络进行通信之前进行的身份鉴别。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39885,
+            "name": "“安全接入认证”指标适用于设备“物理地”从外部接入信息系统的内部网络之前对设备的身份鉴别，接入后，该设备将成为信息系统内部网络的一部分。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39886,
+            "name": "IPSec VPN 之间或者 SSL 客户端和服务端之间的鉴别都属于“安全接入认证”指标的测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39887,
+            "name": "移动智能终端设备接入信息系统网络的场景，对于移动智能终端设备接入的认证属于“安全接入认证”指标的测评范围。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11569,
+        "mark": "Q11569",
+        "name": "以下关于确定设备和计算安全层面的测评对象的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 14，设备和计算层面的测评对象主要包括通用服务器（如应用服务器、数 据库服务器）、数据库管理系统、整机类和系统类的密码产品、堡垒机（当 系统使用堡垒机用于对设备进行集中管理时，不涉及应用和数据安全层面） 等。\nB. 正确。根据FAQ3 14，交换机、网闸、防火墙、WAF等未使用密码功能的网络设备、安全设 备一般不作为设备和计算安全层面的测评对象。需要注意若存在管理通道 跨越边界的情况，需在网络和通信安全层面梳理一条远程管理数据传输通 道作为测评对象。\nC. 错误。根据FAQ3 14，若存在管理通道跨越边界的情况，需在网络和通信安全层面梳理一条远程管理数据传输通 道作为测评对象。",
+        "options": "A: 设备和计算层面的测评对象主要包括通用服务器数据库管理系统整机类和系统类的密码产品堡垒机等。\nB: 交换机网闸防火墙WAF等未使用密码功能的网络设备安全设备一般不作为设备和计算安全层面的测评对象。\nC: 若存在管理通道跨越边界的情况，无需在网络和通信安全层面梳理一条远程管理数据传输通道作为测评对象。",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39888,
+            "name": "设备和计算层面的测评对象主要包括通用服务器数据库管理系统整机类和系统类的密码产品堡垒机等。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39889,
+            "name": "交换机网闸防火墙WAF等未使用密码功能的网络设备安全设备一般不作为设备和计算安全层面的测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39890,
+            "name": "若存在管理通道跨越边界的情况，无需在网络和通信安全层面梳理一条远程管理数据传输通道作为测评对象。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11570,
+        "mark": "Q11570",
+        "name": "以下关于设备和计算安全层面测评对象选取粒度的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 15，针对通用服务器和堡垒机，以“具有相同硬件、软件配置的设备”为 粒度确定测评对象，即具有相同硬件配置（如生产厂商、型号等）和软件 配置（如操作系统版本、中间件等）的服务器/堡垒机作为一个测评对象。\nB. 错误。根据FAQ3 15，针对通用服务器和堡垒机，以“具有相同硬件、软件配置的设备”为 粒度确定测评对象，即具有相同硬件配置（如生产厂商、型号等）和软件 配置（如操作系统版本、中间件等）的服务器/堡垒机作为一个测评对象。\nC. 正确。根据FAQ3 15，针对整机类密码产品（如IPSec VPN网关、SSL VPN网关、安全认证 网关、数据密码机、服务器密码机、签名验签服务器、时间戳服务器、云 服务器密码机等）、系统类密码产品（如动态令牌认证系统、证书认证系 统、证书认证密钥管理系统等），以“具有相同商用密码产品认证证书编 号的密码产品”为粒度确定测评对象，即具有同一商用密码产品认证证书 的密码产品作为一个测评对象。\nD. 错误。根据FAQ3 15，针对整机类密码产品（如IPSec VPN网关、SSL VPN网关、安全认证 网关、数据密码机、服务器密码机、签名验签服务器、时间戳服务器、云 服务器密码机等）、系统类密码产品（如动态令牌认证系统、证书认证系 统、证书认证密钥管理系统等），以“具有相同商用密码产品认证证书编 号的密码产品”为粒度确定测评对象，即具有同一商用密码产品认证证书的密码产品作为一个测评对象。",
+        "options": "A: 针对通用服务器和堡垒机，以“具有相同硬件软件配置的设备”为粒度确定测评对象。\nB: 针对通用服务器和堡垒机，以“每台实际部署的设备”为粒度确定测评对象。\nC: 针对整机类密码产品和系统类密码产品，以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。\nD: 针对整机类密码产品和系统类密码产品，以“每台实际部署的密码产品”为粒度确定测评对象。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39891,
+            "name": "针对通用服务器和堡垒机，以“具有相同硬件软件配置的设备”为粒度确定测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39892,
+            "name": "针对通用服务器和堡垒机，以“每台实际部署的设备”为粒度确定测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39893,
+            "name": "针对整机类密码产品和系统类密码产品，以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39894,
+            "name": "针对整机类密码产品和系统类密码产品，以“每台实际部署的密码产品”为粒度确定测评对象。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11571,
+        "mark": "Q11571",
+        "name": "以下关于设备和计算安全层面的身份鉴别的说法，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 正确。根据FAQ3 16.1，核实后，该测评对象的“远程管理通道安全”测评指标可作为不适用项，“身份鉴别”测评指标为适用项。\nB. 错误。根据FAQ3 16.1，核实后，该测评对象的“远程管理通道安全”测评指标可作为不适用项，“身份鉴别”测评指标为适用项。\nC. 正确。根据FAQ3 16.1，在对“身份鉴别”测评指标进行测评时，若本地运维均未采用密码技 术对登录设备的用户进行身份鉴别，或用户身份真实性的密码技术实现机 制不正确或无效，则该测评对象的测评结果为不符合。\nD. 正确。根据FAQ3 16.1，直接通过堡垒机运维，如果堡垒机的身份鉴别指标的测评结论为“符 合”或“部分符合”，并且没有高风险，则通过堡垒机进行统一管理的设 备，其身份鉴别可视为采取了风险缓解措施。",
+        "options": "A: 仅进行本地运维的设备，其“身份鉴别”测评指标为适用项。\nB: 仅进行本地运维的设备，其“远程管理通道安全”测评指标为适用项。\nC: 在对“身份鉴别”测评指标进行测评时，若本地运维均未采用密码技术对登录设备的用户进行身份鉴别，或用户身份真实性的密码技术实现机制不正确或无效，则该测评对象的测评结果为不符合。\nD: 设备和计算安全层面，如果信息系统通过堡垒机统一运维管理设备，在风险判定方面，如果堡垒机的身份鉴别指标的测评结论为“符合”或“部分符合”，并且没有高风险，则通过堡垒机进行统一管理的设备，其身份鉴别可视为采取了风险缓解措施。",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39895,
+            "name": "仅进行本地运维的设备，其“身份鉴别”测评指标为适用项。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39896,
+            "name": "仅进行本地运维的设备，其“远程管理通道安全”测评指标为适用项。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39897,
+            "name": "在对“身份鉴别”测评指标进行测评时，若本地运维均未采用密码技术对登录设备的用户进行身份鉴别，或用户身份真实性的密码技术实现机制不正确或无效，则该测评对象的测评结果为不符合。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39898,
+            "name": "设备和计算安全层面，如果信息系统通过堡垒机统一运维管理设备，在风险判定方面，如果堡垒机的身份鉴别指标的测评结论为“符合”或“部分符合”，并且没有高风险，则通过堡垒机进行统一管理的设备，其身份鉴别可视为采取了风险缓解措施。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11572,
+        "mark": "Q11572",
+        "name": "以下哪些选项属于确定被测信息系统密码应用等级的依据？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 1.1，GB/T 39786-2021 规定了信息系统密码应用基本要求，是确定密码应用等级的直接依据。\n选项B正确，根据FAQ3 1.1，GB/T 22240-2020 用于确定网络安全等级保护级别，而密码应用等级一般与等保级别对应。\n选项C错误，根据FAQ3 1.1，GB/T 22239-2019 规定了网络安全等级保护基本要求，与密码应用等级无直接关联。\n选项D正确，根据FAQ3 1.2，如果被测系统有高安全保护需求或高安全标准等特殊情况，信息系统的密码应用等级可以高于等保定级。",
+        "options": "A: GB/T 39786-2021《信息安全技术信息系统密码应用基本要求》\nB: GB/T 22240-2020《信息安全技术网络安全等级保护定级指南》\nC: GB/T 22239-2019《信息安全技术网络安全等级保护基本要求》\nD: 被测单位对于信息系统安全保护的额外需求",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39899,
+            "name": "GB/T 39786-2021《信息安全技术信息系统密码应用基本要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 39900,
+            "name": "GB/T 22240-2020《信息安全技术网络安全等级保护定级指南》",
+            "isAnswer": 1
+          },
+          {
+            "id": 39901,
+            "name": "GB/T 22239-2019《信息安全技术网络安全等级保护基本要求》",
+            "isAnswer": 0
+          },
+          {
+            "id": 39902,
+            "name": "被测单位对于信息系统安全保护的额外需求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11573,
+        "mark": "Q11573",
+        "name": "以下哪些说法关于“宜”的指标要求是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A正确，根据FAQ3 1.1，GB/T 39786-2021 规定了信息系统密码应用基本要求，是确定密码应用等级的直接依据。\n选项B正确，根据FAQ3 1.1，GB/T 22240-2020 用于确定网络安全等级保护级别，而密码应用等级一般与等保级别对应。\n选项C错误，根据FAQ3 1.1，GB/T 22239-2019 规定了网络安全等级保护基本要求，与密码应用等级无直接关联。\n选项D正确，根据FAQ3 1.2，如果被测系统有高安全保护需求或高安全标准等特殊情况，信息系统的密码应用等级可以高于等保定级。",
+        "options": "A: 如果信息系统未编制密码应用方案，“宜”的指标要求纳入标准符合性测评范围。\nB: 如果信息系统编制了密码应用方案，且方案通过评估，方案中明确了不适用的“宜”的指标要求项，则该测评指标为“不适用”。\nC: 对于“宜”的指标，即使信息系统未对其进行说明，测评时也可以直接判定为“不适用”。\nD: “宜”的指标要求的测评结果不会影响最终的风险判定。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39903,
+            "name": "如果信息系统未编制密码应用方案，“宜”的指标要求纳入标准符合性测评范围。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39904,
+            "name": "如果信息系统编制了密码应用方案，且方案通过评估，方案中明确了不适用的“宜”的指标要求项，则该测评指标为“不适用”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39905,
+            "name": "对于“宜”的指标，即使信息系统未对其进行说明，测评时也可以直接判定为“不适用”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39906,
+            "name": "“宜”的指标要求的测评结果不会影响最终的风险判定。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11574,
+        "mark": "Q11574",
+        "name": "以下哪些说法关于商用密码产品认证证书是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 3，对于换证的密码产品，其换发的认证证书上一律没有标注密码模块安全等级，但这不意味着新申请的商用密码产品认证证书不标注密码模块安全等级。\n选项B正确，根据FAQ3 3，对于换证后的商用密码产品，需要参考换证前的商用密码产品型号证书来确定其密码模块安全等级。\n选项C正确，根据FAQ3 3，新发认证证书的密码产品，其密码模块安全等级需要根据《商用密码产品认证目录》中规定的适用范围确定。\n选项D错误，根据FAQ3 3，对于无法确定密码模块安全等级的产品，需要分步判定，即先判定其是否具有商用密码产品认证证书，有证书但无等级的才按一级处理，而不能一律按一级密码模块处理。",
+        "options": "A: 自2020年7月1日起，所有新发放的商用密码产品认证证书均不再标注密码模块安全等级。\nB: 对于换证后的商用密码产品，需要密码厂商提供换证前的商用密码产品型号证书，以确定其符合的密码模块等级。\nC: 对于新发认证证书的密码产品，其密码模块安全等级需要根据《商用密码产品认证目录》中规定的密码模块标准适用范围确定。\nD: 在实际测评时，如果无法确定密码产品的密码模块安全等级，则一律按“密码产品符合一级密码模块”进行判定。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39907,
+            "name": "自2020年7月1日起，所有新发放的商用密码产品认证证书均不再标注密码模块安全等级。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39908,
+            "name": "对于换证后的商用密码产品，需要密码厂商提供换证前的商用密码产品型号证书，以确定其符合的密码模块等级。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39909,
+            "name": "对于新发认证证书的密码产品，其密码模块安全等级需要根据《商用密码产品认证目录》中规定的密码模块标准适用范围确定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39910,
+            "name": "在实际测评时，如果无法确定密码产品的密码模块安全等级，则一律按“密码产品符合一级密码模块”进行判定。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11575,
+        "mark": "Q11575",
+        "name": "以下哪些情况可以判定为密码产品合规？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 4.1，如无特殊情况，密码产品的采购合同签订时间在商用密码产品认证证书有效期内，则可判定为产品合规。\n选项B错误，根据FAQ3 4.1，如果密码产品依据的相关密码标准已经失效或更新，则建议信息系统单位选用依据最新标准的密码产品。\n选项C正确，根据FAQ3 4.1，原则上部署产品版本应与送检产品版本一致或高于送检版本。\n选项D错误，根据FAQ3 4.1，原则上应确保被测系统中部署的密码产品实现的密码功能与送检产品密码功能一致。",
+        "options": "A: 密码产品的采购合同签订时间在商用密码产品认证证书的有效期内。\nB: 密码产品依据的相关密码标准已经失效或更新。\nC: 密码产品的实际部署版本高于送检产品版本。\nD: 密码产品实现的密码功能与送检产品密码功能不一致。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39911,
+            "name": "密码产品的采购合同签订时间在商用密码产品认证证书的有效期内。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39912,
+            "name": "密码产品依据的相关密码标准已经失效或更新。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39913,
+            "name": "密码产品的实际部署版本高于送检产品版本。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39914,
+            "name": "密码产品实现的密码功能与送检产品密码功能不一致。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11576,
+        "mark": "Q11576",
+        "name": "以下哪些说法关于使用开源代码实现数据机密性完整性保护是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 5，未使用密码产品，通过开源代码以软件实现密码算法的方式进行数据机密性、完整性保护，可能得判定为“部分符合”或“不符合”。\n选项B错误，根据FAQ3 5，使用第三方开源密码库实现数据机密性和完整性保护，如果第三方开源密码库是经过长期使用且没有暴露出安全问题的，且正确地使用开源密码库，则可以考虑根据实际核查结果酌情判定为“部分符合”。\n选项C正确，根据FAQ3 5，对于自研软件实现数据机密性和完整性保护且无法提供任何安全性证明的情况，由于无法判断其密码模块安全等级，判定为“不符合”。\n选项D错误，根据FAQ3 5，使用开源代码实现数据机密性、完整性保护，由于其采用的密码算法或技术实现安全性以及软实现带来的密钥管理安全性均无法保证，因此可能存在高风险。",
+        "options": "A: 未使用密码产品，通过开源代码以软件实现密码算法的方式进行数据机密性完整性保护，可以判定为“符合”。\nB: 使用第三方开源密码库实现数据机密性和完整性保护，如果该开源密码库经过长期使用且没有暴露出安全问题，可以判定为“符合”。\nC: 对于自研软件实现数据机密性和完整性保护且无法提供任何安全性证明的情况，可以判定为“不符合”。\nD: 使用开源代码实现数据机密性完整性保护，不会带来高风险。",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39915,
+            "name": "未使用密码产品，通过开源代码以软件实现密码算法的方式进行数据机密性完整性保护，可以判定为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39916,
+            "name": "使用第三方开源密码库实现数据机密性和完整性保护，如果该开源密码库经过长期使用且没有暴露出安全问题，可以判定为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39917,
+            "name": "对于自研软件实现数据机密性和完整性保护且无法提供任何安全性证明的情况，可以判定为“不符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39918,
+            "name": "使用开源代码实现数据机密性完整性保护，不会带来高风险。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11577,
+        "mark": "Q11577",
+        "name": "以下哪些说法关于分期规划改造的信息系统的密码应用安全性评估是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 7，测评范围应根据系统定级范围和密码应用需求确定，与分期改造无关。\n选项B正确，根据FAQ3 7，无论系统是否进行分期改造，都应根据系统定级范围和密码应用需求选取所有适用的测评指标和测评对象开展测评。\n选项C错误，根据FAQ3 7，即使系统只完成了一期建设，也需要对所有适用的测评指标和测评对象进行测评。\n选项D错误，根据FAQ3 7，在完成一期建设后就可以给出阶段性的密评结论，并在后续改造完成后进行更新。",
+        "options": "A: 对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据已完成建设的一期内容确定测评范围。\nB: 测评指标和测评对象的选取范围与该系统是否进行分期密码改造无关。\nC: 在信息系统按密码应用方案完成一期建设后开展密评时，可以只对已完成建设的部分进行测评。\nD: 分期密码改造的信息系统，其最终的密评结论需要等到所有改造工作完成后才能给出。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39919,
+            "name": "对于密码应用方案中涉及分期密码改造的情况，在实际测评时，应根据已完成建设的一期内容确定测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39920,
+            "name": "测评指标和测评对象的选取范围与该系统是否进行分期密码改造无关。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39921,
+            "name": "在信息系统按密码应用方案完成一期建设后开展密评时，可以只对已完成建设的部分进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39922,
+            "name": "分期密码改造的信息系统，其最终的密评结论需要等到所有改造工作完成后才能给出。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11578,
+        "mark": "Q11578",
+        "name": "以下哪些说法关于已有通过评估的密码应用方案在实际密评时的注意事项是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 8，应该以实际测评时掌握的信息为准。\n选项B正确，根据FAQ3 8，通过评估的密码应用方案可以作为参考，帮助了解系统情况。\n选项C正确，根据FAQ3 8，如果实际情况与方案不一致，需要提供修订或优化的证明材料。\n选项D错误，根据FAQ3 8，应该以实际情况为准得出测评结果。",
+        "options": "A: 对于密码应用方案已经通过评估的信息系统，在密评时发现实际情况不一致，可以直接以方案为准。\nB: 在实际开展系统密评工作时，可以参考通过评估的密码应用方案等文件了解系统业务和密码应用情况。\nC: 如果在测评时发现实际建设情况与密码应用方案不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料。\nD: 即使实际情况与密码应用方案不一致，也应该以方案为准得出测评结果。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39923,
+            "name": "对于密码应用方案已经通过评估的信息系统，在密评时发现实际情况不一致，可以直接以方案为准。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39924,
+            "name": "在实际开展系统密评工作时，可以参考通过评估的密码应用方案等文件了解系统业务和密码应用情况。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39925,
+            "name": "如果在测评时发现实际建设情况与密码应用方案不一致，则需要系统运营者提供密码应用方案修订或优化的证明材料。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39926,
+            "name": "即使实际情况与密码应用方案不一致，也应该以方案为准得出测评结果。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11579,
+        "mark": "Q11579",
+        "name": "以下哪些选项属于物理和环境安全层面的测评对象？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 8，应该以实际测评时掌握的信息为准。\n选项B正确，根据FAQ3 8，通过评估的密码应用方案可以作为参考，帮助了解系统情况。\n选项C正确，根据FAQ3 8，如果实际情况与方案不一致，需要提供修订或优化的证明材料。\n选项D错误，根据FAQ3 8，应该以实际情况为准得出测评结果。",
+        "options": "A: 信息系统所在机房\nB: 机房所部署的电子门禁系统\nC: 机房所部署的视频监控系统\nD: 机房所部署的防火墙",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39927,
+            "name": "信息系统所在机房",
+            "isAnswer": 1
+          },
+          {
+            "id": 39928,
+            "name": "机房所部署的电子门禁系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 39929,
+            "name": "机房所部署的视频监控系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 39930,
+            "name": "机房所部署的防火墙",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11580,
+        "mark": "Q11580",
+        "name": "以下哪些说法关于物理和环境安全层面的测评是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 9.1，无论系统部署在何处，物理和环境安全层面都适用。\n选项B正确，根据FAQ3 9.1，如果机房经历过密评且评估结果为“符合”，则可以复用该评估结论。\n选项C错误，根据FAQ3 9.1，如果机房未经历过密评，则需要现场取证。\n选项D正确，根据FAQ3 9.1，如果无法现场取证，可以通过其他方式获取证据。",
+        "options": "A: 对于系统部署在非被测系统单位管辖范围之内的情况，物理和环境安全层面不适用。\nB: 如果被测信息系统所在的机房经历过商用密码应用安全性评估且评估结果为“符合”，则可以直接复用该评估结论。\nC: 如果被测信息系统所在的机房未经历过商用密码应用安全性评估，则密评人员无需进行现场取证。\nD: 即使条件不允许现场取证，也可以通过系统建设方或租赁方要求机房运维方提供相关说明文件和证据以支撑测评结论。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39931,
+            "name": "对于系统部署在非被测系统单位管辖范围之内的情况，物理和环境安全层面不适用。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39932,
+            "name": "如果被测信息系统所在的机房经历过商用密码应用安全性评估且评估结果为“符合”，则可以直接复用该评估结论。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39933,
+            "name": "如果被测信息系统所在的机房未经历过商用密码应用安全性评估，则密评人员无需进行现场取证。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39934,
+            "name": "即使条件不允许现场取证，也可以通过系统建设方或租赁方要求机房运维方提供相关说明文件和证据以支撑测评结论。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11581,
+        "mark": "Q11581",
+        "name": "当被测信息系统的机房采用多层门禁措施，且不同门禁采取的物理访问身份鉴别机制不一致时，以下哪些说法是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 9.2，最合规的门禁不一定能够覆盖信息系统所有的受保护对象。\n选项B错误，根据FAQ3 9.2，如果所有受保护对象都在多层门禁的保护范围内，可选择一个密码应用最合规、正确、有效的门禁进行测评。\n选项C正确，根据FAQ3 9.2，如果某个受保护对象只在最外层门禁保护下，则应该以最外层门禁作为测评对象。\n选项D正确，根据FAQ3 9.2，如果受保护对象都在多层门禁保护下，可选择一个门禁进行测评。",
+        "options": "A: 可以选择密码应用最合规正确有效的门禁进行测评。\nB: 如果信息系统所有的受保护对象都在多层门禁的保护范围之内，则只需要测评最外层的门禁。\nC: 如果存在某个受保护对象只在最外层电子门禁系统的保护下，那么应该以最外层的电子门禁系统作为测评对象。\nD: 如果受保护对象都在多层门禁系统的保护下，那么只需要测评其中一个门禁即可。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39935,
+            "name": "可以选择密码应用最合规正确有效的门禁进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39936,
+            "name": "如果信息系统所有的受保护对象都在多层门禁的保护范围之内，则只需要测评最外层的门禁。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39937,
+            "name": "如果存在某个受保护对象只在最外层电子门禁系统的保护下，那么应该以最外层的电子门禁系统作为测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39938,
+            "name": "如果受保护对象都在多层门禁系统的保护下，那么只需要测评其中一个门禁即可。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11582,
+        "mark": "Q11582",
+        "name": "以下哪些说法关于电子门禁记录数据存储完整性测评是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 10，不能直接采信产品检测结果，需要厂商提供其他证据。\n选项B正确，根据FAQ3 10，厂商需要提供完整性保护的相关证据。\n选项C正确，根据FAQ3 10，厂商需要提供密码产品检测认证合规性的证明。\n选项D错误，根据FAQ3 10，完整性测评不需要关注数据的机密性。",
+        "options": "A: 对于符合 GM/T 0036-2014 标准的电子门禁系统，其进出记录数据存储的完整性保护可以直接采信产品检测结果。\nB: 门禁系统厂商需要提供门禁系统进出记录数据存储完整性保护的相关证据。\nC: 门禁系统厂商需要提供实现该密码应用的密码产品检测认证合规性的证明。\nD: 电子门禁记录数据存储完整性测评只需要关注数据是否完整，不需要关注数据的机密性。",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39939,
+            "name": "对于符合 GM/T 0036-2014 标准的电子门禁系统，其进出记录数据存储的完整性保护可以直接采信产品检测结果。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39940,
+            "name": "门禁系统厂商需要提供门禁系统进出记录数据存储完整性保护的相关证据。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39941,
+            "name": "门禁系统厂商需要提供实现该密码应用的密码产品检测认证合规性的证明。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39942,
+            "name": "电子门禁记录数据存储完整性测评只需要关注数据是否完整，不需要关注数据的机密性。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11583,
+        "mark": "Q11583",
+        "name": "以下哪些说法关于网络和通信安全层面的测评对象是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 11.1，网络和通信安全层面的测评对象主要针对跨网络访问的通信信道。\n选项B正确，根据FAQ3 11.1，跨网络访问指的是从不受保护的网络区域访问被测系统。\n选项C错误，根据FAQ3 11.1，确定测评对象需要同时考虑网络类型和通信主体。\n选项D错误，根据FAQ3 11.1，内部网络之间的通信信道一般不需要作为测评对象，除非内部网络存在安全风险。",
+        "options": "A: 网络和通信安全层面的测评对象主要针对跨网络访问的通信信道。\nB: 跨网络访问指的是从不受保护的网络区域访问被测系统。\nC: 确定网络和通信安全层面的测评对象只需要考虑网络类型，不需要考虑通信主体。\nD: 内部网络之间的通信信道也需要作为网络和通信安全层面的测评对象。",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39943,
+            "name": "网络和通信安全层面的测评对象主要针对跨网络访问的通信信道。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39944,
+            "name": "跨网络访问指的是从不受保护的网络区域访问被测系统。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39945,
+            "name": "确定网络和通信安全层面的测评对象只需要考虑网络类型，不需要考虑通信主体。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39946,
+            "name": "内部网络之间的通信信道也需要作为网络和通信安全层面的测评对象。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11584,
+        "mark": "Q11584",
+        "name": "以下哪些选项属于网络和通信安全层面的测评对象？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 11.1，用户从互联网使用国密浏览器访问前台应用系统，需要进行网络和通信安全层面的测评。\n选项B正确，根据FAQ3 11.1，管理员用户从政务外网通过SSL VPN接入办公内网，需要进行网络和通信安全层面的测评。\n选项C正确，根据FAQ3 11.1，系统管理员从互联网访问SSL VPN运维设备，需要进行网络和通信安全层面的测评。\n选项D正确，根据FAQ3 11.1，信息系统从政务外网通过IPSec VPN调用外部密码资源，需要进行网络和通信安全层面的测评。",
+        "options": "A: 互联网国密浏览器与前台应用系统之间的通信信道\nB: 政务外网VPN客户端与内网SSL VPN之间的通信信道\nC: 系统管理员从互联网访问SSL VPN运维设备的通信信道\nD: 信息系统从政务外网通过IPSec VPN调用外部密码资源的通信信道",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39947,
+            "name": "互联网国密浏览器与前台应用系统之间的通信信道",
+            "isAnswer": 1
+          },
+          {
+            "id": 39948,
+            "name": "政务外网VPN客户端与内网SSL VPN之间的通信信道",
+            "isAnswer": 1
+          },
+          {
+            "id": 39949,
+            "name": "系统管理员从互联网访问SSL VPN运维设备的通信信道",
+            "isAnswer": 1
+          },
+          {
+            "id": 39950,
+            "name": "信息系统从政务外网通过IPSec VPN调用外部密码资源的通信信道",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11585,
+        "mark": "Q11585",
+        "name": "当被测系统使用第三方电子认证服务机构提供的认证服务完成系统功能时，以下哪些说法是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 11.2，如果通信信道经过了不可控的网络环境，则需要纳入测评范围。\n选项B正确，根据FAQ3 11.2，通信信道经过不可控的网络环境时需要纳入测评范围。\n选项C错误，根据FAQ3 20，第三方系统的密码应用安全性也需要进行测评。\n选项D错误，根据FAQ3 20，如果第三方系统未通过密评，被测系统的“身份鉴别”指标不能判定为“符合”。",
+        "options": "A: 被测系统与第三方电子认证服务相关系统之间的通信信道不需要纳入测评范围。\nB: 如果被测系统与第三方电子认证服务相关系统之间的通信信道经过了不可控的网络环境，则该通信信道应该纳入测评范围。\nC: 第三方电子认证服务相关系统的密码应用安全性不需要进行测评。\nD: 即使第三方电子认证服务相关系统未通过密评，被测系统的“身份鉴别”指标也可以判定为“符合”。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39951,
+            "name": "被测系统与第三方电子认证服务相关系统之间的通信信道不需要纳入测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39952,
+            "name": "如果被测系统与第三方电子认证服务相关系统之间的通信信道经过了不可控的网络环境，则该通信信道应该纳入测评范围。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39953,
+            "name": "第三方电子认证服务相关系统的密码应用安全性不需要进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39954,
+            "name": "即使第三方电子认证服务相关系统未通过密评，被测系统的“身份鉴别”指标也可以判定为“符合”。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11586,
+        "mark": "Q11586",
+        "name": "以下哪些说法关于双活机房之间通信的通信链路是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 11.4，双活机房之间的通信链路需要作为网络和通信层面的一条通信信道进行测评。\n选项B正确，根据FAQ3 11.4，无论采用何种方式进行通信，该通信信道都应作为测评对象。\n选项C正确，根据FAQ3 11.4，对于物理传输的裸光纤的情况，需要在密码应用方案中进行说明。\n选项D正确，根据FAQ3 11.4，双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进行数据通信，均应将该通信信道作为测评对象并参照GM/T 0115《信息系统密码应用测评要求》进行测评。",
+        "options": "A: 双活机房之间的通信链路不需要作为网络和通信层面的一条通信信道。\nB: 双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进行数据通信，均应将该通信信道作为测评对象。\nC: 对于双活机房之间的通信链路是物理传输的裸光纤的情况，若不将该通信信道作为网络和通信安全层面的测评对象，则应在密码应用方案中详细说明该通信链路的实际情况并经自行评估或密评机构审定后按实际情况处理。\nD: 双活机房之间的通信链路的安全防护措施与一般的网络通信信道相同，不需要特殊考虑。",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39955,
+            "name": "双活机房之间的通信链路不需要作为网络和通信层面的一条通信信道。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39956,
+            "name": "双活机房之间的通信链路无论是通过运营商专线还是采用物理裸光纤进行数据通信，均应将该通信信道作为测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39957,
+            "name": "对于双活机房之间的通信链路是物理传输的裸光纤的情况，若不将该通信信道作为网络和通信安全层面的测评对象，则应在密码应用方案中详细说明该通信链路的实际情况并经自行评估或密评机构审定后按实际情况处理。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39958,
+            "name": "双活机房之间的通信链路的安全防护措施与一般的网络通信信道相同，不需要特殊考虑。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11587,
+        "mark": "Q11587",
+        "name": "以下哪些说法关于跨网络边界的系统之间的交互是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 11.5，即使通信主体不在责任范围内，也需要纳入测评范围。\n选项B正确，根据FAQ3 11.5，无论通信主体是否属于被测系统，该通信信道都应纳入测评范围。\n选项C错误，根据FAQ3 11.5，银行前置机与银行系统之间的通信信道也需要纳入测评范围。\n选项D错误，根据FAQ3 11.5，跨网络交互的安全风险来自于系统内部和外部系统。",
+        "options": "A: 如果通信主体不在其责任范围之内，则该通信信道不需要纳入测评范围。\nB: 跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入测评范围。\nC: 医保系统与银行系统有业务往来，医保系统外联出口处放置银行前置机，作为与银行系统交互的中间设备，在测评医保系统时，不需要测评银行前置机与银行系统之间搭建的通信信道。\nD: 跨网络边界的系统之间的交互的安全风险主要来自于被测系统内部，不需要考虑外部系统的安全问题。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39959,
+            "name": "如果通信主体不在其责任范围之内，则该通信信道不需要纳入测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39960,
+            "name": "跨网络边界的系统之间的交互所搭建的通信信道，无论通信主体是否属于被测系统，该通信信道都应纳入测评范围。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39961,
+            "name": "医保系统与银行系统有业务往来，医保系统外联出口处放置银行前置机，作为与银行系统交互的中间设备，在测评医保系统时，不需要测评银行前置机与银行系统之间搭建的通信信道。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39962,
+            "name": "跨网络边界的系统之间的交互的安全风险主要来自于被测系统内部，不需要考虑外部系统的安全问题。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11588,
+        "mark": "Q11588",
+        "name": "以下哪些说法关于网络和通信安全层面的身份鉴别是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 12，需要根据密码算法的合规性和密钥管理的安全性进行判定。\n选项B正确，根据FAQ3 12，单向身份鉴别时，客户端不需要进行私钥管理，因此DAK可以为D（√）、A（×）、K（√）。\n选项C正确，根据FAQ3 12，双向身份鉴别时，客户端需要进行私钥运算，如果使用通用浏览器，密钥管理上存在安全问题，因此DAK可以为D（√）、A（×）、K（×）。\n选项D错误，根据FAQ3 12，密码算法的安全强度也会影响测评结果。",
+        "options": "A: 采用合规的SSL VPN安全网关，但安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，此时网络和通信安全层面的“身份鉴别”指标可以直接判定为“符合”。\nB: 针对网络和通信安全层面的“单向身份鉴别”，由于考虑到客户端不需要对私钥进行密钥管理，因此量化评估中DAK最高可为D（√）A（×）K（√）。\nC: 针对网络和通信安全层面的“双向身份鉴别”，由于在客户端需要进行私钥运算，如果采用的是通用浏览器，密钥管理上存在安全问题，因此DAK最高可为D（√）A（×）K（×）。\nD: 即使使用了安全强度低的密码算法进行身份鉴别，只要密码产品合规，就可以判定为“符合”。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39963,
+            "name": "采用合规的SSL VPN安全网关，但安全通道使用安全强度足够高的国外密码算法套件，且客户端采用通用浏览器，此时网络和通信安全层面的“身份鉴别”指标可以直接判定为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39964,
+            "name": "针对网络和通信安全层面的“单向身份鉴别”，由于考虑到客户端不需要对私钥进行密钥管理，因此量化评估中DAK最高可为D（√）A（×）K（√）。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39965,
+            "name": "针对网络和通信安全层面的“双向身份鉴别”，由于在客户端需要进行私钥运算，如果采用的是通用浏览器，密钥管理上存在安全问题，因此DAK最高可为D（√）A（×）K（×）。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39966,
+            "name": "即使使用了安全强度低的密码算法进行身份鉴别，只要密码产品合规，就可以判定为“符合”。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11589,
+        "mark": "Q11589",
+        "name": "以下哪些说法关于“安全接入认证”和“身份鉴别”指标的差别是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 13，“安全接入认证”指标适用于设备“物理地”从外部接入信息系统的内部网络之前对设备的身份鉴别。\n选项B错误，根据FAQ3 13，“身份鉴别”指标适用于两个实体通过不可控的网络进行通信之前进行的身份鉴别。\n选项C正确，根据FAQ3 13，智能手持移动终端设备接入信息系统网络的场景属于“安全接入认证”指标的测评范围。\n选项D正确，根据FAQ3 13，IPSec VPN 之间或者 SSL 客户端和服务端之间的鉴别都属于“身份鉴别”指标的测评范围。",
+        "options": "A: “身份鉴别”指标适用于设备“物理地”从外部接入信息系统的内部网络之前对设备的身份鉴别。\nB: “安全接入认证”指标适用于两个实体通过不可控的网络进行通信之前进行的身份鉴别。\nC: 智能手持移动终端设备接入信息系统网络的场景属于“安全接入认证”指标的测评范围。\nD: IPSec VPN 之间或者 SSL 客户端和服务端之间的鉴别都属于“身份鉴别”指标的测评范围。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39967,
+            "name": "“身份鉴别”指标适用于设备“物理地”从外部接入信息系统的内部网络之前对设备的身份鉴别。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39968,
+            "name": "“安全接入认证”指标适用于两个实体通过不可控的网络进行通信之前进行的身份鉴别。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39969,
+            "name": "智能手持移动终端设备接入信息系统网络的场景属于“安全接入认证”指标的测评范围。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39970,
+            "name": "IPSec VPN 之间或者 SSL 客户端和服务端之间的鉴别都属于“身份鉴别”指标的测评范围。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11590,
+        "mark": "Q11590",
+        "name": "以下哪些选项属于设备和计算安全层面的测评对象？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 14，通用服务器是设备和计算安全层面的重要测评对象。\n选项B正确，根据FAQ3 14，数据库管理系统也是设备和计算安全层面的重要测评对象。\n选项C正确，根据FAQ3 14，密码产品是实现密码应用的核心设备，需要进行测评。\n选项D错误，根据FAQ3 14，交换机一般不作为设备和计算安全层面的测评对象，除非其使用了密码功能。",
+        "options": "A: 通用服务器\nB: 数据库管理系统\nC: 整机类和系统类密码产品\nD: 交换机",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39971,
+            "name": "通用服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 39972,
+            "name": "数据库管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 39973,
+            "name": "整机类和系统类密码产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 39974,
+            "name": "交换机",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11591,
+        "mark": "Q11591",
+        "name": "以下哪些说法关于设备和计算安全层面测评对象选取粒度是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 15，通用服务器的粒度应该以“具有相同硬件、软件配置的设备”为准。\n选项B错误，根据FAQ3 15，整机类密码产品的粒度应该以“具有相同商用密码产品认证证书编号的密码产品”为准。\n选项C正确，根据FAQ3 15，通用服务器和堡垒机的粒度应该以“具有相同硬件、软件配置的设备”为准。\n选项D正确，根据FAQ3 15，“具有相同硬件、软件配置的设备”体现为具有相同硬件配置（如生产厂商、型号等）和软件配置（如操作系统版本、中间件等）的服务器/堡垒机作为一个测评对象。",
+        "options": "A: 针对应用服务器，以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。\nB: 针对SSL VPN网关，以“具有相同硬件软件配置的设备”为粒度确定测评对象。\nC: 针对堡垒机，以“具有相同硬件软件配置的设备”为粒度确定测评对象。\nD: 针对数据库服务器，以“厂商-型号-操作系统版本”为粒度确定测评对象。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39975,
+            "name": "针对应用服务器，以“具有相同商用密码产品认证证书编号的密码产品”为粒度确定测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39976,
+            "name": "针对SSL VPN网关，以“具有相同硬件软件配置的设备”为粒度确定测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39977,
+            "name": "针对堡垒机，以“具有相同硬件软件配置的设备”为粒度确定测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39978,
+            "name": "针对数据库服务器，以“厂商-型号-操作系统版本”为粒度确定测评对象。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11592,
+        "mark": "Q11592",
+        "name": "以下哪些说法关于仅进行本地运维的设备的测评是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 16.1，需要核实设备确实仅进行本地运行。\n选项B错误，根据FAQ3 16.1，“远程管理通道安全”测评指标为不适用项。\n选项C正确，根据FAQ3 16.1，“身份鉴别”测评指标为适用项。\n选项D错误，根据FAQ3 16.1，测评结果为不符合。",
+        "options": "A: 测评机构需要首先核实设备确实仅进行本地运行，关闭了对外运维的接口。\nB: 该测评对象的“远程管理通道安全”测评指标为适用项。\nC: “身份鉴别”测评指标为适用项。\nD: 本地运维均未采用密码技术对登录设备的用户进行身份鉴别，则该测评对象的测评结果为符合。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39979,
+            "name": "测评机构需要首先核实设备确实仅进行本地运行，关闭了对外运维的接口。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39980,
+            "name": "该测评对象的“远程管理通道安全”测评指标为适用项。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39981,
+            "name": "“身份鉴别”测评指标为适用项。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39982,
+            "name": "本地运维均未采用密码技术对登录设备的用户进行身份鉴别，则该测评对象的测评结果为符合。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11593,
+        "mark": "Q11593",
+        "name": "以下哪些说法关于设备和计算安全层面的身份鉴别指标判定是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 16.2，堡垒机和被运维设备的身份鉴别需要分开判定。\n选项B正确，根据FAQ3 16.2，各设备的身份鉴别需要分开判定。\n选项C错误，根据FAQ3 16.2，如果堡垒机身份鉴别合规且无高风险，则被运维设备可视为采取了缓解措施。\n选项D错误，根据FAQ3 16.2，如果满足条件，可以视为采取了缓解措施。",
+        "options": "A: 如果信息系统通过堡垒机统一运维管理设备，则堡垒机及其被运维设备的身份鉴别指标可以直接判定为“符合”。\nB: 在合规性判定方面，各设备的身份鉴别应分开判定。\nC: 如果堡垒机的身份鉴别指标的测评结论为“符合”或“部分符合”，并且没有高风险，则通过堡垒机进行统一管理的设备，其身份鉴别可视为“部分符合”。\nD: 即使VPN客户端与安全网关之间的通信信道采用密码技术进行通信实体双向身份鉴别，也不能视为采取了风险缓解措施。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39983,
+            "name": "如果信息系统通过堡垒机统一运维管理设备，则堡垒机及其被运维设备的身份鉴别指标可以直接判定为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39984,
+            "name": "在合规性判定方面，各设备的身份鉴别应分开判定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39985,
+            "name": "如果堡垒机的身份鉴别指标的测评结论为“符合”或“部分符合”，并且没有高风险，则通过堡垒机进行统一管理的设备，其身份鉴别可视为“部分符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39986,
+            "name": "即使VPN客户端与安全网关之间的通信信道采用密码技术进行通信实体双向身份鉴别，也不能视为采取了风险缓解措施。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11594,
+        "mark": "Q11594",
+        "name": "以下哪些说法关于远程管理通道安全的测评要点是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 17，远程管理通道安全的测评会避免与网络和通信安全层面的测评对象重复测评。\n选项B错误，根据FAQ3 17，测评对象为堡垒机时，无需测评接入内网的过程。\n选项C正确，根据FAQ3 17，测评对象为通用服务器时，测评内容为通过堡垒机管理设备的信息传输通道。\n选项D正确，根据FAQ3 17，网络和通信安全层面会根据SSL VPN提供的安全服务进行量化评估。",
+        "options": "A: 设备和计算安全层面“远程管理通道安全”测评项会与网络和通信安全层面的测评对象重复测评。\nB: 测评对象为堡垒机时，需要测评管理员在互联网通过VPN接入系统内网的过程。\nC: 测评对象为通用服务器时，测评内容为通过堡垒机对设备进行管理的信息传输通道。\nD: 网络和通信安全层面将会根据SSL VPN提供的身份鉴别通信数据机密性完整性保护过程中的密码使用安全密码算法/技术合规性密钥管理情况进行量化评估。",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39987,
+            "name": "设备和计算安全层面“远程管理通道安全”测评项会与网络和通信安全层面的测评对象重复测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39988,
+            "name": "测评对象为堡垒机时，需要测评管理员在互联网通过VPN接入系统内网的过程。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39989,
+            "name": "测评对象为通用服务器时，测评内容为通过堡垒机对设备进行管理的信息传输通道。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39990,
+            "name": "网络和通信安全层面将会根据SSL VPN提供的身份鉴别通信数据机密性完整性保护过程中的密码使用安全密码算法/技术合规性密钥管理情况进行量化评估。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11595,
+        "mark": "Q11595",
+        "name": "以下哪些说法关于合规密码产品的设备层身份鉴别完整性相关指标的判定是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 18，安全等级二级及以上的整机类密码产品，其“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性、重要可执行程序来源真实性”这三个指标，可判定为符合。\n选项B错误，根据FAQ3 18，安全等级一级的整机类密码产品，如确认未采用带密钥的核准密码技术实现时，可判定为部分符合。\n选项C错误，根据FAQ3 18，整机类密码产品的“身份鉴别”指标不能直接判定为符合，还需要进一步实地查看。\n选项D正确，根据FAQ3 18，系统类密码产品需要进行单独测评。",
+        "options": "A: 在确认密码产品具有合格的商用密码产品认证证书，且可以确定实际部署的密码产品与获认证产品一致的情况下，针对整机类密码产品在设备和计算安全层面的“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性重要可执行程序来源真实性”这三个指标，可判定为符合。\nB: 安全等级一级的整机类密码产品，由于并未要求其软件/固件完整性校验采用带密钥的核准密码技术实现，对于设备和计算安全层面的“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性重要可执行程序来源真实性”这三个指标而言，如确认未采用带密钥的核准密码技术实现时，可判定为“不符合”。\nC: 整机类密码产品的“身份鉴别”指标可以直接判定为符合。\nD: 系统类密码产品，其软件部分所在服务器和所含整机类密码产品应分别作为设备和计算安全层面的测评对象，并单独实施测评。",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39991,
+            "name": "在确认密码产品具有合格的商用密码产品认证证书，且可以确定实际部署的密码产品与获认证产品一致的情况下，针对整机类密码产品在设备和计算安全层面的“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性重要可执行程序来源真实性”这三个指标，可判定为符合。",
+            "isAnswer": 1
+          },
+          {
+            "id": 39992,
+            "name": "安全等级一级的整机类密码产品，由于并未要求其软件/固件完整性校验采用带密钥的核准密码技术实现，对于设备和计算安全层面的“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性重要可执行程序来源真实性”这三个指标而言，如确认未采用带密钥的核准密码技术实现时，可判定为“不符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39993,
+            "name": "整机类密码产品的“身份鉴别”指标可以直接判定为符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 39994,
+            "name": "系统类密码产品，其软件部分所在服务器和所含整机类密码产品应分别作为设备和计算安全层面的测评对象，并单独实施测评。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11596,
+        "mark": "Q11596",
+        "name": "以下哪些选项属于应用和数据安全层面的测评对象？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 19.1，业务应用是应用和数据安全层面的重要测评对象。\n选项B正确，根据FAQ3 19.1，重要数据是应用和数据安全层面的核心保护对象。\n选项C正确，根据FAQ3 19.2，密码资源池的密码管理平台属于应用和数据安全层面的测评对象。\n选项D错误，根据FAQ3 19.1，防火墙不属于应用和数据安全层面的测评对象。",
+        "options": "A: 业务应用\nB: 重要数据\nC: 密码资源池的密码管理平台\nD: 防火墙",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39995,
+            "name": "业务应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 39996,
+            "name": "重要数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 39997,
+            "name": "密码资源池的密码管理平台",
+            "isAnswer": 1
+          },
+          {
+            "id": 39998,
+            "name": "防火墙",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11597,
+        "mark": "Q11597",
+        "name": "以下哪些说法关于应用和数据安全层面的测评对象的确定是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 19.1，测评对象应包含关键业务应用。\n选项B正确，根据FAQ3 19.1，关键业务应用一般情况下应包含所有业务应用。\n选项C正确，根据FAQ3 19.1，关键数据包括但不限于鉴别数据、重要业务数据、重要审计数据、个人敏感信息以及法律法规规定的其他重要数据类型。\n选项D错误，根据FAQ3 19.1，只有重要数据才需要进行机密性和完整性保护。",
+        "options": "A: 应用和数据安全层面的测评对象应包含关键业务应用。\nB: 关键业务应用一般情况下应包含被测系统的所有业务应用。\nC: 关键业务应用中的关键数据一般包含但不限于以下数据：鉴别数据重要业务数据重要审计数据个人敏感信息以及法律法规规定的其他重要数据类型。\nD: 所有的业务数据都需要进行机密性和完整性保护。",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39999,
+            "name": "应用和数据安全层面的测评对象应包含关键业务应用。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40000,
+            "name": "关键业务应用一般情况下应包含被测系统的所有业务应用。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40001,
+            "name": "关键业务应用中的关键数据一般包含但不限于以下数据：鉴别数据重要业务数据重要审计数据个人敏感信息以及法律法规规定的其他重要数据类型。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40002,
+            "name": "所有的业务数据都需要进行机密性和完整性保护。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11598,
+        "mark": "Q11598",
+        "name": "以下哪些说法关于前端设备采集的数据是否纳入测评范围是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 19.3，前端设备采集的数据可能包含重要数据，需要纳入测评范围。\n选项B正确，根据FAQ3 19.4，需要根据数据重要程度确定是否纳入测评范围。\n选项C正确，根据FAQ3 19.4，重要数据需要纳入测评范围，并根据实际安全需求开展测评。\n选项D错误，根据FAQ3 19.3，前端设备的安全防护措施也需要进行测评。",
+        "options": "A: 前端设备采集的数据不需要纳入测评范围。\nB: 应结合信息系统所在行业关于数据分级的标准和要求，以及信息系统的网络安全等级保护测评报告和密码应用方案（或密码改造方案）进行相关数据重要程度的确定。\nC: 将所确定的重要数据纳入测评范围，并根据数据实际安全需求开展测评。\nD: 前端设备的安全防护措施不需要进行测评。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40003,
+            "name": "前端设备采集的数据不需要纳入测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40004,
+            "name": "应结合信息系统所在行业关于数据分级的标准和要求，以及信息系统的网络安全等级保护测评报告和密码应用方案（或密码改造方案）进行相关数据重要程度的确定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40005,
+            "name": "将所确定的重要数据纳入测评范围，并根据数据实际安全需求开展测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40006,
+            "name": "前端设备的安全防护措施不需要进行测评。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11599,
+        "mark": "Q11599",
+        "name": "以下哪些说法关于信息系统备份数据的测评是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 19.4，备份数据需要纳入测评范围。\n选项B正确，根据FAQ3 19.4，备份数据的密码应用需求与生产数据一致。\n选项C错误，根据FAQ3 19.4，需要核查数据备份时跨网络传输的安全性。\n选项D错误，根据FAQ3 19.4，备份数据可以和生产数据合并处理。",
+        "options": "A: 备份数据不需要纳入测评范围。\nB: 备份数据作为生产数据的副本，其密码应用需求与生产数据一致。\nC: 采用第三方提供的数据异地备份服务时，不需要核查数据备份时跨网络传输的安全性。\nD: 在编写密评报告时，备份数据应单独作为一项测评对象体现。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40007,
+            "name": "备份数据不需要纳入测评范围。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40008,
+            "name": "备份数据作为生产数据的副本，其密码应用需求与生产数据一致。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40009,
+            "name": "采用第三方提供的数据异地备份服务时，不需要核查数据备份时跨网络传输的安全性。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40010,
+            "name": "在编写密评报告时，备份数据应单独作为一项测评对象体现。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11600,
+        "mark": "Q11600",
+        "name": "大量应用系统的身份鉴别使用第三方提供的身份认证服务，以下哪些说法是正确的？（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 20，对于已通过密评的第三方身份认证服务系统，应用和数据安全层面“身份鉴别”指标经过了完整的密码测评，对业务应用系统进行该指标核查时，在确认第三方身份认证服务的有效性后，可复用该指标相关结论。\n选项B错误，根据FAQ3 20，对于未通过密评或未做密评的第三方身份认证服务系统，在测评业务应用系统时，测评人员应对第三方系统所提供的身份鉴别机制及其鉴别机制工作过程中涉及到的重要数据的传输安全性进行延伸测评。\n选项C错误，根据FAQ3 20，如果第三方身份认证系统上保存有应用系统的身份鉴别信息，应对第三方身份认证服务系统上相关的密码应用进行（重新）测评。\n选项D正确，根据FAQ3 20，如果存在跨网络区域调用的情况，还需要考虑被测系统与第三方身份认证服务系统之间的“网络和通信安全层面”的测评。",
+        "options": "A: 对于已通过密评（“符合”或“基本符合”）的第三方身份认证服务 系统，应用和数据安全层面“身份鉴别”指标经过了完整的密码测评，对 业务应用系统进行该指标核查时，在确认第三方身份认证服务的有效性后， 可复用该指标相关结论；\nB: 对于未通过密评或未做密评的第三方身份认证服务系统，在测评业务应用系统时，测评人员不需要对其进行延伸测评。\nC: 即使第三方身份认证系统上保存有应用系统的身份鉴别信息，也不需要对其进行（重新）测评。\nD: 在上述情况中，如果存在跨网络区域调用的情况，还需要考虑被测系统与第三方身份认证服务系统之间的“网络和通信安全层面”的测评。",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40011,
+            "name": "对于已通过密评（“符合”或“基本符合”）的第三方身份认证服务 系统，应用和数据安全层面“身份鉴别”指标经过了完整的密码测评，对 业务应用系统进行该指标核查时，在确认第三方身份认证服务的有效性后， 可复用该指标相关结论；",
+            "isAnswer": 1
+          },
+          {
+            "id": 40012,
+            "name": "对于未通过密评或未做密评的第三方身份认证服务系统，在测评业务应用系统时，测评人员不需要对其进行延伸测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40013,
+            "name": "即使第三方身份认证系统上保存有应用系统的身份鉴别信息，也不需要对其进行（重新）测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40014,
+            "name": "在上述情况中，如果存在跨网络区域调用的情况，还需要考虑被测系统与第三方身份认证服务系统之间的“网络和通信安全层面”的测评。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11601,
+        "mark": "Q11601",
+        "name": "以下关于重要数据机密性完整性保护的说法正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 21.1，仅使用 SM3 算法实现数据存储完整性功能，在安全机制方面存在缺陷。入侵者可在篡改数据后，重新进行 SM3 杂凑运算并覆盖原先的杂凑值。因此，应判定为不符合。\n选项B正确，根据FAQ3 21.1，仅使用 SM3 算法实现数据存储完整性功能，在安全机制方面存在缺陷。\n选项C错误，根据FAQ3 21.2，不推荐在密码应用中使用 ECB模式，并且在测评时应告知对方安全风险。但在测评判定时，按照目前测评的现行准则，可判定为符合。\n选项D正确，根据FAQ3 21.2，按照目前测评的现行准则，可判定为符合。",
+        "options": "A: 对于数据库中的重要数据存储完整性保护，仅使用 SM3 进行保护能判定为符合。\nB: 仅使用 SM3 算法实现数据存储完整性功能，在安全机制方面存在缺陷。\nC: 使用 SM4-ECB 算法对重要数据进行机密性保护，不可判定为符合。\nD: 使用经检测认证合格的服务器密码机中的 SM4-ECB 算法对重要数据进行机密性保护，可判定为符合。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40015,
+            "name": "对于数据库中的重要数据存储完整性保护，仅使用 SM3 进行保护能判定为符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40016,
+            "name": "仅使用 SM3 算法实现数据存储完整性功能，在安全机制方面存在缺陷。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40017,
+            "name": "使用 SM4-ECB 算法对重要数据进行机密性保护，不可判定为符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40018,
+            "name": "使用经检测认证合格的服务器密码机中的 SM4-ECB 算法对重要数据进行机密性保护，可判定为符合。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11602,
+        "mark": "Q11602",
+        "name": "以下关于密评报告中应用和数据安全层面内容编写的描述正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 22，在密评报告第3.3.2.1节的“表3-7应用和数据安全测评对象”和第4章节的“表4-4应用和数据安全测评结果汇总”中，可以都只列系统大的业务应用。\n选项B正确，根据FAQ3 22，而针对该层面身份鉴别、重要数据传输和存储保护的较为细粒度的测评对象，可以在第4章节“表4-4应用和数据安全测评结果汇总”下方，针对应用和数据安全层面身份鉴别情况、关键数据的机密性和完整性保护情况、不可否认性情况进行说明，以及附录中的测评结果记录中来体现。\n选项C错误，根据FAQ3 22，针对应用和数据安全层面身份鉴别情况、关键数据的机密性和完整性保护情况、不可否认性情况进行说明，以及附录中的测评结果记录中来体现。\n选项D错误，根据FAQ3 22，附录也是密评报告的一部分，在附录中的测评结果记录中来体现。",
+        "options": "A: 在密评报告中，应详细列出所有细粒度的测评对象。\nB: 可以在密评报告中只列系统大的业务应用，而针对该层面身份鉴别重要数据传输和存储保护的较为细粒度的测评对象，可以在第4章节“表4-4应用和数据安全测评结果汇总”下方，针对应用和数据安全层面身份鉴别情况关键数据的机密性和完整性保护情况不可否认性情况进行说明，以及附录中的测评结果记录中来体现。\nC: 密评报告中无需说明应用和数据安全层面身份鉴别情况关键数据的机密性和完整性保护情况不可否认性情况。\nD: 密评报告中无需体现测评结果记录。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40019,
+            "name": "在密评报告中，应详细列出所有细粒度的测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40020,
+            "name": "可以在密评报告中只列系统大的业务应用，而针对该层面身份鉴别重要数据传输和存储保护的较为细粒度的测评对象，可以在第4章节“表4-4应用和数据安全测评结果汇总”下方，针对应用和数据安全层面身份鉴别情况关键数据的机密性和完整性保护情况不可否认性情况进行说明，以及附录中的测评结果记录中来体现。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40021,
+            "name": "密评报告中无需说明应用和数据安全层面身份鉴别情况关键数据的机密性和完整性保护情况不可否认性情况。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40022,
+            "name": "密评报告中无需体现测评结果记录。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11603,
+        "mark": "Q11603",
+        "name": "以下关于网络和通信安全设备和计算安全应用和数据安全等层面访问控制信息的说法正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 23，各层面提出的访问控制信息所强调的含义不同。\n选项B正确，根据FAQ3 23，在网络和通信安全层面中，访问控制信息主要包括部署在网络边界的VPN中的访问控制列表、防火墙的访问控制列表、边界路由的访问控制列表等进行网络边界访问控制的信息。\n选项C错误，根据FAQ3 23，在设备和计算安全层面中，访问控制信息主要包括设备操作系统的系统权限访问控制信息、系统文件目录的访问控制信息、数据库中的数据访问控制信息、堡垒机等第三方运维系统中的权限访问控制信息等。\n选项D错误，根据FAQ3 23，在应用和数据安全层面中，访问控制信息主要包括应用系统的权限、标签等能够决定系统应用访问控制的措施等信息。",
+        "options": "A: 各层面提出的访问控制信息含义相同。\nB: 网络和通信安全层面的访问控制信息主要包括部署在网络边界的 VPN 中的访问控制列表防火墙的访问控制列表边界路由的访问控制列表等进行网络边界访问控制的信息。\nC: 设备和计算安全层面的访问控制信息主要包括应用系统的权限标签等能够决定系统应用访问控制的措施等信息。\nD: 应用和数据安全层面的访问控制信息主要包括设备操作系统的系统权限访问控制信息系统文件目录的访问控制信息数据库中的数据访问控制信息堡垒机等第三方运维系统中的权限访问控制信息等。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40023,
+            "name": "各层面提出的访问控制信息含义相同。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40024,
+            "name": "网络和通信安全层面的访问控制信息主要包括部署在网络边界的 VPN 中的访问控制列表防火墙的访问控制列表边界路由的访问控制列表等进行网络边界访问控制的信息。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40025,
+            "name": "设备和计算安全层面的访问控制信息主要包括应用系统的权限标签等能够决定系统应用访问控制的措施等信息。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40026,
+            "name": "应用和数据安全层面的访问控制信息主要包括设备操作系统的系统权限访问控制信息系统文件目录的访问控制信息数据库中的数据访问控制信息堡垒机等第三方运维系统中的权限访问控制信息等。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11604,
+        "mark": "Q11604",
+        "name": "以下关于跨网络调用密码资源实现相应密码功能测评要点的描述正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 24，被测信息系统跨网络边界调用密码资源（如服务器密码机、统一密码服务平台等）时，该调用通道应作为网络和通信安全层面的测评对象进行“身份鉴别”“通信数据完整性”“通信过程中重要数据的机密性”“网络边界访问控制信息的完整性”等指标的测评。\n选项B正确，根据FAQ3 24，同上。\n选项C错误，根据FAQ3 24，在涉及密码资源调用的技术指标测评时，针对密钥管理安全（K），除关注密码产品/密码服务的合规性、密钥生命周期管理机制的安全性外，还应关注具体密码资源调用时的鉴别与访问控制机制。\n选项D错误，根据FAQ3 24，同上。",
+        "options": "A: 被测信息系统跨网络边界调用密码资源时，无需将其作为网络和通信安全层面的测评对象进行测评。\nB: 被测信息系统跨网络边界调用密码资源时，该调用通道应作为网络和通信安全层面的测评对象进行测评。\nC: 在涉及密码资源调用的技术指标测评时，无需关注具体密码资源调用时的鉴别与访问控制机制。\nD: 在涉及密码资源调用的技术指标测评时，仅需关注密码产品/密码服务的合规性密钥生命周期管理机制的安全性。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40027,
+            "name": "被测信息系统跨网络边界调用密码资源时，无需将其作为网络和通信安全层面的测评对象进行测评。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40028,
+            "name": "被测信息系统跨网络边界调用密码资源时，该调用通道应作为网络和通信安全层面的测评对象进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40029,
+            "name": "在涉及密码资源调用的技术指标测评时，无需关注具体密码资源调用时的鉴别与访问控制机制。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40030,
+            "name": "在涉及密码资源调用的技术指标测评时，仅需关注密码产品/密码服务的合规性密钥生命周期管理机制的安全性。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11605,
+        "mark": "Q11605",
+        "name": "以下关于缺少密码应用方案的合规性判定的说法正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 25，对于已建信息系统，其密码应用方案并不追溯到系统最初规划时的方案，该信息系统根据相关标准、密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。\n选项B正确，根据FAQ3 25，同上。\n选项C错误，根据FAQ3 25，同上。\n选项D错误，根据FAQ3 25，对于新建信息系统，除依据GM/T 0115进行符合性判定外，还应按照《信息系统密码应用高风险判定指引》进行风险评价。",
+        "options": "A: 所有已建信息系统都必须提供系统最初规划时的密码应用方案。\nB: 已建信息系统根据相关标准密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。\nC: 缺少密码应用方案的系统，其合规性判定一定为“不符合”。\nD: 对于新建信息系统，仅依据 GM/T 0115 进行符合性判定即可。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40031,
+            "name": "所有已建信息系统都必须提供系统最初规划时的密码应用方案。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40032,
+            "name": "已建信息系统根据相关标准密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40033,
+            "name": "缺少密码应用方案的系统，其合规性判定一定为“不符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40034,
+            "name": "对于新建信息系统，仅依据 GM/T 0115 进行符合性判定即可。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11606,
+        "mark": "Q11606",
+        "name": "以下关于投入运行前未进行密码应用安全性评估的合规性判定的说法正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 25，对于已建信息系统，其密码应用方案并不追溯到系统最初规划时的方案，该信息系统根据相关标准、密码应用需求以及前期密评的整改建议，制定的密码应用改造方案可视为该系统的密码应用方案。\n选项B正确，根据FAQ3 25，同上。\n选项C错误，根据FAQ3 25，同上。\n选项D错误，根据FAQ3 25，对于新建信息系统，除依据GM/T 0115进行符合性判定外，还应按照《信息系统密码应用高风险判定指引》进行风险评价。",
+        "options": "A: 所有已建信息系统都必须进行投入运行前的商用密码应用安全性评估。\nB: 2020年1月1日之前投入运行的信息系统，密评时该项可判定为“不适用”。\nC: 2020年1月1日之后投入运行的信息系统，如果其建设完成后未进行投入运行前的密码应用安全性评估，则密评时该项判定为“符合”。\nD: 对于分期进行密码保障系统建设的情况，投入运行时间原则上按照最后一期建设完成后的上线时间进行确定。",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40035,
+            "name": "所有已建信息系统都必须进行投入运行前的商用密码应用安全性评估。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40036,
+            "name": "2020年1月1日之前投入运行的信息系统，密评时该项可判定为“不适用”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40037,
+            "name": "2020年1月1日之后投入运行的信息系统，如果其建设完成后未进行投入运行前的密码应用安全性评估，则密评时该项判定为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40038,
+            "name": "对于分期进行密码保障系统建设的情况，投入运行时间原则上按照最后一期建设完成后的上线时间进行确定。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11607,
+        "mark": "Q11607",
+        "name": "以下关于云应用/平台测评中密码资源池的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 19.2，通常在云平台建设过程中，会搭建密码资源池，统一为云上应用提供密码计算、密码服务等资源，密码管理平台是对若干台密码设备的统一调度管理平台，在对云平台密码资源池里的密码设备进行运维管理的同时，建立统一的密码服务接口，面向云平台上的所有应用系统提供密码接口服务，业务逻辑复杂，是云上系统实现密码应用的重要支撑，故应将其作为应用和数据安全层面一个管理类应用系统进行测评。\n选项B正确，根据FAQ3 19.2，同上。\n选项C错误，根据FAQ3 19.2，同上。\n选项D正确，根据FAQ3 19.2，同上。",
+        "options": "A: 密码资源池中的密码管理平台应作为设备和计算安全层面的测评对象。\nB: 密码资源池中的密码管理平台应作为应用和数据安全层面的测评对象。\nC: 密码资源池中的密码设备应作为设备和计算安全层面的测评对象。\nD: 密码资源池应作为一个整体进行测评。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40039,
+            "name": "密码资源池中的密码管理平台应作为设备和计算安全层面的测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40040,
+            "name": "密码资源池中的密码管理平台应作为应用和数据安全层面的测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40041,
+            "name": "密码资源池中的密码设备应作为设备和计算安全层面的测评对象。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40042,
+            "name": "密码资源池应作为一个整体进行测评。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11608,
+        "mark": "Q11608",
+        "name": "以下关于《量化评估规则（2023 版）》中密码使用有效性 D 项判定的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 28，当密码技术为满足信息系统安全需求提供了机密性、完整性、真实性和/或不可否认性的保护时被正确、有效使用，则“密码使用有效性 D”可判定为符合。\n选项B错误，根据FAQ3 28，不同安全强度的密码算法在量化评估分值上会有所不同。\n选项C错误，根据FAQ3 28，安全强度小于 80 比特的密码算法，DES、MD5、SHA-1、RSA-512。\n选项D正确，根据FAQ3 28，不同安全强度的密码算法在量化评估分值上会有所不同。",
+        "options": "A: 当密码技术为满足信息系统安全需求提供了机密性完整性真实性和/或不可否认性的保护时被正确有效使用，则“密码使用有效性 D”可判定为符合。\nB: 密码算法的安全强度不影响“密码使用有效性 D”的量化评估分值。\nC: 使用安全强度低于 80 比特的密码算法，如 DESMD5 等，无法实现信息系统安全需求，应判定为不符合。\nD: 密码算法的安全强度越高，量化评估分值越高。",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40043,
+            "name": "当密码技术为满足信息系统安全需求提供了机密性完整性真实性和/或不可否认性的保护时被正确有效使用，则“密码使用有效性 D”可判定为符合。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40044,
+            "name": "密码算法的安全强度不影响“密码使用有效性 D”的量化评估分值。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40045,
+            "name": "使用安全强度低于 80 比特的密码算法，如 DESMD5 等，无法实现信息系统安全需求，应判定为不符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40046,
+            "name": "密码算法的安全强度越高，量化评估分值越高。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11609,
+        "mark": "Q11609",
+        "name": "以下关于信息系统密码应用高风险的说法，正确的是?",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 29，如果被测系统使用了相应的缓解措施，并通过评估确认缓解措施有效，原则上可以酌情降低其风险等级，但还应结合被测系统的实际情况进行分析，确认缓解措施能够有效抵御相关威胁，否则仍然维持其风险等级不变。\n选项B错误，根据FAQ3 29，如果因缓解措施导致风险等级发生改变，将可能造成测评结论发生改变，但测评分数仍保持不变。\n选项C正确，根据FAQ3 29，网络安全等级保护第三级以下系统，在进行密评时，并非不涉及高风险。\n选项D错误，根据FAQ3 29，网络安全等级保护第三级以下系统可参考高风险判定指引执行。",
+        "options": "A: 如果被测系统使用了缓解措施，并通过评估确认缓解措施有效，原则上可以酌情降低其风险等级。\nB: 如果被测系统使用了缓解措施，则测评结论和分数都会发生改变。\nC: 网络安全等级保护第三级以下系统，在进行密评时，并非不涉及高风险。\nD: 网络安全等级保护第三级以下系统，在风险判定时，不参考《信息系统密码应用高风险判定指引》。",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40047,
+            "name": "如果被测系统使用了缓解措施，并通过评估确认缓解措施有效，原则上可以酌情降低其风险等级。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40048,
+            "name": "如果被测系统使用了缓解措施，则测评结论和分数都会发生改变。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40049,
+            "name": "网络安全等级保护第三级以下系统，在进行密评时，并非不涉及高风险。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40050,
+            "name": "网络安全等级保护第三级以下系统，在风险判定时，不参考《信息系统密码应用高风险判定指引》。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11610,
+        "mark": "Q11610",
+        "name": "在测评报告中，如何体现高风险安全问题和缓解措施之间的关系？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A正确，根据FAQ3 30，在表6-1中的“风险分析”一列中将缓解高风险的理由进行描述，同时将风险等级进行重新评估。\n选项B错误，根据FAQ3 30，则需要在报告附录A中，按照实际评估结果进行填写，针对该测评项判定为不符合，但是在风险分析时针对该安全风险进行缓解措施说明。\n选项C错误，根据FAQ3 30，在表6-1中的“风险分析”一列中将缓解高风险的理由进行描述，同时将风险等级进行重新评估。\n选项D错误，根据FAQ3 30，同上。",
+        "options": "A: 在“风险分析”一列中将缓解高风险的理由进行描述，同时将风险等级进行重新评估。\nB: 在“测评结果”一列中将缓解高风险的措施进行描述，同时将测评结论进行修改。\nC: 不需要在报告中体现高风险安全问题和缓解措施之间的关系。\nD: 仅需要在附录中列出所有高风险安全问题，无需说明缓解措施。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40051,
+            "name": "在“风险分析”一列中将缓解高风险的理由进行描述，同时将风险等级进行重新评估。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40052,
+            "name": "在“测评结果”一列中将缓解高风险的措施进行描述，同时将测评结论进行修改。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40053,
+            "name": "不需要在报告中体现高风险安全问题和缓解措施之间的关系。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40054,
+            "name": "仅需要在附录中列出所有高风险安全问题，无需说明缓解措施。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11611,
+        "mark": "Q11611",
+        "name": "“网络和通信安全”“应用和数据安全”的身份鉴别指标，以下说法正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 31，两个指标的测评对象不同，“网络和通信安全”层面的“身份鉴别”的具体测评对象是客户端与服务器建立的通信信道中的通信实体的身份，“应用和数据安全”层面的“身份鉴别”的具体测评对象是关键业务应用的用户。户，因此无法在《商用密码应安全性评估报告模板（2023 版）》的 5.1 小节进行测评结果修正（也就是无法对测评结果和分值进行“弥补”）。\n选项B错误，根据FAQ3 31，同上。\n选项C错误，根据FAQ3 31，在风险评估时，仍应当结合其他层面的“身份鉴别”指标测评结果，对本层面的“身份鉴别”指标进行综合考虑。\n选项D正确，根据FAQ3 31，同上。",
+        "options": "A: 两个指标的测评对象不同，“网络和通信安全”层面的“身份鉴别”的具体测评对象是客户端与服务器建立的通信信道中的通信实体的身份，“应用和数据安全”层面的“身份鉴别”的具体测评对象是关键业务应用的用户。\nB: “应用和数据安全”层面的身份鉴别指标可以完全覆盖“网络和通信安全”层面的身份鉴别指标，从而缓解网络层身份鉴别的高风险。\nC: 在风险评估时，不需要结合其他层面的“身份鉴别”指标测评结果，对本层面的“身份鉴别”指标进行综合考虑。\nD: 即使“网络和通信安全”层面的“身份鉴别”指标符合测评要求，“应用和数据安全”层面的身份鉴别指标也可能不符合测评要求。",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40055,
+            "name": "两个指标的测评对象不同，“网络和通信安全”层面的“身份鉴别”的具体测评对象是客户端与服务器建立的通信信道中的通信实体的身份，“应用和数据安全”层面的“身份鉴别”的具体测评对象是关键业务应用的用户。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40056,
+            "name": "“应用和数据安全”层面的身份鉴别指标可以完全覆盖“网络和通信安全”层面的身份鉴别指标，从而缓解网络层身份鉴别的高风险。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40057,
+            "name": "在风险评估时，不需要结合其他层面的“身份鉴别”指标测评结果，对本层面的“身份鉴别”指标进行综合考虑。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40058,
+            "name": "即使“网络和通信安全”层面的“身份鉴别”指标符合测评要求，“应用和数据安全”层面的身份鉴别指标也可能不符合测评要求。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11612,
+        "mark": "Q11612",
+        "name": "以下关于《信息系统密码应用高风险判定指引（2021）》文件中的“适用时”说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A正确，根据FAQ3 32，《信息系统密码应用高风险判定指引（2021）》文件中的“适用时”，是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品（即密码产品种类在《商用密码产品认证目录》中）且该密码产品能够满足应用场景实际需求，则视为“适用”。\n选项B错误，根据FAQ3 32，同上。\n选项C错误，根据FAQ3 32，若密评时判定为“不适用”，则需在密评报告的风险分析环节详细论述原因。\n选项D错误，根据FAQ3 32，《信息系统密码应用高风险判定指引（2021）》文件中的“适用时”，是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品（即密码产品种类在《商用密码产品认证目录》中）且该密码产品能够满足应用场景实际需求，则视为“适用”。",
+        "options": "A: “适用时”是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品且该密码产品能够满足应用场景实际需求。\nB: “适用时”是指在密评时发现该指标不适用。\nC: 如果密评时判定为“不适用”，则不需要在密评报告的风险分析环节详细论述原因。\nD: “适用时”是指该指标不强制要求使用密码技术。",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40059,
+            "name": "“适用时”是指针对相应指标的密码应用，目前密码产业供给侧存在经检测认证合规的密码产品且该密码产品能够满足应用场景实际需求。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40060,
+            "name": "“适用时”是指在密评时发现该指标不适用。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40061,
+            "name": "如果密评时判定为“不适用”，则不需要在密评报告的风险分析环节详细论述原因。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40062,
+            "name": "“适用时”是指该指标不强制要求使用密码技术。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11613,
+        "mark": "Q11613",
+        "name": "以下关于云平台和云上应用密评责任和范围的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 33，针对云平台自身密码应用的测评（以下简称“云平台测评”），该部分测评的责任主体为云平台的运营者。针对云上应用系统密码应用的测评（以下简称“云上应用测评”），该部分测评的责任主体为云上应用的运营者。\n选项B正确，根据FAQ3 33，同上。\n选项C正确，根据FAQ3 33，同上。\n选项D错误，根据FAQ3 33，云上应用系统所处的云平台安全级别应不低于云上应用系统。",
+        "options": "A: 云平台和云上应用的密评责任主体相同。\nB: 云平台测评的责任主体为云平台的运营者。\nC: 云上应用测评的责任主体为云上应用的运营者。\nD: 云上应用系统所处的云平台安全级别可以低于云上应用系统。",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40063,
+            "name": "云平台和云上应用的密评责任主体相同。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40064,
+            "name": "云平台测评的责任主体为云平台的运营者。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40065,
+            "name": "云上应用测评的责任主体为云上应用的运营者。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40066,
+            "name": "云上应用系统所处的云平台安全级别可以低于云上应用系统。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11614,
+        "mark": "Q11614",
+        "name": "以下关于云平台和云上应用测评方式和测评结论复用方式的说法，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 34.1，云平台测评与一般信息系统基本一致，但由于云平台还需要为云上应用提供计算、存储、网络、密码等资源，还应关注云平台自身的密码应用以及对云租户提供的密码服务。\n选项B正确，根据3FAQ3 4.1，云平台在测评结论中还须包含“云平台密码支撑能力说明”，“云平台密码支撑能力说明”分为两类情况。\n选项C错误，根据FAQ3 34.1，云上应用被完全评估的支撑能力所支撑时，如果云平台已经通过密评（即获得“符合”或“基本符合”的结论）且安全等级不低于云上应用，则在云上应用测评时可以复用相关测评对象的测评结论。\n选项D正确，根据FAQ3 34.1，云上应用被部分评估的支撑能力所支撑时，云上应用测评对象的测评结论需要结合“云平台支撑能力说明”对测评对象进行充分测评并给定结果。",
+        "options": "A: 云平台测评与一般信息系统测评完全一致。\nB: 云平台测评结论中应包含“云平台密码支撑能力说明”。\nC: 云上应用被完全评估的支撑能力所支撑时，如果云平台已经通过密评，则在云上应用测评时可以复用相关测评对象的测评结论。\nD: 云上应用被部分评估的支撑能力所支撑时，云上应用测评对象的测评结论需要结合“云平台支撑能力说明”对测评对象进行充分测评并给定结果。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40067,
+            "name": "云平台测评与一般信息系统测评完全一致。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40068,
+            "name": "云平台测评结论中应包含“云平台密码支撑能力说明”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40069,
+            "name": "云上应用被完全评估的支撑能力所支撑时，如果云平台已经通过密评，则在云上应用测评时可以复用相关测评对象的测评结论。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40070,
+            "name": "云上应用被部分评估的支撑能力所支撑时，云上应用测评对象的测评结论需要结合“云平台支撑能力说明”对测评对象进行充分测评并给定结果。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11615,
+        "mark": "Q11615",
+        "name": "以下哪些信息需要包含在云平台和密码服务平台的密评报告中，以便为云上应用的密评提供参考？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 34.2，云平台和密码服务平台（特指已单独完成等保定级的系统）在各自密评报告中，除给出系统密评结论外，还需提供“被完全评估的支撑能力说明” 和 “被部分评估的支撑能力说明”。\n选项B正确，根据FAQ3 34.2，同上。\n选项C正确，根据FAQ3 34.2，同上。\n选项D错误，根据FAQ3 34.2，“云平台和密码服务平台的系统架构设计图”未规定为密评报告的必要内容。",
+        "options": "A: 系统密评结论\nB: 被完全评估的支撑能力说明\nC: 被部分评估的支撑能力说明\nD: 云平台和密码服务平台的系统架构设计图",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40071,
+            "name": "系统密评结论",
+            "isAnswer": 1
+          },
+          {
+            "id": 40072,
+            "name": "被完全评估的支撑能力说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 40073,
+            "name": "被部分评估的支撑能力说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 40074,
+            "name": "云平台和密码服务平台的系统架构设计图",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11616,
+        "mark": "Q11616",
+        "name": "云上应用租用第三方云密码服务提供商的密码服务平台，以下哪些说法是正确的？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 34.2，云上应用业务运转在云平台上，云上应用租用第三方云密码服务提供商的密码服务平台。这种情况下，云平台的密评报告需体现“被完全评估的支撑能力说明”，密码服务平台的密评报告需体现“被部分评估的支撑能力说明”。\n选项B错误，根据FAQ3 34.2，同上。\n选项C正确，根据FAQ3 34.2，同上。\n选项D正确，根据FAQ3 34.2，同上。",
+        "options": "A: 云平台的密评报告中需要体现“被部分评估的支撑能力说明”\nB: 密码服务平台的密评报告中需要体现“被完全评估的支撑能力说明”\nC: 云平台的密评报告中需要体现“被完全评估的支撑能力说明”\nD: 密码服务平台的密评报告中需要体现“被部分评估的支撑能力说明”",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40075,
+            "name": "云平台的密评报告中需要体现“被部分评估的支撑能力说明”",
+            "isAnswer": 0
+          },
+          {
+            "id": 40076,
+            "name": "密码服务平台的密评报告中需要体现“被完全评估的支撑能力说明”",
+            "isAnswer": 0
+          },
+          {
+            "id": 40077,
+            "name": "云平台的密评报告中需要体现“被完全评估的支撑能力说明”",
+            "isAnswer": 1
+          },
+          {
+            "id": 40078,
+            "name": "密码服务平台的密评报告中需要体现“被部分评估的支撑能力说明”",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11617,
+        "mark": "Q11617",
+        "name": "针对面向公众信息可公开的信息系统，以下哪些说法是正确的？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 35，面向公众的信息系统，管理员的身份鉴别、传输通道安全等显然需要与一般信息系统一样，遵循相应的测评指标进行测评。\n选项B正确，根据FAQ3 35，对于公众用户而言，即使信息可公开，也需要对网站进行身份鉴别（比如防止钓鱼网站），并对其内容的完整性进行保护。\n选项C错误，根据FAQ3 35，一般情况下还需要对用户访问网站产生的隐私数据（如访问情况、隐私行为等）进行保护，因此仍然需要测评公众用户相关的网络和通信安全层面“身份鉴别”“通信数据完整性”“通信过程中重要数据的机密性”等指标。\n选项D错误，根据FAQ3 35，同上。",
+        "options": "A: 管理员的身份鉴别传输通道安全等指标的测评，需要与一般信息系统一样，遵循相应的测评指标进行测评。\nB: 即使信息可公开，也需要对网站进行身份鉴别，并对其内容的完整性进行保护。\nC: 无需考虑对用户访问网站产生的隐私数据进行保护。\nD: 公众用户相关的网络和通信安全层面“身份鉴别”“通信数据完整性”“通信过程中重要数据的机密性”等指标，一般情况下不需要进行测评。",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40079,
+            "name": "管理员的身份鉴别传输通道安全等指标的测评，需要与一般信息系统一样，遵循相应的测评指标进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40080,
+            "name": "即使信息可公开，也需要对网站进行身份鉴别，并对其内容的完整性进行保护。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40081,
+            "name": "无需考虑对用户访问网站产生的隐私数据进行保护。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40082,
+            "name": "公众用户相关的网络和通信安全层面“身份鉴别”“通信数据完整性”“通信过程中重要数据的机密性”等指标，一般情况下不需要进行测评。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11618,
+        "mark": "Q11618",
+        "name": "以下哪些指标属于公众用户相关的网络和通信安全层面，一般情况下需要进行测评？（ ）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 35，一般情况下还需要对用户访问网站产生的隐私数据（如访问情况、隐私行为等）进行保护，因此仍然需要测评公众用户相关的网络和通信安全层面“身份鉴别”“通信数据完整性”“通信过程中重要数据的机密性”等指标。\n选项B正确，根据FAQ3 35，同上。\n选项C正确，根据FAQ3 35，同上。\n选项D错误，根据FAQ3 35，同上。",
+        "options": "A: 身份鉴别\nB: 通信数据完整性\nC: 通信过程中重要数据的机密性\nD: 网络边界访问控制信息的完整性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40083,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 40084,
+            "name": "通信数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 40085,
+            "name": "通信过程中重要数据的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 40086,
+            "name": "网络边界访问控制信息的完整性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11619,
+        "mark": "Q11619",
+        "name": "针对纯网络系统，以下哪些说法是正确的? ( )",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 36，针对纯网络系统，首先可根据其密码应用（或改造）方案、网络安全等级保护测评报告等技术材料确认该系统的边界、密码应用需求以及相应的保护对象。\n选项B正确，根据FAQ3 36，若经确认，网络系统确实有密码应用需求以及相应的保护对象，则可按照 GB/T 39786-2021、GM/T 0115-2021 的相关要求选取适用指标进行测评。\n选项C错误，根据FAQ3 36，应用和数据安全层面可分析是否存在网络管理等相关的应用，若存在可考虑作为应用和数据安全层面的测评对象。\n选项D错误，根据FAQ3 36，如果单独定级的网络系统仅涉及核心路由器、交换机、防火墙等网络基础设备且不含有任何应用，建议密评机构进一步参考密码应用（或改造）方案、网络安全等级保护测评报告，以确认相关系统开展密评的可行性。",
+        "options": "A: 可以根据密码应用（或改造）方案网络安全等级保护测评报告等技术材料确认该系统的边界密码应用需求以及相应的保护对象。\nB: 若经确认，网络系统确实有密码应用需求以及相应的保护对象，则可以按照 GB/T 39786-2021GM/T 0115-2021 的相关要求选取适用指标进行测评。\nC: 应用和数据安全层面不需考虑网络管理等相关的应用系统。\nD: 如果单独定级的网络系统仅涉及核心路由器交换机防火墙等网络基础设备且不含有任何应用，建议放弃密评。",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40087,
+            "name": "可以根据密码应用（或改造）方案网络安全等级保护测评报告等技术材料确认该系统的边界密码应用需求以及相应的保护对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40088,
+            "name": "若经确认，网络系统确实有密码应用需求以及相应的保护对象，则可以按照 GB/T 39786-2021GM/T 0115-2021 的相关要求选取适用指标进行测评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40089,
+            "name": "应用和数据安全层面不需考虑网络管理等相关的应用系统。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40090,
+            "name": "如果单独定级的网络系统仅涉及核心路由器交换机防火墙等网络基础设备且不含有任何应用，建议放弃密评。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11620,
+        "mark": "Q11620",
+        "name": "针对纯网络系统，以下哪些内容可能作为设备和计算安全层面的测评对象? ( )",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 36，设备和计算安全层面的测评对象可能包括重要应用所在应用服务器、数据库及数据库服务器、密码产品、堡垒机等。\n选项B正确，根据FAQ3 36，同上。\n选项C正确，根据FAQ3 36，同上。\n选项D正确，根据FAQ3 36，同上。",
+        "options": "A: 重要应用所在应用服务器\nB: 数据库及数据库服务器\nC: 密码产品\nD: 堡垒机",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40091,
+            "name": "重要应用所在应用服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 40092,
+            "name": "数据库及数据库服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 40093,
+            "name": "密码产品",
+            "isAnswer": 1
+          },
+          {
+            "id": 40094,
+            "name": "堡垒机",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11621,
+        "mark": "Q11621",
+        "name": "以下关于云平台和云上应用测评的描述，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 34.1，云上应用测评则与一般信息系统测评略有不同，其部分测评结论依赖于云平台测评的结果。\n选项B正确，根据FAQ3 34.1，云平台的密码应用安全等级应不低于云上应用系统的安全等级。\n选项C错误，根据FAQ3 34.1，云平台未通过密评（没有开展密评，或未获得“符合”或”基本符合”的结论）；此时，在对云上应用测评时，仍需要对云平台相关的密码应用进行（重新）测评。\n选项D正确，根据FAQ3 34.1，云上应用测评则与一般信息系统测评略有不同，其部分测评结论依赖于云平台测评的结果。测评过程中，需要根据云平台测评结论中的“云平台支撑能力说明”给定相应的测评结果。",
+        "options": "A: 云上应用的测评结论完全依赖于云平台的测评结果。\nB: 云平台的密码应用安全等级应不低于云上应用系统的安全等级。\nC: 若云平台未通过密评，则云上应用系统也不能通过密评。\nD: 云平台的测评结论不可直接复用于云上应用系统的测评。",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40095,
+            "name": "云上应用的测评结论完全依赖于云平台的测评结果。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40096,
+            "name": "云平台的密码应用安全等级应不低于云上应用系统的安全等级。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40097,
+            "name": "若云平台未通过密评，则云上应用系统也不能通过密评。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40098,
+            "name": "云平台的测评结论不可直接复用于云上应用系统的测评。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11622,
+        "mark": "Q11622",
+        "name": "云平台为云上应用提供了哪些方面的密码支撑能力？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 34.1，云平台可以为云上应用提供物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全等层面。\n选项B正确，根据FAQ3 34.1，同上。\n选项C正确，根据FAQ3 34.1，同上。\n选项D正确，根据FAQ3 34.1，同上。",
+        "options": "A: 物理和环境安全\nB: 网络和通信安全\nC: 设备和计算安全\nD: 应用和数据安全",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40099,
+            "name": "物理和环境安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 40100,
+            "name": "网络和通信安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 40101,
+            "name": "设备和计算安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 40102,
+            "name": "应用和数据安全",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11623,
+        "mark": "Q11623",
+        "name": "以下哪些内容可以作为应用和数据安全层面的测评对象？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据22，应用和数据安全层面的测评对象应包含关键业务应用以及关键数据，关键数据包含鉴别数据、重要业务数据、重要审计数据、个人敏感信息以及法律法规规定的其他重要数据类型。网络设备属于网络和通信安全层面的测评对象。\n选项B正确，根据FAQ3 22，同上。\n选项C正确，根据FAQ3 22，同上。\n选项D错误，根据FAQ3 22，同上。",
+        "options": "A: 关键业务应用\nB: 鉴别数据\nC: 重要审计数据\nD: 网络设备",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40103,
+            "name": "关键业务应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 40104,
+            "name": "鉴别数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 40105,
+            "name": "重要审计数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 40106,
+            "name": "网络设备",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11624,
+        "mark": "Q11624",
+        "name": "在编写密评报告时，应用和数据安全层面的测评对象粒度应该如何把握？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 22，在编制密评报告时，无论是较为简单的系统业务应用还是较为复杂的系统业务应用，在密评报告第 3.3.2.1 节的 “表 3-7 应用和数据安全测评对象” 和第 4 章节的 “表 4-4 应用和数据安全测评结果汇总” 中，可以都只列系统大的业务应用，而针对该层面身份鉴别、重要数据传输和存储保护的较为细粒度的测评对象，可以在第 4 章节 “表 4-4 应用和数据安全测评结果汇总” 下方，针对应用和数据安全层面身份鉴别情况、关键数据的机密性和完整性保护情况、不可否认性情况进行说明，以及附录中的测评结果记录中来体现。\n选项B正确，根据FAQ3 22，同上。\n选项C错误，根据FAQ3 22，同上。\n选项D正确，根据FAQ3 22，同上。",
+        "options": "A: 应尽可能细化，列出所有涉及密码应用的具体数据和功能。\nB: 可以只列出系统大的业务应用，关键数据的具体测评对象在附录中体现。\nC: 只列出关键业务应用即可，无需考虑具体数据。\nD: 根据系统复杂程度确定，简单系统可以细化，复杂系统可以适当简化。",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40107,
+            "name": "应尽可能细化，列出所有涉及密码应用的具体数据和功能。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40108,
+            "name": "可以只列出系统大的业务应用，关键数据的具体测评对象在附录中体现。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40109,
+            "name": "只列出关键业务应用即可，无需考虑具体数据。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40110,
+            "name": "根据系统复杂程度确定，简单系统可以细化，复杂系统可以适当简化。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11625,
+        "mark": "Q11625",
+        "name": "以下哪些设备和计算安全层面的指标，对于安全等级二级及以上的合规整机类密码产品可以直接判定为符合？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A错误，根据FAQ3 18，在确认密码产品具有合格的商用密码产品认证证书，且可以确定实际部署的密码产品与获认证产品一致的情况下，考虑到安全等级二级及以上的密码产品自身安全防护能力较高且采用基于核准的数字签名或带密钥消息鉴别码技术实现软件/固件的完整性校验，针对整机类密码产品在设备和计算安全层面的“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性、重要可执行程序来源真实性”这三个指标，可判定为符合\n选项B正确，根据FAQ3 18，同上。\n选项C正确，根据FAQ3 18，同上。\n选项D正确，根据FAQ3 18，同上。",
+        "options": "A: 身份鉴别\nB: 系统资源访问控制信息完整性\nC: 日志记录完整性\nD: 重要可执行程序完整性重要可执行程序来源真实性",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40111,
+            "name": "身份鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 40112,
+            "name": "系统资源访问控制信息完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 40113,
+            "name": "日志记录完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 40114,
+            "name": "重要可执行程序完整性重要可执行程序来源真实性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11626,
+        "mark": "Q11626",
+        "name": "对于安全等级一级的整机类密码产品，以下哪些说法是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 18，针对整机类密码产品的“身份鉴别”指标不能直接判定为符合，还需要进一步实地查看密码产品是否采用了密码技术（如智能 IC 卡、智能密码钥匙、动态口令等）、是否按照密码产品使用要求对登录设备的用户等进行身份鉴别，从而保证用户身份的真实性。\n选项B错误，根据FAQ3 18，安全等级一级的整机类密码产品，由于并未要求其软件/固件完整性校验采用带密钥的核准密码技术实现，因此对于设备和计算安全层面的“系统资源访问控制信息完整性”“日志记录完整性”“重要可执行程序完整性、重要可执行程序来源真实性”这三个指标而言，如确认未采用带密钥的核准密码技术实现时，可判定为部分符合。\n选项C正确，根据FAQ3 18，同上。\n选项D错误，根据FAQ3 18，同上。",
+        "options": "A: 身份鉴别指标可以直接判定为符合。\nB: 系统资源访问控制信息完整性指标可以直接判定为符合。\nC: 若软件/固件完整性校验未采用带密钥的核准密码技术实现，则重要可执行程序完整性及来源真实性指标可判定为部分符合。\nD: 所有设备和计算安全层面的指标均需要进行实地测评。",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40115,
+            "name": "身份鉴别指标可以直接判定为符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40116,
+            "name": "系统资源访问控制信息完整性指标可以直接判定为符合。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40117,
+            "name": "若软件/固件完整性校验未采用带密钥的核准密码技术实现，则重要可执行程序完整性及来源真实性指标可判定为部分符合。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40118,
+            "name": "所有设备和计算安全层面的指标均需要进行实地测评。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11627,
+        "mark": "Q11627",
+        "name": "以下哪些情况属于设备和计算安全层面“远程管理通道安全”的测评范围？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 17，设备和计算安全层面的“远程管理通道安全”测评单元，仅测评与测评对象直接相连的信息传输通道。测评对象为通用服务器时，测评内容为通过堡垒机对设备进行管理的信息传输通道，如访问设备时使用的SSH协议的密码应用情况。\n选项B正确，根据FAQ3 17，同上。\n选项C正确，根据FAQ3 17，若系统未部署SSL VPN，管理员可在互联网直接访问堡垒机对设备进行管理，在网络和通信安全层面、设备和计算安全层面“远程管理通道安全”测评单元均可将访问堡垒机的信息传输通道作为测评对象。\n选项D错误，根据FAQ3 17，如果只是在网络内部对设备进行管理，则不必将远程管理通道列为网络和通信安全层面的测评对象。",
+        "options": "A: 管理员在互联网通过 SSL VPN 接入系统内网后，登录堡垒机对设备进行远程管理。\nB: 管理员在系统内网通过堡垒机对设备进行远程管理。\nC: 管理员在互联网直接访问堡垒机对设备进行远程管理。\nD: 管理员在系统内网直接登录设备进行管理。",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40119,
+            "name": "管理员在互联网通过 SSL VPN 接入系统内网后，登录堡垒机对设备进行远程管理。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40120,
+            "name": "管理员在系统内网通过堡垒机对设备进行远程管理。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40121,
+            "name": "管理员在互联网直接访问堡垒机对设备进行远程管理。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40122,
+            "name": "管理员在系统内网直接登录设备进行管理。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11628,
+        "mark": "Q11628",
+        "name": "以下关于设备和计算安全层面“远程管理通道安全”测评的描述，哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 17，网络和通信安全层面将会根据 SSL VPN 提供的身份鉴别、通信数据机密性、完整性保护过程中的密码使用安全、密码算法/技术合规性、密钥管理情况进行量化评估；设备和计算层面 “远程管理通道安全” 测评项将根据接入内网后访问堡垒机，以及通过堡垒机管理设备时身份鉴别、通信数据机密性、完整性保护过程中的密码使用安全、密码算法/技术合规性、密钥管理情况进行量化评估。\n选项B正确，根据FAQ3 17，针对在互联网访问SSL VPN接入内网后通过堡垒机对设备进行管理的情况，网络和通信安全层面仅需要测评由管理员在互联网访问VPN的过程，接入内网后访问堡垒机的过程体现在设备和计算安全层面。\n选项C正确，根据FAQ3 17，若系统未部署SSL VPN，管理员可在互联网直接访问堡垒机对设备进行管理，在网络和通信安全层面、设备和计算安全层面“远程管理通道安全”测评单元均可将访问堡垒机的信息传输通道作为测评对象。\n选项D错误，根据FAQ3 17，“远程管理通道安全” 测评项不仅要关注身份鉴别指标，还要关注通信数据机密性和完整性保护指标，以确保远程管理通道的安全性。",
+        "options": "A: 该测评项的量化评估应与网络和通信安全层面的量化评估分开进行。\nB: 若管理员在互联网通过 SSL VPN 接入内网后访问堡垒机，则无需测评管理员在互联网访问 VPN 的过程。\nC: 若管理员在互联网直接访问堡垒机，则网络和通信安全层面和设备和计算安全层面均可将访问堡垒机的信息传输通道作为测评对象。\nD: 该测评项只需关注身份鉴别指标，无需关注通信数据机密性和完整性保护指标。",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40123,
+            "name": "该测评项的量化评估应与网络和通信安全层面的量化评估分开进行。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40124,
+            "name": "若管理员在互联网通过 SSL VPN 接入内网后访问堡垒机，则无需测评管理员在互联网访问 VPN 的过程。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40125,
+            "name": "若管理员在互联网直接访问堡垒机，则网络和通信安全层面和设备和计算安全层面均可将访问堡垒机的信息传输通道作为测评对象。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40126,
+            "name": "该测评项只需关注身份鉴别指标，无需关注通信数据机密性和完整性保护指标。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11629,
+        "mark": "Q11629",
+        "name": "信息系统通过堡垒机统一运维管理设备，以下哪些情况可以酌情降低堡垒机及其被运维设备身份鉴别指标的风险等级？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确，根据FAQ3 16.2，直接通过堡垒机运维，如果堡垒机的身份鉴别指标的测评结论为 “符合” 或 “部分符合”，并且没有高风险，则通过堡垒机进行统一管理的设备，其身份鉴别可视为采取了风险缓解措施。\n选项B错误，根据FAQ3 16.2，通过 VPN 保护运维通信信道，且满足VPN 是运维专用的安全网关，运维人员也无法绕过安全网关进行设备远程运维管理（如堡垒机仅对 VPN 地址开放远程管理端口并限制堡垒机从本地登录）的条件时，则堡垒机及其被运维的设备，其身份鉴别可视为采取了风险缓解措施。\n选项C正确，根据FAQ3 16.2，通过 VPN 保护运维通信信道，且满足VPN 客户端与安全网关之间的通信信道采用密码技术进行通信实体双向身份鉴别，并且在对客户端鉴别时须使用运维人员所持智能密码钥匙等存有身份鉴别信息的硬件介质进行实现（需注意每次设备运维时须重新建立 VPN 连接）的条件时，则堡垒机及其被运维的设备，其身份鉴别可视为采取了风险缓解措施。\n选项D错误，根据FAQ3 16.2，同上。",
+        "options": "A: 堡垒机的身份鉴别指标测评结论为“符合”。\nB: 通过 VPN 保护运维通信信道，VPN 为运维专用安全网关，运维人员无法绕过安全网关进行设备远程运维管理，且运维人员登录 VPN 设备进入内网时采用动态口令机制进行身份鉴别。\nC: 通过 VPN 保护运维通信信道，VPN 客户端与安全网关之间采用密码技术进行通信实体双向身份鉴别，但未使用智能密码钥匙等硬件介质进行实现。\nD: 通过 VPN 保护运维通信信道，VPN 客户端与安全网关之间采用密码技术进行通信实体双向身份鉴别，但 VPN 并非运维专用安全网关。",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40127,
+            "name": "堡垒机的身份鉴别指标测评结论为“符合”。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40128,
+            "name": "通过 VPN 保护运维通信信道，VPN 为运维专用安全网关，运维人员无法绕过安全网关进行设备远程运维管理，且运维人员登录 VPN 设备进入内网时采用动态口令机制进行身份鉴别。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40129,
+            "name": "通过 VPN 保护运维通信信道，VPN 客户端与安全网关之间采用密码技术进行通信实体双向身份鉴别，但未使用智能密码钥匙等硬件介质进行实现。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40130,
+            "name": "通过 VPN 保护运维通信信道，VPN 客户端与安全网关之间采用密码技术进行通信实体双向身份鉴别，但 VPN 并非运维专用安全网关。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11630,
+        "mark": "Q11630",
+        "name": "在设备和计算安全层面，如果信息系统通过堡垒机统一运维管理设备，以下哪些说法是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 16.2，在合规性判定方面，各设备的身份鉴别应分开判定。例如，堡垒机采用动态令牌系统登录，使用用户名+口令登录应用服务器等被运维的设备，则堡垒机的身份鉴别可判定为符合，但被运维设备的身份鉴别应判定为不符合。\n选项B错误，根据FAQ3 16.2，同上。\n选项C正确，根据FAQ3 16.2，同上。\n选项D错误，根据FAQ3 16.2，同上。",
+        "options": "A: 堡垒机及其被运维设备的身份鉴别指标可以合并判定。\nB: 如果堡垒机的身份鉴别指标测评结论为“符合”，则其被运维设备的身份鉴别指标也自动视为“符合”。\nC: 即使堡垒机的身份鉴别指标测评结论为“符合”，也需要对被运维设备的身份鉴别指标进行单独判定。\nD: 堡垒机及其被运维设备的身份鉴别指标风险等级始终保持一致。",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40131,
+            "name": "堡垒机及其被运维设备的身份鉴别指标可以合并判定。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40132,
+            "name": "如果堡垒机的身份鉴别指标测评结论为“符合”，则其被运维设备的身份鉴别指标也自动视为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40133,
+            "name": "即使堡垒机的身份鉴别指标测评结论为“符合”，也需要对被运维设备的身份鉴别指标进行单独判定。",
+            "isAnswer": 1
+          },
+          {
+            "id": 40134,
+            "name": "堡垒机及其被运维设备的身份鉴别指标风险等级始终保持一致。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11631,
+        "mark": "Q11631",
+        "name": "以下哪些说法是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 16.2，在合规性判定方面，各设备的身份鉴别应分开判定。例如，堡垒机采用动态令牌系统登录，使用用户名+口令登录应用服务器等被运维的设备，则堡垒机的身份鉴别可判定为符合，但被运维设备的身份鉴别应判定为不符合。\n选项B错误，根据FAQ3 16.2，同上。\n选项C正确，根据FAQ3 16.2，同上。\n选项D错误，根据FAQ3 16.2，同上。",
+        "options": "A: 采用缓解措施后，高风险项的风险等级一定可以降低。\nB: 采用缓解措施后，高风险项的测评结论一定可以改为“符合”。\nC: 采用缓解措施后，高风险项的测评分数可以提高。\nD: 采用缓解措施后，需要分析确认缓解措施是否有效，才能确定是否降低风险等级。",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40135,
+            "name": "采用缓解措施后，高风险项的风险等级一定可以降低。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40136,
+            "name": "采用缓解措施后，高风险项的测评结论一定可以改为“符合”。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40137,
+            "name": "采用缓解措施后，高风险项的测评分数可以提高。",
+            "isAnswer": 0
+          },
+          {
+            "id": 40138,
+            "name": "采用缓解措施后，需要分析确认缓解措施是否有效，才能确定是否降低风险等级。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11632,
+        "mark": "Q11632",
+        "name": "以下哪些信息系统在进行密评时，无需考虑高风险判定指引？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项A错误，根据FAQ3 29，通用要求中的密码算法、密码技术、密码产品和密码服务均适用于所有级别信息系统。大部分高风险项调整为适用于等保三级以上的系统。等保三级以下系统，在进行密评时，并非不涉及高风险，可参考高风险判定指引执行。\n选项B错误，根据FAQ3 29，同上。\n选项C错误，根据FAQ3 29，同上。\n选项D正确，根据FAQ3 29，同上。",
+        "options": "A: 等保一级的系统无需考虑\nB: 等保二级的系统无需考虑\nC: 等保三级的系统无需考虑\nD: 所有级别的系统均需考虑",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 40139,
+            "name": "等保一级的系统无需考虑",
+            "isAnswer": 0
+          },
+          {
+            "id": 40140,
+            "name": "等保二级的系统无需考虑",
+            "isAnswer": 0
+          },
+          {
+            "id": 40141,
+            "name": "等保三级的系统无需考虑",
+            "isAnswer": 0
+          },
+          {
+            "id": 40142,
+            "name": "所有级别的系统均需考虑",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

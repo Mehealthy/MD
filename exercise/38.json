@@ -1,0 +1,6909 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 10492,
+        "mark": "Q10492",
+        "name": "在真实性测评中，以下哪些内容是常⻅的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A) 检查⾝份验证算法是否符合标准：正确。 密码算法合规性测评实施操作说明 ，需要确认所使⽤的密码算法是否为国家标准或⾏业标准，或者是否取得了国家密码管理部⻔的批准。⾝份验证算法作为密码算法的⼀种应⽤，也需要符合相关标准。\nB) 验证签名公钥的有效性：正确。真实性测评中，经常使⽤数字签名技术来保证数据的真实性。 ⽽验证签名公钥的有效性是确保数字签名可信的关键步骤。测评指引实体鉴别测评实施操作说明提到，对于通过数字签名技术实现的鉴别过程，可以使⽤签名公钥验证签名结果的有效性。\nC) 检查动态⼝令的实现机制：正确。动态⼝令也是⼀种常⽤的⾝份验证⽅式，检查其具体实现机制可以 帮助评估其安全性。实体鉴别测评实施操作说明 也提到，对于通过动态⼝令技术实现的鉴别过程，需要抓取鉴别过程数据包中的动态⼝令等信息，确认鉴别过程是否正确，例如动态⼝令是否在认证端进⾏比对验证。\nD) 确认⾝份验证过程的随机性：正确。⾝份验证过程的随机性可以有效防⽌重放攻击等安全威胁。 测评指引实体鉴别测评实施操作说明 提到，实体鉴别机制需要符合 GB/T 15843 的要求，特别是“挑战-响应”⽅式的鉴别协议，需要验证挑战值是否随机且从验证端⽣成。",
+        "options": "A: 检查⾝份验证算法是否符合标准\nB: 验证签名公钥的有效性\nC: 检查动态⼝令的实现机制\nD: 确认⾝份验证过程的随机性",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35846,
+            "name": "检查⾝份验证算法是否符合标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 35847,
+            "name": "验证签名公钥的有效性",
+            "isAnswer": 1
+          },
+          {
+            "id": 35848,
+            "name": "检查动态⼝令的实现机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 35849,
+            "name": "确认⾝份验证过程的随机性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10493,
+        "mark": "Q10493",
+        "name": "IPSec VPN 和 SSL VPN 的主要区别是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: IPSec VPN 通常提供更⾼的⽹络层安全性和数据保护能⼒，但部署复杂度较⾼\nB: IPSec VPN 需要客户端软件，SSL VPN 通常不需要\nC: IPSec VPN 适⽤于站点到站点连接，SSL VPN 适⽤于远程访问 \nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35850,
+            "name": "IPSec VPN 通常提供更⾼的⽹络层安全性和数据保护能⼒，但部署复杂度较⾼",
+            "isAnswer": 0
+          },
+          {
+            "id": 35851,
+            "name": "IPSec VPN 需要客户端软件，SSL VPN 通常不需要",
+            "isAnswer": 0
+          },
+          {
+            "id": 35852,
+            "name": "IPSec VPN 适⽤于站点到站点连接，SSL VPN 适⽤于远程访问 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35853,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10494,
+        "mark": "Q10494",
+        "name": "以下哪种⽅法可以⽤于验证数据完整性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 计算数据的哈希值并与预先计算的值进⾏比较\nB: 使⽤数字签名验证数据的来源和完整性\nC: 使⽤消息认证码 (MAC) 验证数据的完整性 \nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35854,
+            "name": "计算数据的哈希值并与预先计算的值进⾏比较",
+            "isAnswer": 0
+          },
+          {
+            "id": 35855,
+            "name": "使⽤数字签名验证数据的来源和完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 35856,
+            "name": "使⽤消息认证码 (MAC) 验证数据的完整性 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35857,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10495,
+        "mark": "Q10495",
+        "name": "关于密码算法的实现⽅式，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 开源密码库的实现⽆需验证正确性\nB: 密码算法应⽀持国家标准形式\nC: 通过算法校验⼯具验证实现正确性\nD: 算法使⽤需结合特定场景需求",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35858,
+            "name": "开源密码库的实现⽆需验证正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 35859,
+            "name": "密码算法应⽀持国家标准形式",
+            "isAnswer": 0
+          },
+          {
+            "id": 35860,
+            "name": "通过算法校验⼯具验证实现正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 35861,
+            "name": "算法使⽤需结合特定场景需求",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10496,
+        "mark": "Q10496",
+        "name": "数字证书的主要作⽤是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证⽹站或服务器的⾝份\nB: 加密通信数据\nC: 存储⽤户的私钥\nD: 以上都是",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35862,
+            "name": "验证⽹站或服务器的⾝份",
+            "isAnswer": 1
+          },
+          {
+            "id": 35863,
+            "name": "加密通信数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 35864,
+            "name": "存储⽤户的私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 35865,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10497,
+        "mark": "Q10497",
+        "name": "在不可否认性测评中，以下哪些是常⻅⽅法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A) 验证时间戳的签名有效性：正确。不可否认性测评实施操作说明提到，在进⾏不可否认性测评时，需要检查时间戳的验证情况，尤其是在涉及时间信息时，是否对时间戳进⾏了验证。\nB) 检查签名证书的有效期：正确。不可否认性测评实施操作说明中提到，需要检查数字证书在执⾏数字签名时是否有效。\nC) 验证数字证书与签名者的绑定关系：正确。 不可否认性测评实施操作说明也提到，需要检查数字证书与⾃然⼈、法⼈等实体之间的绑定关系。\nD) 使⽤伪造签名验证系统鲁棒性：正确。 虽然不可否认性测评实施操作说明 没有直接提到使⽤伪造签名验证系统鲁棒性，但是 \"基于密码机制的主动分析\" 可以被⽤于此⽬的。通过尝试使⽤伪造的签名，可以测试系统是否能够有效地识别并拒绝伪造的签名，从⽽评估系统的鲁棒性。",
+        "options": "A: 验证时间戳的签名有效性 \nB: 检查签名证书的有效期\nC: 验证数字证书与签名者的绑定关系 \nD: 使⽤伪造签名验证系统鲁棒性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35866,
+            "name": "验证时间戳的签名有效性 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35867,
+            "name": "检查签名证书的有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 35868,
+            "name": "验证数字证书与签名者的绑定关系 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35869,
+            "name": "使⽤伪造签名验证系统鲁棒性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10498,
+        "mark": "Q10498",
+        "name": "以下哪项是密钥管理安全的重要⽅⾯？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥的⽣成、存储和分发\nB: 密钥的更新和撤销\nC: 密钥的使⽤和访问控制 \nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35870,
+            "name": "密钥的⽣成、存储和分发",
+            "isAnswer": 0
+          },
+          {
+            "id": 35871,
+            "name": "密钥的更新和撤销",
+            "isAnswer": 0
+          },
+          {
+            "id": 35872,
+            "name": "密钥的使⽤和访问控制 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35873,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10499,
+        "mark": "Q10499",
+        "name": "在评估服务器密码机的安全性时，以下哪项不需要关注？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码机的物理安全\nB: 密码机的操作系统版本 \nC: 密码机⼚商的市场份额\nD: 密码机的密钥管理策略",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35874,
+            "name": "密码机的物理安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 35875,
+            "name": "密码机的操作系统版本 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35876,
+            "name": "密码机⼚商的市场份额",
+            "isAnswer": 1
+          },
+          {
+            "id": 35877,
+            "name": "密码机的密钥管理策略",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10500,
+        "mark": "Q10500",
+        "name": "在⽹络通信安全测评中，以下哪些内容需重点关注？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 通信双⽅的⾝份鉴别机制\nB: 数据加密算法的强度是否符合标准\nC: 验证访问控制信息的完整性\nD: 通信协议是否⽀持多路径传输",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35878,
+            "name": "通信双⽅的⾝份鉴别机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 35879,
+            "name": "数据加密算法的强度是否符合标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 35880,
+            "name": "验证访问控制信息的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 35881,
+            "name": "通信协议是否⽀持多路径传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10501,
+        "mark": "Q10501",
+        "name": "关于存储机密性保护，以下哪些描述是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A) 数据需通过对称加密保护机密性：正确。 对称加密是⼀种常⻅的保护数据机密性的⽅法， 中提到的存储机密性测评实施操作说明指出，可以使⽤对称加密算法对需要保护机密性的数据进⾏加密存储。\nB) 密钥存储⽅式需满⾜机密性要求：正确。 密钥是加密系统的核⼼，如果密钥泄露，加密系统就形同虚设。 因此，密钥的存储⽅式必须满⾜机密性要求，以确保密钥不被未授权访问。 中的密码产品安全正确使⽤证据也强调了对密码产品安全运⾏条件的检查，包括对密钥管理的安全性要求。\nC) 数据存储的加密算法需通过认证：正确。 根据测评指引密码算法合规性测评实施操作说明， 在进⾏密码算法合规性测评时， 需要确认密码算法是否以国家标准或⾏业标准形式发布，或取得国家密码管理 部⻔同意使⽤的证明文件。 数据存储的加密算法也属于密码算法，因此也需要通过认证。\nD) 存储数据可使⽤开源算法进⾏加密：错误。 存储机密性测评实施操作说明提到了开源密码库，但是测评指引中的脚注2指出，对于密码技术以⾃研⽅式实现且⽆法提供任何安全性证明的情形，由于⽆法判断其密码模块安全等级，且所采⽤的密码算法或技术实现安全性以及密钥管理安全性均⽆法得到保证和验证，因此不推荐，也不作为本文件考虑对象。这意味着使⽤开源算法进⾏加密存在安全⻛险，不建议使⽤。",
+        "options": "A: 数据需通过对称加密保护机密性\nB: 密钥存储⽅式需满⾜机密性要求\nC: 数据存储的加密算法需通过认证\nD: 存储数据可使⽤开源算法进⾏加密",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35882,
+            "name": "数据需通过对称加密保护机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 35883,
+            "name": "密钥存储⽅式需满⾜机密性要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 35884,
+            "name": "数据存储的加密算法需通过认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 35885,
+            "name": "存储数据可使⽤开源算法进⾏加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10502,
+        "mark": "Q10502",
+        "name": "以下哪项是安全视频监控系统中数据完整性保护的关键措施？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对视频数据进⾏加密\nB: 对视频数据计算HMAC并存储\nC: 定期更换监控摄像头\nD: 限制对监控录像的访问权限",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35886,
+            "name": "对视频数据进⾏加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 35887,
+            "name": "对视频数据计算HMAC并存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 35888,
+            "name": "定期更换监控摄像头",
+            "isAnswer": 0
+          },
+          {
+            "id": 35889,
+            "name": "限制对监控录像的访问权限",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10503,
+        "mark": "Q10503",
+        "name": "关于数字签名的应⽤ ，以下哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "D) 数字签名可替代完整性保护机制：错误。 数字签名可以提供数据完整性保护，但它不能完全替代其他完整性 保护机制。数字签名主要⽤于验证数据的来源和防⽌数据被篡改，⽽完整性保护机制还可以防⽌数据被意外损  坏或丢失。例如，消息验证码（MAC）是⼀种常⽤的完整性保护机制，它可以使⽤对称密钥对数据进⾏校验， 以确保数据的完整性。",
+        "options": "A: 数字签名可⽤于数据的真实性验证 \nB: 数字签名需结合时间戳机制\nC: 签名算法应满⾜标准认证要求\nD: 数字签名可替代完整性保护机制",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35890,
+            "name": "数字签名可⽤于数据的真实性验证 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35891,
+            "name": "数字签名需结合时间戳机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 35892,
+            "name": "签名算法应满⾜标准认证要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 35893,
+            "name": "数字签名可替代完整性保护机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10504,
+        "mark": "Q10504",
+        "name": "在使⽤动态令牌进⾏⾝份鉴别时，以下哪项是重要的安全考虑因素？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 动态令牌的⽣成算法\nB: 动态令牌的同步⽅式 \nC: 动态令牌的有效期\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35894,
+            "name": "动态令牌的⽣成算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 35895,
+            "name": "动态令牌的同步⽅式 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35896,
+            "name": "动态令牌的有效期",
+            "isAnswer": 0
+          },
+          {
+            "id": 35897,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10505,
+        "mark": "Q10505",
+        "name": "以下哪项不是堡垒机的主要功能？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 集中管理⽤户对服务器的访问权限\nB: 记录⽤户操作⽇志\nC: 提供数据备份和恢复功能 \nD: 隔离内部⽹络和外部⽹络",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35898,
+            "name": "集中管理⽤户对服务器的访问权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 35899,
+            "name": "记录⽤户操作⽇志",
+            "isAnswer": 0
+          },
+          {
+            "id": 35900,
+            "name": "提供数据备份和恢复功能 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35901,
+            "name": "隔离内部⽹络和外部⽹络",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10506,
+        "mark": "Q10506",
+        "name": "关于密钥管理制度，以下哪些是评估内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥的分类和⽤途需明确\nB: 密钥使⽤过程是否满⾜安全需求\nC: 密钥的更换和销毁需有完整流程\nD: 密钥管理制度⽆需结合实际应⽤场景",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35902,
+            "name": "密钥的分类和⽤途需明确",
+            "isAnswer": 1
+          },
+          {
+            "id": 35903,
+            "name": "密钥使⽤过程是否满⾜安全需求",
+            "isAnswer": 1
+          },
+          {
+            "id": 35904,
+            "name": "密钥的更换和销毁需有完整流程",
+            "isAnswer": 1
+          },
+          {
+            "id": 35905,
+            "name": "密钥管理制度⽆需结合实际应⽤场景",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10507,
+        "mark": "Q10507",
+        "name": "在应⽤系统中，如何确保重要数据的存储机密性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 使⽤服务器密码机对数据进⾏加密\nB: 将数据存储在安全的数据库中\nC: 限制对数据库的访问权限\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35906,
+            "name": "使⽤服务器密码机对数据进⾏加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 35907,
+            "name": "将数据存储在安全的数据库中",
+            "isAnswer": 0
+          },
+          {
+            "id": 35908,
+            "name": "限制对数据库的访问权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 35909,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10508,
+        "mark": "Q10508",
+        "name": "如何验证应⽤系统是否正确调⽤了服务器密码机？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检查应⽤系统的⽇志\nB: 使⽤协议分析⼯具抓取并分析通信数据 .   \nC: 审查应⽤系统的代码\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35910,
+            "name": "检查应⽤系统的⽇志",
+            "isAnswer": 0
+          },
+          {
+            "id": 35911,
+            "name": "使⽤协议分析⼯具抓取并分析通信数据 .   ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35912,
+            "name": "审查应⽤系统的代码",
+            "isAnswer": 0
+          },
+          {
+            "id": 35913,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10509,
+        "mark": "Q10509",
+        "name": "在评估安全⻔禁系统的有效性时，可以采取哪些测试⽅法？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 尝试使⽤⽆效的⻔禁卡\nB: 检查⻔禁系统的⽇志记录 \nC: 审查⻔禁系统的代码\nD: 以上都是",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35914,
+            "name": "尝试使⽤⽆效的⻔禁卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 35915,
+            "name": "检查⻔禁系统的⽇志记录 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35916,
+            "name": "审查⻔禁系统的代码",
+            "isAnswer": 0
+          },
+          {
+            "id": 35917,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10510,
+        "mark": "Q10510",
+        "name": "以下哪项是选择密码算法时需要考虑的重要因素？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 安全强度\nB: 性能\nC: 合规性\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35918,
+            "name": "安全强度",
+            "isAnswer": 0
+          },
+          {
+            "id": 35919,
+            "name": "性能",
+            "isAnswer": 0
+          },
+          {
+            "id": 35920,
+            "name": "合规性",
+            "isAnswer": 0
+          },
+          {
+            "id": 35921,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10511,
+        "mark": "Q10511",
+        "name": "在配置 IPSec VPN 时，以下哪项是必须配置的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⾝份鉴别⽅式\nB: 加密算法\nC: 完整性校验算法\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35922,
+            "name": "⾝份鉴别⽅式",
+            "isAnswer": 0
+          },
+          {
+            "id": 35923,
+            "name": "加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 35924,
+            "name": "完整性校验算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 35925,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10512,
+        "mark": "Q10512",
+        "name": "在配置 SSL VPN 时，以下哪项是必须配置的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 服务器证书\nB: 客户端证书\nC: 密码套件\nD: 以上都是",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35926,
+            "name": "服务器证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 35927,
+            "name": "客户端证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 35928,
+            "name": "密码套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 35929,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10513,
+        "mark": "Q10513",
+        "name": "以下哪项描述了服务器密码机的密钥更新策略？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥应定期更新\nB: 新密钥应通过安全的渠道分发 \nC: 旧密钥应安全销毁\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35930,
+            "name": "密钥应定期更新",
+            "isAnswer": 0
+          },
+          {
+            "id": 35931,
+            "name": "新密钥应通过安全的渠道分发 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35932,
+            "name": "旧密钥应安全销毁",
+            "isAnswer": 0
+          },
+          {
+            "id": 35933,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10514,
+        "mark": "Q10514",
+        "name": "以下哪项不是通⽤服务器远程管理的推荐协议？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SSH\nB: RDP\nC: Telnet\nD: HTTPS",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35934,
+            "name": "SSH",
+            "isAnswer": 0
+          },
+          {
+            "id": 35935,
+            "name": "RDP",
+            "isAnswer": 0
+          },
+          {
+            "id": 35936,
+            "name": "Telnet",
+            "isAnswer": 1
+          },
+          {
+            "id": 35937,
+            "name": "HTTPS",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10515,
+        "mark": "Q10515",
+        "name": "在评估数据库管理系统的安全性时，需要关注哪些⽅⾯？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⽤户⾝份鉴别 \nB: 数据访问控制 \nC: 数据加密\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35938,
+            "name": "⽤户⾝份鉴别 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35939,
+            "name": "数据访问控制 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 35940,
+            "name": "数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 35941,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10516,
+        "mark": "Q10516",
+        "name": "以下哪种技术可以⽤于⽹络通信的完整性保护？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数字签名\nB: 消息认证码 (MAC)\nC: 单向散列函数\nD: 数据压缩",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35942,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 35943,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 1
+          },
+          {
+            "id": 35944,
+            "name": "单向散列函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 35945,
+            "name": "数据压缩",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10517,
+        "mark": "Q10517",
+        "name": "在安全⻔禁系统中，以下哪项是必须配置的安全措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 动态密码验证机制\nB: 密钥分发和管理\nC: ⻔禁卡的权限分级\nD: ⽇志记录和分析",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35946,
+            "name": "动态密码验证机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 35947,
+            "name": "密钥分发和管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 35948,
+            "name": "⻔禁卡的权限分级",
+            "isAnswer": 1
+          },
+          {
+            "id": 35949,
+            "name": "⽇志记录和分析",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10518,
+        "mark": "Q10518",
+        "name": "以下哪种⽅法是验证数字证书有效性的常⽤⼿段？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "D) 检查证书的适⽤范围： 数字证书通常会限定其使⽤范围，例如特定的⽹站、特定的应⽤等。 在验证证书有效性时，需要检查证书的适⽤范围是否与当前应⽤场景相符。⼀般检查中采⽤⼯具测试（如数字证书校验⼯具）、配置检查⽅式，查看证书扩展项 KeyUsage 字段，确定证书类型（签名证书或加密证书），并验证证书及其相关私钥的使⽤⽅式和⽤途是否正确\"。",
+        "options": "A: 检查证书的签发者\nB: 验证证书的撤销状态   \nC: 验证证书的到期时间\nD: 检查证书的适⽤范围",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35950,
+            "name": "检查证书的签发者",
+            "isAnswer": 1
+          },
+          {
+            "id": 35951,
+            "name": "验证证书的撤销状态   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35952,
+            "name": "验证证书的到期时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 35953,
+            "name": "检查证书的适⽤范围",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10519,
+        "mark": "Q10519",
+        "name": "在服务器密码机的配置中，以下哪些操作是必须的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A:  配置⽀持的密码算法 \nB: 定义密钥的⽣命周期\nC: 启⽤⽇志记录功能\nD: 验证系统的物理安全性",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35954,
+            "name": " 配置⽀持的密码算法 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35955,
+            "name": "定义密钥的⽣命周期",
+            "isAnswer": 1
+          },
+          {
+            "id": 35956,
+            "name": "启⽤⽇志记录功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 35957,
+            "name": "验证系统的物理安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10520,
+        "mark": "Q10520",
+        "name": "在密码学中，以下哪项是密钥交换协议的主要⽬标？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 提供数据压缩\nB: 保护密钥的机密性\nC: 防⽌中间⼈攻击\nD: 保障密钥的完整性",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35958,
+            "name": "提供数据压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 35959,
+            "name": "保护密钥的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 35960,
+            "name": "防⽌中间⼈攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 35961,
+            "name": "保障密钥的完整性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10521,
+        "mark": "Q10521",
+        "name": "以下哪项是评估设备远程管理安全性的重要内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 是否启⽤了加密通信通道\nB: 是否采⽤了强⾝份认证机制\nC: 远程访问⽇志是否完整\nD: 管理界⾯的操作延迟",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35962,
+            "name": "是否启⽤了加密通信通道",
+            "isAnswer": 1
+          },
+          {
+            "id": 35963,
+            "name": "是否采⽤了强⾝份认证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 35964,
+            "name": "远程访问⽇志是否完整",
+            "isAnswer": 1
+          },
+          {
+            "id": 35965,
+            "name": "管理界⾯的操作延迟",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10522,
+        "mark": "Q10522",
+        "name": "关于数字证书的撤销，以下哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书撤销列表 (CRL) 是常⽤的⽅法\nB: 在线证书状态协议 (OCSP) 提供实时验证 \nC: 撤销后的证书仍然可以被信任\nD: 撤销证书是为了防⽌误⽤",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35966,
+            "name": "证书撤销列表 (CRL) 是常⽤的⽅法",
+            "isAnswer": 1
+          },
+          {
+            "id": 35967,
+            "name": "在线证书状态协议 (OCSP) 提供实时验证 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35968,
+            "name": "撤销后的证书仍然可以被信任",
+            "isAnswer": 0
+          },
+          {
+            "id": 35969,
+            "name": "撤销证书是为了防⽌误⽤",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10523,
+        "mark": "Q10523",
+        "name": "在商⽤密码产品的评估中，以下哪项是不可忽视的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备的认证资质\nB: 设备的配置合规性\nC: 设备的市场占有率\nD: 设备的实际应⽤环境",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35970,
+            "name": "设备的认证资质",
+            "isAnswer": 1
+          },
+          {
+            "id": 35971,
+            "name": "设备的配置合规性",
+            "isAnswer": 1
+          },
+          {
+            "id": 35972,
+            "name": "设备的市场占有率",
+            "isAnswer": 0
+          },
+          {
+            "id": 35973,
+            "name": "设备的实际应⽤环境",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10524,
+        "mark": "Q10524",
+        "name": "以下哪种⽅法⽤于提升存储数据的完整性保护？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤数字签名验证数据\nB: 使⽤消息认证码 (MAC)\nC: 启⽤ RAID 数据备份\nD: 使⽤单向散列函数验证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35974,
+            "name": "使⽤数字签名验证数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 35975,
+            "name": "使⽤消息认证码 (MAC)",
+            "isAnswer": 1
+          },
+          {
+            "id": 35976,
+            "name": "启⽤ RAID 数据备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 35977,
+            "name": "使⽤单向散列函数验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10525,
+        "mark": "Q10525",
+        "name": "关于 TLS 协议的配置，以下哪些是安全优化措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 禁⽤低版本协议如 SSL 3.0\nB: 启⽤安全密码套件如 AES-GCM\nC: 配置强⾝份验证机制\nD: 使⽤⾃签名证书",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35978,
+            "name": "禁⽤低版本协议如 SSL 3.0",
+            "isAnswer": 1
+          },
+          {
+            "id": 35979,
+            "name": "启⽤安全密码套件如 AES-GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 35980,
+            "name": "配置强⾝份验证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 35981,
+            "name": "使⽤⾃签名证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10526,
+        "mark": "Q10526",
+        "name": "在密钥管理的⽣命周期中，以下哪项是安全的关键点？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥的⽣成过程是否随机且安全 \nB: 密钥分发是否采⽤安全通道\nC: 密钥存储是否防篡改\nD: 密钥更新和销毁是否有完整流程",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35982,
+            "name": "密钥的⽣成过程是否随机且安全 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35983,
+            "name": "密钥分发是否采⽤安全通道",
+            "isAnswer": 1
+          },
+          {
+            "id": 35984,
+            "name": "密钥存储是否防篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 35985,
+            "name": "密钥更新和销毁是否有完整流程",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10527,
+        "mark": "Q10527",
+        "name": "关于密码算法的实现，以下哪项是重要的安全考虑？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 确保算法实现与标准⼀致\nB: 验证实现的性能效率\nC: 检查实现代码的安全漏\nD: 实现需结合硬件加速⽀持",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35986,
+            "name": "确保算法实现与标准⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 35987,
+            "name": "验证实现的性能效率",
+            "isAnswer": 0
+          },
+          {
+            "id": 35988,
+            "name": "检查实现代码的安全漏",
+            "isAnswer": 1
+          },
+          {
+            "id": 35989,
+            "name": "实现需结合硬件加速⽀持",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10528,
+        "mark": "Q10528",
+        "name": "以下哪种措施有助于防范中间⼈攻击？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A)启⽤端到端加密：正确。端到端加密可以确保只有通信双⽅能够读取消息内容，即使攻击者截获了通 信数据，也⽆法解密。\nB) 验证通信双⽅的数字证书：正确。通过验证数字证书，可以确认通信对⽅的⾝份，防⽌攻击者伪装成 合法⽤户。\nC) 使⽤强随机数⽣成器：正确。强随机数⽣成器可以⽣成难以预测的随机数，⽤于密钥⽣成、挑战-响 应协议等安全机制，增加攻击者进⾏中间⼈攻击的难度。\nD) 禁⽤会话重⽤功能：正确。会话重⽤功能允许攻击者重⽤之前截获的会话信息，进⾏中间⼈攻击。 禁⽤会话重⽤功能可以迫使每次通信都建立新的会话密钥，增加攻击者进⾏攻击的难度。",
+        "options": "A:  启⽤端到端加密\nB: 验证通信双⽅的数字证书 \nC: 使⽤强随机数⽣成器\nD: 禁⽤会话重⽤功能",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35990,
+            "name": " 启⽤端到端加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 35991,
+            "name": "验证通信双⽅的数字证书 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35992,
+            "name": "使⽤强随机数⽣成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 35993,
+            "name": "禁⽤会话重⽤功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10529,
+        "mark": "Q10529",
+        "name": "在设备安全测评中，以下哪项是不可忽略的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 防篡改保护\nB: 设备的物理访问控制   \nC: 密钥⽣成模块的认证\nD: 系统⽇志的安全存储",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35994,
+            "name": "防篡改保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 35995,
+            "name": "设备的物理访问控制   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 35996,
+            "name": "密钥⽣成模块的认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 35997,
+            "name": "系统⽇志的安全存储",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10530,
+        "mark": "Q10530",
+        "name": "关于动态密码⽣成机制，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 每个动态密码应唯⼀且不可重复\nB: 动态密码需要服务器和客户端时间同步\nC: 动态密码可替代静态密码进⾏验证\nD: 动态密码⽆需随机数⽣成⽀持",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 35998,
+            "name": "每个动态密码应唯⼀且不可重复",
+            "isAnswer": 1
+          },
+          {
+            "id": 35999,
+            "name": "动态密码需要服务器和客户端时间同步",
+            "isAnswer": 1
+          },
+          {
+            "id": 36000,
+            "name": "动态密码可替代静态密码进⾏验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36001,
+            "name": "动态密码⽆需随机数⽣成⽀持",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10531,
+        "mark": "Q10531",
+        "name": "在 VPN 技术中，以下哪种协议⽀持数据加密？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "C) GRE：GRE（通⽤路由封装）是⼀种隧道协议，它可以封装多种⽹络层协议，但不提供数据加密功能。\nD) PPTP： PPTP（点对点隧道协议）是⼀种VPN 协议，但其安全性较低，不推荐使⽤。",
+        "options": "A: IPSec\nB: SSL/TLS \nC: GRE\nD: PPTP",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36002,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 36003,
+            "name": "SSL/TLS ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36004,
+            "name": "GRE",
+            "isAnswer": 0
+          },
+          {
+            "id": 36005,
+            "name": "PPTP",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10532,
+        "mark": "Q10532",
+        "name": "关于存储数据的机密性保护，以下哪些⽅法是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤对称加密算法对数据加密 .   \nB: 配置密钥管理系统以保护密钥\nC: 定期更换加密算法的密钥\nD: 启⽤多因素认证以限制访问",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36006,
+            "name": "使⽤对称加密算法对数据加密 .   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36007,
+            "name": "配置密钥管理系统以保护密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36008,
+            "name": "定期更换加密算法的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36009,
+            "name": "启⽤多因素认证以限制访问",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10533,
+        "mark": "Q10533",
+        "name": "关于数字签名，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名可验证数据完整性\nB: 数字签名可提供不可否认性\nC: 数字签名需要私钥进⾏验证\nD: 数字签名是非对称加密的应⽤",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36010,
+            "name": "数字签名可验证数据完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36011,
+            "name": "数字签名可提供不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36012,
+            "name": "数字签名需要私钥进⾏验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36013,
+            "name": "数字签名是非对称加密的应⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10534,
+        "mark": "Q10534",
+        "name": "在 TLS 协议的安全配置中，以下哪些是最佳实践？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤经认证的数字证书\nB: 禁⽤弱密码套件\nC: 启⽤ HSTS (HTTP Strict Transport Security)\nD: 允许客户端强制降级协议",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36014,
+            "name": "使⽤经认证的数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 36015,
+            "name": "禁⽤弱密码套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 36016,
+            "name": "启⽤ HSTS (HTTP Strict Transport Security)",
+            "isAnswer": 1
+          },
+          {
+            "id": 36017,
+            "name": "允许客户端强制降级协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10535,
+        "mark": "Q10535",
+        "name": "以下哪种哈希算法已被认为不安全？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: MD5\nB: SHA-1\nC: SHA-256 \nD: SM3",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36018,
+            "name": "MD5",
+            "isAnswer": 1
+          },
+          {
+            "id": 36019,
+            "name": "SHA-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 36020,
+            "name": "SHA-256 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36021,
+            "name": "SM3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10536,
+        "mark": "Q10536",
+        "name": "在密码设备的评估中，以下哪项是必要的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 设备的密钥管理机制是否符合标准\nB: 设备是否通过了相关安全认证\nC: 设备的性能是否满⾜实际需求\nD: 设备的市场反馈和⽤户评价",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36022,
+            "name": "设备的密钥管理机制是否符合标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 36023,
+            "name": "设备是否通过了相关安全认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36024,
+            "name": "设备的性能是否满⾜实际需求",
+            "isAnswer": 1
+          },
+          {
+            "id": 36025,
+            "name": "设备的市场反馈和⽤户评价",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10537,
+        "mark": "Q10537",
+        "name": "在评估加密通信的安全性时，以下哪些是重要指标？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密算法的强度\nB: 通信双⽅的⾝份验证机制\nC: 数据传输的完整性验证\nD: 通信延迟",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36026,
+            "name": "加密算法的强度",
+            "isAnswer": 1
+          },
+          {
+            "id": 36027,
+            "name": "通信双⽅的⾝份验证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36028,
+            "name": "数据传输的完整性验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36029,
+            "name": "通信延迟",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10538,
+        "mark": "Q10538",
+        "name": "关于数据备份的安全性，以下哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 备份数据需加密存储\nB: 备份数据需定期验证完整性\nC: 备份密钥需与主密钥分离管理\nD: 备份策略⽆需考虑数据恢复时间",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36030,
+            "name": "备份数据需加密存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 36031,
+            "name": "备份数据需定期验证完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36032,
+            "name": "备份密钥需与主密钥分离管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 36033,
+            "name": "备份策略⽆需考虑数据恢复时间",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10539,
+        "mark": "Q10539",
+        "name": "在 VPN 配置中，以下哪种措施可以提⾼安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤强⾝份验证\nB: 限制特定的访问源\nC: 使⽤双因⼦认证\nD: 禁⽤⽇志功能以减少攻击⾯",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36034,
+            "name": "启⽤强⾝份验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36035,
+            "name": "限制特定的访问源",
+            "isAnswer": 1
+          },
+          {
+            "id": 36036,
+            "name": "使⽤双因⼦认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36037,
+            "name": "禁⽤⽇志功能以减少攻击⾯",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10540,
+        "mark": "Q10540",
+        "name": "关于密码模块的物理安全性，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 模块应具备防篡改保护\nB: 模块的物理访问需受控\nC: 模块内部数据应加密存储\nD: 模块的功耗设计⽆需考虑安全性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36038,
+            "name": "模块应具备防篡改保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 36039,
+            "name": "模块的物理访问需受控",
+            "isAnswer": 1
+          },
+          {
+            "id": 36040,
+            "name": "模块内部数据应加密存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 36041,
+            "name": "模块的功耗设计⽆需考虑安全性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10541,
+        "mark": "Q10541",
+        "name": "在密钥⽣成过程中，以下哪项是必要的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤⾼质量的随机数⽣成器\nB: 遵循密钥⽣成的标准规范\nC: 确保⽣成过程的不可预测性\nD: 使⽤对称加密算法直接⽣成密钥",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36042,
+            "name": "使⽤⾼质量的随机数⽣成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 36043,
+            "name": "遵循密钥⽣成的标准规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 36044,
+            "name": "确保⽣成过程的不可预测性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36045,
+            "name": "使⽤对称加密算法直接⽣成密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10542,
+        "mark": "Q10542",
+        "name": "在数据完整性保护中，以下哪种⽅式最有效？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤  MAC 验证数据完整性\nB: 使⽤数字签名对数据进⾏验证\nC: 数据加密同时提供完整性保护  \nD: 启⽤ RAID 数据冗余保护",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36046,
+            "name": "使⽤  MAC 验证数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36047,
+            "name": "使⽤数字签名对数据进⾏验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36048,
+            "name": "数据加密同时提供完整性保护  ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36049,
+            "name": "启⽤ RAID 数据冗余保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10543,
+        "mark": "Q10543",
+        "name": "关于 SSL VPN，以下哪些是必须配置的安全参数？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数字证书\nB: 数据加密算法\nC: 会话超时时间\nD: 传输⽇志记录",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36050,
+            "name": "数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 36051,
+            "name": "数据加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36052,
+            "name": "会话超时时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 36053,
+            "name": "传输⽇志记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10544,
+        "mark": "Q10544",
+        "name": "以下哪种⽅式可有效提升⾝份认证的安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤多因素认证\nB: 定期更换认证凭据\nC: 使⽤⽣物识别技术\nD: 仅依赖静态密码验证",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36054,
+            "name": "启⽤多因素认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36055,
+            "name": "定期更换认证凭据",
+            "isAnswer": 1
+          },
+          {
+            "id": 36056,
+            "name": "使⽤⽣物识别技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 36057,
+            "name": "仅依赖静态密码验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10545,
+        "mark": "Q10545",
+        "name": "在商⽤密码产品合规性测评中，以下哪些是关键点？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法是否符合国家标准\nB: 产品是否通过认证\nC: 配置是否满⾜实际应⽤需求\nD: 产品的成本是否具有竞争⼒",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36058,
+            "name": "密码算法是否符合国家标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 36059,
+            "name": "产品是否通过认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36060,
+            "name": "配置是否满⾜实际应⽤需求",
+            "isAnswer": 1
+          },
+          {
+            "id": 36061,
+            "name": "产品的成本是否具有竞争⼒",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10546,
+        "mark": "Q10546",
+        "name": "在时间戳的安全评估中，以下哪些内容是重点？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 时间戳服务器的数字签名机制 \nB: 时间戳的同步精度\nC: 时间戳的撤销验证机制 \nD: 时间戳的⽹络延迟",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36062,
+            "name": "时间戳服务器的数字签名机制 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36063,
+            "name": "时间戳的同步精度",
+            "isAnswer": 1
+          },
+          {
+            "id": 36064,
+            "name": "时间戳的撤销验证机制 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36065,
+            "name": "时间戳的⽹络延迟",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10547,
+        "mark": "Q10547",
+        "name": "关于密钥管理⽣命周期的安全性，以下哪些环节是重要的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥的⽣成和分发\nB: 密钥的存储和备份\nC: 密钥的使⽤和更新\nD: 密钥的销毁",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36066,
+            "name": "密钥的⽣成和分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 36067,
+            "name": "密钥的存储和备份",
+            "isAnswer": 1
+          },
+          {
+            "id": 36068,
+            "name": "密钥的使⽤和更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 36069,
+            "name": "密钥的销毁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10548,
+        "mark": "Q10548",
+        "name": "在⽹络通信中，以下哪种技术可以确保数据的机密性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称加密\nB: 非对称加密\nC: 数字签名\nD: 消息认证码 (MAC)",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36070,
+            "name": "对称加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36071,
+            "name": "非对称加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36072,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 36073,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10549,
+        "mark": "Q10549",
+        "name": "在 TLS 协议的配置中，以下哪些是最佳实践？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A) 禁⽤ SSL 3.0 和 TLS 1.0：正确。 SSL 3.0 和 TLS 1.0 都是较老的协议版本，存在已知的安全漏洞，禁⽤这些版本可以提⾼安全性。\nB) 使⽤强加密套件（如 AES-GCM）：正确。使⽤强加密套件可以提⾼通信数据的机密性和完整性保护强度。\nC) 启⽤完美前向保密 (PFS)：正确。PFS 可以确保即使⻓期密钥泄露，也不会影响之前通信数据的安全性。\nD) 使⽤⾃签名证书：错误。⾃签名证书没有经过可信的证书颁发机构(CA) 签署，因此⽆法保证其真实性，使⽤⾃签名证书会降低系统的安全性。",
+        "options": "A: 禁⽤ SSL 3.0 和 TLS 1.0\nB: 使⽤强加密套件（如 AES-GCM）\nC: 启⽤完美前向保密 (PFS)\nD: 使⽤⾃签名证书",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36074,
+            "name": "禁⽤ SSL 3.0 和 TLS 1.0",
+            "isAnswer": 1
+          },
+          {
+            "id": 36075,
+            "name": "使⽤强加密套件（如 AES-GCM）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36076,
+            "name": "启⽤完美前向保密 (PFS)",
+            "isAnswer": 1
+          },
+          {
+            "id": 36077,
+            "name": "使⽤⾃签名证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10550,
+        "mark": "Q10550",
+        "name": "以下哪种技术可以⽤于验证数据的完整性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 消息认证码 (MAC)\nB: 数字签名\nC: 数据压缩\nD: 单向散列函数",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36078,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 1
+          },
+          {
+            "id": 36079,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 36080,
+            "name": "数据压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 36081,
+            "name": "单向散列函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10551,
+        "mark": "Q10551",
+        "name": "关于 VPN 的安全配置，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 使⽤静态密钥进⾏加密\nB: 启⽤强⾝份验证机制\nC: 限制访问源的 IP 范围\nD:  配置⾃动密钥轮换",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36082,
+            "name": "使⽤静态密钥进⾏加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36083,
+            "name": "启⽤强⾝份验证机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 36084,
+            "name": "限制访问源的 IP 范围",
+            "isAnswer": 0
+          },
+          {
+            "id": 36085,
+            "name": " 配置⾃动密钥轮换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10552,
+        "mark": "Q10552",
+        "name": "关于动态密码技术，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A) 动态密码基于时间或事件⽣成：正确。 动态密码，也称为⼀次性密码 (OTP)， 是根据时间或事件算法⽣成的， 每个密码只在特定时间段内或特定事件发⽣后有效。\nB) 动态密码可替代所有静态密码：错误。动态密码虽然安全性⾼于静态密码，但并不适⽤于所有场景。 例如，⼀些系统需要⻓期有效的密码， 此时静态密码更为合适。动态密码的主要优势在于防⽌重放攻击， 但它也存在⼀些局限性，例如需要额外的硬件或软件来⽣成密码，并且⽤户需要记住或保存多个密码，这可能会影响⽤户体验。\nC) 动态密码需要服务器⽀持：正确。动态密码的验证需要服务器端的⽀持，服务器端需要存储或计算动态密码的⽣成算法，以便验证⽤户输入的密码是否有效。“动态⼝令认证系统” 是⼀种常⻅的动态密码服务器 。\nD) 动态密码可结合多因素认证使⽤：正确。动态密码可以作为多因素认证的⼀部分，例如结合⽤户名和静态密码使⽤， 可以进⼀步提⾼系统的安全性。",
+        "options": "A: 动态密码基于时间或事件⽣成 \nB: 动态密码可替代所有静态密码 \nC: 动态密码需要服务器⽀持\nD: 动态密码可结合多因素认证使⽤",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36086,
+            "name": "动态密码基于时间或事件⽣成 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36087,
+            "name": "动态密码可替代所有静态密码 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36088,
+            "name": "动态密码需要服务器⽀持",
+            "isAnswer": 0
+          },
+          {
+            "id": 36089,
+            "name": "动态密码可结合多因素认证使⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10553,
+        "mark": "Q10553",
+        "name": "在设备安全的测评中，以下哪些是需要关注的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 防拆卸设计\nB: 物理访问控制\nC: 密钥存储机制\nD: 数据冗余保护",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36090,
+            "name": "防拆卸设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 36091,
+            "name": "物理访问控制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36092,
+            "name": "密钥存储机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36093,
+            "name": "数据冗余保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10554,
+        "mark": "Q10554",
+        "name": "关于时间戳服务器，以下哪些是其核⼼功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 提供不可否认性\nB: 验证数据的时间属性\nC: 提供数据的随机性\nD: ⽀持数字签名验证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36094,
+            "name": "提供不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36095,
+            "name": "验证数据的时间属性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36096,
+            "name": "提供数据的随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36097,
+            "name": "⽀持数字签名验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10555,
+        "mark": "Q10555",
+        "name": "在评估数据存储的安全性时，以下哪项是重要的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据加密机制\nB: 数据完整性验证⽅法\nC: 数据存储的物理安全性\nD: 数据访问权限管理",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36098,
+            "name": "数据加密机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36099,
+            "name": "数据完整性验证⽅法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36100,
+            "name": "数据存储的物理安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36101,
+            "name": "数据访问权限管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10556,
+        "mark": "Q10556",
+        "name": "在⽹络协议的安全配置中，以下哪项是必要的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 禁⽤弱加密算法\nB: 启⽤会话密钥轮换机制 \nC: 配置数字证书验证\nD: 使⽤对称密钥直接通信",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36102,
+            "name": "禁⽤弱加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36103,
+            "name": "启⽤会话密钥轮换机制 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36104,
+            "name": "配置数字证书验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36105,
+            "name": "使⽤对称密钥直接通信",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10557,
+        "mark": "Q10557",
+        "name": "关于数字证书的有效性验证，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 检查证书的签发机构\nB: 验证证书的撤销状态\nC:  检查证书的使⽤范围\nD: 验证证书的到期时间",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36106,
+            "name": "检查证书的签发机构",
+            "isAnswer": 1
+          },
+          {
+            "id": 36107,
+            "name": "验证证书的撤销状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 36108,
+            "name": " 检查证书的使⽤范围",
+            "isAnswer": 1
+          },
+          {
+            "id": 36109,
+            "name": "验证证书的到期时间",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10558,
+        "mark": "Q10558",
+        "name": "关于密码模块的安全性，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码模块需⽀持防篡改设计\nB: 密码模块需通过安全认证\nC: 密码模块的密钥可明文存储\nD: 密码模块需记录所有操作⽇志",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36110,
+            "name": "密码模块需⽀持防篡改设计",
+            "isAnswer": 0
+          },
+          {
+            "id": 36111,
+            "name": "密码模块需通过安全认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 36112,
+            "name": "密码模块的密钥可明文存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 36113,
+            "name": "密码模块需记录所有操作⽇志",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10559,
+        "mark": "Q10559",
+        "name": "在数据传输的机密性保护中，以下哪些技术是常⽤的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称加密\nB: 非对称加密\nC: 消息认证码 (MAC)\nD: 数字签名",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36114,
+            "name": "对称加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36115,
+            "name": "非对称加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36116,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 0
+          },
+          {
+            "id": 36117,
+            "name": "数字签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10560,
+        "mark": "Q10560",
+        "name": "在时间戳的安全配置中，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 时间戳需⽀持数字签名功能\nB: 时间戳的同步需与全局时间⼀致\nC: 时间戳的精度与安全性⽆关\nD: 时间戳的撤销需可验证",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36118,
+            "name": "时间戳需⽀持数字签名功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 36119,
+            "name": "时间戳的同步需与全局时间⼀致",
+            "isAnswer": 0
+          },
+          {
+            "id": 36120,
+            "name": "时间戳的精度与安全性⽆关",
+            "isAnswer": 1
+          },
+          {
+            "id": 36121,
+            "name": "时间戳的撤销需可验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10561,
+        "mark": "Q10561",
+        "name": "在密钥交换协议中，以下哪些是其主要⽬标？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 确保密钥的机密性\nB: 防⽌中间⼈攻击\nC: 验证密钥的完整性\nD: 提⾼通信的效率",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36122,
+            "name": "确保密钥的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36123,
+            "name": "防⽌中间⼈攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 36124,
+            "name": "验证密钥的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36125,
+            "name": "提⾼通信的效率",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10562,
+        "mark": "Q10562",
+        "name": "关于密码产品合规性测评，以下哪些是重点？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 产品的安全认证状态\nB: 产品的实际使⽤配置\nC: 产品的市场反馈评价\nD: 产品是否满⾜环境需求",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36126,
+            "name": "产品的安全认证状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 36127,
+            "name": "产品的实际使⽤配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 36128,
+            "name": "产品的市场反馈评价",
+            "isAnswer": 0
+          },
+          {
+            "id": 36129,
+            "name": "产品是否满⾜环境需求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10563,
+        "mark": "Q10563",
+        "name": "在数据完整性保护中，以下哪种技术最常⽤ ？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 消息认证码 (MAC)\nB: 数字签名\nC: 数据压缩\nD: 哈希算法",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36130,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 1
+          },
+          {
+            "id": 36131,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 36132,
+            "name": "数据压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 36133,
+            "name": "哈希算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10564,
+        "mark": "Q10564",
+        "name": "在 TLS 协议的优化中，以下哪项是安全建议？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤强加密套件\nB: 配置 OCSP 验证\nC: 禁⽤不安全的协议版本\nD: 启⽤会话重⽤功能",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36134,
+            "name": "使⽤强加密套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 36135,
+            "name": "配置 OCSP 验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36136,
+            "name": "禁⽤不安全的协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 36137,
+            "name": "启⽤会话重⽤功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10565,
+        "mark": "Q10565",
+        "name": "安全⻔禁系统的⽇志管理应该满⾜哪些要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽇志记录需要完整且不可篡改\nB: ⽇志需定期备份并存储在安全位置\nC: 系统管理员应定期审查⽇志内容    \nD: ⽇志文件可使⽤默认密码保护",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36138,
+            "name": "⽇志记录需要完整且不可篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 36139,
+            "name": "⽇志需定期备份并存储在安全位置",
+            "isAnswer": 1
+          },
+          {
+            "id": 36140,
+            "name": "系统管理员应定期审查⽇志内容    ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36141,
+            "name": "⽇志文件可使⽤默认密码保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10566,
+        "mark": "Q10566",
+        "name": "以下哪种机制可以增强安全⻔禁系统的防护能⼒ ？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤多因素认证\nB: 启⽤物理防拆设计\nC: 限制管理员的登录次数 \nD: 将⻔禁⽇志加密存储",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36142,
+            "name": "使⽤多因素认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36143,
+            "name": "启⽤物理防拆设计",
+            "isAnswer": 1
+          },
+          {
+            "id": 36144,
+            "name": "限制管理员的登录次数 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36145,
+            "name": "将⻔禁⽇志加密存储",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10567,
+        "mark": "Q10567",
+        "name": "在 VPN 的配置中，以下哪项是提⾼安全性的有效措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A:  使⽤强加密算法（如 AES-256）\nB: 配置动态密钥交换机制\nC: 启⽤多因素⾝份认证 \nD: 禁⽤⽇志记录功能",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36146,
+            "name": " 使⽤强加密算法（如 AES-256）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36147,
+            "name": "配置动态密钥交换机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36148,
+            "name": "启⽤多因素⾝份认证 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36149,
+            "name": "禁⽤⽇志记录功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10568,
+        "mark": "Q10568",
+        "name": "以下哪种数字证书相关技术可以提⾼HTTPS的安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A) 启⽤证书吊销检查（CRL/OCSP）：正确。证书吊销检查可以确保使⽤已被吊销的证书的HTTPS 连 接失效，从⽽防⽌攻击者利⽤已泄露或失效的证书进⾏攻击。\nB) 使⽤EV（扩展验证）证书：正确。EV 证书是⼀种经过更严格验证的证书，它可以提供更⾼的⾝份保证，使得⽤户更容易识别⽹站的真实⾝份。EV证书是由经过更严格审核的CA机构颁发的，可以提供更⾼的可信度。\nC) 启⽤  HTTP 严格传输安全 (HSTS)：正确。 HSTS 可以强制浏览器始终使⽤  HTTPS 访问⽹站， 即使⽤ 户⼿动输入HTTP地址。\nD) 禁⽤证书验证：错误。 禁⽤证书验证会使 HTTPS 连接失去安全性，攻击者可以轻易地进⾏中间⼈攻击， 窃取或篡改通信数据。",
+        "options": "A: 启⽤证书吊销检查（CRL/OCSP）\nB: 使⽤ EV（扩展验证）证书\nC: 启⽤ HTTP 严格传输安全 (HSTS)\nD: 禁⽤证书验证",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36150,
+            "name": "启⽤证书吊销检查（CRL/OCSP）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36151,
+            "name": "使⽤ EV（扩展验证）证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 36152,
+            "name": "启⽤ HTTP 严格传输安全 (HSTS)",
+            "isAnswer": 1
+          },
+          {
+            "id": 36153,
+            "name": "禁⽤证书验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10569,
+        "mark": "Q10569",
+        "name": "在密钥管理⽣命周期中，以下哪项是密钥销毁时的关键要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 确保密钥⽆法被恢复\nB: 使⽤专⽤设备销毁密钥 \nC: 在销毁后记录相关⽇志\nD: 密钥销毁后可⽤于备份恢复",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36154,
+            "name": "确保密钥⽆法被恢复",
+            "isAnswer": 1
+          },
+          {
+            "id": 36155,
+            "name": "使⽤专⽤设备销毁密钥 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36156,
+            "name": "在销毁后记录相关⽇志",
+            "isAnswer": 1
+          },
+          {
+            "id": 36157,
+            "name": "密钥销毁后可⽤于备份恢复",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10570,
+        "mark": "Q10570",
+        "name": "关于服务器密码机的配置，以下哪项是必要的安全措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置强⼝令保护管理员账户\nB: 启⽤操作⽇志功能\nC: 定期更新密码机的固件版本\nD: 禁⽤密码机的物理访问",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36158,
+            "name": "配置强⼝令保护管理员账户",
+            "isAnswer": 1
+          },
+          {
+            "id": 36159,
+            "name": "启⽤操作⽇志功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 36160,
+            "name": "定期更新密码机的固件版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 36161,
+            "name": "禁⽤密码机的物理访问",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10571,
+        "mark": "Q10571",
+        "name": "在密码评估过程中，以下哪种测评⽅法最适合验证配置的正确性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⼯具测试\nB: 配置检查   \nC: 渗透测试\nD: 代码审查",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36162,
+            "name": "⼯具测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 36163,
+            "name": "配置检查   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36164,
+            "name": "渗透测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 36165,
+            "name": "代码审查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10572,
+        "mark": "Q10572",
+        "name": "在数据完整性保护中，以下哪种⽅式是常⽤技术？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数字签名\nB: 消息认证码 (MAC)\nC: 数据压缩\nD: 单向散列函数",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36166,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 36167,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 1
+          },
+          {
+            "id": 36168,
+            "name": "数据压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 36169,
+            "name": "单向散列函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10573,
+        "mark": "Q10573",
+        "name": "关于 TLS 协议的安全优化，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置强加密套件\nB: 启⽤会话重⽤功能\nC: 使⽤⾃签名证书验证 \nD: 禁⽤低版本协议",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36170,
+            "name": "配置强加密套件",
+            "isAnswer": 0
+          },
+          {
+            "id": 36171,
+            "name": "启⽤会话重⽤功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 36172,
+            "name": "使⽤⾃签名证书验证 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36173,
+            "name": "禁⽤低版本协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10574,
+        "mark": "Q10574",
+        "name": "关于时间戳的安全应⽤ ，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 时间戳提供操作的不可否认性\nB: 时间戳服务器⽀持数字签名验证 \nC: 时间戳⽆需同步全局时间\nD: 时间戳记录不可篡改",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36174,
+            "name": "时间戳提供操作的不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36175,
+            "name": "时间戳服务器⽀持数字签名验证 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36176,
+            "name": "时间戳⽆需同步全局时间",
+            "isAnswer": 0
+          },
+          {
+            "id": 36177,
+            "name": "时间戳记录不可篡改",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10575,
+        "mark": "Q10575",
+        "name": "以下哪种⼯具最适合⽤于分析⽹络协议的安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Wireshark \nB:  Tcpdump   \nC: Nessus\nD: OpenSSL",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36178,
+            "name": "Wireshark ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36179,
+            "name": " Tcpdump   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36180,
+            "name": "Nessus",
+            "isAnswer": 0
+          },
+          {
+            "id": 36181,
+            "name": "OpenSSL",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10576,
+        "mark": "Q10576",
+        "name": "关于动态令牌，以下哪项描述是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 动态令牌是基于随机数⽣成的\nB: 动态令牌仅限于时间同步机制\nC: 动态令牌可结合多因素认证使⽤\nD: 动态令牌需要与服务器进⾏验证",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36182,
+            "name": "动态令牌是基于随机数⽣成的",
+            "isAnswer": 0
+          },
+          {
+            "id": 36183,
+            "name": "动态令牌仅限于时间同步机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36184,
+            "name": "动态令牌可结合多因素认证使⽤",
+            "isAnswer": 0
+          },
+          {
+            "id": 36185,
+            "name": "动态令牌需要与服务器进⾏验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10577,
+        "mark": "Q10577",
+        "name": "以下哪项是密码算法选择时需考虑的关键因素？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 算法的安全性和性能\nB: 算法的国际和⾏业标准认证\nC: 算法的实现成本\nD: 算法是否⽀持量⼦抗性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36186,
+            "name": "算法的安全性和性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 36187,
+            "name": "算法的国际和⾏业标准认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36188,
+            "name": "算法的实现成本",
+            "isAnswer": 1
+          },
+          {
+            "id": 36189,
+            "name": "算法是否⽀持量⼦抗性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10578,
+        "mark": "Q10578",
+        "name": "在服务器密码机的使⽤中，以下哪项是提⾼安全性的措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤防篡改保护功能\nB: 定期更换⼯作密钥\nC: 配置强⾝份验证机制 \nD: 禁⽤所有⽇志记录",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36190,
+            "name": "启⽤防篡改保护功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 36191,
+            "name": "定期更换⼯作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36192,
+            "name": "配置强⾝份验证机制 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36193,
+            "name": "禁⽤所有⽇志记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10579,
+        "mark": "Q10579",
+        "name": "在⽹络通信安全评估中，以下哪些是常⻅的测评⽅法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 抓包分析\nB:  渗透测试  \nC: 配置检查\nD: ⽤户调查",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36194,
+            "name": "抓包分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 36195,
+            "name": " 渗透测试  ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36196,
+            "name": "配置检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 36197,
+            "name": "⽤户调查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10580,
+        "mark": "Q10580",
+        "name": "在加密算法的实现过程中，以下哪项是必须的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 遵循算法的标准实现规范\nB: 确保随机数⽣成的质量\nC: 优化算法的执⾏效率\nD: 使⽤硬编码密钥以提⾼速度",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36198,
+            "name": "遵循算法的标准实现规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 36199,
+            "name": "确保随机数⽣成的质量",
+            "isAnswer": 1
+          },
+          {
+            "id": 36200,
+            "name": "优化算法的执⾏效率",
+            "isAnswer": 1
+          },
+          {
+            "id": 36201,
+            "name": "使⽤硬编码密钥以提⾼速度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10581,
+        "mark": "Q10581",
+        "name": "在多因素认证⽅案中，以下哪项组合最为常⻅？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 静态密码 + 动态令牌\nB: 数字证书 + 指纹识别\nC: 密码卡 + ⼈脸识别\nD: PIN 码 + 短信验证码",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36202,
+            "name": "静态密码 + 动态令牌",
+            "isAnswer": 1
+          },
+          {
+            "id": 36203,
+            "name": "数字证书 + 指纹识别",
+            "isAnswer": 1
+          },
+          {
+            "id": 36204,
+            "name": "密码卡 + ⼈脸识别",
+            "isAnswer": 0
+          },
+          {
+            "id": 36205,
+            "name": "PIN 码 + 短信验证码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10582,
+        "mark": "Q10582",
+        "name": "在存储系统的安全配置中，以下哪些是必需的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据加密保护机密性\nB: 配置完整性验证机制\nC: 定期备份重要数据\nD: 禁⽤所有⽇志记录以提升性能",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36206,
+            "name": "数据加密保护机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36207,
+            "name": "配置完整性验证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36208,
+            "name": "定期备份重要数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 36209,
+            "name": "禁⽤所有⽇志记录以提升性能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10583,
+        "mark": "Q10583",
+        "name": "关于 VPN 的选型，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: IPSec 适合站点到站点连接\nB: SSL VPN ⽀持客户端到服务器模式\nC:  PPTP 提供最⾼级别的安全性\nD: VPN 应配置动态密钥更新",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36210,
+            "name": "IPSec 适合站点到站点连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 36211,
+            "name": "SSL VPN ⽀持客户端到服务器模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 36212,
+            "name": " PPTP 提供最⾼级别的安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36213,
+            "name": "VPN 应配置动态密钥更新",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10584,
+        "mark": "Q10584",
+        "name": "在密钥⽣命周期管理中，以下哪项是必需的安全措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤安全通道分发密钥\nB: 定期更新和轮换密钥\nC: 销毁过期密钥并记录⽇志\nD: 在密钥更新后保留旧密钥⻓期使⽤",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36214,
+            "name": "使⽤安全通道分发密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36215,
+            "name": "定期更新和轮换密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36216,
+            "name": "销毁过期密钥并记录⽇志",
+            "isAnswer": 1
+          },
+          {
+            "id": 36217,
+            "name": "在密钥更新后保留旧密钥⻓期使⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10585,
+        "mark": "Q10585",
+        "name": "以下哪项是评估 SSL VPN 配置安全性的重要内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证证书的有效性\nB: 确认⽀持强加密算法 .   \nC: 配置多因素⾝份认证 \nD: 禁⽤⽇志记录功能",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36218,
+            "name": "验证证书的有效性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36219,
+            "name": "确认⽀持强加密算法 .   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36220,
+            "name": "配置多因素⾝份认证 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36221,
+            "name": "禁⽤⽇志记录功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10586,
+        "mark": "Q10586",
+        "name": "关于时间戳服务器的配置，以下哪些是推荐的安全措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤数字签名验证时间戳  \nB: 确保时间戳同步全局时间\nC: 配置撤销验证机制\nD: 使⽤低精度时间同步协议",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36222,
+            "name": "启⽤数字签名验证时间戳  ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36223,
+            "name": "确保时间戳同步全局时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 36224,
+            "name": "配置撤销验证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36225,
+            "name": "使⽤低精度时间同步协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10587,
+        "mark": "Q10587",
+        "name": "在数字证书的校验过程中，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检查证书的签名机构 \nB: 验证证书的撤销状态\nC: 忽略证书的有效期\nD: 检查证书的适⽤范围",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36226,
+            "name": "检查证书的签名机构 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36227,
+            "name": "验证证书的撤销状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 36228,
+            "name": "忽略证书的有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 36229,
+            "name": "检查证书的适⽤范围",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10588,
+        "mark": "Q10588",
+        "name": "在密钥⽣成过程中，以下哪项是必须的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤⾼质量的随机数⽣成器\nB: 密钥⽣成需符合标准规范\nC: 密钥⽣成过程需可预测\nD: 使⽤硬编码值作为默认密钥",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36230,
+            "name": "使⽤⾼质量的随机数⽣成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 36231,
+            "name": "密钥⽣成需符合标准规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 36232,
+            "name": "密钥⽣成过程需可预测",
+            "isAnswer": 0
+          },
+          {
+            "id": 36233,
+            "name": "使⽤硬编码值作为默认密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10589,
+        "mark": "Q10589",
+        "name": "以下哪种 VPN 技术提供端到端加密⽀持？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SSL VPN\nB: IPSec VPN \nC: PPTP\nD: GRE",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36234,
+            "name": "SSL VPN",
+            "isAnswer": 1
+          },
+          {
+            "id": 36235,
+            "name": "IPSec VPN ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36236,
+            "name": "PPTP",
+            "isAnswer": 0
+          },
+          {
+            "id": 36237,
+            "name": "GRE",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10590,
+        "mark": "Q10590",
+        "name": "关于动态令牌技术，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 动态令牌⽣成需依赖时间同步或事件触发\nB: 动态令牌⽆法与多因素认证结合\nC: 动态令牌是⼀次性有效的\nD: 动态令牌可⽤于⽤户⾝份验证",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36238,
+            "name": "动态令牌⽣成需依赖时间同步或事件触发",
+            "isAnswer": 1
+          },
+          {
+            "id": 36239,
+            "name": "动态令牌⽆法与多因素认证结合",
+            "isAnswer": 0
+          },
+          {
+            "id": 36240,
+            "name": "动态令牌是⼀次性有效的",
+            "isAnswer": 1
+          },
+          {
+            "id": 36241,
+            "name": "动态令牌可⽤于⽤户⾝份验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10591,
+        "mark": "Q10591",
+        "name": "在设备物理安全的评估中，以下哪些是关键环节？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置防拆卸和防篡改保护\nB: 设备的物理访问需受控\nC: 记录设备的操作⽇志 \nD: 禁⽤设备的物理接⼝",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36242,
+            "name": "配置防拆卸和防篡改保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 36243,
+            "name": "设备的物理访问需受控",
+            "isAnswer": 1
+          },
+          {
+            "id": 36244,
+            "name": "记录设备的操作⽇志 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36245,
+            "name": "禁⽤设备的物理接⼝",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10592,
+        "mark": "Q10592",
+        "name": "关于消息认证码 (MAC)，以下哪项是其特性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 提供数据的完整性保护\nB: 提供数据的机密性保护\nC: 依赖对称密钥进⾏计算\nD: 可验证数据的真实性",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36246,
+            "name": "提供数据的完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 36247,
+            "name": "提供数据的机密性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 36248,
+            "name": "依赖对称密钥进⾏计算",
+            "isAnswer": 1
+          },
+          {
+            "id": 36249,
+            "name": "可验证数据的真实性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10593,
+        "mark": "Q10593",
+        "name": "以下哪种⽅法最适合评估加密数据传输的安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 配置检查⼯具 \nC: 渗透测试\nD: 源代码审查",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36250,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 36251,
+            "name": "配置检查⼯具 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36252,
+            "name": "渗透测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 36253,
+            "name": "源代码审查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10594,
+        "mark": "Q10594",
+        "name": "关于 TLS 的安全配置，以下哪些是推荐的实践？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 禁⽤不安全的协议版本\nB: 启⽤ OCSP 验证机制\nC: 使⽤⾃签名证书作为验证基础\nD: 配置强密码套件",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36254,
+            "name": "禁⽤不安全的协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 36255,
+            "name": "启⽤ OCSP 验证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36256,
+            "name": "使⽤⾃签名证书作为验证基础",
+            "isAnswer": 0
+          },
+          {
+            "id": 36257,
+            "name": "配置强密码套件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10595,
+        "mark": "Q10595",
+        "name": "在密码算法评估中，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 确保算法具有抗量⼦攻击能⼒\nB: 忽略随机数⽣成器的质量 \nC: 检查算法的抗碰撞特性\nD: 验证算法的执⾏性能",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36258,
+            "name": "确保算法具有抗量⼦攻击能⼒",
+            "isAnswer": 0
+          },
+          {
+            "id": 36259,
+            "name": "忽略随机数⽣成器的质量 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36260,
+            "name": "检查算法的抗碰撞特性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36261,
+            "name": "验证算法的执⾏性能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10596,
+        "mark": "Q10596",
+        "name": "关于服务器密码机的配置管理，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 使⽤默认密码保护管理员账户   \nB: 启⽤操作⽇志功能以追踪活动\nC: 配置物理防护措施\nD: 定期更新密码机固件",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36262,
+            "name": "使⽤默认密码保护管理员账户   ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36263,
+            "name": "启⽤操作⽇志功能以追踪活动",
+            "isAnswer": 0
+          },
+          {
+            "id": 36264,
+            "name": "配置物理防护措施",
+            "isAnswer": 0
+          },
+          {
+            "id": 36265,
+            "name": "定期更新密码机固件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10597,
+        "mark": "Q10597",
+        "name": "在时间戳验证机制中，以下哪些是关键要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证时间戳的签名\nB: 检查时间戳的撤销状态 \nC: 确认时间戳的精度\nD: 忽略时间戳的来源",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36266,
+            "name": "验证时间戳的签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 36267,
+            "name": "检查时间戳的撤销状态 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36268,
+            "name": "确认时间戳的精度",
+            "isAnswer": 1
+          },
+          {
+            "id": 36269,
+            "name": "忽略时间戳的来源",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10598,
+        "mark": "Q10598",
+        "name": "以下哪种⽅法不适合⽤于数据完整性保护？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 消息认证码 (MAC)\nB: 数字签名 \nC: 数据压缩\nD: 哈希算法",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36270,
+            "name": "消息认证码 (MAC)",
+            "isAnswer": 0
+          },
+          {
+            "id": 36271,
+            "name": "数字签名 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36272,
+            "name": "数据压缩",
+            "isAnswer": 1
+          },
+          {
+            "id": 36273,
+            "name": "哈希算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10599,
+        "mark": "Q10599",
+        "name": "关于 SSL VPN 的安全功能，以下哪项是核⼼？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 提供通信数据加密\nB: 实现⽤户⾝份验证\nC: 保护通信数据完整性 \nD: ⽀持⽆加密传输模式",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36274,
+            "name": "提供通信数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36275,
+            "name": "实现⽤户⾝份验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36276,
+            "name": "保护通信数据完整性 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36277,
+            "name": "⽀持⽆加密传输模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10600,
+        "mark": "Q10600",
+        "name": "在密码应⽤的合规性评估中，以下哪些是常⻅的审查内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法是否通过认证\nB: 密钥管理是否符合规范\nC: 配置是否满⾜安全要求\nD: 产品的市场反馈是否良好",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36278,
+            "name": "密码算法是否通过认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36279,
+            "name": "密钥管理是否符合规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 36280,
+            "name": "配置是否满⾜安全要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 36281,
+            "name": "产品的市场反馈是否良好",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10601,
+        "mark": "Q10601",
+        "name": "在服务器密码机的使⽤中，以下哪项是错误的配置？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 禁⽤防篡改保护功能\nB: 配置物理安全措施\nC: 使⽤强随机数⽣成密钥\nD: 启⽤⽇志记录以追踪活动",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36282,
+            "name": "禁⽤防篡改保护功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 36283,
+            "name": "配置物理安全措施",
+            "isAnswer": 0
+          },
+          {
+            "id": 36284,
+            "name": "使⽤强随机数⽣成密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 36285,
+            "name": "启⽤⽇志记录以追踪活动",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10602,
+        "mark": "Q10602",
+        "name": "在评估密码算法的实现时，以下哪些是必需的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证算法的标准⼀致性\nB: 确保算法的随机性\nC: 检查算法的性能优化\nD: 忽略实现代码的安全性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36286,
+            "name": "验证算法的标准⼀致性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36287,
+            "name": "确保算法的随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36288,
+            "name": "检查算法的性能优化",
+            "isAnswer": 1
+          },
+          {
+            "id": 36289,
+            "name": "忽略实现代码的安全性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10603,
+        "mark": "Q10603",
+        "name": "关于 VPN 的配置优化，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 启⽤动态密钥交换机制\nB: 配置强⾝份验证⽅式\nC: 使⽤默认密码保护管理员账户 \nD: 限制未授权设备的接入",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36290,
+            "name": "启⽤动态密钥交换机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 36291,
+            "name": "配置强⾝份验证⽅式",
+            "isAnswer": 0
+          },
+          {
+            "id": 36292,
+            "name": "使⽤默认密码保护管理员账户 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36293,
+            "name": "限制未授权设备的接入",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10604,
+        "mark": "Q10604",
+        "name": "以下哪种⽅法可以验证数据的完整性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤数字签名\nB: 计算消息认证码 (MAC) \nC: 启⽤数据压缩功能\nD: 使⽤哈希函数验证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36294,
+            "name": "使⽤数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 36295,
+            "name": "计算消息认证码 (MAC) ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36296,
+            "name": "启⽤数据压缩功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 36297,
+            "name": "使⽤哈希函数验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10605,
+        "mark": "Q10605",
+        "name": "在时间戳的验证中，以下哪些是关键步骤？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证时间戳的签名\nB: 检查时间戳是否被撤销 \nC: 确认时间戳的精确性\nD: 忽略时间戳的来源合法性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36298,
+            "name": "验证时间戳的签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 36299,
+            "name": "检查时间戳是否被撤销 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36300,
+            "name": "确认时间戳的精确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36301,
+            "name": "忽略时间戳的来源合法性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10606,
+        "mark": "Q10606",
+        "name": "在 TLS 配置中，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 启⽤HSTS以增强传输安全性 \nB: 配置⽀持强加密算法\nC: 使⽤低版本协议（如 SSL 3.0）\nD: 配置 OCSP 验证机制",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36302,
+            "name": "启⽤HSTS以增强传输安全性 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36303,
+            "name": "配置⽀持强加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 36304,
+            "name": "使⽤低版本协议（如 SSL 3.0）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36305,
+            "name": "配置 OCSP 验证机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10607,
+        "mark": "Q10607",
+        "name": "以下哪种 VPN 配置更适合远程访问？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SSL VPN\nB: IPSec VPN    \nC: PPTP VPN\nD: GRE VPN",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36306,
+            "name": "SSL VPN",
+            "isAnswer": 1
+          },
+          {
+            "id": 36307,
+            "name": "IPSec VPN    ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36308,
+            "name": "PPTP VPN",
+            "isAnswer": 0
+          },
+          {
+            "id": 36309,
+            "name": "GRE VPN",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10608,
+        "mark": "Q10608",
+        "name": "关于数字签名的应⽤ ，以下哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 确保数据的完整性\nB: 验证数据的来源真实性 \nC: 提供数据的机密性\nD: 提供操作的不可否认性",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36310,
+            "name": "确保数据的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36311,
+            "name": "验证数据的来源真实性 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36312,
+            "name": "提供数据的机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36313,
+            "name": "提供操作的不可否认性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10609,
+        "mark": "Q10609",
+        "name": "在密钥管理⽣命周期中，以下哪项是密钥分发的关键要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤安全通道传输密钥\nB: 密钥分发后保留明文副本以备使⽤ \nC: 确保分发过程的可追溯性\nD: 配置密钥接收⽅的⾝份验证",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36314,
+            "name": "使⽤安全通道传输密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36315,
+            "name": "密钥分发后保留明文副本以备使⽤ ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36316,
+            "name": "确保分发过程的可追溯性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36317,
+            "name": "配置密钥接收⽅的⾝份验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10610,
+        "mark": "Q10610",
+        "name": "关于密码算法的性能优化，以下哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤硬件加速提⾼计算效率\nB: 优化算法的执⾏路径\nC: 降低随机数⽣成的复杂性\nD: 使⽤并⾏计算加速处理",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36318,
+            "name": "使⽤硬件加速提⾼计算效率",
+            "isAnswer": 1
+          },
+          {
+            "id": 36319,
+            "name": "优化算法的执⾏路径",
+            "isAnswer": 1
+          },
+          {
+            "id": 36320,
+            "name": "降低随机数⽣成的复杂性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36321,
+            "name": "使⽤并⾏计算加速处理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10611,
+        "mark": "Q10611",
+        "name": "以下哪种⼯具可以⽤于⽹络协议分析？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Nessus\nB: Tcpdump \nC: Wireshark\nD: Burp Suite",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36322,
+            "name": "Nessus",
+            "isAnswer": 0
+          },
+          {
+            "id": 36323,
+            "name": "Tcpdump ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36324,
+            "name": "Wireshark",
+            "isAnswer": 1
+          },
+          {
+            "id": 36325,
+            "name": "Burp Suite",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10612,
+        "mark": "Q10612",
+        "name": "关于密码产品的配置检查，以下哪项是必要的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证密码算法是否合规\nB: 检查密钥的存储和分发机制\nC: 确认产品⽇志是否记录完整\nD: 验证产品的⽤户界⾯易⽤性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36326,
+            "name": "验证密码算法是否合规",
+            "isAnswer": 1
+          },
+          {
+            "id": 36327,
+            "name": "检查密钥的存储和分发机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36328,
+            "name": "确认产品⽇志是否记录完整",
+            "isAnswer": 1
+          },
+          {
+            "id": 36329,
+            "name": "验证产品的⽤户界⾯易⽤性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10613,
+        "mark": "Q10613",
+        "name": "关于时间戳的安全验证，以下哪些是必须的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证时间戳的签名是否有效\nB: 检查时间戳的精度是否符合要求\nC: 验证时间戳的撤销状态\nD: 忽略时间戳的来源合法性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36330,
+            "name": "验证时间戳的签名是否有效",
+            "isAnswer": 1
+          },
+          {
+            "id": 36331,
+            "name": "检查时间戳的精度是否符合要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 36332,
+            "name": "验证时间戳的撤销状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 36333,
+            "name": "忽略时间戳的来源合法性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10614,
+        "mark": "Q10614",
+        "name": "在设备安全评估中，以下哪些是防篡改设计的关键⽬标？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 阻⽌未授权的物理访问\nB: 检测并记录篡改⾏为\nC: 确保设备的物理完整性\nD: 防⽌设备的正常操作",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36334,
+            "name": "阻⽌未授权的物理访问",
+            "isAnswer": 1
+          },
+          {
+            "id": 36335,
+            "name": "检测并记录篡改⾏为",
+            "isAnswer": 1
+          },
+          {
+            "id": 36336,
+            "name": "确保设备的物理完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36337,
+            "name": "防⽌设备的正常操作",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10615,
+        "mark": "Q10615",
+        "name": "关于多因素⾝份验证，以下哪种组合最为常⻅？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码 + 短信验证码\nB: 数字证书 + 指纹识别\nC: 静态密码 + 动态令牌\nD: 短信验证码 + ⽣物识别",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36338,
+            "name": "密码 + 短信验证码",
+            "isAnswer": 1
+          },
+          {
+            "id": 36339,
+            "name": "数字证书 + 指纹识别",
+            "isAnswer": 1
+          },
+          {
+            "id": 36340,
+            "name": "静态密码 + 动态令牌",
+            "isAnswer": 1
+          },
+          {
+            "id": 36341,
+            "name": "短信验证码 + ⽣物识别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10616,
+        "mark": "Q10616",
+        "name": "以下哪项是提⾼ VPN 安全性的有效措施？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤动态密钥更新\nB: 配置多因素⾝份验证\nC: 使⽤强加密算法（如 AES-256） \nD: 禁⽤⽇志记录功能",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36342,
+            "name": "启⽤动态密钥更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 36343,
+            "name": "配置多因素⾝份验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36344,
+            "name": "使⽤强加密算法（如 AES-256） ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36345,
+            "name": "禁⽤⽇志记录功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10617,
+        "mark": "Q10617",
+        "name": "在密码算法的实现中，以下哪些是必须的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 确保随机数⽣成的⾼质量\nB: 遵循算法的标准规范\nC: 提⾼实现效率以牺牲安全性\nD: 检查实现代码的漏洞",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36346,
+            "name": "确保随机数⽣成的⾼质量",
+            "isAnswer": 1
+          },
+          {
+            "id": 36347,
+            "name": "遵循算法的标准规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 36348,
+            "name": "提⾼实现效率以牺牲安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36349,
+            "name": "检查实现代码的漏洞",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10618,
+        "mark": "Q10618",
+        "name": "关于消息认证码 (MAC) 的应⽤ ，以下哪些是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 验证数据的完整性\nB: 提供数据的机密性保护 \nC: 验证数据的真实性\nD: 使⽤非对称密钥⽣成",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36350,
+            "name": "验证数据的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36351,
+            "name": "提供数据的机密性保护 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36352,
+            "name": "验证数据的真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36353,
+            "name": "使⽤非对称密钥⽣成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10619,
+        "mark": "Q10619",
+        "name": "在⽹络通信的安全配置中，以下哪项是关键？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 禁⽤弱加密协议（如 SSL 3.0） \nB: 配置⽀持强密码套件\nC: 启⽤会话密钥更新机制\nD: 使⽤默认密码保护管理员账户",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36354,
+            "name": "禁⽤弱加密协议（如 SSL 3.0） ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36355,
+            "name": "配置⽀持强密码套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 36356,
+            "name": "启⽤会话密钥更新机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36357,
+            "name": "使⽤默认密码保护管理员账户",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10620,
+        "mark": "Q10620",
+        "name": "关于服务器密码机的配置，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置强⾝份验证机制\nB: 定期更新密码机的固件版本\nC: 使⽤默认密码保护管理员账户\nD: 启⽤⽇志记录功能",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36358,
+            "name": "配置强⾝份验证机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 36359,
+            "name": "定期更新密码机的固件版本",
+            "isAnswer": 0
+          },
+          {
+            "id": 36360,
+            "name": "使⽤默认密码保护管理员账户",
+            "isAnswer": 1
+          },
+          {
+            "id": 36361,
+            "name": "启⽤⽇志记录功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10621,
+        "mark": "Q10621",
+        "name": "以下哪种⽅法可以验证数字证书的有效性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 检查证书的签发机构\nB: 验证证书的撤销状态\nC: 确认证书的有效期\nD: 忽略证书的适⽤范围",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36362,
+            "name": "检查证书的签发机构",
+            "isAnswer": 1
+          },
+          {
+            "id": 36363,
+            "name": "验证证书的撤销状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 36364,
+            "name": "确认证书的有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 36365,
+            "name": "忽略证书的适⽤范围",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10622,
+        "mark": "Q10622",
+        "name": "在密码评估中，以下哪项是正确的测评⽅法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置检查验证实际应⽤是否合规 \nB: 渗透测试检查系统的安全弱点\nC: ⼯具测试验证算法的输出正确性\nD: ⽤户调查评估⽤户满意度",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36366,
+            "name": "配置检查验证实际应⽤是否合规 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36367,
+            "name": "渗透测试检查系统的安全弱点",
+            "isAnswer": 1
+          },
+          {
+            "id": 36368,
+            "name": "⼯具测试验证算法的输出正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36369,
+            "name": "⽤户调查评估⽤户满意度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10623,
+        "mark": "Q10623",
+        "name": "关于时间戳服务器的核⼼功能，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 提供不可否认性\nB: 验证操作的时间属性\nC: 提供数据的随机性\nD: ⽀持数字签名验证",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36370,
+            "name": "提供不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36371,
+            "name": "验证操作的时间属性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36372,
+            "name": "提供数据的随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36373,
+            "name": "⽀持数字签名验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10624,
+        "mark": "Q10624",
+        "name": "关于时间戳服务器的核⼼功能，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 提供不可否认性\nB: 验证操作的时间属性\nC: 提供数据的随机性\nD: ⽀持数字签名验证",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36374,
+            "name": "提供不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36375,
+            "name": "验证操作的时间属性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36376,
+            "name": "提供数据的随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36377,
+            "name": "⽀持数字签名验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10625,
+        "mark": "Q10625",
+        "name": "关于SSL VPN⽹关的密钥更新策略，以下哪项描述是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 主密钥每12⼩时更新⼀次\nB: ⼯作密钥每4⼩时更新⼀次\nC: 私钥每天更新⼀次\nD: 公钥根据握⼿协商即时更新",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36378,
+            "name": "主密钥每12⼩时更新⼀次",
+            "isAnswer": 0
+          },
+          {
+            "id": 36379,
+            "name": "⼯作密钥每4⼩时更新⼀次",
+            "isAnswer": 1
+          },
+          {
+            "id": 36380,
+            "name": "私钥每天更新⼀次",
+            "isAnswer": 0
+          },
+          {
+            "id": 36381,
+            "name": "公钥根据握⼿协商即时更新",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10626,
+        "mark": "Q10626",
+        "name": "关于IPSec VPN⽹关测评，以下哪项属于重点检查内容？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⽹络设备的品牌型号\nB: 数据传输的完整性保护机制 \nC: ⽹关的硬件外观\nD: ⽤户界⾯的友好程度",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36382,
+            "name": "⽹络设备的品牌型号",
+            "isAnswer": 0
+          },
+          {
+            "id": 36383,
+            "name": "数据传输的完整性保护机制 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36384,
+            "name": "⽹关的硬件外观",
+            "isAnswer": 0
+          },
+          {
+            "id": 36385,
+            "name": "⽤户界⾯的友好程度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10627,
+        "mark": "Q10627",
+        "name": "在智能密码钥匙测评中，以下哪种⾏为最可能导致安全⻛险？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: PIN码⻓度设置为6位\nB: 未限制PIN码尝试次数 \nC: 使⽤对称加密算法\nD: 未使⽤国家标准算法",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36386,
+            "name": "PIN码⻓度设置为6位",
+            "isAnswer": 0
+          },
+          {
+            "id": 36387,
+            "name": "未限制PIN码尝试次数 ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36388,
+            "name": "使⽤对称加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 36389,
+            "name": "未使⽤国家标准算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10628,
+        "mark": "Q10628",
+        "name": "在证书认证系统测评中，下列哪项不属于测评的核⼼内容？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书的格式符合性\nB: 签名算法的合规性\nC: 系统的物理环境安全性\nD: 数字证书⽣命周期管理流程",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36390,
+            "name": "数字证书的格式符合性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36391,
+            "name": "签名算法的合规性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36392,
+            "name": "系统的物理环境安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36393,
+            "name": "数字证书⽣命周期管理流程",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10629,
+        "mark": "Q10629",
+        "name": "关于智能IC卡的安全性测评，下列哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证卡内文件的访问权限\nB: 检查防篡改和防伪造功能\nC: 评估加密算法的实现正确性\nD: 忽略PIN码的配置检查",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36394,
+            "name": "验证卡内文件的访问权限",
+            "isAnswer": 0
+          },
+          {
+            "id": 36395,
+            "name": "检查防篡改和防伪造功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 36396,
+            "name": "评估加密算法的实现正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36397,
+            "name": "忽略PIN码的配置检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10630,
+        "mark": "Q10630",
+        "name": "PCI密码卡测评中，下列哪项操作最能验证其⼯作状态？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 使⽤协议分析⼯具抓包\nB: 检查密码设备管理⼯具的状态信息\nC: 查看数字证书的配置信息\nD: 测试⽹络连接速度",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36398,
+            "name": "使⽤协议分析⼯具抓包",
+            "isAnswer": 0
+          },
+          {
+            "id": 36399,
+            "name": "检查密码设备管理⼯具的状态信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 36400,
+            "name": "查看数字证书的配置信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 36401,
+            "name": "测试⽹络连接速度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10631,
+        "mark": "Q10631",
+        "name": "关于动态令牌系统测评，以下哪项是必需检查的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 动态⼝令的⽣成规则\nB: ⽤户的使⽤习惯\nC: 系统的物理保护机制\nD: 动态令牌的颜⾊和尺⼨",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36402,
+            "name": "动态⼝令的⽣成规则",
+            "isAnswer": 1
+          },
+          {
+            "id": 36403,
+            "name": "⽤户的使⽤习惯",
+            "isAnswer": 0
+          },
+          {
+            "id": 36404,
+            "name": "系统的物理保护机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 36405,
+            "name": "动态令牌的颜⾊和尺⼨",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10632,
+        "mark": "Q10632",
+        "name": "关于时间戳服务器的测评，以下哪项不属于其测评重点？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 时间戳的准确性\nB: 数据的完整性保护\nC: 抗重放攻击机制\nD: 提供加密传输的接⼝",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36406,
+            "name": "时间戳的准确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36407,
+            "name": "数据的完整性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 36408,
+            "name": "抗重放攻击机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 36409,
+            "name": "提供加密传输的接⼝",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10633,
+        "mark": "Q10633",
+        "name": "关于SSL VPN⽹关的测评，以下哪项不是必需的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检查⼯作密钥的更新策略\nB: 验证客户端证书的有效性\nC: 测试⽤户界⾯是否友好\nD: 评估加密算法的安全强度",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36410,
+            "name": "检查⼯作密钥的更新策略",
+            "isAnswer": 0
+          },
+          {
+            "id": 36411,
+            "name": "验证客户端证书的有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36412,
+            "name": "测试⽤户界⾯是否友好",
+            "isAnswer": 1
+          },
+          {
+            "id": 36413,
+            "name": "评估加密算法的安全强度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10634,
+        "mark": "Q10634",
+        "name": "在密码机测评中，下列哪项是测评的核⼼内容？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 核查密钥管理策略\nB: 检查设备外壳是否损坏 \nC: 测试设备的运⾏噪⾳\nD: 统计⽤户登录频次",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36414,
+            "name": "核查密钥管理策略",
+            "isAnswer": 1
+          },
+          {
+            "id": 36415,
+            "name": "检查设备外壳是否损坏 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36416,
+            "name": "测试设备的运⾏噪⾳",
+            "isAnswer": 0
+          },
+          {
+            "id": 36417,
+            "name": "统计⽤户登录频次",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10635,
+        "mark": "Q10635",
+        "name": "关于IPSec VPN⽹关的密钥协商，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥协商算法需确保协商内容的安全性\nB: ISAKMP协议⽤于⾝份鉴别和密钥协商\nC: ESP协议负责密钥⽣成过程\nD: 协商内容包括认证算法和加密算法",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36418,
+            "name": "密钥协商算法需确保协商内容的安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36419,
+            "name": "ISAKMP协议⽤于⾝份鉴别和密钥协商",
+            "isAnswer": 0
+          },
+          {
+            "id": 36420,
+            "name": "ESP协议负责密钥⽣成过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 36421,
+            "name": "协商内容包括认证算法和加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10636,
+        "mark": "Q10636",
+        "name": "关于数字证书校验，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Issuer字段⽤于验证证书有效期 \nB: Validity字段标识证书⽤途\nC: KeyUsage字段⽤于确定证书类型\nD: Subject字段存储证书的签名值",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36422,
+            "name": "Issuer字段⽤于验证证书有效期 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36423,
+            "name": "Validity字段标识证书⽤途",
+            "isAnswer": 0
+          },
+          {
+            "id": 36424,
+            "name": "KeyUsage字段⽤于确定证书类型",
+            "isAnswer": 1
+          },
+          {
+            "id": 36425,
+            "name": "Subject字段存储证书的签名值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10637,
+        "mark": "Q10637",
+        "name": "在动态令牌系统测评中，以下哪项内容需要重点验证？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 动态令牌的外观和⼤⼩\nB: 动态⼝令的⽣成和同步机制\nC: 动态令牌的使⽤说明书\nD: 动态令牌的销售渠道",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36426,
+            "name": "动态令牌的外观和⼤⼩",
+            "isAnswer": 0
+          },
+          {
+            "id": 36427,
+            "name": "动态⼝令的⽣成和同步机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 36428,
+            "name": "动态令牌的使⽤说明书",
+            "isAnswer": 0
+          },
+          {
+            "id": 36429,
+            "name": "动态令牌的销售渠道",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10638,
+        "mark": "Q10638",
+        "name": "关于SSL VPN⽹关的加密策略，以下哪项描述是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⼯作密钥每8⼩时更新⼀次 \nB: 私钥在会话结束后销毁\nC: SSL协议提供传输机密性和完整性保护  \nD: 公钥需要每⼩时更新⼀次",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36430,
+            "name": "⼯作密钥每8⼩时更新⼀次 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36431,
+            "name": "私钥在会话结束后销毁",
+            "isAnswer": 0
+          },
+          {
+            "id": 36432,
+            "name": "SSL协议提供传输机密性和完整性保护  ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36433,
+            "name": "公钥需要每⼩时更新⼀次",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10639,
+        "mark": "Q10639",
+        "name": "关于协同签名系统测评，下列哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证签名策略是否合规\nB: 确认参与⽅的⾝份鉴别机制 \nC: 忽略签名数据的完整性保护\nD: 测试协同签名的抗抵赖性",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36434,
+            "name": "验证签名策略是否合规",
+            "isAnswer": 0
+          },
+          {
+            "id": 36435,
+            "name": "确认参与⽅的⾝份鉴别机制 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36436,
+            "name": "忽略签名数据的完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 36437,
+            "name": "测试协同签名的抗抵赖性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10640,
+        "mark": "Q10640",
+        "name": "关于密码产品合规性测评，以下哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 核实产品是否有商⽤密码认证证书\nB: 检查产品的密钥管理功能是否安全\nC: 测评主要依据产品外观和物理形态\nD: 检查产品的密码功能是否被正确使⽤",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36438,
+            "name": "核实产品是否有商⽤密码认证证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 36439,
+            "name": "检查产品的密钥管理功能是否安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 36440,
+            "name": "测评主要依据产品外观和物理形态",
+            "isAnswer": 1
+          },
+          {
+            "id": 36441,
+            "name": "检查产品的密码功能是否被正确使⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10641,
+        "mark": "Q10641",
+        "name": "关于时间戳服务器的抗抵赖性，以下哪项描述是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 时间戳服务器必须⽀持基于对称加密的时间戳签名\nB: 抗抵赖性依赖于时间戳的签名和可信时间源\nC: 时间戳的抗抵赖性与数据的完整性⽆关\nD: 时间戳的签名算法可以使⽤任何非标准算法",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36442,
+            "name": "时间戳服务器必须⽀持基于对称加密的时间戳签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 36443,
+            "name": "抗抵赖性依赖于时间戳的签名和可信时间源",
+            "isAnswer": 1
+          },
+          {
+            "id": 36444,
+            "name": "时间戳的抗抵赖性与数据的完整性⽆关",
+            "isAnswer": 0
+          },
+          {
+            "id": 36445,
+            "name": "时间戳的签名算法可以使⽤任何非标准算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10642,
+        "mark": "Q10642",
+        "name": "关于证书认证系统的功能，下列哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 管理数字证书的⽣命周期\nB: 提供证书签发和吊销服务\nC: 验证证书的合法性和有效性\nD: 允许⽤户⾃⾏更改证书签名算法",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36446,
+            "name": "管理数字证书的⽣命周期",
+            "isAnswer": 0
+          },
+          {
+            "id": 36447,
+            "name": "提供证书签发和吊销服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 36448,
+            "name": "验证证书的合法性和有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36449,
+            "name": "允许⽤户⾃⾏更改证书签名算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10643,
+        "mark": "Q10643",
+        "name": "关于SSL VPN⽹关的握⼿协议，下列哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 仅⽤于验证数据的完整性\nB: 握⼿阶段协商加密算法和密钥\nC: 不⽀持⾝份鉴别\nD: 不涉及公钥加密算法",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36450,
+            "name": "仅⽤于验证数据的完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36451,
+            "name": "握⼿阶段协商加密算法和密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36452,
+            "name": "不⽀持⾝份鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 36453,
+            "name": "不涉及公钥加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10644,
+        "mark": "Q10644",
+        "name": "关于智能IC卡的防篡改功能，下列哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 防篡改功能仅限于数据存储\nB: 防篡改功能依赖于硬件设计和密码算法\nC: 防篡改功能与访问权限控制⽆关\nD:  防篡改功能可以通过软件实现",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36454,
+            "name": "防篡改功能仅限于数据存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 36455,
+            "name": "防篡改功能依赖于硬件设计和密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36456,
+            "name": "防篡改功能与访问权限控制⽆关",
+            "isAnswer": 0
+          },
+          {
+            "id": 36457,
+            "name": " 防篡改功能可以通过软件实现",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10645,
+        "mark": "Q10645",
+        "name": "关于动态令牌系统的同步⽅式，下列哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 时间同步⽅式依赖于时钟的⼀致性\nB: 事件同步⽅式记录⽤户的操作次数 .   \nC: 同步⽅式与动态⼝令⽣成算法⽆关  \nD: 同步的准确性影响系统的安全性",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36458,
+            "name": "时间同步⽅式依赖于时钟的⼀致性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36459,
+            "name": "事件同步⽅式记录⽤户的操作次数 .   ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36460,
+            "name": "同步⽅式与动态⼝令⽣成算法⽆关  ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36461,
+            "name": "同步的准确性影响系统的安全性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10646,
+        "mark": "Q10646",
+        "name": "关于密码机的密钥管理功能，下列哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥管理仅限于对称密钥\nB: 密钥⽣命周期包括⽣成、分发、存储、销毁\nC: 密钥可以明文存储在密码机中\nD: 密钥的管理不需要访问控制",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36462,
+            "name": "密钥管理仅限于对称密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 36463,
+            "name": "密钥⽣命周期包括⽣成、分发、存储、销毁",
+            "isAnswer": 1
+          },
+          {
+            "id": 36464,
+            "name": "密钥可以明文存储在密码机中",
+            "isAnswer": 0
+          },
+          {
+            "id": 36465,
+            "name": "密钥的管理不需要访问控制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10647,
+        "mark": "Q10647",
+        "name": "关于协同签名系统的安全要求，下列哪项是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 签名数据需要完整性保护\nB: 每个参与⽅需经过⾝份鉴别\nC: 协同签名过程不可抗拒\nD: 签名数据⽆需使⽤时间戳",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36466,
+            "name": "签名数据需要完整性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 36467,
+            "name": "每个参与⽅需经过⾝份鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 36468,
+            "name": "协同签名过程不可抗拒",
+            "isAnswer": 0
+          },
+          {
+            "id": 36469,
+            "name": "签名数据⽆需使⽤时间戳",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10648,
+        "mark": "Q10648",
+        "name": "关于SSL VPN⽹关的配置检查，下列哪项是必需的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检查协议⽀持情况（如TLS版本）\nB: 验证⽤户界⾯的颜⾊⻛格\nC: 测试非HTTPS协议的兼容性 \nD: 检查设备的物理端⼝状态",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36470,
+            "name": "检查协议⽀持情况（如TLS版本）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36471,
+            "name": "验证⽤户界⾯的颜⾊⻛格",
+            "isAnswer": 0
+          },
+          {
+            "id": 36472,
+            "name": "测试非HTTPS协议的兼容性 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36473,
+            "name": "检查设备的物理端⼝状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10649,
+        "mark": "Q10649",
+        "name": "关于时间戳服务器的完整性验证，下列哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证时间戳是否由合法的签名产⽣ \nB: 检查时间戳数据的物理存储位置\nC: 忽略时间戳的准确性\nD: 验证时间戳是否可被⽤户修改",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36474,
+            "name": "验证时间戳是否由合法的签名产⽣ ",
+            "isAnswer": 1
+          },
+          {
+            "id": 36475,
+            "name": "检查时间戳数据的物理存储位置",
+            "isAnswer": 0
+          },
+          {
+            "id": 36476,
+            "name": "忽略时间戳的准确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36477,
+            "name": "验证时间戳是否可被⽤户修改",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10650,
+        "mark": "Q10650",
+        "name": "关于动态令牌系统的PIN码安全，下列哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: PIN码可以设置为简单的默认值\nB: 尝试次数限制在合理范围内（如5次）\nC: PIN码的⻓度不得超过4位 \nD: PIN码可忽略验证机制",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36478,
+            "name": "PIN码可以设置为简单的默认值",
+            "isAnswer": 0
+          },
+          {
+            "id": 36479,
+            "name": "尝试次数限制在合理范围内（如5次）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36480,
+            "name": "PIN码的⻓度不得超过4位 ",
+            "isAnswer": 0
+          },
+          {
+            "id": 36481,
+            "name": "PIN码可忽略验证机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10651,
+        "mark": "Q10651",
+        "name": "按照GM/T0022《IPSec VPN技术规范》，以下哪些报文的出现意味着SSL协议正在进⾏双向⾝份鉴别？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在SSL协议中，当服务端发送CertificateRequest消息时，客户端需要返回ClientCertificate消息进⾏⾝份验证，并发送ClientKeyExchange消息协商预主密钥。此外，客户端需发送CertificateVerify消息，提供数字签名供服务端验证客户端⾝份。SSL协议的双向⾝份认证是指客户端和服务端都需要验证对⽅的⾝份。在SSL协议中，以下报文的出现意味着正在进⾏双向⾝份认证：\nCertificateRequest：服务端向客户端发送证书请求，要求客户端提供⾃⼰的证书。ClientCertificate：客户端向服务端发送⾃⼰的证书，以证明⾃⼰的⾝份。\nCertificateVerify：客户端使⽤⾃⼰的私钥对消息进⾏数字签名，以证明⾃⼰拥有证书对应的私钥。ClientKeyExchange：客户端向服务端发送⽤于协商预主密钥的消息。\n这些报文的出现表明客户端和服务端正在交换证书和密钥信息，以验证对⽅的⾝份并建立安全的通信通道。",
+        "options": "A: CertificateRequest\nB: ClientCertificate\nC: CertificateVerify\nD: ClientKeyExchange",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36482,
+            "name": "CertificateRequest",
+            "isAnswer": 1
+          },
+          {
+            "id": 36483,
+            "name": "ClientCertificate",
+            "isAnswer": 1
+          },
+          {
+            "id": 36484,
+            "name": "CertificateVerify",
+            "isAnswer": 1
+          },
+          {
+            "id": 36485,
+            "name": "ClientKeyExchange",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10652,
+        "mark": "Q10652",
+        "name": "参照GM/T0022标准实现的IPSec协议，以下说法错误的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "选项A正确。会话密钥是在IKE阶段快速模式中⽣成的，⽤于加密和解密IPSec隧道中的数据流量。\n选项B错误。ESP封装模式下，只对IP报文的数据部分（即IP载荷）进⾏加密保护，⽽IP头部并不会被加密。\n选项C错误。传输模式下，AH⼦协议仅对IP载荷部分提供完整性、数据源鉴别安全功能，不会对原有IP报文头部和新添加的IP头部进⾏保护。\n选项D错误。IKE阶段主模式中，密钥协商时的密钥素材不是直接采⽤对⽅加密公钥实现机密性传输保护的，⽽是使⽤对称加密算法对密钥素材进⾏加密保护。",
+        "options": "A: ⽤于通信隧道传输保护的会话密钥是在IKE阶段快速模式中⽣成的\nB: ESP封装模式下，可对整个IP报文提供加密保护\nC: 传输模式下，AH⼦协议对原有IP报文和新加IP头提供完整性、数据源鉴别安全功能\nD: IKE阶段主模式中，密钥协商时的密钥素材是直接采⽤对⽅加密公钥实现机密性传输保护的",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36486,
+            "name": "⽤于通信隧道传输保护的会话密钥是在IKE阶段快速模式中⽣成的",
+            "isAnswer": 0
+          },
+          {
+            "id": 36487,
+            "name": "ESP封装模式下，可对整个IP报文提供加密保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 36488,
+            "name": "传输模式下，AH⼦协议对原有IP报文和新加IP头提供完整性、数据源鉴别安全功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 36489,
+            "name": "IKE阶段主模式中，密钥协商时的密钥素材是直接采⽤对⽅加密公钥实现机密性传输保护的",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10653,
+        "mark": "Q10653",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，在IPSec VPN中，可以为⽤户数据提供数据加密功能的协议是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ESP协议提供数据加密功能，⽽AH协议仅⽀持完整性校验和⾝份验证。",
+        "options": "A: AH\nB: ESP\nC: SM3\nD: ISAKMP",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36490,
+            "name": "AH",
+            "isAnswer": 0
+          },
+          {
+            "id": 36491,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 36492,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 36493,
+            "name": "ISAKMP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10654,
+        "mark": "Q10654",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN实现的安全技术不包括？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec VPN的安全技术包括隧道技术、加密技术和⾝份认证技术，不涉及入侵检测。",
+        "options": "A: 隧道技术\nB: 加密技术\nC: 身份认证技术\nD: 入侵检测技术",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36494,
+            "name": "隧道技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 36495,
+            "name": "加密技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 36496,
+            "name": "身份认证技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 36497,
+            "name": "入侵检测技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10655,
+        "mark": "Q10655",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，以下关于IPSec VPN中的AH协议的功能说法错误的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "AH协议不⽀持加密，仅提供完整性校验、防重放攻击和数据源验证。AH协议不⽀持加密，仅提供以下安全功能：\n数据完整性校验：通过消息摘要算法对数据进⾏校验，确保数据在传输过程中没有被篡改。防报文重放：使⽤序列号机制防⽌攻击者重放数据包，确保数据包的唯⼀性和时效性。\n数据源验证：通过⾝份验证机制验证数据包的发送⽅⾝份，确保数据包来⾃合法的发送⽅。",
+        "options": "A: ⽀持数据完整性校验\nB: ⽀持防报文重放\nC: ⽀持报文的加密\nD: ⽀持数据源验证",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36498,
+            "name": "⽀持数据完整性校验",
+            "isAnswer": 0
+          },
+          {
+            "id": 36499,
+            "name": "⽀持防报文重放",
+            "isAnswer": 0
+          },
+          {
+            "id": 36500,
+            "name": "⽀持报文的加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36501,
+            "name": "⽀持数据源验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10656,
+        "mark": "Q10656",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，下列有关IPSec VPN中AH协议和ESP协议对NAT穿越⽀持的描述，错误的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec VPN中，ESP协议可以⽀持NAT穿越，但需要使⽤UDP封装。这是因为NAT设备在进⾏⽹络地址转换时，会修改数据包的IP头部信息，⽽AH协议由于对IP头部进⾏了完整性保护，⽆法⽀持NAT设备对IP头部的修改，因此⽆法穿越NAT⽹关",
+        "options": "A: 在传输模式下AH协议不能穿越NAT⽹关\nB: 在传输模式下ESP协议能否穿越NAT⽹关取决于原IP\nC: 在隧道模式下AH协议不能穿越NAT⽹关\nD: 在隧道模式下ESP协议不能穿越NAT⽹关",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36502,
+            "name": "在传输模式下AH协议不能穿越NAT⽹关",
+            "isAnswer": 0
+          },
+          {
+            "id": 36503,
+            "name": "在传输模式下ESP协议能否穿越NAT⽹关取决于原IP",
+            "isAnswer": 0
+          },
+          {
+            "id": 36504,
+            "name": "在隧道模式下AH协议不能穿越NAT⽹关",
+            "isAnswer": 0
+          },
+          {
+            "id": 36505,
+            "name": "在隧道模式下ESP协议不能穿越NAT⽹关",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10657,
+        "mark": "Q10657",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，完整的IPSec VPN密钥交换协议中，快速模式⽤来建立IPSecSA，下⾯哪个描述是错误的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "快速模式允许多个会话并⾏进⾏，不会出现混乱。\nIPSec VPN的密钥交换协议IKE分为主模式和快速模式。主模式：⽤于协商IKE安全联盟(ISAKMPSA)，并⽣成⼀个⽤于保护快速模式协商的密钥。\n快速模式：⽤于协商IPSec安全联盟(IPSecSA)。快速模式可以基于⼀个ISAKMPSA并⾏进⾏多个会话协商，并不会出现混乱。每个快速模式会话都有⼀个唯⼀的MsgID⽤于标识。",
+        "options": "A: 基于⼀个ISAKMPSA的多个快速模式不能并⾏进⾏，否则会出现混乱\nB: ISAKMP头中的MsgID唯⼀标识快速模式会话\nC: 快速模式的密钥交换消息中，⾝份标识ID缺省为ISAKMP双⽅的IP地址\nD: 多条隧道同时存在时，⾝份标识ID规定通信数据流进入对应隧道",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36506,
+            "name": "基于⼀个ISAKMPSA的多个快速模式不能并⾏进⾏，否则会出现混乱",
+            "isAnswer": 1
+          },
+          {
+            "id": 36507,
+            "name": "ISAKMP头中的MsgID唯⼀标识快速模式会话",
+            "isAnswer": 0
+          },
+          {
+            "id": 36508,
+            "name": "快速模式的密钥交换消息中，⾝份标识ID缺省为ISAKMP双⽅的IP地址",
+            "isAnswer": 0
+          },
+          {
+            "id": 36509,
+            "name": "多条隧道同时存在时，⾝份标识ID规定通信数据流进入对应隧道",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10658,
+        "mark": "Q10658",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，关于IPSec VPN产品的密钥更新要求，以下说法错误的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec VPN产品只需⽀持⼀种条件更新即可，不需同时实现。\nIPSec VPN产品的密钥更新可以基于时间周期或报文流量进⾏。规范中没有要求必须同时实现两种密钥更新机制。\n时间周期密钥更新：按照预设的时间间隔定期更新密钥，例如每24⼩时更新⼀次。\n报文流量密钥更新：当数据传输流量达到预设的阈值时更新密钥，例如每传输2GB数据更新⼀次。\nIPSec VPN产品只需要⽀持其中⼀种密钥更新⽅式即可。⼯作密钥最⼤更新周期不超过24⼩时。会话密钥最⼤更新周期规范中没有明确说明。",
+        "options": "A: IPSec VPN产品应根据时间周期和报文流量更新密钥\nB: 必须同时实现时间周期和报文流量条件下的密钥更新\nC: ⼯作密钥最⼤更新周期不超过24⼩时\nD: 会话密钥最⼤更新周期不超过1⼩时",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36510,
+            "name": "IPSec VPN产品应根据时间周期和报文流量更新密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 36511,
+            "name": "必须同时实现时间周期和报文流量条件下的密钥更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 36512,
+            "name": "⼯作密钥最⼤更新周期不超过24⼩时",
+            "isAnswer": 0
+          },
+          {
+            "id": 36513,
+            "name": "会话密钥最⼤更新周期不超过1⼩时",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10659,
+        "mark": "Q10659",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，关于IPSec VPN实现的安全报文封装，以下说法错误的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "AH与ESP嵌套使⽤时，ESP验证操作不启⽤。\nPSecVPN⽀持两种安全报文封装协议：AH协议和ESP协议。\nAH协议：提供数据完整性校验、防重放攻击和数据源验证功能，但不提供数据加密功能。ESP协议：提供数据加密、数据完整性校验、防重放攻击和数据源验证功能。\nAH协议可以与ESP协议嵌套使⽤。当AH协议与ESP协议嵌套使⽤时，ESP协议中的验证操作不启⽤。ESP协议单独使⽤时，可以选择GCM加密机制。",
+        "options": "A: 安全报文封装协议包括AH协议和ESP协议\nB: AH协议应与ESP协议嵌套使⽤\nC: AH与ESP嵌套使⽤时，可以启⽤ESP协议中的验证操作\nD: ESP协议单独使⽤时，可协商采⽤GCM加密机制",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36514,
+            "name": "安全报文封装协议包括AH协议和ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36515,
+            "name": "AH协议应与ESP协议嵌套使⽤",
+            "isAnswer": 0
+          },
+          {
+            "id": 36516,
+            "name": "AH与ESP嵌套使⽤时，可以启⽤ESP协议中的验证操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 36517,
+            "name": "ESP协议单独使⽤时，可协商采⽤GCM加密机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10660,
+        "mark": "Q10660",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，关于VPN产品密钥的配置，以下说法错误的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "加密密钥需由外部密钥管理系统产⽣。",
+        "options": "A: 设备密钥是非对称密钥，包括签名密钥对和加密密钥对\nB: 签名密钥对由设备产⽣，其公钥证书由CA签发\nC: 加密密钥对可由CA的密钥管理系统产⽣或由设备⾃⾝产⽣\nD: 加密密钥对应的公钥证书由第三⽅CA签发",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36518,
+            "name": "设备密钥是非对称密钥，包括签名密钥对和加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 36519,
+            "name": "签名密钥对由设备产⽣，其公钥证书由CA签发",
+            "isAnswer": 0
+          },
+          {
+            "id": 36520,
+            "name": "加密密钥对可由CA的密钥管理系统产⽣或由设备⾃⾝产⽣",
+            "isAnswer": 1
+          },
+          {
+            "id": 36521,
+            "name": "加密密钥对应的公钥证书由第三⽅CA签发",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10661,
+        "mark": "Q10661",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN实现中，应⽀持以下哪种密码算法以实现对消息源的认证？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3是⼀种哈希算法，适合⽤于消息源⾝份认证。",
+        "options": "A: IDEA\nB: AES\nC: SM3\nD: DES",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36522,
+            "name": "IDEA",
+            "isAnswer": 0
+          },
+          {
+            "id": 36523,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 36524,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 36525,
+            "name": "DES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10662,
+        "mark": "Q10662",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，IPSec VPN安全报文协议中，包括以下哪些协议？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ESP和AH协议是IPSec VPN的核⼼安全报文协议。",
+        "options": "A: GRE\nB: ESP\nC: IKE\nD: AH",
+        "answer": "BD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36526,
+            "name": "GRE",
+            "isAnswer": 0
+          },
+          {
+            "id": 36527,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 36528,
+            "name": "IKE",
+            "isAnswer": 0
+          },
+          {
+            "id": 36529,
+            "name": "AH",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10663,
+        "mark": "Q10663",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN中的AH协议和ESP协议均⽀持以下哪些封装模式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "AH和ESP协议⽀持隧道模式和传输模式。\nIPSec VPN中的AH协议和ESP协议都⽀持两种封装模式：\n**隧道模式：**将整个原始IP数据包封装在⼀个新的IP数据包中，并在新的IP头部和原始IP头部之间插入AH或ESP头部，⽤于保护整个原始IP数据包的安全。\n**传输模式：**仅对原始IP数据包的载荷部分进⾏保护，在原始IP头部和载荷之间插入AH或ESP头部，⽤于保护IP载荷的安全。",
+        "options": "A: 隧道模式\nB: 交换模式\nC: 传输模式\nD: 路由模式",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36530,
+            "name": "隧道模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 36531,
+            "name": "交换模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 36532,
+            "name": "传输模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 36533,
+            "name": "路由模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10664,
+        "mark": "Q10664",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN在OSI模型的哪⼀层进⾏加密？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec VPN的加密和认证操作是在⽹络层（IP层）上进⾏的。它通过在IP头部插入AH或ESP头部，对IP数据包进⾏加密和认证，以保护⽹络层数据的安全。",
+        "options": "A: ⽹络层\nB: 传输层\nC: 应⽤层\nD: 数据链路层",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36534,
+            "name": "⽹络层",
+            "isAnswer": 1
+          },
+          {
+            "id": 36535,
+            "name": "传输层",
+            "isAnswer": 0
+          },
+          {
+            "id": 36536,
+            "name": "应⽤层",
+            "isAnswer": 0
+          },
+          {
+            "id": 36537,
+            "name": "数据链路层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10665,
+        "mark": "Q10665",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，下列选项中，属于IPSec VPN的ESP协议所提供服务的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ESP协议⽀持完整性、认证、加密和防重放攻击功能。IPSec VPN的ESP协议提供以下安全服务：\n数据完整性验证：通过消息摘要算法对数据进⾏校验，确保数据在传输过程中没有被篡改。\n数据源⾝份认证：通过⾝份验证机制验证数据包的发送⽅⾝份，确保数据包来⾃合法的发送⽅。数据加密：使⽤加密算法对数据进⾏加密保护，以防⽌未经授权的⽤户窃取数据信息。\n防重放攻击：使⽤序列号机制防⽌攻击者重放数据包，确保数据包的唯⼀性和时效性。",
+        "options": "A: 数据完整性验证\nB: 数据源⾝份认证\nC: 数据加密\nD: 防重放攻击",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36538,
+            "name": "数据完整性验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36539,
+            "name": "数据源⾝份认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 36540,
+            "name": "数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 36541,
+            "name": "防重放攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10666,
+        "mark": "Q10666",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN实现⽀持下列哪些类别的密钥？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec VPN主要⽀持设备密钥、⼯作密钥和会话密钥。⽤户密钥未在规范中提及。",
+        "options": "A: 设备密钥\nB: ⼯作密钥\nC: 会话密钥\nD: ⽤户密钥",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36542,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36543,
+            "name": "⼯作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36544,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36545,
+            "name": "⽤户密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10667,
+        "mark": "Q10667",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN在协商NAT穿越时，需要完成以下⼯作",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "NAT穿越需要依次完成⽀持性判断、路径检测和UDP封装⽅式决策。IPSec VPN在协商NAT穿越时，需要完成以下步骤：\n判断通信双⽅是否⽀持NAT穿越：通过发送NAT-D负载来判断对⽅是否⽀持NAT穿越。\n检测双⽅之间路径上是否存在NAT：通过检查NAT-D负载中的内容，确定路径上是否存在NAT设备。决定如何使⽤UDP封装来处理NAT穿越：根据NAT设备的类型和配置，选择合适的UDP封装⽅式。协商NAT穿越时使⽤的UDP端⼝号并不是必须的，可以使⽤默认端⼝号。",
+        "options": "A: 判断通信双⽅是否⽀持NAT穿越\nB: 检测双⽅之间路径上是否存在NAT\nC: 决定如何使⽤UDP封装来处理NAT穿越\nD: 协商NAT穿越时使⽤的UDP端⼝号",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36546,
+            "name": "判断通信双⽅是否⽀持NAT穿越",
+            "isAnswer": 1
+          },
+          {
+            "id": 36547,
+            "name": "检测双⽅之间路径上是否存在NAT",
+            "isAnswer": 1
+          },
+          {
+            "id": 36548,
+            "name": "决定如何使⽤UDP封装来处理NAT穿越",
+            "isAnswer": 1
+          },
+          {
+            "id": 36549,
+            "name": "协商NAT穿越时使⽤的UDP端⼝号",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10668,
+        "mark": "Q10668",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，在IPSec VPN的数据报文传输阶段，AH封装协议可以单独使⽤。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "AH协议不能单独使⽤，其功能需与其他协议配合实现。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36550,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 36551,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10669,
+        "mark": "Q10669",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN中，VPN设备的签名密钥对由设备⾃⼰⽣成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "VPN设备的签名密钥对由设备⾃⾝⽣成，其公钥证书需由外部CA认证机构签发。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36552,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 36553,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10670,
+        "mark": "Q10670",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN中，VPN设备的加密密钥对由VPN设备⾃⼰⽣成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "VPN设备的加密密钥对由外部密钥管理机构⽣成并由认证机构签发证书。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36554,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 36555,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10671,
+        "mark": "Q10671",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，密钥交换协议的协议报文应使⽤UDP协议500或4500端⼝进⾏传输。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥交换协议使⽤UDP协议的500端⼝进⾏传输。当需要⽀持NAT穿越时，也可使⽤4500端⼝。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36556,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 36557,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10672,
+        "mark": "Q10672",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，快速模式⽤于IPSec密钥交换协议的第⼆阶段交换，实现通信双⽅IPSec安全联盟的协商，确定通信双⽅的IPSec安全策略及会话密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "快速模式⽤于密钥交换的第⼆阶段，协商IPSec安全联盟（SA）、确定安全策略和⽣成会话密钥。密钥交换协议分为两个阶段：第⼀阶段使⽤主模式进⾏交换，第⼆阶段使⽤快速模式进⾏交换。快速模式⽤于协商IPSec安全联盟（SA）、确定安全策略和⽣成会话密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36558,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 36559,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10673,
+        "mark": "Q10673",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，密钥交换协议消息由⼀个定⻓的消息头和固定数量的载荷组成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥交换协议消息由⼀个定⻓的消息头和不定数量的载荷组成，载荷数量依据交换内容变化。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36560,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 36561,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10674,
+        "mark": "Q10674",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，NAT_D载荷⽤于检测两个密钥交换通信⽅之间是否存在NAT设备，以及检测NAT设备的确切位置。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "NAT_D载荷的主要功能是检测NAT设备是否存在及其具体位置，其类型值为20。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36562,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 36563,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10675,
+        "mark": "Q10675",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，在第⼆阶段的密钥交换过程中，快速模式交换的信息由ISAKMPSA来保护，除了ISAKMP头外，所有的载荷都处于加密状态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "快速模式的所有消息载荷都受到ISAKMPSA的保护，仅有ISAKMP消息头未加密，⽤于标识和路由。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36564,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 36565,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10676,
+        "mark": "Q10676",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，（）⽤于实现密钥协商。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ISAKMP协议是IPSec中⽤于实现密钥协商的协议，负责安全联盟的建立、修改和删除。",
+        "options": "A: AH协议\nB: ESP协议\nC: ISAKMP协议\nD: SSL协议",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36566,
+            "name": "AH协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36567,
+            "name": "ESP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36568,
+            "name": "ISAKMP协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 36569,
+            "name": "SSL协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10677,
+        "mark": "Q10677",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，（）模式⽤于IPSec协议的第⼀阶段交换。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主模式⽤于第⼀阶段交换，完成双⽅的⾝份认证和密钥交换，⽣成⼯作密钥。",
+        "options": "A: 主模式\nB: 快速模式\nC: 主模式或快速模式\nD: 以上都不对",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36570,
+            "name": "主模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 36571,
+            "name": "快速模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 36572,
+            "name": "主模式或快速模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 36573,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10678,
+        "mark": "Q10678",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，（）协议可⽤于提供机密性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ESP协议⽤于提供IP数据包的机密性、完整性和数据源鉴别等服务，⽽AH协议不提供机密性。AH协议仅提供完整性验证、数据源鉴别和抗重放攻击功能。",
+        "options": "A: AH协议\nB: ESP协议\nC: IKE协议\nD: 以上都可以",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36574,
+            "name": "AH协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36575,
+            "name": "ESP协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 36576,
+            "name": "IKE协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36577,
+            "name": "以上都可以",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10679,
+        "mark": "Q10679",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，应使⽤（）非对称算法密钥对。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "非对称算法的密钥对包括加密密钥对和签名密钥对，分别⽤于数字签名、⾝份认证和数据加密。IPSec VPN使⽤非对称算法密钥对，包括加密密钥对和签名密钥对。\n加密密钥对⽤于数字信封，实现数据的加密保护。\n签名密钥对⽤于鉴别和数字签名，以确保数据的真实性和完整性。",
+        "options": "A: 加密密钥对\nB: 签名密钥对\nC: 加密密钥对和签名密钥对\nD: 加密密钥对或签名密钥对",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36578,
+            "name": "加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 36579,
+            "name": "签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 36580,
+            "name": "加密密钥对和签名密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 36581,
+            "name": "加密密钥对或签名密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10680,
+        "mark": "Q10680",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，（）⽤于抵抗重放攻击。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "序列号是⼀个4字节⽆符号计数器，⽤于对报文进⾏编号，接收⽅通过检测序列号实现抗重放攻击。",
+        "options": "A: 安全联盟（SA）\nB: 安全参数索引（SPI）\nC: 初始化向量（IV）\nD: 序列号",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36582,
+            "name": "安全联盟（SA）",
+            "isAnswer": 0
+          },
+          {
+            "id": 36583,
+            "name": "安全参数索引（SPI）",
+            "isAnswer": 0
+          },
+          {
+            "id": 36584,
+            "name": "初始化向量（IV）",
+            "isAnswer": 0
+          },
+          {
+            "id": 36585,
+            "name": "序列号",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10681,
+        "mark": "Q10681",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，IPSec VPN需要使⽤（）密码算法。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec VPN使⽤国家密码管理主管部⻔批准的非对称密码算法、对称密码算法、密码杂凑算法，以及伪随机函数（PRF）算法。\nIPSec VPN需要使⽤以下密码算法：\n非对称密码算法：⽤于鉴别、数字签名和数字信封等。\n对称密码算法：使⽤分组密码算法，⽤于密钥交换数据的加密保护和报文数据的加密保护。密码杂凑算法：⽤于对称密钥⽣成和完整性校验。\n伪随机函数（PRF）算法：⽤于⽣成密钥材料和进⾏数据加密等操作。",
+        "options": "A: 非对称密码算法\nB: 对称密码算法\nC: 密码杂凑算法\nD: PRF算法",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36586,
+            "name": "非对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36587,
+            "name": "对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36588,
+            "name": "密码杂凑算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 36589,
+            "name": "PRF算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10682,
+        "mark": "Q10682",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，IPSec VPN需要使⽤（）类型的密钥。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec VPN使⽤设备密钥、⼯作密钥和会话密钥，不涉及存储密钥。IPSec VPN需要使⽤以下类型的密钥：\n设备密钥：非对称算法使⽤的公私钥对，包括签名密钥对和加密密钥对。\n⼯作密钥：在密钥交换第⼀阶段得到的对称算法密钥，⽤于保护会话密钥交换的过程。会话密钥：在密钥交换的第⼆阶段产⽣，⽤于加密和解密实际的数据流量。",
+        "options": "A: 设备密钥\nB: ⼯作密钥\nC: 会话密钥\nD: 存储密钥",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36590,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36591,
+            "name": "⼯作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36592,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36593,
+            "name": "存储密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10683,
+        "mark": "Q10683",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，密钥交换协议使⽤（）⽹络协议进⾏报文传输。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥交换协议通过UDP协议传输报文，默认使⽤500端⼝或4500端⼝。",
+        "options": "A: TCP协议\nB: UDP协议\nC: SSL协议\nD: HTTP协议",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36594,
+            "name": "TCP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36595,
+            "name": "UDP协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 36596,
+            "name": "SSL协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 36597,
+            "name": "HTTP协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10684,
+        "mark": "Q10684",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，AH协议可提供（）安全服务。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "AH协议提供数据完整性、数据源鉴别和抗重放攻击功能，但不提供数据保密性。",
+        "options": "A: 数据保密性\nB: 数据完整性\nC: 数据源鉴别\nD: 抗重放攻击服务",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36598,
+            "name": "数据保密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36599,
+            "name": "数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36600,
+            "name": "数据源鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 36601,
+            "name": "抗重放攻击服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10685,
+        "mark": "Q10685",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，AH协议不提供（）安全服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "AH协议不提供数据机密性，仅提供完整性验证、数据源鉴别和抗重放攻击功能。",
+        "options": "A: 数据保密性\nB: 数据完整性\nC: 数据源鉴别\nD: 抗重放攻击服务",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36602,
+            "name": "数据保密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 36603,
+            "name": "数据完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 36604,
+            "name": "数据源鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 36605,
+            "name": "抗重放攻击服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10686,
+        "mark": "Q10686",
+        "name": "在GM/T0022《IPSec VPN技术规范》中，安全联盟（SA）由⼀个三元组唯⼀标识，该三元组包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "安全联盟（SA）⽤于标识IPSec VPN的安全连接，由安全参数索引（SPI）、⽬的IP地址和安全协议标识符组成。\n安全参数索引（SPI）是⼀个32位的⽆符号整数，⽤于区分不同的SA。⽬的IP地址指⽰受保护流量的接收⽅。\n安全协议标识符指⽰使⽤的是哪种IPSec协议（AH或ESP）",
+        "options": "A: 安全参数索引（SPI）\nB: 源IP地址\nC: ⽬的IP地址\nD: 安全协议标识符",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36606,
+            "name": "安全参数索引（SPI）",
+            "isAnswer": 1
+          },
+          {
+            "id": 36607,
+            "name": "源IP地址",
+            "isAnswer": 0
+          },
+          {
+            "id": 36608,
+            "name": "⽬的IP地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 36609,
+            "name": "安全协议标识符",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10687,
+        "mark": "Q10687",
+        "name": "在GM/T0022《IPSec VPN技术规范》中定义了OSI七层⽹络协议中传输层安全的协议。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSec协议⼯作在⽹络层，⽽不是传输层。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36610,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 36611,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10688,
+        "mark": "Q10688",
+        "name": "在GM/T0022《IPSec VPN技术规范》中定义的协议可⽤于建立VPN虚拟专⽤⽹。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "VPN通过使⽤IPSec协议在通信⽹络中建立安全通道，实现虚拟专⽤⽹功能。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36612,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 36613,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10689,
+        "mark": "Q10689",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN不能⽤于实现（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec VPN的应⽤场景包括站到站、站到端和端到端，不涉及直接连接⽹关与资源。",
+        "options": "A: ⽹关与⽹关的连接\nB: ⽹关与端点的连接\nC: 端点与端点的连接\nD: ⽹关与资源的连接",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36614,
+            "name": "⽹关与⽹关的连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 36615,
+            "name": "⽹关与端点的连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 36616,
+            "name": "端点与端点的连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 36617,
+            "name": "⽹关与资源的连接",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 10690,
+        "mark": "Q10690",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，IPSec VPN中的⼯作密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "⼯作密钥是对称密钥，在第⼀阶段的密钥交换过程中⽣成，⽤于保护会话密钥交换过程。\n⼯作密钥是在密钥交换第⼀阶段使⽤非对称算法或Diffie-Hellman密钥交换⽣成的对称密钥，⽤于保护会话密钥交换过程。\n⼯作密钥确保在协商和建立安全连接的过程中，会话密钥的交换是安全可靠的。",
+        "options": "A: 非对称密码算法密钥，⽤于产⽣会话密钥\nB: 对称密码算法密钥，⽤于产⽣会话密钥\nC: 对称密码算法密钥，⽤于保护会话密钥\nD: 对称密码算法密钥，⽤于加密数据报文",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36618,
+            "name": "非对称密码算法密钥，⽤于产⽣会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 36619,
+            "name": "对称密码算法密钥，⽤于产⽣会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 36620,
+            "name": "对称密码算法密钥，⽤于保护会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 36621,
+            "name": "对称密码算法密钥，⽤于加密数据报文",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 10691,
+        "mark": "Q10691",
+        "name": "根据GM/T0022《IPSec VPN技术规范》，以下关于IPSec VPN会话密钥的描述，正确的是()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "⼯作密钥⽤于保护会话密钥的交换过程，⽽会话密钥⽤于数据报文和MAC的加密与完整性保护。\n会话密钥是⽤于加密和解密实际数据流量的对称密钥。它是通过密钥交换第⼆阶段使⽤⼯作密钥保护的快速模式协商⽣成的。会话密钥⽤于加密数据报文和报文MAC，以保证数据的机密性和完整性。",
+        "options": "A: 会话密钥由⼯作密钥保护，⽤于加密数据报文和报文MAC\nB: 会话密钥由设备密钥保护，⽤于加密数据报文\nC: 会话密钥由通信双⽅协商⽣成，⽤于保护⼯作密钥\nD: 会话密钥必须⼀次⼀密，每条报文均使⽤不同的会话密钥",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 36622,
+            "name": "会话密钥由⼯作密钥保护，⽤于加密数据报文和报文MAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 36623,
+            "name": "会话密钥由设备密钥保护，⽤于加密数据报文",
+            "isAnswer": 0
+          },
+          {
+            "id": 36624,
+            "name": "会话密钥由通信双⽅协商⽣成，⽤于保护⼯作密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 36625,
+            "name": "会话密钥必须⼀次⼀密，每条报文均使⽤不同的会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

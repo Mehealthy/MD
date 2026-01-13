@@ -1,0 +1,6949 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 11293,
+        "mark": "Q11293",
+        "name": "密码应用解决方案中对信息系统面临的安全风险和风险控制需求进行分析时,应重点标示拟通过密码技术解决的风险控制需求。()",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "白皮书p242。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38807,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 38808,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11294,
+        "mark": "Q11294",
+        "name": "分组密码算法的CTR模式下的消息长度需要是分组长度的整数倍,在加密前需要进行填充操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38809,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 38810,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11295,
+        "mark": "Q11295",
+        "name": "SSL协议能够同时实现传输数据的机密性和完整性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38811,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 38812,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11296,
+        "mark": "Q11296",
+        "name": "商用密码的科研、生产、销售、服务和进出口,不得损害国家安全、社会公共利益或者他人合法权益。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38813,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 38814,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11297,
+        "mark": "Q11297",
+        "name": "当客户端和服务端握手成功后,待传输的应用数据通过握手协议封装,并得到保密性和完整性保护。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "教材p83,通过记录层协议封装",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38815,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 38816,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11298,
+        "mark": "Q11298",
+        "name": "Sm9是一种标识密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38817,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 38818,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11299,
+        "mark": "Q11299",
+        "name": "商⽤密码应⽤安全测评⼯具包括以下哪些类型？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 数字证书校验⼯具\nC: 数据库管理⼯具\nD: 协议分析⼯具",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38819,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 38820,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 38821,
+            "name": "数据库管理⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 38822,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11300,
+        "mark": "Q11300",
+        "name": "随机数检测⼯具的主要功能是以下哪项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检测密码算法实现是否正确\nB: 检测⼆元序列的随机性\nC: 验证密钥⽣成算法是否符合标准\nD: 分析通信协议的安全性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38823,
+            "name": "检测密码算法实现是否正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 38824,
+            "name": "检测⼆元序列的随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 38825,
+            "name": "验证密钥⽣成算法是否符合标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 38826,
+            "name": "分析通信协议的安全性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11301,
+        "mark": "Q11301",
+        "name": "在协议分析⼯具的功能要求中，以下哪项属于IPSec协议分析功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据包解析\nB: 协议版本检测\nC: 检测⽹络流量⼤⼩\nD: 数字证书提取与检测",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38827,
+            "name": "数据包解析",
+            "isAnswer": 1
+          },
+          {
+            "id": 38828,
+            "name": "协议版本检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 38829,
+            "name": "检测⽹络流量⼤⼩",
+            "isAnswer": 0
+          },
+          {
+            "id": 38830,
+            "name": "数字证书提取与检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11302,
+        "mark": "Q11302",
+        "name": "以下哪种密码算法属于常⻅的对称密码算法？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: RSA",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38831,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 38832,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 38833,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 38834,
+            "name": "RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11303,
+        "mark": "Q11303",
+        "name": "密评⼯具的安全要求包括以下哪些⽅⾯？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 合规与正确性要求\nB: 兼容性与可靠性要求\nC: 操作简便性要求\nD: 易⽤性要求",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38835,
+            "name": "合规与正确性要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 38836,
+            "name": "兼容性与可靠性要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 38837,
+            "name": "操作简便性要求",
+            "isAnswer": 0
+          },
+          {
+            "id": 38838,
+            "name": "易⽤性要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11304,
+        "mark": "Q11304",
+        "name": "密评项⽬管理⼯具的基本功能不包括以下哪项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 项⽬信息管理\nB: 密评⼈员信息管理\nC: 测评设备采购管理\nD: 密评任务管理",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38839,
+            "name": "项⽬信息管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 38840,
+            "name": "密评⼈员信息管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 38841,
+            "name": "测评设备采购管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 38842,
+            "name": "密评任务管理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11305,
+        "mark": "Q11305",
+        "name": "数字证书校验⼯具⽀持以下哪些数字证书状态检测⽅式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CRL\nB: OCSP\nC: HTTPS\nD: IPSec",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38843,
+            "name": "CRL",
+            "isAnswer": 1
+          },
+          {
+            "id": 38844,
+            "name": "OCSP",
+            "isAnswer": 1
+          },
+          {
+            "id": 38845,
+            "name": "HTTPS",
+            "isAnswer": 0
+          },
+          {
+            "id": 38846,
+            "name": "IPSec",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11306,
+        "mark": "Q11306",
+        "name": "以下关于密评⼯具卸载和更换的要求，正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 应确保卸载后⽆残留文件\nB: 软件卸载时应保留⽇志记录\nC: 硬件更换需保证历史数据的安全性\nD: 可选择删除所有测评报告",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38847,
+            "name": "应确保卸载后⽆残留文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 38848,
+            "name": "软件卸载时应保留⽇志记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 38849,
+            "name": "硬件更换需保证历史数据的安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 38850,
+            "name": "可选择删除所有测评报告",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11307,
+        "mark": "Q11307",
+        "name": "在密码算法校验⼯具中，以下哪些是⽀持的对称密码算法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: AES\nB: DES\nC: SM4\nD: SHA-256",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38851,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 38852,
+            "name": "DES",
+            "isAnswer": 1
+          },
+          {
+            "id": 38853,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 38854,
+            "name": "SHA-256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11308,
+        "mark": "Q11308",
+        "name": "以下哪些属于测评⼯具安全要求的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 文档⽀持要求\nB: 易⽤性要求\nC: 安全使⽤要求\nD: ⽇志记录要求",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38855,
+            "name": "文档⽀持要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 38856,
+            "name": "易⽤性要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 38857,
+            "name": "安全使⽤要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 38858,
+            "name": "⽇志记录要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11309,
+        "mark": "Q11309",
+        "name": "协议分析⼯具⽀持分析以下哪些协议？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: IPSec协议\nB: SSH协议\nC: HTTP协议\nD: SSL/TLS协议",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38859,
+            "name": "IPSec协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 38860,
+            "name": "SSH协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 38861,
+            "name": "HTTP协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 38862,
+            "name": "SSL/TLS协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11310,
+        "mark": "Q11310",
+        "name": "密码杂凑算法校验⼯具⽀持以下哪些常⻅算法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: MD5\nB: SHA-2\nC: SM3\nD: RSA",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38863,
+            "name": "MD5",
+            "isAnswer": 1
+          },
+          {
+            "id": 38864,
+            "name": "SHA-2",
+            "isAnswer": 1
+          },
+          {
+            "id": 38865,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 38866,
+            "name": "RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11311,
+        "mark": "Q11311",
+        "name": "密评⼯具的⽇志记录功能需要记录以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 测试⼯作时间\nB: 测试主体信息\nC: 设备序列号\nD: 测试结果",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38867,
+            "name": "测试⼯作时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 38868,
+            "name": "测试主体信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 38869,
+            "name": "设备序列号",
+            "isAnswer": 0
+          },
+          {
+            "id": 38870,
+            "name": "测试结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11312,
+        "mark": "Q11312",
+        "name": "电⼦签章校验⼯具的功能不包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证签章⼈证书是否被吊销\nB: 验证签章时间是否处于有效期内\nC: ⽣成签章数字签名\nD: 验证原文杂凑值是否被篡改",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38871,
+            "name": "验证签章⼈证书是否被吊销",
+            "isAnswer": 0
+          },
+          {
+            "id": 38872,
+            "name": "验证签章时间是否处于有效期内",
+            "isAnswer": 0
+          },
+          {
+            "id": 38873,
+            "name": "⽣成签章数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 38874,
+            "name": "验证原文杂凑值是否被篡改",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11313,
+        "mark": "Q11313",
+        "name": "在源代码审计⼯具的功能中，以下哪些属于密码应⽤缺陷检测的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 检测是否使⽤不安全的随机数⽣成器\nB: 检测是否使⽤固定密钥\nC: 检测是否存在未使⽤的代码块\nD: 检测SSL/TLS协议配置安全性",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38875,
+            "name": "检测是否使⽤不安全的随机数⽣成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 38876,
+            "name": "检测是否使⽤固定密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 38877,
+            "name": "检测是否存在未使⽤的代码块",
+            "isAnswer": 0
+          },
+          {
+            "id": 38878,
+            "name": "检测SSL/TLS协议配置安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11314,
+        "mark": "Q11314",
+        "name": "密评报告编制⼯具⽀持以下哪些功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⾃动⽣成系统密评报告\nB: 报告模板导入和更新\nC: 数据格式批量转换\nD: ⽀持报告⾃动查错功能",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38879,
+            "name": "⾃动⽣成系统密评报告",
+            "isAnswer": 1
+          },
+          {
+            "id": 38880,
+            "name": "报告模板导入和更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 38881,
+            "name": "数据格式批量转换",
+            "isAnswer": 0
+          },
+          {
+            "id": 38882,
+            "name": "⽀持报告⾃动查错功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11315,
+        "mark": "Q11315",
+        "name": "下列关于密评⼯具维护和更新的要求，描述正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⼯具更新后需同步更新说明文档\nB: 使⽤第三⽅开源代码时需定期修复漏洞\nC: ⼯具升级时⽆需留存升级⽇志\nD: ⼯具应定期进⾏安全性检查",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38883,
+            "name": "⼯具更新后需同步更新说明文档",
+            "isAnswer": 1
+          },
+          {
+            "id": 38884,
+            "name": "使⽤第三⽅开源代码时需定期修复漏洞",
+            "isAnswer": 1
+          },
+          {
+            "id": 38885,
+            "name": "⼯具升级时⽆需留存升级⽇志",
+            "isAnswer": 0
+          },
+          {
+            "id": 38886,
+            "name": "⼯具应定期进⾏安全性检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11316,
+        "mark": "Q11316",
+        "name": "APDU报文分析⼯具可解析以下哪些类型的设备报文？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 智能密码钥匙\nB: 智能IC卡\nC: 磁条卡\nD: 射频识别设备",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38887,
+            "name": "智能密码钥匙",
+            "isAnswer": 1
+          },
+          {
+            "id": 38888,
+            "name": "智能IC卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 38889,
+            "name": "磁条卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 38890,
+            "name": "射频识别设备",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11317,
+        "mark": "Q11317",
+        "name": "密评项⽬管理⼯具的统计分析功能⽀持以下哪些维度？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⾏业领域\nB: 地区分布\nC: 被测系统等级\nD: 设备制造商信息",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38891,
+            "name": "⾏业领域",
+            "isAnswer": 1
+          },
+          {
+            "id": 38892,
+            "name": "地区分布",
+            "isAnswer": 1
+          },
+          {
+            "id": 38893,
+            "name": "被测系统等级",
+            "isAnswer": 1
+          },
+          {
+            "id": 38894,
+            "name": "设备制造商信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11318,
+        "mark": "Q11318",
+        "name": "在对称密码算法校验中，以下哪些填充⽅式是⽀持的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Zero填充\nB: PKCS#7填充\nC: ISO10126填充\nD: Base64填充",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38895,
+            "name": "Zero填充",
+            "isAnswer": 1
+          },
+          {
+            "id": 38896,
+            "name": "PKCS#7填充",
+            "isAnswer": 1
+          },
+          {
+            "id": 38897,
+            "name": "ISO10126填充",
+            "isAnswer": 1
+          },
+          {
+            "id": 38898,
+            "name": "Base64填充",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11319,
+        "mark": "Q11319",
+        "name": "密评⼯具的合规性要求涉及以下哪些⽅⾯？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 符合国家相关法律法规\nB: ⽀持常⻅国外密码算法\nC: 提供多语⾔操作界⾯\nD: 满⾜⾏业标准的密码管理规范",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38899,
+            "name": "符合国家相关法律法规",
+            "isAnswer": 1
+          },
+          {
+            "id": 38900,
+            "name": "⽀持常⻅国外密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 38901,
+            "name": "提供多语⾔操作界⾯",
+            "isAnswer": 0
+          },
+          {
+            "id": 38902,
+            "name": "满⾜⾏业标准的密码管理规范",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11320,
+        "mark": "Q11320",
+        "name": "下列哪些属于电⼦签章校验⼯具⽀持的文件格式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PDF\nB: DOCX\nC: OFD\nD: TXT",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38903,
+            "name": "PDF",
+            "isAnswer": 1
+          },
+          {
+            "id": 38904,
+            "name": "DOCX",
+            "isAnswer": 0
+          },
+          {
+            "id": 38905,
+            "name": "OFD",
+            "isAnswer": 1
+          },
+          {
+            "id": 38906,
+            "name": "TXT",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11321,
+        "mark": "Q11321",
+        "name": "随机数检测⼯具⽣成的检测报告内容不包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检测过程\nB: 检测环境设备信息\nC: 检测指标\nD: 检测结果",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38907,
+            "name": "检测过程",
+            "isAnswer": 0
+          },
+          {
+            "id": 38908,
+            "name": "检测环境设备信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 38909,
+            "name": "检测指标",
+            "isAnswer": 0
+          },
+          {
+            "id": 38910,
+            "name": "检测结果",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11322,
+        "mark": "Q11322",
+        "name": "协议分析⼯具的功能包括以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 解析通信协议类型和版本\nB: 分析密钥交换过程\nC: 检测通信⽹络流量异常\nD: 验证数字证书有效性",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38911,
+            "name": "解析通信协议类型和版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 38912,
+            "name": "分析密钥交换过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 38913,
+            "name": "检测通信⽹络流量异常",
+            "isAnswer": 0
+          },
+          {
+            "id": 38914,
+            "name": "验证数字证书有效性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11323,
+        "mark": "Q11323",
+        "name": "以下哪些属于非对称密码算法校验⼯具⽀持的算法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2\nB: SM4\nC: RSA\nD: SM9",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38915,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 38916,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 38917,
+            "name": "RSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 38918,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11324,
+        "mark": "Q11324",
+        "name": "密码应⽤缺陷验证⼯具在利⽤过程中可检测以下哪些缺陷？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⾝份鉴别机制设计问题\nB: 不安全的随机数⽣成器\nC: 数据冗余导致的性能问题\nD: 密钥管理中的漏洞",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38919,
+            "name": "⾝份鉴别机制设计问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 38920,
+            "name": "不安全的随机数⽣成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 38921,
+            "name": "数据冗余导致的性能问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 38922,
+            "name": "密钥管理中的漏洞",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11325,
+        "mark": "Q11325",
+        "name": "以下哪项不属于密评⼯具的文档⽀持要求？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⽤户操作规程\nB: 技术文档\nC: ⼚家⼴告资料\nD: D.快速入⻔指南",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38923,
+            "name": "⽤户操作规程",
+            "isAnswer": 0
+          },
+          {
+            "id": 38924,
+            "name": "技术文档",
+            "isAnswer": 0
+          },
+          {
+            "id": 38925,
+            "name": "⼚家⼴告资料",
+            "isAnswer": 1
+          },
+          {
+            "id": 38926,
+            "name": "D.快速入⻔指南",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11326,
+        "mark": "Q11326",
+        "name": "在IPSec协议的分析中，以下哪些参数需要检查？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密算法\nB: 密钥交换协议\nC: C.传输协议类型\nD: D.数字签名算法",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38927,
+            "name": "加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 38928,
+            "name": "密钥交换协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 38929,
+            "name": "C.传输协议类型",
+            "isAnswer": 0
+          },
+          {
+            "id": 38930,
+            "name": "D.数字签名算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11327,
+        "mark": "Q11327",
+        "name": "数字证书校验⼯具的功能不包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证数字证书有效期\nB: 检查证书链是否完整\nC: C.⽣成⾃签名证书\nD: D.检测CRL结构的合法性",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38931,
+            "name": "验证数字证书有效期",
+            "isAnswer": 0
+          },
+          {
+            "id": 38932,
+            "name": "检查证书链是否完整",
+            "isAnswer": 0
+          },
+          {
+            "id": 38933,
+            "name": "C.⽣成⾃签名证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 38934,
+            "name": "D.检测CRL结构的合法性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11328,
+        "mark": "Q11328",
+        "name": "密码杂凑算法校验⽀持的算法包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SHA-3系列\nB: SM3\nC: C.SHA-2系列\nD: D.MD5",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38935,
+            "name": "SHA-3系列",
+            "isAnswer": 1
+          },
+          {
+            "id": 38936,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 38937,
+            "name": "C.SHA-2系列",
+            "isAnswer": 1
+          },
+          {
+            "id": 38938,
+            "name": "D.MD5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11329,
+        "mark": "Q11329",
+        "name": "源代码审计⼯具应⽀持以下哪些语⾔的代码审计？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Java\nB: Python\nC: SQL\nD: Go语⾔",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38939,
+            "name": "Java",
+            "isAnswer": 1
+          },
+          {
+            "id": 38940,
+            "name": "Python",
+            "isAnswer": 1
+          },
+          {
+            "id": 38941,
+            "name": "SQL",
+            "isAnswer": 1
+          },
+          {
+            "id": 38942,
+            "name": "Go语⾔",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11330,
+        "mark": "Q11330",
+        "name": "密评⼯具的易⽤性要求包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 界⾯直观易操作\nB: ⽀持常⻅数据格式快速验证\nC: 提供多种语⾔⽀持\nD: 兼容所有设备平台",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38943,
+            "name": "界⾯直观易操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 38944,
+            "name": "⽀持常⻅数据格式快速验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 38945,
+            "name": "提供多种语⾔⽀持",
+            "isAnswer": 0
+          },
+          {
+            "id": 38946,
+            "name": "兼容所有设备平台",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11331,
+        "mark": "Q11331",
+        "name": "在TLS协议分析中，以下哪些是需要检查的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议版本\nB: 加密套件\nC: 握⼿阶段的数字证书\nD: 密钥交换算法是否使⽤固定参数",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38947,
+            "name": "协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 38948,
+            "name": "加密套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 38949,
+            "name": "握⼿阶段的数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 38950,
+            "name": "密钥交换算法是否使⽤固定参数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11332,
+        "mark": "Q11332",
+        "name": "在电⼦签章校验⼯具中，以下哪些是必须解析的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 电⼦印章版本号\nB: 时间信息\nC: 签章⼈证书\nD: 签章原文的杂凑值",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38951,
+            "name": "电⼦印章版本号",
+            "isAnswer": 1
+          },
+          {
+            "id": 38952,
+            "name": "时间信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 38953,
+            "name": "签章⼈证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 38954,
+            "name": "签章原文的杂凑值",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11333,
+        "mark": "Q11333",
+        "name": "密评项⽬管理⼯具的权限划分⽀持以下哪些⾓⾊？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密评项⽬组⻓\nB: 密评⼈员\nC: 管理员\nD: ⽤户客户代表",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38955,
+            "name": "密评项⽬组⻓",
+            "isAnswer": 1
+          },
+          {
+            "id": 38956,
+            "name": "密评⼈员",
+            "isAnswer": 1
+          },
+          {
+            "id": 38957,
+            "name": "管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 38958,
+            "name": "⽤户客户代表",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11334,
+        "mark": "Q11334",
+        "name": "协议分析⼯具⽀持以下哪些协议的合规性分析？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: IPSec\nB: SSH\nC: TLS\nD: FTP",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38959,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 38960,
+            "name": "SSH",
+            "isAnswer": 1
+          },
+          {
+            "id": 38961,
+            "name": "TLS",
+            "isAnswer": 1
+          },
+          {
+            "id": 38962,
+            "name": "FTP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11335,
+        "mark": "Q11335",
+        "name": "在源代码审计⼯具的安全漏洞检测功能中，以下哪些是可检测的漏洞类型？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 缓冲区溢出\nB: 跨站脚本攻击（XSS）\nC: 注入攻击\nD: ⽹络流量劫持",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38963,
+            "name": "缓冲区溢出",
+            "isAnswer": 1
+          },
+          {
+            "id": 38964,
+            "name": "跨站脚本攻击（XSS）",
+            "isAnswer": 1
+          },
+          {
+            "id": 38965,
+            "name": "注入攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 38966,
+            "name": "⽹络流量劫持",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11336,
+        "mark": "Q11336",
+        "name": "数字证书校验⼯具可通过以下哪些⽅法检查证书的撤销状态？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CRL\nB: OCSP\nC: HTTP请求\nD: 密钥验证",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38967,
+            "name": "CRL",
+            "isAnswer": 1
+          },
+          {
+            "id": 38968,
+            "name": "OCSP",
+            "isAnswer": 1
+          },
+          {
+            "id": 38969,
+            "name": "HTTP请求",
+            "isAnswer": 0
+          },
+          {
+            "id": 38970,
+            "name": "密钥验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11337,
+        "mark": "Q11337",
+        "name": "密码算法校验⼯具⽀持以下哪些加密模式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: CTR\nD: GCM",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38971,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 38972,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 38973,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 38974,
+            "name": "GCM",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11338,
+        "mark": "Q11338",
+        "name": "密码应⽤缺陷验证⼯具⽀持以下哪些分析内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 不安全的密码算法\nB: 错误的时间戳管理\nC: 不安全的随机数⽣成\nD: 密钥管理漏洞",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38975,
+            "name": "不安全的密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 38976,
+            "name": "错误的时间戳管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 38977,
+            "name": "不安全的随机数⽣成",
+            "isAnswer": 1
+          },
+          {
+            "id": 38978,
+            "name": "密钥管理漏洞",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11339,
+        "mark": "Q11339",
+        "name": "密评报告编制⼯具的功能不包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 插入密码应⽤⽅案\nB: 修改⽅案密评报告模板\nC: ⾃动⽣成硬件采购清单\nD: ⾃动查错功能",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38979,
+            "name": "插入密码应⽤⽅案",
+            "isAnswer": 0
+          },
+          {
+            "id": 38980,
+            "name": "修改⽅案密评报告模板",
+            "isAnswer": 0
+          },
+          {
+            "id": 38981,
+            "name": "⾃动⽣成硬件采购清单",
+            "isAnswer": 1
+          },
+          {
+            "id": 38982,
+            "name": "⾃动查错功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11340,
+        "mark": "Q11340",
+        "name": "在TLS协议分析⼯具中，下列哪些属于握⼿阶段需检查的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议版本\nB: 客户端随机数\nC: 临时公钥是否重复使⽤\nD: 数据完整性验证",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38983,
+            "name": "协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 38984,
+            "name": "客户端随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 38985,
+            "name": "临时公钥是否重复使⽤",
+            "isAnswer": 1
+          },
+          {
+            "id": 38986,
+            "name": "数据完整性验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11341,
+        "mark": "Q11341",
+        "name": "APDU报文分析⼯具的功能不包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⾃动捕获APDU报文\nB: 分析报文格式是否符合标准\nC: ⾃动⽣成签章信息\nD: 检测数据内容是否正确",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38987,
+            "name": "⾃动捕获APDU报文",
+            "isAnswer": 0
+          },
+          {
+            "id": 38988,
+            "name": "分析报文格式是否符合标准",
+            "isAnswer": 0
+          },
+          {
+            "id": 38989,
+            "name": "⾃动⽣成签章信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 38990,
+            "name": "检测数据内容是否正确",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11342,
+        "mark": "Q11342",
+        "name": "在数字证书校验⼯具的功能中，证书链验证需要以下哪些输入？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 被测数字证书\nB: 根证书\nC: 证书私钥\nD: CA签名算法",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38991,
+            "name": "被测数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 38992,
+            "name": "根证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 38993,
+            "name": "证书私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 38994,
+            "name": "CA签名算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11343,
+        "mark": "Q11343",
+        "name": "以下哪种填充⽅式属于密码算法校验⼯具⽀持的类型？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PKCS#7填充\nB: ISO 10126填充\nC: ANSI X9.23填充\nD: Base64填充",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38995,
+            "name": "PKCS#7填充",
+            "isAnswer": 1
+          },
+          {
+            "id": 38996,
+            "name": "ISO 10126填充",
+            "isAnswer": 1
+          },
+          {
+            "id": 38997,
+            "name": "ANSI X9.23填充",
+            "isAnswer": 1
+          },
+          {
+            "id": 38998,
+            "name": "Base64填充",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11344,
+        "mark": "Q11344",
+        "name": "密评项⽬管理⼯具的统计分析功能⽀持以下哪些维度？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 信息系统安全问题分布\nB: 密评项⽬通过率\nC: 信息系统的服务年限\nD: 不同年份的密评项⽬分布",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 38999,
+            "name": "信息系统安全问题分布",
+            "isAnswer": 1
+          },
+          {
+            "id": 39000,
+            "name": "密评项⽬通过率",
+            "isAnswer": 1
+          },
+          {
+            "id": 39001,
+            "name": "信息系统的服务年限",
+            "isAnswer": 0
+          },
+          {
+            "id": 39002,
+            "name": "不同年份的密评项⽬分布",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11345,
+        "mark": "Q11345",
+        "name": "在协议分析⼯具中，以下哪些属于IPSec协议的分析内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议类型与版本\nB: 密钥协商数据\nC: 加密算法的使⽤\nD: 数据包传输速率",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39003,
+            "name": "协议类型与版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39004,
+            "name": "密钥协商数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 39005,
+            "name": "加密算法的使⽤",
+            "isAnswer": 1
+          },
+          {
+            "id": 39006,
+            "name": "数据包传输速率",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11346,
+        "mark": "Q11346",
+        "name": "在TLS协议的分析过程中，检测结果报告中应包含以下哪些信息？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 源IP和端⼝\nB: 握⼿协议版本\nC: 数字证书信息\nD: ⽹络传输速度",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39007,
+            "name": "源IP和端⼝",
+            "isAnswer": 1
+          },
+          {
+            "id": 39008,
+            "name": "握⼿协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39009,
+            "name": "数字证书信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 39010,
+            "name": "⽹络传输速度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11347,
+        "mark": "Q11347",
+        "name": "密码算法校验⼯具在非对称算法中⽀持以下哪些功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥⽣成\nB: 签名验签\nC: 加密解密\nD: 数据压缩",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39011,
+            "name": "密钥⽣成",
+            "isAnswer": 1
+          },
+          {
+            "id": 39012,
+            "name": "签名验签",
+            "isAnswer": 1
+          },
+          {
+            "id": 39013,
+            "name": "加密解密",
+            "isAnswer": 1
+          },
+          {
+            "id": 39014,
+            "name": "数据压缩",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11348,
+        "mark": "Q11348",
+        "name": "在源代码审计⼯具的安全漏洞检测中，以下哪些漏洞是常⻅的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 缓冲区溢出\nB: 跨站脚本攻击（XSS）\nC: 数据重复写入\nD: SQL注入攻击",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39015,
+            "name": "缓冲区溢出",
+            "isAnswer": 1
+          },
+          {
+            "id": 39016,
+            "name": "跨站脚本攻击（XSS）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39017,
+            "name": "数据重复写入",
+            "isAnswer": 0
+          },
+          {
+            "id": 39018,
+            "name": "SQL注入攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11349,
+        "mark": "Q11349",
+        "name": "密评⼯具的易⽤性要求包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽀持多种语⾔界⾯\nB: 兼容不同操作系统\nC: 直观的操作流程\nD: ⽀持硬件⾃动检测",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39019,
+            "name": "⽀持多种语⾔界⾯",
+            "isAnswer": 0
+          },
+          {
+            "id": 39020,
+            "name": "兼容不同操作系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 39021,
+            "name": "直观的操作流程",
+            "isAnswer": 1
+          },
+          {
+            "id": 39022,
+            "name": "⽀持硬件⾃动检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11350,
+        "mark": "Q11350",
+        "name": "在数字证书校验⼯具中，证书状态检测⽀持以下哪些⽅式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤CRL检测证书状态\nB: 使⽤OCSP检测证书状态\nC: 直接验证证书签名\nD: 检查证书的使⽤历史",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39023,
+            "name": "使⽤CRL检测证书状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 39024,
+            "name": "使⽤OCSP检测证书状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 39025,
+            "name": "直接验证证书签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 39026,
+            "name": "检查证书的使⽤历史",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11351,
+        "mark": "Q11351",
+        "name": "在密评⼯具的维护和更新要求中，以下哪些描述是正确的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⼯具需定期检查安全性\nB: 使⽤的第三⽅开源组件需及时更新\nC: ⼯具升级后需保留升级⽇志\nD: ⼯具升级后⽆需更新文档",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39027,
+            "name": "⼯具需定期检查安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39028,
+            "name": "使⽤的第三⽅开源组件需及时更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 39029,
+            "name": "⼯具升级后需保留升级⽇志",
+            "isAnswer": 1
+          },
+          {
+            "id": 39030,
+            "name": "⼯具升级后⽆需更新文档",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11352,
+        "mark": "Q11352",
+        "name": "协议分析⼯具在分析IPSec协议时需要关注以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥协商阶段协议完整性\nB: 是否采⽤数字证书进⾏⾝份验证\nC: 隧道模式的传输效率\nD: 加密算法与密码杂凑算法",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39031,
+            "name": "密钥协商阶段协议完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39032,
+            "name": "是否采⽤数字证书进⾏⾝份验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 39033,
+            "name": "隧道模式的传输效率",
+            "isAnswer": 0
+          },
+          {
+            "id": 39034,
+            "name": "加密算法与密码杂凑算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11353,
+        "mark": "Q11353",
+        "name": "密码应⽤安全测评⼯具的类别包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密评报告编制⼯具\nB: 随机数检测⼯具\nC: 密码算法校验⼯具\nD: ⽹络流量分析⼯具",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39035,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39036,
+            "name": "随机数检测⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39037,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39038,
+            "name": "⽹络流量分析⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11354,
+        "mark": "Q11354",
+        "name": "密评报告编制⼯具在⽣成报告时⽀持以下哪些功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⾃动查错\nB: 量化评估\nC: 模板编辑\nD: 动态格式转换",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39039,
+            "name": "⾃动查错",
+            "isAnswer": 1
+          },
+          {
+            "id": 39040,
+            "name": "量化评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 39041,
+            "name": "模板编辑",
+            "isAnswer": 1
+          },
+          {
+            "id": 39042,
+            "name": "动态格式转换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11355,
+        "mark": "Q11355",
+        "name": "密码应⽤安全测评辅助⼯具不包括以下哪项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 接⼝测试⼯具\nB: 编码转换⼯具\nC: 设备⾃诊断⼯具\nD: 源代码审计⼯具",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39043,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39044,
+            "name": "编码转换⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39045,
+            "name": "设备⾃诊断⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39046,
+            "name": "源代码审计⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11356,
+        "mark": "Q11356",
+        "name": "在TLS协议分析⼯具中，检测到握⼿阶段的随机数重复使⽤可能会导致以下哪些问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥推导过程暴露\nB: 数据完整性验证失败\nC: 通信会话被重放攻击利⽤\nD: 数字证书失效",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39047,
+            "name": "密钥推导过程暴露",
+            "isAnswer": 1
+          },
+          {
+            "id": 39048,
+            "name": "数据完整性验证失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39049,
+            "name": "通信会话被重放攻击利⽤",
+            "isAnswer": 1
+          },
+          {
+            "id": 39050,
+            "name": "数字证书失效",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11357,
+        "mark": "Q11357",
+        "name": "在密码算法校验⼯具中，以下哪些算法属于非对称算法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA\nB: SM2\nC: SM4\nD: SM9",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39051,
+            "name": "RSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 39052,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 39053,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 39054,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11358,
+        "mark": "Q11358",
+        "name": "密评项⽬管理⼯具的⽤户权限管理不包括以下哪项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 项⽬组⻓权限设置\nB: 密评⼈员权限划分\nC: 客户管理权限设置\nD: 管理员权限配置",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39055,
+            "name": "项⽬组⻓权限设置",
+            "isAnswer": 0
+          },
+          {
+            "id": 39056,
+            "name": "密评⼈员权限划分",
+            "isAnswer": 0
+          },
+          {
+            "id": 39057,
+            "name": "客户管理权限设置",
+            "isAnswer": 1
+          },
+          {
+            "id": 39058,
+            "name": "管理员权限配置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11359,
+        "mark": "Q11359",
+        "name": "在TLS协议分析中，握⼿阶段需要重点关注以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 客户端和服务端的随机数⽣成\nB: 协议版本⽀持\nC: 加密套件选择\nD: ⽹络带宽占⽤",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39059,
+            "name": "客户端和服务端的随机数⽣成",
+            "isAnswer": 1
+          },
+          {
+            "id": 39060,
+            "name": "协议版本⽀持",
+            "isAnswer": 1
+          },
+          {
+            "id": 39061,
+            "name": "加密套件选择",
+            "isAnswer": 1
+          },
+          {
+            "id": 39062,
+            "name": "⽹络带宽占⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11360,
+        "mark": "Q11360",
+        "name": "以下哪种功能不是密评报告编制⼯具的主要功能？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⽀持报告模板导入\nB: 提供报告错误检查\nC: 提供⽹络流量分析\nD: ⽀持量化评估",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39063,
+            "name": "⽀持报告模板导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 39064,
+            "name": "提供报告错误检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 39065,
+            "name": "提供⽹络流量分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 39066,
+            "name": "⽀持量化评估",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11361,
+        "mark": "Q11361",
+        "name": "密评⼯具的维护要求包括以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 定期检查⼯具的安全性\nB: 保证⼯具为最新版本\nC: 删除使⽤记录⽇志\nD: 修复第三⽅开源代码漏洞",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39067,
+            "name": "定期检查⼯具的安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39068,
+            "name": "保证⼯具为最新版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39069,
+            "name": "删除使⽤记录⽇志",
+            "isAnswer": 0
+          },
+          {
+            "id": 39070,
+            "name": "修复第三⽅开源代码漏洞",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11362,
+        "mark": "Q11362",
+        "name": "在源代码审计⼯具中，以下哪些是⽀持的编程语⾔？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: C++\nB: Python\nC: Java\nD: Swift",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39071,
+            "name": "C++",
+            "isAnswer": 1
+          },
+          {
+            "id": 39072,
+            "name": "Python",
+            "isAnswer": 1
+          },
+          {
+            "id": 39073,
+            "name": "Java",
+            "isAnswer": 1
+          },
+          {
+            "id": 39074,
+            "name": "Swift",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11363,
+        "mark": "Q11363",
+        "name": "密评⼯具的随机数检测功能需关注以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 随机数⽣成的规律性\nB: 随机数的分布是否均匀\nC: 随机数⽣成的时间效率\nD: 随机数在协议中的应⽤场景",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39075,
+            "name": "随机数⽣成的规律性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39076,
+            "name": "随机数的分布是否均匀",
+            "isAnswer": 1
+          },
+          {
+            "id": 39077,
+            "name": "随机数⽣成的时间效率",
+            "isAnswer": 0
+          },
+          {
+            "id": 39078,
+            "name": "随机数在协议中的应⽤场景",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11364,
+        "mark": "Q11364",
+        "name": "以下哪些协议是协议分析⼯具⽀持的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SSH\nB: SSL/TLS\nC: IPSec\nD: HTTP",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39079,
+            "name": "SSH",
+            "isAnswer": 1
+          },
+          {
+            "id": 39080,
+            "name": "SSL/TLS",
+            "isAnswer": 1
+          },
+          {
+            "id": 39081,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 39082,
+            "name": "HTTP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11365,
+        "mark": "Q11365",
+        "name": "在APDU报文分析⼯具中，以下哪些功能是⽀持的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 捕获报文数据\nB: 检测报文结构合法性\nC: ⾃动修改报文内容\nD: 解析报文中的算法和数据格式",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39083,
+            "name": "捕获报文数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 39084,
+            "name": "检测报文结构合法性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39085,
+            "name": "⾃动修改报文内容",
+            "isAnswer": 0
+          },
+          {
+            "id": 39086,
+            "name": "解析报文中的算法和数据格式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11366,
+        "mark": "Q11366",
+        "name": "数字证书校验⼯具在验证证书链时需检查以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书是否由可信CA签发\nB: 证书的签名算法是否符合标准\nC: 证书序列号的唯⼀性\nD: 证书是否包含扩展字段",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39087,
+            "name": "证书是否由可信CA签发",
+            "isAnswer": 1
+          },
+          {
+            "id": 39088,
+            "name": "证书的签名算法是否符合标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 39089,
+            "name": "证书序列号的唯⼀性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39090,
+            "name": "证书是否包含扩展字段",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11367,
+        "mark": "Q11367",
+        "name": "协议分析⼯具在分析TLS协议时，以下哪些问题会被重点检测？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 客户端和服务端随机数是否固定\nB: 临时密钥的安全性\nC: 加密套件的选择是否安全\nD: ⽹络延迟是否过⾼",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39091,
+            "name": "客户端和服务端随机数是否固定",
+            "isAnswer": 1
+          },
+          {
+            "id": 39092,
+            "name": "临时密钥的安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39093,
+            "name": "加密套件的选择是否安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 39094,
+            "name": "⽹络延迟是否过⾼",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11368,
+        "mark": "Q11368",
+        "name": "密码应⽤缺陷验证⼯具的功能包括以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⾝份鉴别机制漏洞利⽤\nB: 随机数⽣成的安全性检测\nC: ⽹络协议数据包分析\nD: 密钥管理问题的利⽤",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39095,
+            "name": "⾝份鉴别机制漏洞利⽤",
+            "isAnswer": 1
+          },
+          {
+            "id": 39096,
+            "name": "随机数⽣成的安全性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 39097,
+            "name": "⽹络协议数据包分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 39098,
+            "name": "密钥管理问题的利⽤",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11369,
+        "mark": "Q11369",
+        "name": "在TLS协议的分析过程中，检测协议版本的⽬的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 确保使⽤的是最新版本\nB: 确定协议是否稳定传输数据\nC: 检测使⽤的算法是否过时\nD: 检查协议版本是否符合安全要求",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39099,
+            "name": "确保使⽤的是最新版本",
+            "isAnswer": 0
+          },
+          {
+            "id": 39100,
+            "name": "确定协议是否稳定传输数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 39101,
+            "name": "检测使⽤的算法是否过时",
+            "isAnswer": 0
+          },
+          {
+            "id": 39102,
+            "name": "检查协议版本是否符合安全要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11370,
+        "mark": "Q11370",
+        "name": "密评⼯具的可⽤性要求包括以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 输出结果需满⾜时效性\nB: ⼯具应⽀持多⽤户协作\nC: 应提供完整的说明文档\nD: 数据输出格式需符合标准",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39103,
+            "name": "输出结果需满⾜时效性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39104,
+            "name": "⼯具应⽀持多⽤户协作",
+            "isAnswer": 0
+          },
+          {
+            "id": 39105,
+            "name": "应提供完整的说明文档",
+            "isAnswer": 1
+          },
+          {
+            "id": 39106,
+            "name": "数据输出格式需符合标准",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11371,
+        "mark": "Q11371",
+        "name": "数字证书校验⼯具⽀持以下哪些检测功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 检测证书的有效期\nB: 检查证书的签名值是否正确\nC: 检测证书链是否完整\nD: ⾃动⽣成证书撤销列表（CRL）",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39107,
+            "name": "检测证书的有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 39108,
+            "name": "检查证书的签名值是否正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 39109,
+            "name": "检测证书链是否完整",
+            "isAnswer": 1
+          },
+          {
+            "id": 39110,
+            "name": "⾃动⽣成证书撤销列表（CRL）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11372,
+        "mark": "Q11372",
+        "name": "在密评项⽬管理⼯具中，以下哪些信息属于项⽬基本信息？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽹络安全等级\nB: 密评活动时间\nC: 测评设备型号\nD: 密评报告结论",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39111,
+            "name": "⽹络安全等级",
+            "isAnswer": 1
+          },
+          {
+            "id": 39112,
+            "name": "密评活动时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 39113,
+            "name": "测评设备型号",
+            "isAnswer": 0
+          },
+          {
+            "id": 39114,
+            "name": "密评报告结论",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11373,
+        "mark": "Q11373",
+        "name": "协议分析⼯具在分析IPSec协议时，需重点检查以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 是否使⽤AH协议进⾏认证\nB: 是否禁⽤ESP协议的验证操作\nC: 是否启⽤隧道模式\nD: 是否使⽤不对称密钥交换",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39115,
+            "name": "是否使⽤AH协议进⾏认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 39116,
+            "name": "是否禁⽤ESP协议的验证操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 39117,
+            "name": "是否启⽤隧道模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 39118,
+            "name": "是否使⽤不对称密钥交换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11374,
+        "mark": "Q11374",
+        "name": "密评⼯具在卸载时需满⾜以下哪些要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 提供⽤户选择保留⽇志记录的选项\nB: 卸载完成后清理所有残留文件\nC: ⾃动备份所有密评数据\nD: 允许⽤户选择卸载路径",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39119,
+            "name": "提供⽤户选择保留⽇志记录的选项",
+            "isAnswer": 1
+          },
+          {
+            "id": 39120,
+            "name": "卸载完成后清理所有残留文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 39121,
+            "name": "⾃动备份所有密评数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 39122,
+            "name": "允许⽤户选择卸载路径",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11375,
+        "mark": "Q11375",
+        "name": "在TLS协议的握⼿阶段，以下哪些问题会导致安全⻛险？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 重复使⽤临时密钥\nB: 客户端随机数过⼩\nC: 数字证书过期\nD: 握⼿信息未加密",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39123,
+            "name": "重复使⽤临时密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 39124,
+            "name": "客户端随机数过⼩",
+            "isAnswer": 0
+          },
+          {
+            "id": 39125,
+            "name": "数字证书过期",
+            "isAnswer": 1
+          },
+          {
+            "id": 39126,
+            "name": "握⼿信息未加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11376,
+        "mark": "Q11376",
+        "name": "以下哪些⼯具属于密码应⽤安全测评辅助⼯具？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 源代码审计⼯具\nB: 编码转换⼯具\nC: 逆向分析⼯具\nD: 数据库备份⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39127,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39128,
+            "name": "编码转换⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39129,
+            "name": "逆向分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39130,
+            "name": "数据库备份⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11377,
+        "mark": "Q11377",
+        "name": "密评项⽬管理⼯具在管理密评任务时⽀持以下哪些功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 跟踪任务执⾏情况\nB: 管理密评项⽬合同⾦额\nC: 统计密评项⽬延续性数据\nD: ⾃动⽣成项⽬执⾏⽇志",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39131,
+            "name": "跟踪任务执⾏情况",
+            "isAnswer": 1
+          },
+          {
+            "id": 39132,
+            "name": "管理密评项⽬合同⾦额",
+            "isAnswer": 0
+          },
+          {
+            "id": 39133,
+            "name": "统计密评项⽬延续性数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 39134,
+            "name": "⾃动⽣成项⽬执⾏⽇志",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11378,
+        "mark": "Q11378",
+        "name": "在随机数检测⼯具中，以下哪些⽅法⽤于检测随机性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⼆元序列分布检测\nB: 加密数据随机性检测\nC: 通信数据包⾃动提取分析\nD: 文件⼤⼩校验",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39135,
+            "name": "⼆元序列分布检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 39136,
+            "name": "加密数据随机性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 39137,
+            "name": "通信数据包⾃动提取分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 39138,
+            "name": "文件⼤⼩校验",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11379,
+        "mark": "Q11379",
+        "name": "数字证书校验⼯具在验证CRL结构时需重点检查以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CRL的格式是否符合标准\nB: CRL的数字签名是否正确\nC: 被测证书是否包含OCSP字段\nD: CRL中的吊销列表内容是否正确",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39139,
+            "name": "CRL的格式是否符合标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 39140,
+            "name": "CRL的数字签名是否正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 39141,
+            "name": "被测证书是否包含OCSP字段",
+            "isAnswer": 0
+          },
+          {
+            "id": 39142,
+            "name": "CRL中的吊销列表内容是否正确",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11380,
+        "mark": "Q11380",
+        "name": "密评⼯具的⽇志功能需要记录以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 测试⽇期和时间\nB: 测试类型和主体\nC: ⽹络带宽占⽤信息\nD: 测试结果",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39143,
+            "name": "测试⽇期和时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 39144,
+            "name": "测试类型和主体",
+            "isAnswer": 1
+          },
+          {
+            "id": 39145,
+            "name": "⽹络带宽占⽤信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 39146,
+            "name": "测试结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11381,
+        "mark": "Q11381",
+        "name": "在密码杂凑算法校验⼯具中，以下哪些算法是⽀持的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SHA-1\nB: SHA-256\nC: SM3\nD: MD5",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39147,
+            "name": "SHA-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 39148,
+            "name": "SHA-256",
+            "isAnswer": 1
+          },
+          {
+            "id": 39149,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 39150,
+            "name": "MD5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11382,
+        "mark": "Q11382",
+        "name": "密码算法校验⼯具在检测分组密码算法时⽀持以下哪些⼯作模式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: GCM\nD: RC4",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39151,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 39152,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 39153,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 39154,
+            "name": "RC4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11383,
+        "mark": "Q11383",
+        "name": "在IPSec协议分析中，以下哪些属于合规性分析的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 是否使⽤第⼀阶段和第⼆阶段密钥交换\nB: 检查AH协议与ESP协议的嵌套使⽤情况\nC: 验证⼯作密钥的最⼤更新周期是否合规\nD: 检测协议的传输速度是否稳定",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39155,
+            "name": "是否使⽤第⼀阶段和第⼆阶段密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 39156,
+            "name": "检查AH协议与ESP协议的嵌套使⽤情况",
+            "isAnswer": 1
+          },
+          {
+            "id": 39157,
+            "name": "验证⼯作密钥的最⼤更新周期是否合规",
+            "isAnswer": 1
+          },
+          {
+            "id": 39158,
+            "name": "检测协议的传输速度是否稳定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11384,
+        "mark": "Q11384",
+        "name": "协议分析⼯具在检测SSH协议时，以下哪些是需要重点关注的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SSH版本号\nB: 密钥交换算法\nC: MAC算法是否符合标准\nD: ⽹络连接稳定性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39159,
+            "name": "SSH版本号",
+            "isAnswer": 1
+          },
+          {
+            "id": 39160,
+            "name": "密钥交换算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39161,
+            "name": "MAC算法是否符合标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 39162,
+            "name": "⽹络连接稳定性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11385,
+        "mark": "Q11385",
+        "name": "数字证书校验⼯具⽀持以下哪些验证⽅式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CRL检查\nB: OCSP检查\nC: 私钥签名检查\nD: 根证书验证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39163,
+            "name": "CRL检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 39164,
+            "name": "OCSP检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 39165,
+            "name": "私钥签名检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 39166,
+            "name": "根证书验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11386,
+        "mark": "Q11386",
+        "name": "密评⼯具在兼容性要求中需满⾜以下哪些条件？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽀持常⻅操作系统\nB: 兼容当前主流硬件配置\nC: 提供多语⾔⽀持\nD: ⽀持移动端应⽤",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39167,
+            "name": "⽀持常⻅操作系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 39168,
+            "name": "兼容当前主流硬件配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 39169,
+            "name": "提供多语⾔⽀持",
+            "isAnswer": 0
+          },
+          {
+            "id": 39170,
+            "name": "⽀持移动端应⽤",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11387,
+        "mark": "Q11387",
+        "name": "在TLS协议的握⼿阶段，以下哪些是协议分析⼯具需要检测的内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密套件选择\nB: 握⼿过程的随机数使⽤情况\nC: 临时公钥的安全性\nD: 握⼿过程是否含有压缩信息",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39171,
+            "name": "加密套件选择",
+            "isAnswer": 1
+          },
+          {
+            "id": 39172,
+            "name": "握⼿过程的随机数使⽤情况",
+            "isAnswer": 1
+          },
+          {
+            "id": 39173,
+            "name": "临时公钥的安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39174,
+            "name": "握⼿过程是否含有压缩信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11388,
+        "mark": "Q11388",
+        "name": "在密码应⽤安全测评⼯具中，以下哪些⼯具直接对密码功能进⾏检测？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 数字证书校验⼯具\nC: 协议分析⼯具\nD: 密评报告编制⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39175,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39176,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39177,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39178,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11389,
+        "mark": "Q11389",
+        "name": "在源代码审计⼯具的功能中，以下哪些问题是重点检测的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤不安全的随机数⽣成器\nB: 密钥硬编码问题\nC: 不安全的密码协议配置\nD: 软件运⾏效率问题",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39179,
+            "name": "使⽤不安全的随机数⽣成器",
+            "isAnswer": 1
+          },
+          {
+            "id": 39180,
+            "name": "密钥硬编码问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 39181,
+            "name": "不安全的密码协议配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 39182,
+            "name": "软件运⾏效率问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11390,
+        "mark": "Q11390",
+        "name": "以下哪种⼯具不属于密码应⽤安全测评⼯具？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 数字证书校验⼯具\nC: 源代码审计⼯具\nD: 随机数检测⼯具",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39183,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39184,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39185,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39186,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11391,
+        "mark": "Q11391",
+        "name": "在密评⼯具的类别中，以下哪些⼯具属于辅助⼯具？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 端⼝扫描⼯具\nB: APDU报文分析⼯具\nC: 协议分析⼯具\nD: 源代码审计⼯具",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39187,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39188,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39189,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39190,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11392,
+        "mark": "Q11392",
+        "name": "协议分析⼯具的功能包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 检测随机数的随机性\nB: 分析协议的加密和认证算法\nC: 校验电⼦签章的数据完整性\nD: 管理项⽬实施流程",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39191,
+            "name": "检测随机数的随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39192,
+            "name": "分析协议的加密和认证算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39193,
+            "name": "校验电⼦签章的数据完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39194,
+            "name": "管理项⽬实施流程",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11393,
+        "mark": "Q11393",
+        "name": "密码算法校验⼯具的主要功能是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 校验对称和非对称算法的正确性\nB: 分析⽹络通信的协议版本\nC: 校验证书链的有效性\nD: 提供密评报告⽣成功能",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39195,
+            "name": "校验对称和非对称算法的正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39196,
+            "name": "分析⽹络通信的协议版本",
+            "isAnswer": 0
+          },
+          {
+            "id": 39197,
+            "name": "校验证书链的有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39198,
+            "name": "提供密评报告⽣成功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11394,
+        "mark": "Q11394",
+        "name": "以下哪类⼯具可⽤于⽀持密码应⽤安全性评估的项⽬管理？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密评报告编制⼯具\nB: 密评项⽬管理⼯具\nC: 数字证书校验⼯具\nD: 随机数检测⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39199,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39200,
+            "name": "密评项⽬管理⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39201,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39202,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11395,
+        "mark": "Q11395",
+        "name": "在使⽤ “APDU报文分析⼯具” 时，可以实现以下哪些功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 抓取智能卡与设备之间的通信报文\nB: 验证报文中的数字签名值\nC: 校验电⼦签章的有效性\nD: 分析报文内容是否符合标准",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39203,
+            "name": "抓取智能卡与设备之间的通信报文",
+            "isAnswer": 1
+          },
+          {
+            "id": 39204,
+            "name": "验证报文中的数字签名值",
+            "isAnswer": 1
+          },
+          {
+            "id": 39205,
+            "name": "校验电⼦签章的有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39206,
+            "name": "分析报文内容是否符合标准",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11396,
+        "mark": "Q11396",
+        "name": "在以下⼯具中， 哪种⼯具主要⽤于分析协议和加密算法的兼容性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 协议分析⼯具\nC: 数字证书校验⼯具\nD: 源代码审计⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39207,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39208,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39209,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39210,
+            "name": "源代码审计⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11397,
+        "mark": "Q11397",
+        "name": "密评报告编制⼯具提供的功能包括哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⾃动⽣成密评报告\nB: ⽀持模板导入与更新\nC: 校验密码算法的正确性\nD: 提供报告内容的查错功能",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39211,
+            "name": "⾃动⽣成密评报告",
+            "isAnswer": 1
+          },
+          {
+            "id": 39212,
+            "name": "⽀持模板导入与更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 39213,
+            "name": "校验密码算法的正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39214,
+            "name": "提供报告内容的查错功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11398,
+        "mark": "Q11398",
+        "name": "在密评⼯具的技术要求中，以下哪项属于“ 随机数检测⼯具” 的功能？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分析数字证书的撤销状态\nB: 校验数据填充⽅式的正确性\nC: 检测样本数据的随机性\nD: 检测端⼝服务的安全性",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39215,
+            "name": "分析数字证书的撤销状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 39216,
+            "name": "校验数据填充⽅式的正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39217,
+            "name": "检测样本数据的随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39218,
+            "name": "检测端⼝服务的安全性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11399,
+        "mark": "Q11399",
+        "name": "电⼦签章校验⼯具的功能包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 校验电⼦签章的时间有效性\nB: 验证签章⼈的证书信任链\nC: 分析协议中的加密算法\nD: 检测电⼦签章的原文杂凑值",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39219,
+            "name": "校验电⼦签章的时间有效性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39220,
+            "name": "验证签章⼈的证书信任链",
+            "isAnswer": 1
+          },
+          {
+            "id": 39221,
+            "name": "分析协议中的加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39222,
+            "name": "检测电⼦签章的原文杂凑值",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11400,
+        "mark": "Q11400",
+        "name": "数字证书校验⼯具的主要⽤途是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 校验数字证书的状态和有效性\nB: 检测协议中的密钥交换信息\nC: 校验通信数据的随机性\nD: ⽣成系统密评报告",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39223,
+            "name": "校验数字证书的状态和有效性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39224,
+            "name": "检测协议中的密钥交换信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 39225,
+            "name": "校验通信数据的随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39226,
+            "name": "⽣成系统密评报告",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11401,
+        "mark": "Q11401",
+        "name": "端⼝扫描⼯具的功能包括以下哪⼀项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 校验随机数的随机性\nB: 检测⽹络服务的端⼝状态\nC: 提取协议中的数字证书\nD: 校验电⼦签章的数据完整性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39227,
+            "name": "校验随机数的随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39228,
+            "name": "检测⽹络服务的端⼝状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 39229,
+            "name": "提取协议中的数字证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 39230,
+            "name": "校验电⼦签章的数据完整性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11402,
+        "mark": "Q11402",
+        "name": "密评项⽬管理⼯具的主要功能包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 管理项⽬基本信息\nB: 分析⽹络协议的类型\nC: 统计分析项⽬数据\nD: 可视化展⽰密评项⽬结果",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39231,
+            "name": "管理项⽬基本信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 39232,
+            "name": "分析⽹络协议的类型",
+            "isAnswer": 0
+          },
+          {
+            "id": 39233,
+            "name": "统计分析项⽬数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 39234,
+            "name": "可视化展⽰密评项⽬结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11403,
+        "mark": "Q11403",
+        "name": "在测评⼯具的合规性要求中，以下哪⼀项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 测评⼯具只需⽀持本地⾏业标准即可\nB: 测评⼯具需符合国家和⾏业相关的标准、规范\nC: 测评⼯具⽆需满⾜法律法规的要求\nD: 测评⼯具可以使⽤未经过验证的算法",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39235,
+            "name": "测评⼯具只需⽀持本地⾏业标准即可",
+            "isAnswer": 0
+          },
+          {
+            "id": 39236,
+            "name": "测评⼯具需符合国家和⾏业相关的标准、规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 39237,
+            "name": "测评⼯具⽆需满⾜法律法规的要求",
+            "isAnswer": 0
+          },
+          {
+            "id": 39238,
+            "name": "测评⼯具可以使⽤未经过验证的算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11404,
+        "mark": "Q11404",
+        "name": "在测评⼯具技术要求中，以下哪种协议是协议分析⼯具必须⽀持的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: HTTP/2\nB: IPSec\nC: MQTT\nD: WebSocket",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39239,
+            "name": "HTTP/2",
+            "isAnswer": 0
+          },
+          {
+            "id": 39240,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 39241,
+            "name": "MQTT",
+            "isAnswer": 0
+          },
+          {
+            "id": 39242,
+            "name": "WebSocket",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11405,
+        "mark": "Q11405",
+        "name": "在密码算法校验⼯具中，以下哪种填充⽅式是必须⽀持的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ISO 7816-4\nB: Base64\nC: ASCII编码\nD: SHA-256",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39243,
+            "name": "ISO 7816-4",
+            "isAnswer": 1
+          },
+          {
+            "id": 39244,
+            "name": "Base64",
+            "isAnswer": 0
+          },
+          {
+            "id": 39245,
+            "name": "ASCII编码",
+            "isAnswer": 0
+          },
+          {
+            "id": 39246,
+            "name": "SHA-256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11406,
+        "mark": "Q11406",
+        "name": "以下哪种算法属于测评⼯具必须⽀持的非对称密码算法？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: AES\nB: SM2\nC: SHA-1\nD: HMAC",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39247,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 39248,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 39249,
+            "name": "SHA-1",
+            "isAnswer": 0
+          },
+          {
+            "id": 39250,
+            "name": "HMAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11407,
+        "mark": "Q11407",
+        "name": "关于随机数检测⼯具，以下哪⼀项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 它只能检测明文数据的随机性\nB: 它需要⽀持从通信数据包中提取密文数据进⾏随机性检测\nC: 它只⽀持检测⼆进制文件\nD: 它不需要⽣成检测报告",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39251,
+            "name": "它只能检测明文数据的随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39252,
+            "name": "它需要⽀持从通信数据包中提取密文数据进⾏随机性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 39253,
+            "name": "它只⽀持检测⼆进制文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 39254,
+            "name": "它不需要⽣成检测报告",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11408,
+        "mark": "Q11408",
+        "name": "协议分析⼯具在TLS协议的⽀持中，以下哪⼀版本是必须⽀持的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: TLS 1.0\nB: TLS 1.2\nC: SSL 3.0\nD: HTTPS",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39255,
+            "name": "TLS 1.0",
+            "isAnswer": 0
+          },
+          {
+            "id": 39256,
+            "name": "TLS 1.2",
+            "isAnswer": 1
+          },
+          {
+            "id": 39257,
+            "name": "SSL 3.0",
+            "isAnswer": 0
+          },
+          {
+            "id": 39258,
+            "name": "HTTPS",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11409,
+        "mark": "Q11409",
+        "name": "测评⼯具的易⽤性要求中，以下哪项是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⼯具需⽀持复杂命令⾏操作\nB: ⼯具需提供直观、简洁的操作界⾯\nC: ⼯具需兼容所有编程语⾔\nD: ⼯具⽆需⽀持常⻅测评数据格式",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39259,
+            "name": "⼯具需⽀持复杂命令⾏操作",
+            "isAnswer": 0
+          },
+          {
+            "id": 39260,
+            "name": "⼯具需提供直观、简洁的操作界⾯",
+            "isAnswer": 1
+          },
+          {
+            "id": 39261,
+            "name": "⼯具需兼容所有编程语⾔",
+            "isAnswer": 0
+          },
+          {
+            "id": 39262,
+            "name": "⼯具⽆需⽀持常⻅测评数据格式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11410,
+        "mark": "Q11410",
+        "name": "以下哪些算法是测评⼯具必须⽀持的对称密码算法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4\nB: AES\nC: RSA\nD: ZUC",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39263,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 39264,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 39265,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 39266,
+            "name": "ZUC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11411,
+        "mark": "Q11411",
+        "name": "数字证书校验⼯具的功能要求包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 校验证书的格式\nB: 校验证书链的完整性\nC: 检测证书中的随机数\nD: 验证证书的撤销状态",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39267,
+            "name": "校验证书的格式",
+            "isAnswer": 1
+          },
+          {
+            "id": 39268,
+            "name": "校验证书链的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39269,
+            "name": "检测证书中的随机数",
+            "isAnswer": 0
+          },
+          {
+            "id": 39270,
+            "name": "验证证书的撤销状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11412,
+        "mark": "Q11412",
+        "name": "以下哪些协议是协议分析⼯具需要⽀持的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: IPSec\nB: TLS\nC: SSH\nD: HTTP",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39271,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 39272,
+            "name": "TLS",
+            "isAnswer": 1
+          },
+          {
+            "id": 39273,
+            "name": "SSH",
+            "isAnswer": 1
+          },
+          {
+            "id": 39274,
+            "name": "HTTP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11413,
+        "mark": "Q11413",
+        "name": "以下哪些是测评⼯具的强制性安全要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⼯具需经过充分测试以确保稳定性\nB: ⼯具需⽀持⾃定义功能扩展\nC: ⼯具需具备⽇志记录功能\nD: ⼯具需避免对被测系统造成安全威胁",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39275,
+            "name": "⼯具需经过充分测试以确保稳定性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39276,
+            "name": "⼯具需⽀持⾃定义功能扩展",
+            "isAnswer": 0
+          },
+          {
+            "id": 39277,
+            "name": "⼯具需具备⽇志记录功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39278,
+            "name": "⼯具需避免对被测系统造成安全威胁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11414,
+        "mark": "Q11414",
+        "name": "在物理和环境安全中，为验证电⼦⻔禁记录数据的完整性，以下哪种⼯具是⾸选？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 随机数检测⼯具\nC: 协议分析⼯具\nD: 密评报告编制⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39279,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39280,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39281,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39282,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11415,
+        "mark": "Q11415",
+        "name": "以下哪种⼯具最适合⽤于分析IPSec协议中的密钥交换过程？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 协议分析⼯具\nC: 端⼝扫描⼯具\nD: 源代码审计⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39283,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39284,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39285,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39286,
+            "name": "源代码审计⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11416,
+        "mark": "Q11416",
+        "name": "在⽹络和通信安全中，为检测通信过程中数据的完整性，以下哪种⼯具最为合适？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 随机数检测⼯具\nC: 密码应⽤缺陷验证⼯具\nD: 数字证书校验⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39287,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39288,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39289,
+            "name": "密码应⽤缺陷验证⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39290,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11417,
+        "mark": "Q11417",
+        "name": "以下哪种⼯具可以⽤于识别服务器或设备的开放端⼝ ？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 协议分析⼯具\nC: 端⼝扫描⼯具\nD: APDU报文分析⼯具",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39291,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39292,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39293,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39294,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11418,
+        "mark": "Q11418",
+        "name": "设备和计算安全评估中，⽤于分析源代码中安全漏洞的⼯具是以下哪种？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 随机数检测⼯具\nB: 源代码审计⼯具\nC: 密评报告编制⼯具\nD: 数字证书校验⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39295,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39296,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39297,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39298,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11419,
+        "mark": "Q11419",
+        "name": "以下哪种⼯具适合分析TLS协议握⼿过程中的数字证书？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 协议分析⼯具\nC: 密码算法校验⼯具\nD: 端⼝扫描⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39299,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39300,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39301,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39302,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11420,
+        "mark": "Q11420",
+        "name": "⽤于验证PDF格式电⼦签章完整性和合法性的⼯具是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: APDU报文分析⼯具\nB: 数字证书校验⼯具\nC: 电⼦签章校验⼯具\nD: 密评报告编制⼯具",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39303,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39304,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39305,
+            "name": "电⼦签章校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39306,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11421,
+        "mark": "Q11421",
+        "name": "在通信过程中，为检测数据随机性，可选⽤以下哪种⼯具？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 随机数检测⼯具\nB: 密码算法校验⼯具\nC: 数字证书校验⼯具\nD: 协议分析⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39307,
+            "name": "随机数检测⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39308,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39309,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39310,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11422,
+        "mark": "Q11422",
+        "name": "⽤于检查设备接⼝安全性，包括未授权访问的⼯具是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 源代码审计⼯具\nB: 接⼝测试⼯具\nC: 端⼝扫描⼯具\nD: 密评报告编制⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39311,
+            "name": "源代码审计⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39312,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39313,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39314,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11423,
+        "mark": "Q11423",
+        "name": "为分析智能密码钥匙与读卡器之间通信的⼯具是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 随机数检测⼯具\nB: APDU报文分析⼯具\nC: 数字证书校验⼯具\nD: 密码应⽤缺陷验证⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39315,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39316,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39317,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39318,
+            "name": "密码应⽤缺陷验证⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11424,
+        "mark": "Q11424",
+        "name": "在物理和环境安全中，以下哪些⼯具适合⽤于验证⾝份鉴别的安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 数字证书校验⼯具\nC: APDU报文分析⼯具\nD: 密码应⽤缺陷验证⼯具",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39319,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39320,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39321,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39322,
+            "name": "密码应⽤缺陷验证⼯具",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11425,
+        "mark": "Q11425",
+        "name": "在⽹络和通信安全中，以下哪些⼯具可以⽤于检测通信数据的机密性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 密码算法校验⼯具\nC: 随机数检测⼯具\nD: 密码应⽤缺陷验证⼯具",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39323,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39324,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39325,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39326,
+            "name": "密码应⽤缺陷验证⼯具",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11426,
+        "mark": "Q11426",
+        "name": "以下哪些⼯具可以⽤于分析⽹络边界访问控制信息的完整性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 源代码审计⼯具\nB: 密码算法校验⼯具\nC: 接⼝测试⼯具\nD: 端⼝扫描⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39327,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39328,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39329,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39330,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11427,
+        "mark": "Q11427",
+        "name": "以下哪些⼯具适合⽤于TLS协议的数据分析？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 数字证书校验⼯具\nC: 随机数检测⼯具\nD: 密评报告编制⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39331,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39332,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39333,
+            "name": "随机数检测⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39334,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11428,
+        "mark": "Q11428",
+        "name": "以下哪些⼯具可以帮助验证通信协议中的⾝份鉴别机制？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 数字证书校验⼯具\nC: 密码应⽤缺陷验证⼯具\nD: 端⼝扫描⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39335,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39336,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39337,
+            "name": "密码应⽤缺陷验证⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39338,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11429,
+        "mark": "Q11429",
+        "name": "在设备和计算安全中，⽤于分析软件缺陷的⼯具包括哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 源代码审计⼯具\nB: 密码应⽤缺陷验证⼯具\nC: 接⼝测试⼯具\nD: APDU报文分析⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39339,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39340,
+            "name": "密码应⽤缺陷验证⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39341,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39342,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11430,
+        "mark": "Q11430",
+        "name": "以下哪些⼯具适合验证PDF和OFD格式的电⼦签章？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 电⼦签章校验⼯具\nB: APDU报文分析⼯具\nC: 数字证书校验⼯具\nD: 密码算法校验⼯具",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39343,
+            "name": "电⼦签章校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39344,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39345,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39346,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11431,
+        "mark": "Q11431",
+        "name": "以下哪些⼯具适⽤于分析和提取协议中的数字证书？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 数字证书校验⼯具\nC: 接⼝测试⼯具\nD: 密评报告编制⼯具",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39347,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39348,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39349,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39350,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11432,
+        "mark": "Q11432",
+        "name": "在应⽤和数据安全中，⽤于验证存储完整性保护的⼯具有哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 源代码审计⼯具\nC: 接⼝测试⼯具\nD: 随机数检测⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39351,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39352,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39353,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39354,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11433,
+        "mark": "Q11433",
+        "name": "以下哪种⼯具适合验证服务器IPSec协议的密钥协商过程是否符合规范？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 协议分析⼯具\nC: 密码算法校验⼯具\nD: 接⼝测试⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39355,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39356,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39357,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39358,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11434,
+        "mark": "Q11434",
+        "name": "在⽹络边界访问控制信息的完整性保护中，以下哪些⼯具可以使⽤ ？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 源代码审计⼯具\nC: 接⼝测试⼯具\nD: 数字证书校验⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39359,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39360,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39361,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39362,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11435,
+        "mark": "Q11435",
+        "name": "验证PDF文件中的电⼦签章完整性和签章⼈证书有效性应使⽤以下哪种⼯具？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 协议分析⼯具\nC: 电⼦签章校验⼯具\nD: 接⼝测试⼯具",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39363,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39364,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39365,
+            "name": "电⼦签章校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39366,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11436,
+        "mark": "Q11436",
+        "name": "在通信过程中检测数据随机性，以下哪种⼯具最合适？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码算法校验⼯具\nB: 随机数检测⼯具\nC: 数字证书校验⼯具\nD: 协议分析⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39367,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39368,
+            "name": "随机数检测⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39369,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39370,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11437,
+        "mark": "Q11437",
+        "name": "检测⽹络设备开放端⼝和服务状态的⼯具是以下哪⼀种？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 接⼝测试⼯具\nB: 协议分析⼯具\nC: 端⼝扫描⼯具\nD: 密评报告编制⼯具",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39371,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39372,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39373,
+            "name": "端⼝扫描⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39374,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11438,
+        "mark": "Q11438",
+        "name": "在TLS协议握⼿阶段提取并验证传递的数字证书，应使⽤以下哪些⼯具？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 数字证书校验⼯具\nC: 随机数检测⼯具\nD: 密评报告编制⼯具",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39375,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39376,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39377,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39378,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11439,
+        "mark": "Q11439",
+        "name": "⽤于分析系统源代码中是否存在密码安全漏洞的⼯具是以下哪种？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 源代码审计⼯具\nC: 协议分析⼯具\nD: 随机数检测⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39379,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39380,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39381,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39382,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11440,
+        "mark": "Q11440",
+        "name": "⽤于检测TLS协议通信数据密文随机性的⼯具是以下哪⼀种？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: 随机数检测⼯具\nC: 密评报告编制⼯具\nD: 接⼝测试⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39383,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39384,
+            "name": "随机数检测⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39385,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39386,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11441,
+        "mark": "Q11441",
+        "name": "以下哪种⼯具可以分析智能密码钥匙与读卡器之间传输的APDU指令？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字证书校验⼯具\nB: APDU报文分析⼯具\nC: 密码算法校验⼯具\nD: 源代码审计⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39387,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39388,
+            "name": "APDU报文分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39389,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39390,
+            "name": "源代码审计⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11442,
+        "mark": "Q11442",
+        "name": "⽣成包含系统基本信息、测评结果和改进建议的密评报告，应使⽤以下哪种⼯具？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 密评报告编制⼯具\nC: 数字证书校验⼯具\nD: 源代码审计⼯具",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39391,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39392,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39393,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39394,
+            "name": "源代码审计⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11443,
+        "mark": "Q11443",
+        "name": "⽤于测试设备管理接⼝的⾝份鉴别和授权机制安全性，以下哪种⼯具最为合适？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 接⼝测试⼯具\nB: 密评报告编制⼯具\nC: 协议分析⼯具\nD: 数字证书校验⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39395,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39396,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39397,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39398,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11444,
+        "mark": "Q11444",
+        "name": "以下哪些⼯具可以⽤于验证⽹络边界通信数据完整性保护机制？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 密码算法校验⼯具\nC: 源代码审计⼯具\nD: 随机数检测⼯具",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39399,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39400,
+            "name": "密码算法校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39401,
+            "name": "源代码审计⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39402,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11445,
+        "mark": "Q11445",
+        "name": "验证PDF签章文件中的时间戳和签章⼈证书是否有效，应使⽤以下哪种⼯具？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 电⼦签章校验⼯具\nB: 密评报告编制⼯具\nC: 数字证书校验⼯具\nD: 协议分析⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39403,
+            "name": "电⼦签章校验⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39404,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39405,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39406,
+            "name": "协议分析⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11446,
+        "mark": "Q11446",
+        "name": "以下哪种⼯具适合分析IPSec协议中的安全报文封装是否符合标准？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 密评报告编制⼯具\nC: 数字证书校验⼯具\nD: 接⼝测试⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39407,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39408,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39409,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39410,
+            "name": "接⼝测试⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11447,
+        "mark": "Q11447",
+        "name": "检测通信协议中是否存在重复性参数（如Nonce值或临时密钥）应使⽤以下哪种⼯具？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 协议分析⼯具\nB: 数字证书校验⼯具\nC: 随机数检测⼯具\nD: 密评报告编制⼯具",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39411,
+            "name": "协议分析⼯具",
+            "isAnswer": 1
+          },
+          {
+            "id": 39412,
+            "name": "数字证书校验⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39413,
+            "name": "随机数检测⼯具",
+            "isAnswer": 0
+          },
+          {
+            "id": 39414,
+            "name": "密评报告编制⼯具",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11448,
+        "mark": "Q11448",
+        "name": "以下哪种协议主要⽤于虚拟专⽤⽹络（VPN） 的安全通信？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: TLS\nB: IPSec\nC: SSH\nD: TLCP",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39415,
+            "name": "TLS",
+            "isAnswer": 0
+          },
+          {
+            "id": 39416,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 39417,
+            "name": "SSH",
+            "isAnswer": 0
+          },
+          {
+            "id": 39418,
+            "name": "TLCP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11449,
+        "mark": "Q11449",
+        "name": "TLS协议的主要功能包括以下哪项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 提供数据压缩\nB: 提供通信的机密性和完整性\nC: 提供⽹络地址转换\nD: 提供加密的文件传输",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39419,
+            "name": "提供数据压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 39420,
+            "name": "提供通信的机密性和完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39421,
+            "name": "提供⽹络地址转换",
+            "isAnswer": 0
+          },
+          {
+            "id": 39422,
+            "name": "提供加密的文件传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11450,
+        "mark": "Q11450",
+        "name": "以下哪种协议被⼴泛⽤于远程登录和安全文件传输？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: IPSec\nB: SSH\nC: TLCP\nD: HTTP",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39423,
+            "name": "IPSec",
+            "isAnswer": 0
+          },
+          {
+            "id": 39424,
+            "name": "SSH",
+            "isAnswer": 1
+          },
+          {
+            "id": 39425,
+            "name": "TLCP",
+            "isAnswer": 0
+          },
+          {
+            "id": 39426,
+            "name": "HTTP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11451,
+        "mark": "Q11451",
+        "name": "IPSec协议的两个核⼼组件是以下哪⼀组？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ESP和AH\nB: ECB和CBC\nC: AES和SM4\nD: TLS和SSL",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39427,
+            "name": "ESP和AH",
+            "isAnswer": 1
+          },
+          {
+            "id": 39428,
+            "name": "ECB和CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 39429,
+            "name": "AES和SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 39430,
+            "name": "TLS和SSL",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11452,
+        "mark": "Q11452",
+        "name": "TLCP协议相比TLS的主要区别在于以下哪项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ⽀持更复杂的加密算法\nB: 更符合中国的密码算法标准\nC: 提供了密钥管理功能\nD: ⽀持远程文件传输",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39431,
+            "name": "⽀持更复杂的加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 39432,
+            "name": "更符合中国的密码算法标准",
+            "isAnswer": 1
+          },
+          {
+            "id": 39433,
+            "name": "提供了密钥管理功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 39434,
+            "name": "⽀持远程文件传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11453,
+        "mark": "Q11453",
+        "name": "以下哪种机制是TLS协议中⽤于密钥交换的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA\nB: ECDHE\nC: SM2\nD: AES",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39435,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 39436,
+            "name": "ECDHE",
+            "isAnswer": 1
+          },
+          {
+            "id": 39437,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 39438,
+            "name": "AES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11454,
+        "mark": "Q11454",
+        "name": "IPSec协议中的AH（认证头）主要⽤于以下哪项功能？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密数据\nB: 认证和完整性保护\nC: 密钥分发\nD: 压缩数据",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39439,
+            "name": "加密数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 39440,
+            "name": "认证和完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 39441,
+            "name": "密钥分发",
+            "isAnswer": 0
+          },
+          {
+            "id": 39442,
+            "name": "压缩数据",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11455,
+        "mark": "Q11455",
+        "name": "以下哪些协议被⼴泛⽤于确保通信安全？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: TLS\nB: SSH\nC: IPSec\nD: HTTP",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39443,
+            "name": "TLS",
+            "isAnswer": 1
+          },
+          {
+            "id": 39444,
+            "name": "SSH",
+            "isAnswer": 1
+          },
+          {
+            "id": 39445,
+            "name": "IPSec",
+            "isAnswer": 1
+          },
+          {
+            "id": 39446,
+            "name": "HTTP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11456,
+        "mark": "Q11456",
+        "name": "协议分析⼯具在IPSec协议检测中可以实现哪些功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 分析密钥交换过程\nB: 检测ESP封装的报文内容\nC: 校验数字签名的有效性\nD: 验证AH的完整性保护",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39447,
+            "name": "分析密钥交换过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 39448,
+            "name": "检测ESP封装的报文内容",
+            "isAnswer": 1
+          },
+          {
+            "id": 39449,
+            "name": "校验数字签名的有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 39450,
+            "name": "验证AH的完整性保护",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11457,
+        "mark": "Q11457",
+        "name": "在TLS协议中，以下哪些内容可以通过协议分析⼯具检测？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 握⼿阶段的证书交换\nB: 加密算法的协商过程\nC: 数据流加密的随机性\nD: ⽹络地址的透明性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39451,
+            "name": "握⼿阶段的证书交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 39452,
+            "name": "加密算法的协商过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 39453,
+            "name": "数据流加密的随机性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39454,
+            "name": "⽹络地址的透明性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11458,
+        "mark": "Q11458",
+        "name": "SSH协议的协议分析⼯具可以检测以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽤户认证⽅法\nB: 会话密钥协商过程\nC: 加密的文件传输过程\nD: 证书的撤销状态",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39455,
+            "name": "⽤户认证⽅法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39456,
+            "name": "会话密钥协商过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 39457,
+            "name": "加密的文件传输过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 39458,
+            "name": "证书的撤销状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11459,
+        "mark": "Q11459",
+        "name": "TLCP协议分析⼯具需要⽀持以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ⽀持SM2密钥交换分析\nB: ⽀持SM4加密算法检测\nC: 分析握⼿协议完整性\nD: ⽀持RSA密钥交换",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39459,
+            "name": "⽀持SM2密钥交换分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 39460,
+            "name": "⽀持SM4加密算法检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 39461,
+            "name": "分析握⼿协议完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39462,
+            "name": "⽀持RSA密钥交换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11460,
+        "mark": "Q11460",
+        "name": "场景：某企业报告在使⽤IPSec VPN时，通信数据存在间歇性丢失。协议分析⼯具输出以下⽇ 志片段：[ESP] Sequence number mismatch detected.问题：根据⽇志内容，请选择以下最可能的原因：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "选项 A 密钥交换失败 会导致 VPN 连接⽆法建立，⽽不是间歇性数据丢失。\n选项 B 加密数据被篡改 会导致 ESP 协议的完整性校验失败，VPN 连接会断开，⽽不是间歇性数据丢 失。\n选项 D 证书验证失败 会导致 VPN 连接⽆法建立，⽽不是间歇性数据丢失。\n选项 C ESP 封装顺序出错 是最可能的原因，因为 ESP 协议使⽤序列号来确保数据包的顺序，如果数据包 的顺序错误，就会导致序列号不匹配，从⽽导致数据包丢失。",
+        "options": "A: 密钥交换失败\nB: 加密数据被篡改\nC: ESP封装顺序出错\nD: 证书验证失败",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39463,
+            "name": "密钥交换失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39464,
+            "name": "加密数据被篡改",
+            "isAnswer": 0
+          },
+          {
+            "id": 39465,
+            "name": "ESP封装顺序出错",
+            "isAnswer": 1
+          },
+          {
+            "id": 39466,
+            "name": "证书验证失败",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11461,
+        "mark": "Q11461",
+        "name": "场景：在TLS协议分析中， ⽇志显⽰以下内容：[Handshake] Certificate expired.问题：根据⽇志，以下哪种问题最可能导致此错误？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "提供的⽇志信息 [Handshake] Certificate expired. 可以看出，错误发⽣在 TLS 协议的握⼿阶段，并且明确 指出证书已经过期。\n 选项 A 使⽤了过期的数字证书 正是导致该错误的直接原因。TLS 协议的握⼿阶段需要使⽤数字证书进⾏ ⾝份验证，如果证书过期，则⽆法通过验证，导致握⼿失败。\n选项 B 密钥协商过程异常 通常会导致握⼿阶段的其他错误，例如 密钥协商失败，⽽不是证书过期。\n 选项 C 数据加密算法错误 也会导致握⼿阶段的其他错误， 例如 加密算法不匹配，⽽不是证书过期。\n选项 D TLS 版本不兼容 会导致握⼿阶段的版本协商失败， 例如 不⽀持的 TLS 版本，⽽不是证书过期。",
+        "options": "A: 使⽤了过期的数字证书\nB: 密钥协商过程异常\nC: 数据加密算法错误\nD: TLS版本不兼容",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39467,
+            "name": "使⽤了过期的数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 39468,
+            "name": "密钥协商过程异常",
+            "isAnswer": 0
+          },
+          {
+            "id": 39469,
+            "name": "数据加密算法错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 39470,
+            "name": "TLS版本不兼容",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11462,
+        "mark": "Q11462",
+        "name": "场景：SSH协议分析⼯具显⽰以下问题：[Authentication] Weak password detected.问题：以下哪些措施可以缓解此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A. 启⽤基于密钥的认证机制： 基于密钥的认证机制比基于密码的认证机制更安全，因为它不依赖于⽤户 记住和输入密码。攻击者很难窃取或破解密钥，因此可以有效提⾼ SSH 连接的安全性。\nB. 强制使⽤复杂密码策略： 复杂密码策略可以要求⽤户使⽤包含⼤⼩写字⺟、数字和特殊字符的密码， 并设置最⼩密码⻓度。这可以增加密码的破解难度，降低密码被攻击者破解的⻛险。\n D. 升级 SSH 到最新版本： SSH 协议的早期版本可能存在安全漏洞，攻击者可以利⽤这些漏洞攻击 SSH 连接。升级到最新版本可以修复已知的安全漏洞，提⾼ SSH 连接的安全性。\nC. 启⽤  IPSec 加密数据传输： IPSec 是⼀种⽹络层安全协议，可以为 IP 数据包提供加密和⾝份验证服    务。虽然 IPSec 可以提⾼⽹络传输的安全性，但它并不能直接解决 SSH 弱密码问题。IPSec 和 SSH 是两 种不同的安全协议，它们在不同的⽹络层⼯作，相互之间没有直接的依赖关系。",
+        "options": "A: 启⽤基于密钥的认证机制\nB: 强制使⽤复杂密码策略\nC: 启⽤IPSec加密数据传输\nD: 升级SSH到最新版本",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39471,
+            "name": "启⽤基于密钥的认证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39472,
+            "name": "强制使⽤复杂密码策略",
+            "isAnswer": 1
+          },
+          {
+            "id": 39473,
+            "name": "启⽤IPSec加密数据传输",
+            "isAnswer": 0
+          },
+          {
+            "id": 39474,
+            "name": "升级SSH到最新版本",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11463,
+        "mark": "Q11463",
+        "name": "场景：某TLS通信会话中，协议分析⼯具输出以下警告：[Alert] Insecure TLS version detected.问题：以下哪些TLS版本可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "TLS 1.0 和 TLS 1.1 由于已知的安全漏洞，⽬前被认为是不安全的协议版本。许多组织和安全标准都建议 禁⽤这些版本，并使⽤更安全的 TLS 1.2 或 TLS 1.3。\nTLS 1.0 和 TLS 1.1 存在以下已知的安全漏洞： * POODLE 攻击 (Padding Oracle On Downgraded Legacy Encryption)： 攻击者可以利⽤ TLS 1.0 和 TLS 1.1 中填充机制的漏洞，解密加密的数据。 * BEAST 攻击\n(Browser Exploit Against SSL/TLS)： 攻击者可以利⽤ TLS 1.0 和 TLS 1.1 中分组密码加密模式的漏洞，窃取加 密的数据。",
+        "options": "A: TLS 1.0\nB: TLS 1.1\nC: TLS 1.2\nD: TLS 1.3",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39475,
+            "name": "TLS 1.0",
+            "isAnswer": 1
+          },
+          {
+            "id": 39476,
+            "name": "TLS 1.1",
+            "isAnswer": 1
+          },
+          {
+            "id": 39477,
+            "name": "TLS 1.2",
+            "isAnswer": 0
+          },
+          {
+            "id": 39478,
+            "name": "TLS 1.3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11464,
+        "mark": "Q11464",
+        "name": "场景：在SSH协议的分析过程中，⼯具发现以下错误：[Authentication] Public key verification failed.问题：以下哪种原因最可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "表明公钥验证失败，导致 SSH 客户端⽆法使⽤公钥进⾏⾝份验证。\nA. 公钥未正确上传到服务器： 如果公钥没有被正确地上传到服务器，或者服务器上存储的公钥与客户端 使⽤的私钥不匹配，则会导致公钥验证失败。\nB. 使⽤了错误的密钥对： 如果客户端使⽤了错误的私钥，或者私钥与服务器上的公钥不匹配，也会导致 公钥验证失败。\nC. ⽹络通信超时： ⽹络通信超时通常会导致 SSH 连接失败，并显⽰超时错误，⽽不是公钥验证失败。\nD. 证书链不完整： 证书链通常⽤于验证 HTTPS 连接，⽽不是 SSH 连接。SSH 协议通常使⽤独立的公钥 和私钥对进⾏⾝份验证，不涉及证书链。",
+        "options": "A: 公钥未正确上传到服务器\nB: 使⽤了错误的密钥对\nC: ⽹络通信超时\nD: 证书链不完整",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39479,
+            "name": "公钥未正确上传到服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 39480,
+            "name": "使⽤了错误的密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 39481,
+            "name": "⽹络通信超时",
+            "isAnswer": 0
+          },
+          {
+            "id": 39482,
+            "name": "证书链不完整",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11465,
+        "mark": "Q11465",
+        "name": "场景：某IPSec协议通信中，协议分析⼯具显⽰以下⽇志：[Negotiation] Phase 1 SA negotiation failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec 协议的协商过程分为两个阶段：阶段 1 ⽤于建立 ISAKMP 安全关联 (SA)，为阶段 2 提供安全的协 商环境；阶段 2 ⽤于建立 IPSec SA，为实际的数据传输提供安全服务。\n⽇志信息  [Negotiation] Phase 1 SA negotiation failed. 表明 阶段 1 协商失败，导致⽆法建立 ISAKMP SA，进⽽⽆法进⾏阶段 2 协商。\nA. 双⽅配置的加密算法不匹配： 阶段 1 协商需要双⽅协商加密算法、哈希算法等参数，如果双⽅配置的 算法不⼀致，则会导致协商失败。\nB. 使⽤了过期的密钥： 阶段 1 协商可以使⽤预共享密钥或证书进⾏⾝份验证，如果使⽤的密钥过期，则 会导致⾝份验证失败，进⽽导致协商失败。\nC. ⽹络连接中断： ⽹络连接中断会导致协商过程中断，从⽽导致协商失败。\nD. AH 协议完整性验证失败： AH 协议是 IPSec 协议中的⼀种可选协议，⽤于提供数据包的完整性验证  和数据源⾝份验证。AH 协议的完整性验证失败 不会导致阶段 1 协商失败，因为它不是阶段 1 协商的必 要部分。\n总结 导致 IPSec 协议阶段 1 协商失败的可能原因包括加密算法不匹配、使⽤了过期的密钥以及⽹络连接中断。 AH 协议完整性验证失败不会直接导致阶段 1 协商失败。",
+        "options": "A: 双⽅配置的加密算法不匹配\nB: 使⽤了过期的密钥\nC: ⽹络连接中断\nD: AH协议完整性验证失败",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39483,
+            "name": "双⽅配置的加密算法不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39484,
+            "name": "使⽤了过期的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 39485,
+            "name": "⽹络连接中断",
+            "isAnswer": 1
+          },
+          {
+            "id": 39486,
+            "name": "AH协议完整性验证失败",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11466,
+        "mark": "Q11466",
+        "name": "场景：某企业在测试SSH通信安全性时，协议分析⼯具记录以下⽇志：[Connection] Man-in-the-middle attack detected.问题：以下哪些防御措施可以缓解此类攻击？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSH 通信中出现  [Connection] Man-in-the-middle attack detected. 表明检测到了中间⼈攻击。 中间⼈攻击是指攻击者拦截并控制通信双⽅之间的连接 ，从⽽窃取或篡改通信数据。\nA. 使⽤可信证书验证通信双⽅： 使⽤可信证书可以验证服务器的⾝份，确保客户端连接的是合法的服务 器，⽽不是攻击者伪造的服务器。\nB. 启⽤强密码认证机制： 强密码可以增加攻击者破解密码的难度 ，从⽽降低中间⼈攻击成功的可能性。\n    D. 使⽤基于密钥的认证： 基于密钥的认证机制比基于密码的认证机制更安全，因为它不依赖于⽤户输入 密码 ，攻击者很难窃取或破解密钥。\nC. 配置严格的防火墙规则： 防火墙可以阻⽌未经授权的⽹络连接，但它并不能完全防⽌中间⼈攻击。攻 击者仍然可以通过其他⼿段绕过防火墙，例如使⽤社会⼯程学攻击欺骗⽤户连接到攻击者控制的⽹络。\n总结 为了有效缓解 SSH 中间⼈攻击，建议采取以下措施：使⽤可信证书验证通信双⽅、启⽤强密码认证 机制以及使⽤基于密钥的认证。配置严格的防火墙规则虽然可以提⾼⽹络安全性，但不能完全防⽌中间   ⼈攻击。",
+        "options": "A: 使⽤可信证书验证通信双⽅\nB: 启⽤强密码认证机制\nC: 配置严格的防火墙规则\nD: 使⽤基于密钥的认证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39487,
+            "name": "使⽤可信证书验证通信双⽅",
+            "isAnswer": 1
+          },
+          {
+            "id": 39488,
+            "name": "启⽤强密码认证机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39489,
+            "name": "配置严格的防火墙规则",
+            "isAnswer": 0
+          },
+          {
+            "id": 39490,
+            "name": "使⽤基于密钥的认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11467,
+        "mark": "Q11467",
+        "name": "场景：在IPSec通信中，协议分析⼯具记录了以下错误：[ESP] Replay attack detected.问题：以下哪种机制可以有效缓解此类问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec 通信中，协议分析⼯具记录的错误  [ESP] Replay attack detected. 表明检测到了 ESP 重放攻 击。重放攻击是指攻击者拦截并重复发送之前有效的 ESP 报文，试图欺骗接收⽅。\nA. 使⽤密钥轮换机制： 定期更换密钥可以有效降低重放攻击的⻛险。即使攻击者获取了之前的密钥，也⽆法解密使⽤新密钥加密的 ESP 报文。\nB. 启⽤防重放攻击功能： IPSec 协议本⾝包含防重放攻击机制，例如使⽤序列号和时间戳来检测重复的 报文。启⽤该功能可以有效阻⽌重放攻击。\nD. 检查 ESP 报文序列号： 接收⽅可以通过检查 ESP 报文的序列号来检测重放攻击。如果接收到的报文 序列号⼩于或等于之前接收到的报文序列号，则说明该报文可能已经被重放。\nC. 降低密钥加密强度： 降低密钥加密强度会降低 IPSec 通信的安全性，并不能有效缓解重放攻击。 总结\n为了有效缓解 IPSec 通信中的重放攻击，建议采取以下措施：使⽤密钥轮换机制、启⽤防重放攻击功能、检查 ESP 报文序列号。降低密钥加密强度并不能有效解决问题，反⽽会降低安全性。",
+        "options": "A: 使⽤密钥轮换机制\nB: 启⽤防重放攻击功能\nC: 降低密钥加密强度\nD: 检查ESP报文序列号",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39491,
+            "name": "使⽤密钥轮换机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 39492,
+            "name": "启⽤防重放攻击功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39493,
+            "name": "降低密钥加密强度",
+            "isAnswer": 0
+          },
+          {
+            "id": 39494,
+            "name": "检查ESP报文序列号",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11468,
+        "mark": "Q11468",
+        "name": "场景：某系统在TLS通信分析中，记录以下问题：[Certificate] Self-signed certificate used.问题：以下哪些可能的⻛险需要关注？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "TLS 通信分析中出现  [Certificate] Self-signed certificate used. 表明使⽤了⾃签名证书。⾃ 签名证书是指由证书创建者⾃⼰签署的证书，没有经过可信的第三⽅证书颁发机构 (CA) 的验证。\nA. 缺乏可信的第三⽅证书颁发机构验证：  ⾃签名证书没有经过可信 CA 的验证，因此⽆法保证证书的真 实性和可靠性。\nC. 通信双⽅可能是伪造的⾝份： 由于⾃签名证书缺乏可信 CA 的验证，攻击者可以轻松创建伪造的⾃签 名证书，并冒充合法的服务器或客户端，从⽽进⾏中间⼈攻击或其他攻击。\nB. 数据机密性遭到破坏： ⾃签名证书本⾝并不会导致数据机密性遭到破坏。TLS 协议使⽤对称加密算法 来加密通信数据，⽽⾃签名证书只⽤于⾝份验证。攻击者如果成功进⾏中间⼈攻击，则可能会导致数据  机密性遭到破坏，但这并不是⾃签名证书本⾝的问题。\nD. 协议本⾝存在安全漏洞： ⾃签名证书的使⽤与 TLS 协议本⾝的安全漏洞⽆关。TLS 协议本⾝是⼀种安 全的通信协议，但如果配置不当或使⽤不当，则可能会存在安全⻛险。\n总结\n使⽤⾃签名证书的主要⻛险在于缺乏可信 CA 的验证，从⽽可能导致通信双⽅⾝份伪造。为了提⾼安全性，建 议使⽤由可信 CA 颁发的证书。",
+        "options": "A: 缺乏可信的第三⽅证书颁发机构验证\nB: 数据机密性遭到破坏\nC: 通信双⽅可能是伪造的⾝份\nD: 协议本⾝存在安全漏洞",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39495,
+            "name": "缺乏可信的第三⽅证书颁发机构验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 39496,
+            "name": "数据机密性遭到破坏",
+            "isAnswer": 0
+          },
+          {
+            "id": 39497,
+            "name": "通信双⽅可能是伪造的⾝份",
+            "isAnswer": 1
+          },
+          {
+            "id": 39498,
+            "name": "协议本⾝存在安全漏洞",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11469,
+        "mark": "Q11469",
+        "name": "场景：某TLS通信中，协议分析⼯具记录以下错误：[Alert] Untrusted certificate authority detected.问题：以下哪种原因最可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "TLS 通信中出现错误信息  [Alert] Untrusted certificate authority detected. 表⽰检测到不受 信任的证书颁发机构。这通常意味着客户端系统不信任⽤于签署服务器证书的证书颁发机构 (CA)。\nA. 证书签发机构未被信任： 这是导致此错误信息的最可能原因。 当客户端系统没有包含⽤于签署服务 器证书的 CA 的根证书时，就会发⽣这种情况。\nB. 使⽤了过期的证书： 过期的证书会导致 TLS 握⼿失败，但通常会导致不同的错误信息，例如 Certificate expired。\n。来源中提到了数字证书校验功能可以⽤来检查数字证书的有效期。\nC. 握⼿过程中数据丢失： 握⼿过程中数据丢失也会导致 TLS 握⼿失败，但通常会导致连接错误，⽽不是 证书错误。\nD. 密钥交换算法不兼容： 密钥交换算法不兼容也会导致 TLS 握⼿失败，但通常会导致不同的错误信息， 例如 Key exchange failed。",
+        "options": "A: 证书签发机构未被信任\nB: 使⽤了过期的证书\nC: 握⼿过程中数据丢失\nD: 密钥交换算法不兼容",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39499,
+            "name": "证书签发机构未被信任",
+            "isAnswer": 1
+          },
+          {
+            "id": 39500,
+            "name": "使⽤了过期的证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 39501,
+            "name": "握⼿过程中数据丢失",
+            "isAnswer": 0
+          },
+          {
+            "id": 39502,
+            "name": "密钥交换算法不兼容",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11470,
+        "mark": "Q11470",
+        "name": "场景：某IPSec协议通信中，协议分析⼯具显⽰以下⽇志：[Negotiation] Phase 1 SA negotiation failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅配置的加密算法不匹配\nB: 使⽤了过期的密钥\nC: ⽹络连接中断\nD: AH协议完整性验证失败",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39503,
+            "name": "双⽅配置的加密算法不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39504,
+            "name": "使⽤了过期的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 39505,
+            "name": "⽹络连接中断",
+            "isAnswer": 1
+          },
+          {
+            "id": 39506,
+            "name": "AH协议完整性验证失败",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11471,
+        "mark": "Q11471",
+        "name": "场景：IPSec通信的ESP封装中，协议分析⼯具发现以下问题：[ESP] Packet drop detected due to replay attack.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 重放攻击导致数据包被拒绝\nB: ESP报文序列号不连续\nC: ⽹络延迟导致数据包丢失\nD: 使⽤了弱加密算法",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39507,
+            "name": "重放攻击导致数据包被拒绝",
+            "isAnswer": 1
+          },
+          {
+            "id": 39508,
+            "name": "ESP报文序列号不连续",
+            "isAnswer": 1
+          },
+          {
+            "id": 39509,
+            "name": "⽹络延迟导致数据包丢失",
+            "isAnswer": 0
+          },
+          {
+            "id": 39510,
+            "name": "使⽤了弱加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11472,
+        "mark": "Q11472",
+        "name": "场景：IPSec通信的AH协议分析中，⼯具发现以下⽇志：[AH] Integrity check failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据被篡改\nB: 密钥⽣成错误\nC: 使⽤了错误的哈希算法\nD: ESP报文顺序错误",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39511,
+            "name": "数据被篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 39512,
+            "name": "密钥⽣成错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 39513,
+            "name": "使⽤了错误的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39514,
+            "name": "ESP报文顺序错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11473,
+        "mark": "Q11473",
+        "name": "场景：IPSec协议的密钥交换过程中，⼯具记录以下错误：[IKE] Key exchange negotiation failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅的Diffie-Hellman组不匹配\nB: 密钥⽣成的随机性不⾜\nC: ⽹络连接中断\nD: AH协议配置错误",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39515,
+            "name": "双⽅的Diffie-Hellman组不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39516,
+            "name": "密钥⽣成的随机性不⾜",
+            "isAnswer": 0
+          },
+          {
+            "id": 39517,
+            "name": "⽹络连接中断",
+            "isAnswer": 1
+          },
+          {
+            "id": 39518,
+            "name": "AH协议配置错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11474,
+        "mark": "Q11474",
+        "name": "场景：IPSec通信中，协议分析⼯具显⽰以下警告：[ESP] Encryption algorithm mismatch.问题：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 配置双⽅⼀致的加密算法\nB: 更换ESP的封装⽅式\nC: 更新双⽅的密钥配置\nD: 检查ESP报文的完整性",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39519,
+            "name": "配置双⽅⼀致的加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39520,
+            "name": "更换ESP的封装⽅式",
+            "isAnswer": 0
+          },
+          {
+            "id": 39521,
+            "name": "更新双⽅的密钥配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 39522,
+            "name": "检查ESP报文的完整性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11475,
+        "mark": "Q11475",
+        "name": "场景：某IPSec VPN通信中，协议分析⼯具检测到以下问题：[Negotiation] No common proposal found.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密算法或哈希算法不匹配\nB: 双⽅的安全策略配置不⼀致\nC: ⽹络连接超时\nD: IKE协议版本不⽀持",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39523,
+            "name": "加密算法或哈希算法不匹配",
+            "isAnswer": 1
+          },
+          {
+            "id": 39524,
+            "name": "双⽅的安全策略配置不⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 39525,
+            "name": "⽹络连接超时",
+            "isAnswer": 0
+          },
+          {
+            "id": 39526,
+            "name": "IKE协议版本不⽀持",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11476,
+        "mark": "Q11476",
+        "name": "场景：在ESP报文分析中，协议分析⼯具显⽰以下⽇志：[ESP] Decryption failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤了错误的解密密钥\nB: 数据完整性校验失败\nC: ⽹络延迟导致加密过程失败\nD: 报文的加密算法不⽀持",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39527,
+            "name": "使⽤了错误的解密密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 39528,
+            "name": "数据完整性校验失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39529,
+            "name": "⽹络延迟导致加密过程失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39530,
+            "name": "报文的加密算法不⽀持",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11477,
+        "mark": "Q11477",
+        "name": "场景：IPSec通信中，协议分析⼯具发现以下警告：[ESP] Replay attack detected.问题：以下哪些配置可以缓解此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤防重放攻击功能\nB: 检查ESP序列号完整性\nC: 配置强加密算法\nD: 使⽤AH协议替代ESP协议",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39531,
+            "name": "启⽤防重放攻击功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39532,
+            "name": "检查ESP序列号完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 39533,
+            "name": "配置强加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39534,
+            "name": "使⽤AH协议替代ESP协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11478,
+        "mark": "Q11478",
+        "name": "场景：某企业在配置IPSec VPN时，发现协议分析⼯具记录以下问题：[Negotiation] Proposal mismatch during Phase 2 SA.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅安全策略中加密算法不⼀致\nB: 使⽤了不兼容的协议版本\nC: ⽹络中断导致协商失败\nD: ESP封装未正确配置",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39535,
+            "name": "双⽅安全策略中加密算法不⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 39536,
+            "name": "使⽤了不兼容的协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39537,
+            "name": "⽹络中断导致协商失败",
+            "isAnswer": 0
+          },
+          {
+            "id": 39538,
+            "name": "ESP封装未正确配置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11479,
+        "mark": "Q11479",
+        "name": "场景：IPSec通信分析中，协议⼯具记录以下⽇志：[AH] Invalid hash value detected. 问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据完整性校验失败\nB: 使⽤了不⽀持的哈希算法\nC: ⽹络丢包导致验证错误\nD: 密钥配置错误",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39539,
+            "name": "数据完整性校验失败",
+            "isAnswer": 1
+          },
+          {
+            "id": 39540,
+            "name": "使⽤了不⽀持的哈希算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39541,
+            "name": "⽹络丢包导致验证错误",
+            "isAnswer": 0
+          },
+          {
+            "id": 39542,
+            "name": "密钥配置错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11480,
+        "mark": "Q11480",
+        "name": "场景：TLS通信中，协议分析⼯具显⽰以下错误：[Handshake] Unsupported cipher suite.问题：以下哪些原因可能导致此问题？ ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅设备不⽀持相同的加密套件\nB: 证书链不完整\nC: 数据加密强度过⾼\nD: 使⽤了不兼容的TLS版本",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39543,
+            "name": "双⽅设备不⽀持相同的加密套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 39544,
+            "name": "证书链不完整",
+            "isAnswer": 0
+          },
+          {
+            "id": 39545,
+            "name": "数据加密强度过⾼",
+            "isAnswer": 0
+          },
+          {
+            "id": 39546,
+            "name": "使⽤了不兼容的TLS版本",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11481,
+        "mark": "Q11481",
+        "name": "场景：TLS协议握⼿过程中，协议分析⼯具记录以下信息：[Certificate] CA not trusted by client.问题：以下哪些措施可以解决此问题？ ",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤由可信证书颁发机构签发的证书\nB: 配置客户端的受信任证书列表\nC: 启⽤TLS会话恢复功能\nD: 检查服务器证书链配置",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39547,
+            "name": "使⽤由可信证书颁发机构签发的证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 39548,
+            "name": "配置客户端的受信任证书列表",
+            "isAnswer": 1
+          },
+          {
+            "id": 39549,
+            "name": "启⽤TLS会话恢复功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 39550,
+            "name": "检查服务器证书链配置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11482,
+        "mark": "Q11482",
+        "name": "场景：TLS通信中，协议分析⼯具显⽰以下警告：[Session] Forward secrecy not enabled.问题：以下哪些措施可以提升安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 启⽤ECDHE密钥交换算法\nB: 配置TLS 1.2或更⾼版本\nC: 禁⽤不⽀持前向安全的加密算法\nD: 增强证书的信任级别",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39551,
+            "name": "启⽤ECDHE密钥交换算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39552,
+            "name": "配置TLS 1.2或更⾼版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 39553,
+            "name": "禁⽤不⽀持前向安全的加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39554,
+            "name": "增强证书的信任级别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11483,
+        "mark": "Q11483",
+        "name": "场景：TLS通信握⼿阶段，协议分析⼯具显⽰以下⽇志：[Alert] Certificate expired.问题：以下哪种原因最可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 客户端证书超出有效期\nB: 服务器证书超出有效期\nC: 双⽅使⽤了不兼容的加密套件\nD: TLS会话超时",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39555,
+            "name": "客户端证书超出有效期",
+            "isAnswer": 0
+          },
+          {
+            "id": 39556,
+            "name": "服务器证书超出有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 39557,
+            "name": "双⽅使⽤了不兼容的加密套件",
+            "isAnswer": 0
+          },
+          {
+            "id": 39558,
+            "name": "TLS会话超时",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11484,
+        "mark": "Q11484",
+        "name": "场景：TLS通信中，协议分析⼯具发现以下问题：[Handshake] Weak cipher suite detected.问题：以下哪些算法可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RC4\nB: AES-256\nC: MD5\nD: SHA-256",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39559,
+            "name": "RC4",
+            "isAnswer": 1
+          },
+          {
+            "id": 39560,
+            "name": "AES-256",
+            "isAnswer": 0
+          },
+          {
+            "id": 39561,
+            "name": "MD5",
+            "isAnswer": 1
+          },
+          {
+            "id": 39562,
+            "name": "SHA-256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11485,
+        "mark": "Q11485",
+        "name": "场景：TLS握⼿过程中，协议分析⼯具显⽰以下错误：[Handshake] Key exchange negotiation failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤了不⽀持的密钥交换算法\nB: 加密套件中的散列算法不兼容\nC: 证书的私钥⽆效\nD: 会话密钥⽣成失败",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39563,
+            "name": "使⽤了不⽀持的密钥交换算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39564,
+            "name": "加密套件中的散列算法不兼容",
+            "isAnswer": 1
+          },
+          {
+            "id": 39565,
+            "name": "证书的私钥⽆效",
+            "isAnswer": 0
+          },
+          {
+            "id": 39566,
+            "name": "会话密钥⽣成失败",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11486,
+        "mark": "Q11486",
+        "name": "场景：TLS通信中，协议分析⼯具记录以下信息： [Session] Cipher suite negotiation succeeded but weak algorithm detected. 问题：以下哪些措施可以提升安全性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 禁⽤弱加密套件\nB: 配置更⾼强度的加密算法\nC: 启⽤证书吊销检查\nD: 配置⽀持前向安全的密钥交换",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39567,
+            "name": "禁⽤弱加密套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 39568,
+            "name": "配置更⾼强度的加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 39569,
+            "name": "启⽤证书吊销检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 39570,
+            "name": "配置⽀持前向安全的密钥交换",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11487,
+        "mark": "Q11487",
+        "name": "场景：TLS会话过程中，协议分析⼯具发现以下⽇志：[Certificate] Self-signed certificate used.问题：以下哪些⻛险需要关注？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 缺乏可信的第三⽅认证\nB: 会话可能受到中间⼈攻击\nC: 服务器可能未正确配置TLS版本\nD: 会话密钥可能被破解",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39571,
+            "name": "缺乏可信的第三⽅认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 39572,
+            "name": "会话可能受到中间⼈攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 39573,
+            "name": "服务器可能未正确配置TLS版本",
+            "isAnswer": 0
+          },
+          {
+            "id": 39574,
+            "name": "会话密钥可能被破解",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11488,
+        "mark": "Q11488",
+        "name": "场景：TLS通信的证书验证过程中，协议分析⼯具记录以下信息：[Certificate] Revoked certificate detected.问题：以下哪些措施可以解决此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 更新被吊销的证书\nB: 检查证书撤销列表（CRL）或OCSP状态\nC: 更换证书颁发机构（CA）\nD: 启⽤证书透明性检查",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39575,
+            "name": "更新被吊销的证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 39576,
+            "name": "检查证书撤销列表（CRL）或OCSP状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 39577,
+            "name": "更换证书颁发机构（CA）",
+            "isAnswer": 0
+          },
+          {
+            "id": 39578,
+            "name": "启⽤证书透明性检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11489,
+        "mark": "Q11489",
+        "name": "场景：TLS协议握⼿中，协议分析⼯具记录以下警告：[Alert] Insecure TLS version detected. **问题**：以下哪些TLS版本可能触发此警告？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: TLS 1.0\nB: TLS 1.1\nC: TLS 1.2\nD: TLS 1.3",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39579,
+            "name": "TLS 1.0",
+            "isAnswer": 1
+          },
+          {
+            "id": 39580,
+            "name": "TLS 1.1",
+            "isAnswer": 1
+          },
+          {
+            "id": 39581,
+            "name": "TLS 1.2",
+            "isAnswer": 0
+          },
+          {
+            "id": 39582,
+            "name": "TLS 1.3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 11490,
+        "mark": "Q11490",
+        "name": "场景：在协议分析中，⼯具记录以下错误：[Negotiation] No common proposal found.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 双⽅加密算法配置不⼀致\nB: ⽹络连接中断\nC: 密钥⻓度不符合协议要求\nD: 使⽤了不⽀持的协议版本",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39583,
+            "name": "双⽅加密算法配置不⼀致",
+            "isAnswer": 1
+          },
+          {
+            "id": 39584,
+            "name": "⽹络连接中断",
+            "isAnswer": 0
+          },
+          {
+            "id": 39585,
+            "name": "密钥⻓度不符合协议要求",
+            "isAnswer": 0
+          },
+          {
+            "id": 39586,
+            "name": "使⽤了不⽀持的协议版本",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11491,
+        "mark": "Q11491",
+        "name": "场景：协议分析⼯具记录了以下警告：[Connection] Man-in-the-middle attack detected.问题：以下哪些措施可以缓解此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使⽤可信的证书签发机构（CA）\nB: 启⽤证书验证功能\nC: 配置IP⽩名单限制访问\nD: 使⽤基于公钥的认证机制",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39587,
+            "name": "使⽤可信的证书签发机构（CA）",
+            "isAnswer": 1
+          },
+          {
+            "id": 39588,
+            "name": "启⽤证书验证功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 39589,
+            "name": "配置IP⽩名单限制访问",
+            "isAnswer": 0
+          },
+          {
+            "id": 39590,
+            "name": "使⽤基于公钥的认证机制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 11492,
+        "mark": "Q11492",
+        "name": "场景：在协议分析中，⼯具发现以下错误：[Authentication] Public key verification failed.问题：以下哪些原因可能导致此问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 公钥未正确上传到服务器\nB: 使⽤了不匹配的密钥对\nC: ⽹络通信中断\nD: 证书链验证失败",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 39591,
+            "name": "公钥未正确上传到服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 39592,
+            "name": "使⽤了不匹配的密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 39593,
+            "name": "⽹络通信中断",
+            "isAnswer": 0
+          },
+          {
+            "id": 39594,
+            "name": "证书链验证失败",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

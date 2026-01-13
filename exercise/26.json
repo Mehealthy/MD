@@ -1,0 +1,6829 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 5003,
+        "mark": "Q05003",
+        "name": "以下代码的输出是什么？```cint x = 10;int y = (x > 5) ? x : 5;printf(\"%d\", y);```",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：条件为真，`y`取`x`的值`10`。",
+        "options": "A: 5\nB: 10\nC: 0\nD: 编译错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17065,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 17066,
+            "name": "10",
+            "isAnswer": 1
+          },
+          {
+            "id": 17067,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 17068,
+            "name": "编译错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5004,
+        "mark": "Q05004",
+        "name": "以下代码的作用是什么？```cint x = 1;while (x < 3) {    printf(\"%d \", x);    x++;}```",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：`x`从`1`增至`2`，循环输出`1 2`。",
+        "options": "A: 输出1 2\nB: 输出1 2 3\nC: 输出1\nD: 输出3",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17069,
+            "name": "输出1 2",
+            "isAnswer": 1
+          },
+          {
+            "id": 17070,
+            "name": "输出1 2 3",
+            "isAnswer": 0
+          },
+          {
+            "id": 17071,
+            "name": "输出1",
+            "isAnswer": 0
+          },
+          {
+            "id": 17072,
+            "name": "输出3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5005,
+        "mark": "Q05005",
+        "name": "以下代码的输出是什么？```cint x = 5;for (int i = 0; i < 3; i++) {    x++;}printf(\"%d\", x);```",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：循环3次，`x`增至`8`。",
+        "options": "A: 5\nB: 6\nC: 7\nD: 8",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17073,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 17074,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 17075,
+            "name": "7",
+            "isAnswer": 0
+          },
+          {
+            "id": 17076,
+            "name": "8",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5006,
+        "mark": "Q05006",
+        "name": "函数指针的正确声明方式是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：`int (*func_ptr)(int, int);`正确声明了函数指针。",
+        "options": "A: int *func_ptr(int, int);\nB: int (*func_ptr)(int, int);\nC: int func_ptr(int, int);\nD: *int func_ptr(int, int);",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17077,
+            "name": "int *func_ptr(int, int);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17078,
+            "name": "int (*func_ptr)(int, int);",
+            "isAnswer": 1
+          },
+          {
+            "id": 17079,
+            "name": "int func_ptr(int, int);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17080,
+            "name": "*int func_ptr(int, int);",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5007,
+        "mark": "Q05007",
+        "name": "假设函数int add(int a, int b)已定义，以下哪种方式将add赋值给函数指针func_ptr是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：`add`和`&add`都表示函数地址，赋值均正确。",
+        "options": "A: func_ptr = add;\nB: func_ptr = &add;\nC: *func_ptr = add;\nD: A和B均可",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17081,
+            "name": "func_ptr = add;",
+            "isAnswer": 0
+          },
+          {
+            "id": 17082,
+            "name": "func_ptr = &add;",
+            "isAnswer": 0
+          },
+          {
+            "id": 17083,
+            "name": "*func_ptr = add;",
+            "isAnswer": 0
+          },
+          {
+            "id": 17084,
+            "name": "A和B均可",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5008,
+        "mark": "Q05008",
+        "name": "以下哪种方式可以通过函数指针func_ptr调用函数？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：两种调用方式均可。",
+        "options": "A: (*func_ptr)(5, 3);\nB: func_ptr(5, 3);\nC: func_ptr(*5, 3);\nD: A和B均可",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17085,
+            "name": "(*func_ptr)(5, 3);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17086,
+            "name": "func_ptr(5, 3);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17087,
+            "name": "func_ptr(*5, 3);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17088,
+            "name": "A和B均可",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5009,
+        "mark": "Q05009",
+        "name": "以下代码的输出是什么？```cint add(int a, int b) { return a + b; }int multiply(int a, int b) { return a * b; }int main() {    int (*operation)(int, int);    operation = add;    printf(\"%d \", operation(3, 4));  // 输出：?    operation = multiply;    printf(\"%d\", operation(3, 4));   // 输出：?    return 0;}```",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：`operation`指向`add`时输出`7`，指向`multiply`时输出`12`。",
+        "options": "A: 3 3\nB: 7 12\nC: 7 7\nD: 12 7",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17089,
+            "name": "3 3",
+            "isAnswer": 0
+          },
+          {
+            "id": 17090,
+            "name": "7 12",
+            "isAnswer": 1
+          },
+          {
+            "id": 17091,
+            "name": "7 7",
+            "isAnswer": 0
+          },
+          {
+            "id": 17092,
+            "name": "12 7",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5010,
+        "mark": "Q05010",
+        "name": "关于函数指针数组，以下哪个声明是正确的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "解析：`int (*operations[3])(int, int);`声明了函数指针数组。",
+        "options": "A: int (*operations[3])(int, int);\nB: int *operations[3](int, int);\nC: int *(operations[3])(int, int);\nD: int operations[3](int, int);",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17093,
+            "name": "int (*operations[3])(int, int);",
+            "isAnswer": 1
+          },
+          {
+            "id": 17094,
+            "name": "int *operations[3](int, int);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17095,
+            "name": "int *(operations[3])(int, int);",
+            "isAnswer": 0
+          },
+          {
+            "id": 17096,
+            "name": "int operations[3](int, int);",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5011,
+        "mark": "Q05011",
+        "name": "密码学的主要作用是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 提高计算机速度\nB: 确保信息安全\nC: 存储数据\nD: 提高网络传输速度",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17097,
+            "name": "提高计算机速度",
+            "isAnswer": 0
+          },
+          {
+            "id": 17098,
+            "name": "确保信息安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 17099,
+            "name": "存储数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 17100,
+            "name": "提高网络传输速度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5012,
+        "mark": "Q05012",
+        "name": "以下哪项是对称密码算法？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA\nB: AES\nC: ECC\nD: ElGamal",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17101,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 17102,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 17103,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17104,
+            "name": "ElGamal",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5013,
+        "mark": "Q05013",
+        "name": "混合密码系统的主要优点是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密速度快\nB: 兼顾安全性和效率\nC: 密钥分发简便\nD: 只使用对称加密",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17105,
+            "name": "加密速度快",
+            "isAnswer": 0
+          },
+          {
+            "id": 17106,
+            "name": "兼顾安全性和效率",
+            "isAnswer": 1
+          },
+          {
+            "id": 17107,
+            "name": "密钥分发简便",
+            "isAnswer": 0
+          },
+          {
+            "id": 17108,
+            "name": "只使用对称加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5014,
+        "mark": "Q05014",
+        "name": "以下哪种技术用于保证消息的不可否认性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 消息鉴别码\nB: 数字签名\nC: 单向散列函数\nD: 随机数生成",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17109,
+            "name": "消息鉴别码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17110,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 17111,
+            "name": "单向散列函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 17112,
+            "name": "随机数生成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5015,
+        "mark": "Q05015",
+        "name": "随机数生成器的作用是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 增加数据长度\nB: 生成公钥\nC: 随机加密数据\nD: 用于密钥生成",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17113,
+            "name": "增加数据长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 17114,
+            "name": "生成公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17115,
+            "name": "随机加密数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 17116,
+            "name": "用于密钥生成",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5016,
+        "mark": "Q05016",
+        "name": "以下哪些算法属于对称加密算法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: AES\nB: DES\nC: RSA\nD: ECC",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17117,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 17118,
+            "name": "DES",
+            "isAnswer": 1
+          },
+          {
+            "id": 17119,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 17120,
+            "name": "ECC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5017,
+        "mark": "Q05017",
+        "name": "密码工具箱中的工具包括：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称密码\nB: 非对称密码\nC: 数字证书\nD: 消息鉴别码",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17121,
+            "name": "对称密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 17122,
+            "name": "非对称密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 17123,
+            "name": "数字证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 17124,
+            "name": "消息鉴别码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5018,
+        "mark": "Q05018",
+        "name": "混合加密系统的优点是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 高效的数据加密\nB: 安全的密钥传输\nC: 减少对称密钥的分发风险\nD: 简化密钥管理",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17125,
+            "name": "高效的数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 17126,
+            "name": "安全的密钥传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 17127,
+            "name": "减少对称密钥的分发风险",
+            "isAnswer": 1
+          },
+          {
+            "id": 17128,
+            "name": "简化密钥管理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5019,
+        "mark": "Q05019",
+        "name": "下列密码学概念中，主要与身份鉴别相关的有：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 哈希函数\nB: 密钥交换\nC: 数字签名\nD: 带密钥的消息鉴别码",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17129,
+            "name": "哈希函数\n",
+            "isAnswer": 0
+          },
+          {
+            "id": 17130,
+            "name": "密钥交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 17131,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 17132,
+            "name": "带密钥的消息鉴别码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5035,
+        "mark": "Q05035",
+        "name": "DES的分组长度是多少？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "      ",
+        "options": "A: 64 比特\nB: 128 比特\nC: 32 比特\nD: 256 比特",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17193,
+            "name": "64 比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 17194,
+            "name": "128 比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 17195,
+            "name": "32 比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 17196,
+            "name": "256 比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5036,
+        "mark": "Q05036",
+        "name": "AES算法属于以下哪种加密结构？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "      ",
+        "options": "A: Feistel 结构\nB: 非线性结构\nC: 线性结构\nD: SP 结构",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17197,
+            "name": "Feistel 结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17198,
+            "name": "非线性结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17199,
+            "name": "线性结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17200,
+            "name": "SP 结构",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5037,
+        "mark": "Q05037",
+        "name": "以下哪种密码算法属于Feistel结构？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "      ",
+        "options": "A: ECC\nB: AES\nC: SM4\nD: RSA",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17201,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17202,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 17203,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 17204,
+            "name": "RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5038,
+        "mark": "Q05038",
+        "name": "针对填充的错误处理会导致哪种攻击？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "         ",
+        "options": "A: 已知明文攻击\nB: 差分分析\nC: 填充Oracle攻击\nD: 中间人攻击",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17205,
+            "name": "已知明文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 17206,
+            "name": "差分分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 17207,
+            "name": "填充Oracle攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17208,
+            "name": "中间人攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5039,
+        "mark": "Q05039",
+        "name": "CBC 模式中，初始向量（IV）的作用是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "         ",
+        "options": "A: 加速加密过程\nB: 防止相同明文加密后产生相同密文\nC:  检查密文完整性\nD: 增加密文长度",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17209,
+            "name": "加速加密过程",
+            "isAnswer": 0
+          },
+          {
+            "id": 17210,
+            "name": "防止相同明文加密后产生相同密文",
+            "isAnswer": 1
+          },
+          {
+            "id": 17211,
+            "name": " 检查密文完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17212,
+            "name": "增加密文长度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5040,
+        "mark": "Q05040",
+        "name": "在 AES 算法中，128 位密钥长度需迭代多少轮？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "         ",
+        "options": "A: 10 轮\nB: 12 轮\nC:  14 轮\nD: 16 轮",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17213,
+            "name": "10 轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 17214,
+            "name": "12 轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 17215,
+            "name": " 14 轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 17216,
+            "name": "16 轮",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5041,
+        "mark": "Q05041",
+        "name": "对称加密算法的特征是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "         ",
+        "options": "A: 采用不同的加密和解密密钥\nB: 加密速度较慢\nC: 需要大量的计算资源\nD: 加密和解密密钥相同",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17217,
+            "name": "采用不同的加密和解密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17218,
+            "name": "加密速度较慢",
+            "isAnswer": 0
+          },
+          {
+            "id": 17219,
+            "name": "需要大量的计算资源",
+            "isAnswer": 0
+          },
+          {
+            "id": 17220,
+            "name": "加密和解密密钥相同",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5042,
+        "mark": "Q05042",
+        "name": "对称加密的优点是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "         ",
+        "options": "A: 加密速度快\nB: 安全性低\nC: 密钥分发方便\nD: 依赖于密钥",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17221,
+            "name": "加密速度快",
+            "isAnswer": 1
+          },
+          {
+            "id": 17222,
+            "name": "安全性低",
+            "isAnswer": 0
+          },
+          {
+            "id": 17223,
+            "name": "密钥分发方便",
+            "isAnswer": 0
+          },
+          {
+            "id": 17224,
+            "name": "依赖于密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5043,
+        "mark": "Q05043",
+        "name": "下列密码攻击方式中，主要针对对称加密算法的有：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "         ",
+        "options": "A: 差分分析\nB: 线性分析\nC: 中间人攻击\nD: 穷举攻击",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17225,
+            "name": "差分分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 17226,
+            "name": "线性分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 17227,
+            "name": "中间人攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 17228,
+            "name": "穷举攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5044,
+        "mark": "Q05044",
+        "name": "下列哪些是AES算法的关键运算步骤？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "         ",
+        "options": "A: S盒\nB: 轮密钥加\nC:  行移位\nD: 列混淆",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17229,
+            "name": "S盒",
+            "isAnswer": 1
+          },
+          {
+            "id": 17230,
+            "name": "轮密钥加",
+            "isAnswer": 1
+          },
+          {
+            "id": 17231,
+            "name": " 行移位",
+            "isAnswer": 1
+          },
+          {
+            "id": 17232,
+            "name": "列混淆",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5045,
+        "mark": "Q05045",
+        "name": "下列哪些是Feistel-SP结构的特点？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "         ",
+        "options": "A: 算法整体结构符合SP结构\nB: 算法整体结构符合Feistel结构\nC: F函数符合SP结构\nD: F函数符合Feistel结构",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17233,
+            "name": "算法整体结构符合SP结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17234,
+            "name": "算法整体结构符合Feistel结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 17235,
+            "name": "F函数符合SP结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 17236,
+            "name": "F函数符合Feistel结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5046,
+        "mark": "Q05046",
+        "name": "密钥的主要作用是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥在密码体系中是保护数据机密性、完整性和真实性的核心要素。密码算法的安全性通常依赖于密钥的保密性，而不是算法本身的保密性，因此密钥是整个密码体系的核心安全根基。",
+        "options": "A: 替代密码算法\nB: 提供随机数生成功能\nC: 确保密码体系的安全性\nD: 提高密码算法效率",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17237,
+            "name": "替代密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 17238,
+            "name": "提供随机数生成功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 17239,
+            "name": "确保密码体系的安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17240,
+            "name": "提高密码算法效率",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5047,
+        "mark": "Q05047",
+        "name": "主密钥的主要功能是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主密钥的主要功能是生成会话密钥，不直接用于加密数据。",
+        "options": "A: 加密所有数据\nB: 用于会话密钥生成\nC: 替代公钥加密\nD: 确保数据完整性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17241,
+            "name": "加密所有数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 17242,
+            "name": "用于会话密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 17243,
+            "name": "替代公钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17244,
+            "name": "确保数据完整性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5048,
+        "mark": "Q05048",
+        "name": "会话密钥的特点是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "会话密钥是一种临时密钥，每次通信都独立生成，确保安全性。",
+        "options": "A: 长期使用\nB: 长期存储\nC: 每次通信独立生成\nD: 通过非对称加密生成",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17245,
+            "name": "长期使用",
+            "isAnswer": 0
+          },
+          {
+            "id": 17246,
+            "name": "长期存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 17247,
+            "name": "每次通信独立生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 17248,
+            "name": "通过非对称加密生成",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5049,
+        "mark": "Q05049",
+        "name": "密钥管理的安全目标不包括？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥管理的目标是保护密钥的安全有效使用，与加密算法速度无关。",
+        "options": "A: 确保密钥随机性\nB: 确保密钥在使用过程中不被窃取\nC: 提高加密算法速度\nD: 确保密钥在整个生命周期的安全",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17249,
+            "name": "确保密钥随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17250,
+            "name": "确保密钥在使用过程中不被窃取",
+            "isAnswer": 0
+          },
+          {
+            "id": 17251,
+            "name": "提高加密算法速度",
+            "isAnswer": 1
+          },
+          {
+            "id": 17252,
+            "name": "确保密钥在整个生命周期的安全",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5050,
+        "mark": "Q05050",
+        "name": "在 Diffie-Hellman 协议中，以下哪种攻击方式是其主要威胁？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "Diffie-Hellman 的主要弱点是可能被中间人攻击，如果身份验证不足，攻击者可以冒充通信双方。",
+        "options": "A: 重放攻击\nB: 中间人攻击\nC: 数据完整性攻击\nD: 随机数预测",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17253,
+            "name": "重放攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 17254,
+            "name": "中间人攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17255,
+            "name": "数据完整性攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 17256,
+            "name": "随机数预测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5051,
+        "mark": "Q05051",
+        "name": "密钥分发过程中，安全性和便捷性综合效果最佳的方法是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对称加密和公钥密码方式都可以确保密钥分发的安全性，但公钥密码不需要双方预共享密钥，相对而言更便捷。",
+        "options": "A: 通过电子邮件发送\nB: 使用对称加密保护密钥\nC: 借助公钥密码学分发密钥\nD: 在文档中明文存储密钥",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17257,
+            "name": "通过电子邮件发送",
+            "isAnswer": 0
+          },
+          {
+            "id": 17258,
+            "name": "使用对称加密保护密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17259,
+            "name": "借助公钥密码学分发密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17260,
+            "name": "在文档中明文存储密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5052,
+        "mark": "Q05052",
+        "name": "真随机数发生器的随机性来源是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "真随机数发生器利用自然界的随机物理现象，如热噪声等。",
+        "options": "A: 数学公式\nB: 物理现象\nC: 用户输入\nD: 哈希算法",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17261,
+            "name": "数学公式",
+            "isAnswer": 0
+          },
+          {
+            "id": 17262,
+            "name": "物理现象",
+            "isAnswer": 1
+          },
+          {
+            "id": 17263,
+            "name": "用户输入",
+            "isAnswer": 0
+          },
+          {
+            "id": 17264,
+            "name": "哈希算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5053,
+        "mark": "Q05053",
+        "name": "伪随机数发生器的核心是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "伪随机数发生器通过确定性算法生成伪随机序列。",
+        "options": "A: 高速计算\nB: 随机输入\nC: 用户种子\nD: 确定性算法",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17265,
+            "name": "高速计算",
+            "isAnswer": 0
+          },
+          {
+            "id": 17266,
+            "name": "随机输入",
+            "isAnswer": 0
+          },
+          {
+            "id": 17267,
+            "name": "用户种子",
+            "isAnswer": 0
+          },
+          {
+            "id": 17268,
+            "name": "确定性算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5054,
+        "mark": "Q05054",
+        "name": "伪随机数发生器的常见攻击方式不包括？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "伪随机数攻击方式主要集中在种子泄露和状态推测。",
+        "options": "A: 模式识别\nB: 种子预测\nC: 状态重建\nD: 时间侧信道攻击",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17269,
+            "name": "模式识别",
+            "isAnswer": 1
+          },
+          {
+            "id": 17270,
+            "name": "种子预测",
+            "isAnswer": 0
+          },
+          {
+            "id": 17271,
+            "name": "状态重建",
+            "isAnswer": 0
+          },
+          {
+            "id": 17272,
+            "name": "时间侧信道攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5055,
+        "mark": "Q05055",
+        "name": "以下哪项用于检测随机数的质量？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "熵测试是衡量随机数质量的重要方法。",
+        "options": "A: 熵测试\nB: CRC 校验\nC: 数据压缩率\nD: 循环检测",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17273,
+            "name": "熵测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 17274,
+            "name": "CRC 校验",
+            "isAnswer": 0
+          },
+          {
+            "id": 17275,
+            "name": "数据压缩率",
+            "isAnswer": 0
+          },
+          {
+            "id": 17276,
+            "name": "循环检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5056,
+        "mark": "Q05056",
+        "name": "随机数的不可预测性在密码学中常用于以下哪项操作？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "随机数的不可预测性在密码学中是生成高强度密钥的基础，同时在身份认证过程中也常用于生成挑战值（Challenge）以抵抗重放攻击，确保认证过程的安全性。",
+        "options": "A: 消息完整性验证\nB: 数据存储优化\nC: 提高算法效率\nD: 密钥生成和身份认证",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17277,
+            "name": "消息完整性验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 17278,
+            "name": "数据存储优化",
+            "isAnswer": 0
+          },
+          {
+            "id": 17279,
+            "name": "提高算法效率",
+            "isAnswer": 0
+          },
+          {
+            "id": 17280,
+            "name": "密钥生成和身份认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5057,
+        "mark": "Q05057",
+        "name": "消息鉴别码（MAC）的作用是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "MAC 用于验证消息的完整性和来源真实性。",
+        "options": "A: 验证数据完整性和来源真实性\nB: 提供密钥加密功能\nC: 保护消息的机密性\nD: 替代数字签名",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17281,
+            "name": "验证数据完整性和来源真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17282,
+            "name": "提供密钥加密功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 17283,
+            "name": "保护消息的机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17284,
+            "name": "替代数字签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5058,
+        "mark": "Q05058",
+        "name": "数字签名的主要功能是什么？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字签名可以实现不可否认性和完整性保护。",
+        "options": "A: 提供机密性\nB: 提供不可否认性\nC: 替代对称加密\nD: 验证随机数",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17285,
+            "name": "提供机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17286,
+            "name": "提供不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17287,
+            "name": "替代对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17288,
+            "name": "验证随机数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5059,
+        "mark": "Q05059",
+        "name": "IPSec 的核心协议不包括？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec 的核心协议包括 AH、ESP 和 IKE",
+        "options": "A: AH\nB: ESP\nC: IKE\nD: TLS",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17289,
+            "name": "AH",
+            "isAnswer": 0
+          },
+          {
+            "id": 17290,
+            "name": "ESP",
+            "isAnswer": 0
+          },
+          {
+            "id": 17291,
+            "name": "IKE",
+            "isAnswer": 0
+          },
+          {
+            "id": 17292,
+            "name": "TLS",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5060,
+        "mark": "Q05060",
+        "name": "IKE 阶段 1 的主要任务是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IKE 阶段 1 的任务是建立一个安全关联（IKE SA）",
+        "options": "A: 数据加密\nB: 生成会话密钥\nC: 建立IKE安全关联（SA）\nD: 验证数据完整性",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17293,
+            "name": "数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17294,
+            "name": "生成会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17295,
+            "name": "建立IKE安全关联（SA）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17296,
+            "name": "验证数据完整性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5061,
+        "mark": "Q05061",
+        "name": "SSL协议位于TCP/IP体系的哪一层之上？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSL协议位于传输层的TCP协议之上",
+        "options": "A: 网络层\nB: 传输层\nC: 应用层\nD: 数据链路层",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17297,
+            "name": "网络层",
+            "isAnswer": 0
+          },
+          {
+            "id": 17298,
+            "name": "传输层",
+            "isAnswer": 1
+          },
+          {
+            "id": 17299,
+            "name": "应用层",
+            "isAnswer": 0
+          },
+          {
+            "id": 17300,
+            "name": "数据链路层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5062,
+        "mark": "Q05062",
+        "name": "IPSec协议位于TCP/IP体系的哪一层之上？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec协议位于网络层的IPv4或IPv6协议之上",
+        "options": "A: 网络层\nB: 传输层\nC: 应用层\nD: 数据链路层",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17301,
+            "name": "网络层",
+            "isAnswer": 1
+          },
+          {
+            "id": 17302,
+            "name": "传输层",
+            "isAnswer": 0
+          },
+          {
+            "id": 17303,
+            "name": "应用层",
+            "isAnswer": 0
+          },
+          {
+            "id": 17304,
+            "name": "数据链路层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5063,
+        "mark": "Q05063",
+        "name": "TLS 1.3 与 TLS 1.2 的主要区别是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "TLS 1.3 只支持前向安全的密钥交换方法（如 ECDHE），提升协议安全性",
+        "options": "A: 不再使用对称加密\nB: 消除非对称加密\nC: 消除非前向安全的密钥交换方\nD: 消除身份认证功能",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17305,
+            "name": "不再使用对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17306,
+            "name": "消除非对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17307,
+            "name": "消除非前向安全的密钥交换方",
+            "isAnswer": 1
+          },
+          {
+            "id": 17308,
+            "name": "消除身份认证功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5064,
+        "mark": "Q05064",
+        "name": "IPSec中的密钥分发，阐述正确的是？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSec的密钥分发可以采用管理员手动密钥管理，或者依赖于IKE协议的自动密钥管理实现。IKE协议共有2个阶段，阶段1可以采用主模式或野蛮模式，阶段2可以采用快速模式。",
+        "options": "A: 只能使用IKE协议分发\nB: IKE协议共有3个阶段\nC: IKE的阶段1中可以采用快速模式\nD: 管理员可以手动配置",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17309,
+            "name": "只能使用IKE协议分发",
+            "isAnswer": 0
+          },
+          {
+            "id": 17310,
+            "name": "IKE协议共有3个阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 17311,
+            "name": "IKE的阶段1中可以采用快速模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 17312,
+            "name": "管理员可以手动配置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5065,
+        "mark": "Q05065",
+        "name": "SSL 的握手阶段主要完成以下哪项任务？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSL 握手阶段主要用于协商会话密钥和加密参数，以保护后续的数据传输。",
+        "options": "A: 数据加密\nB: 用户认证\nC: 协商会话密钥\nD: 数据完整性验证",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17313,
+            "name": "数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17314,
+            "name": "用户认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 17315,
+            "name": "协商会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17316,
+            "name": "数据完整性验证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5066,
+        "mark": "Q05066",
+        "name": "密钥生命周期的阶段包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密钥生命周期的主要阶段包括生成、分发、使用、归档和销毁，密钥加密是密钥保护的一种技术，而不是生命周期阶段。",
+        "options": "A: 密钥生成\nB: 密钥分发\nC: 密钥归档\nD: 密钥加密",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17317,
+            "name": "密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 17318,
+            "name": "密钥分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 17319,
+            "name": "密钥归档",
+            "isAnswer": 1
+          },
+          {
+            "id": 17320,
+            "name": "密钥加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5067,
+        "mark": "Q05067",
+        "name": "门限密码的主要优势是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "门限密码允许通过部分参与者恢复密钥，避免单点故障问题。",
+        "options": "A: 避免单点故障\nB: 增强加密算法的效率\nC: 允许部分参与者恢复密钥\nD: 减少密钥使用的复杂性",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17321,
+            "name": "避免单点故障",
+            "isAnswer": 1
+          },
+          {
+            "id": 17322,
+            "name": "增强加密算法的效率",
+            "isAnswer": 0
+          },
+          {
+            "id": 17323,
+            "name": "允许部分参与者恢复密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17324,
+            "name": "减少密钥使用的复杂性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5068,
+        "mark": "Q05068",
+        "name": "密钥的安全管理中，备份密钥的常用方式是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "门限密码技术通过分片管理密钥，在需要时可由多个持有者协作恢复，少数密钥分片无法恢复出密钥",
+        "options": "A: 保存明文密钥文件\nB: 密钥分片后存储于同一设备\nC: 密钥加密保存\nD: 使用门限密码技术",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17325,
+            "name": "保存明文密钥文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 17326,
+            "name": "密钥分片后存储于同一设备",
+            "isAnswer": 0
+          },
+          {
+            "id": 17327,
+            "name": "密钥加密保存",
+            "isAnswer": 1
+          },
+          {
+            "id": 17328,
+            "name": "使用门限密码技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5069,
+        "mark": "Q05069",
+        "name": "下列关于通信中的会话密钥的说法正确的是？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "会话密钥是对称密钥，通常用于一次性通信，加密过程结束后被销毁。会话密钥的生成可以通过随机数生成，不一定依赖非对称密钥。",
+        "options": "A: 会话密钥是对称密钥\nB: 会话密钥在通信结束后被销毁\nC: 会话密钥仅由非对称密钥生成\nD: 会话密钥用于一次性通信",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17329,
+            "name": "会话密钥是对称密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17330,
+            "name": "会话密钥在通信结束后被销毁",
+            "isAnswer": 1
+          },
+          {
+            "id": 17331,
+            "name": "会话密钥仅由非对称密钥生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 17332,
+            "name": "会话密钥用于一次性通信",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5070,
+        "mark": "Q05070",
+        "name": "身份认证协议中，常用的挑战-响应机制依赖以下哪些要素？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "挑战-响应机制通过随机数生成挑战，结合对称密钥或公钥密码学进行响应验证，实现身份认证。杂凑函数不属于身份认证的关键要素",
+        "options": "A: 杂凑函数\nB: 随机数\nC: 对称密钥\nD: 公钥密码",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17333,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 17334,
+            "name": "随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 17335,
+            "name": "对称密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17336,
+            "name": "公钥密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5071,
+        "mark": "Q05071",
+        "name": "在 Diffie-Hellman 密钥交换协议中，可以增强安全性的措施包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "增强 Diffie-Hellman 安全性的关键包括更大的素数、ECDH 和身份验证，增加共享密钥长度并不能提升协议的安全性。",
+        "options": "A: 使用更大的素数\nB: 使用椭圆曲线 Diffie-Hellman（ECDH）\nC: 验证通信双方身份\nD: 增加共享密钥长度",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17337,
+            "name": "使用更大的素数",
+            "isAnswer": 1
+          },
+          {
+            "id": 17338,
+            "name": "使用椭圆曲线 Diffie-Hellman（ECDH）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17339,
+            "name": "验证通信双方身份",
+            "isAnswer": 1
+          },
+          {
+            "id": 17340,
+            "name": "增加共享密钥长度",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5072,
+        "mark": "Q05072",
+        "name": "以下哪些是伪随机数生成器的常见用途？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "伪随机数生成器用于密码学中的关键操作，如密钥生成、挑战值和初始化向量的生成，与数据加密不直接相关。",
+        "options": "A: 生成会话密钥\nB: 数据加密\nC: 提供挑战值\nD: 初始化向量（IV）的生成",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17341,
+            "name": "生成会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17342,
+            "name": "数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17343,
+            "name": "提供挑战值",
+            "isAnswer": 1
+          },
+          {
+            "id": 17344,
+            "name": "初始化向量（IV）的生成",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5073,
+        "mark": "Q05073",
+        "name": "判断随机数质量的常用检测方法包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "随机数的检测主要通过熵测试、块频率测试和自相关测试来评估其随机性，完整性检测与随机性检测无关。",
+        "options": "A: 完整性测试\nB: 熵测试\nC: 块频率测试\nD: 自相关测试",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17345,
+            "name": "完整性测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 17346,
+            "name": "熵测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 17347,
+            "name": "块频率测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 17348,
+            "name": "自相关测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5074,
+        "mark": "Q05074",
+        "name": "真随机数发生器依赖于以下哪些随机性来源？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "真随机数发生器利用自然界中的随机物理现象、系统噪声和用户输入等不可预测的因素，而非数学公式。",
+        "options": "A: 物理现象\nB: 系统噪声\nC: 数学公式\nD: 用户输入",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17349,
+            "name": "物理现象",
+            "isAnswer": 1
+          },
+          {
+            "id": 17350,
+            "name": "系统噪声",
+            "isAnswer": 1
+          },
+          {
+            "id": 17351,
+            "name": "数学公式",
+            "isAnswer": 0
+          },
+          {
+            "id": 17352,
+            "name": "用户输入",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5075,
+        "mark": "Q05075",
+        "name": "以下哪些因素可能导致随机数的质量不符合密码学要求？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "随机数质量的缺陷通常源于种子固定、熵偏差和测试失败，而生成算法公开本身不会导致质量问题。",
+        "options": "A: 生成算法公开\nB: 种子来源固定\nC: 熵偏差\nD: 随机性测试失败",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17353,
+            "name": "生成算法公开",
+            "isAnswer": 0
+          },
+          {
+            "id": 17354,
+            "name": "种子来源固定",
+            "isAnswer": 1
+          },
+          {
+            "id": 17355,
+            "name": "熵偏差",
+            "isAnswer": 1
+          },
+          {
+            "id": 17356,
+            "name": "随机性测试失败",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5076,
+        "mark": "Q05076",
+        "name": "以下关于 HMAC 的说法正确的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "HMAC 使用密码杂凑算法和密钥，不直接免疫碰撞攻击，属于消息认证机制，不是对称加密算法。",
+        "options": "A: HMAC 是对称加密算法\nB: HMAC 结合了密钥和消息的杂凑值\nC: HMAC 使用密码杂凑算法实现\nD: HMAC 不受杂凑函数的碰撞攻击影响",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17357,
+            "name": "HMAC 是对称加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 17358,
+            "name": "HMAC 结合了密钥和消息的杂凑值",
+            "isAnswer": 1
+          },
+          {
+            "id": 17359,
+            "name": "HMAC 使用密码杂凑算法实现",
+            "isAnswer": 1
+          },
+          {
+            "id": 17360,
+            "name": "HMAC 不受杂凑函数的碰撞攻击影响",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5077,
+        "mark": "Q05077",
+        "name": "HMAC 的实现需要以下哪些要素？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "HMAC 是基于哈希的消息鉴别码，依赖于密钥和哈希函数的结合，初始化向量和随机数不在其实现中。",
+        "options": "A: 哈希函数\nB: 密钥\nC: 初始化向量\nD: 随机数",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17361,
+            "name": "哈希函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 17362,
+            "name": "密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17363,
+            "name": "初始化向量",
+            "isAnswer": 0
+          },
+          {
+            "id": 17364,
+            "name": "随机数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5078,
+        "mark": "Q05078",
+        "name": "IPSec 的核心协议包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec 的核心协议是 AH、ESP 和 IKE，而 TLS 属于另一种安全协议。",
+        "options": "A: AH\nB: ESP\nC: TLS\nD: IKE",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17365,
+            "name": "AH",
+            "isAnswer": 1
+          },
+          {
+            "id": 17366,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 17367,
+            "name": "TLS",
+            "isAnswer": 0
+          },
+          {
+            "id": 17368,
+            "name": "IKE",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5079,
+        "mark": "Q05079",
+        "name": "IKE 阶段 1 的目标包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IKE 阶段 1 的主要目标是建立 IKE SA，完成身份认证和加密算法协商，不直接生成数据加密密钥。",
+        "options": "A: 建立 IKE 安全关联（SA）\nB: 验证通信双方身份\nC: 生成数据加密密钥\nD: 协商 IPSec 使用的加密算法",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17369,
+            "name": "建立 IKE 安全关联（SA）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17370,
+            "name": "验证通信双方身份",
+            "isAnswer": 1
+          },
+          {
+            "id": 17371,
+            "name": "生成数据加密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17372,
+            "name": "协商 IPSec 使用的加密算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5080,
+        "mark": "Q05080",
+        "name": "IPSec 中 ESP 的功能包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ESP 提供数据加密、完整性保护和抗重放功能，但身份认证通常由 AH 或其他机制实现。",
+        "options": "A: 数据加密\nB: 数据完整性保护\nC: 防重放攻击\nD: 身份认证",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17373,
+            "name": "数据加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 17374,
+            "name": "数据完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 17375,
+            "name": "防重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17376,
+            "name": "身份认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5081,
+        "mark": "Q05081",
+        "name": "TLS 协议中的握手阶段完成以下哪些任务？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "TLS 握手阶段完成身份验证、加密算法协商和会话密钥生成，加密数据传输是握手后的任务。",
+        "options": "A: 验证服务器身份\nB: 协商加密算法\nC: 生成会话密钥\nD: 加密数据传输",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17377,
+            "name": "验证服务器身份",
+            "isAnswer": 1
+          },
+          {
+            "id": 17378,
+            "name": "协商加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 17379,
+            "name": "生成会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17380,
+            "name": "加密数据传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5082,
+        "mark": "Q05082",
+        "name": "SSL/TLS 提供的主要安全服务包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSL/TLS 提供数据机密性、完整性和身份认证功能，但数据压缩不是其核心服务。",
+        "options": "A: 数据机密性\nB: 数据完整性\nC: 数据隐藏\nD: 身份认证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17381,
+            "name": "数据机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17382,
+            "name": "数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17383,
+            "name": "数据隐藏",
+            "isAnswer": 0
+          },
+          {
+            "id": 17384,
+            "name": "身份认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5083,
+        "mark": "Q05083",
+        "name": "在 IPSec 的身份认证中，可以使用以下哪些方法？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec 的身份认证通常使用预共享密钥、数字证书和用户名口令。IPSec 本身不直接定义多因素认证，但可以通过 IKEv2 的扩展能力通过与第三方系统集成实现多因素认证，如IPSec VPN。",
+        "options": "A: 预共享密钥（PSK）\nB: 数字证书\nC: 用户名和口令\nD: 多因素认证",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17385,
+            "name": "预共享密钥（PSK）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17386,
+            "name": "数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17387,
+            "name": "用户名和口令",
+            "isAnswer": 1
+          },
+          {
+            "id": 17388,
+            "name": "多因素认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5084,
+        "mark": "Q05084",
+        "name": "以下哪些是身份认证过程中常见的安全威胁？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "身份认证过程中，中间人攻击和重放攻击是常见威胁，随机数预测会导致挑战值被破解，影响认证安全性。密钥长度不足主要影响密码运算强度，如采用RSA-1024的数字证书，进行身份认证时存在安全威胁。",
+        "options": "A: 中间人攻击\nB: 重放攻击\nC: 随机数预测\nD: 密钥长度不足",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17389,
+            "name": "中间人攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17390,
+            "name": "重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17391,
+            "name": "随机数预测",
+            "isAnswer": 1
+          },
+          {
+            "id": 17392,
+            "name": "密钥长度不足",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5085,
+        "mark": "Q05085",
+        "name": "以下哪些是密钥管理的核心目标？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密钥管理的核心目标包括确保密钥的机密性、完整性，以及在整个生命周期内的安全性，而简化密钥生命周期并非其核心目标。",
+        "options": "A: 确保密钥的机密性\nB: 确保密钥的完整性\nC: 简化密钥生命周期\nD: 确保密钥在整个生命周期的安全性",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17393,
+            "name": "确保密钥的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17394,
+            "name": "确保密钥的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17395,
+            "name": "简化密钥生命周期",
+            "isAnswer": 0
+          },
+          {
+            "id": 17396,
+            "name": "确保密钥在整个生命周期的安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5086,
+        "mark": "Q05086",
+        "name": "使用随机数生成器时，应避免以下哪些常见问题？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "随机数生成器的种子可预测、随机数重复以及熵不足都是常见问题，而杂凑算法较弱与随机数无直接关系。",
+        "options": "A: 种子可预测\nB: 杂凑算法较弱\nC: 随机数重复\nD: 熵不足",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17397,
+            "name": "种子可预测",
+            "isAnswer": 1
+          },
+          {
+            "id": 17398,
+            "name": "杂凑算法较弱",
+            "isAnswer": 0
+          },
+          {
+            "id": 17399,
+            "name": "随机数重复",
+            "isAnswer": 1
+          },
+          {
+            "id": 17400,
+            "name": "熵不足",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5087,
+        "mark": "Q05087",
+        "name": "SSL/TLS 握手中，客户端在首次消息中一定会提供以下哪些内容？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在 SSL/TLS 握手的第一条消息中，客户端会提供支持的加密算法列表和随机数。客户端证书是可选项，会话密钥在握手后期协商生成。",
+        "options": "A: 随机数\nB: 支持的加密算法列表\nC: 客户端证书\nD: 会话密钥",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17401,
+            "name": "随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 17402,
+            "name": "支持的加密算法列表",
+            "isAnswer": 1
+          },
+          {
+            "id": 17403,
+            "name": "客户端证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 17404,
+            "name": "会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5088,
+        "mark": "Q05088",
+        "name": "IPSec 协议支持以下哪些模式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec 协议包括主模式和野蛮模式（IKE 阶段 1）、快速模式（IKE 阶段 2），以及工作层面的传输模式和隧道模式。",
+        "options": "A: 主模式（Main Mode）\nB: 野蛮模式（Aggressive Mode）\nC: 快速模式（Quick Mode）\nD: 隧道模式（Tunnel Mode）",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17405,
+            "name": "主模式（Main Mode）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17406,
+            "name": "野蛮模式（Aggressive Mode）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17407,
+            "name": "快速模式（Quick Mode）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17408,
+            "name": "隧道模式（Tunnel Mode）",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5089,
+        "mark": "Q05089",
+        "name": "TLS 1.3 对比 TLS 1.2 的改进包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "TLS 1.3 简化了握手过程，强制使用前向安全并移除了弱加密算法，但对称加密本身不能提供认证功能。",
+        "options": "A: 简化握手过程\nB: 强制使用前向安全（Perfect Forward Secrecy）\nC: 移除弱加密算法\nD: 支持对称加密的认证",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17409,
+            "name": "简化握手过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 17410,
+            "name": "强制使用前向安全（Perfect Forward Secrecy）",
+            "isAnswer": 1
+          },
+          {
+            "id": 17411,
+            "name": "移除弱加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 17412,
+            "name": "支持对称加密的认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5090,
+        "mark": "Q05090",
+        "name": "在 IKE 协议中，快速模式的主要特点包括以下哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "快速模式是在 IKE SA 保护下协商 IPSec SA，用于生成会话密钥和加密参数，而身份验证是 IKE 阶段 1 的任务.",
+        "options": "A: 验证通信双方的身份\nB: 在 IKE SA 的保护下进行协商\nC: 用于生成 IPSec 会话密钥\nD: 协商 IPSec 加密参数",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17413,
+            "name": "验证通信双方的身份",
+            "isAnswer": 0
+          },
+          {
+            "id": 17414,
+            "name": "在 IKE SA 的保护下进行协商",
+            "isAnswer": 1
+          },
+          {
+            "id": 17415,
+            "name": "用于生成 IPSec 会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17416,
+            "name": "协商 IPSec 加密参数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5091,
+        "mark": "Q05091",
+        "name": "在对称加密中，以下哪种工作模式可以提供消息的机密性和完整性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GCM（Galois/Counter Mode）模式具有消息认证功能，能够同时提供加密和完整性验证。",
+        "options": "A: ECB\nB: CBC\nC: CFB\nD: GCM",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17417,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 17418,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17419,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 17420,
+            "name": "GCM",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5092,
+        "mark": "Q05092",
+        "name": "数字签名的主要功能不包括以下哪一项？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字签名主要用于验证完整性、身份和不可否认性，但不提供消息的机密性。",
+        "options": "A: 确保消息的机密性\nB: 验证消息的完整性\nC: 提供不可否认性\nD: 验证消息的来源",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17421,
+            "name": "确保消息的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17422,
+            "name": "验证消息的完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17423,
+            "name": "提供不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17424,
+            "name": "验证消息的来源",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5093,
+        "mark": "Q05093",
+        "name": "在非对称密码中，以下哪种算法的安全性基于离散对数问题？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "DSA（Digital Signature Algorithm）是一种基于离散对数问题的非对称密码算法。",
+        "options": "A: RSA\nB: AES\nC: DSA\nD: SHA-256",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17425,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 17426,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 17427,
+            "name": "DSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 17428,
+            "name": "SHA-256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5094,
+        "mark": "Q05094",
+        "name": "在 HTTPS 通信中，以下哪种方法用于验证服务器的身份？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字证书用于验证服务器的身份，确保用户连接到的服务器是合法的。",
+        "options": "A: 对称加密\nB: 杂凑函数\nC: 数字证书\nD: 消息鉴别码（MAC）",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17429,
+            "name": "对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17430,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 17431,
+            "name": "数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17432,
+            "name": "消息鉴别码（MAC）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5095,
+        "mark": "Q05095",
+        "name": "在 PKI 系统中，以下哪种方法可以用于检查证书的吊销状态？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "证书吊销列表（CRL）和在线证书状态协议（OCSP）用于检查证书是否已被吊销。",
+        "options": "A: HMAC\nB: 密钥轮换\nC: CRL\nD: 杂凑函数",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17433,
+            "name": "HMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17434,
+            "name": "密钥轮换",
+            "isAnswer": 0
+          },
+          {
+            "id": 17435,
+            "name": "CRL",
+            "isAnswer": 1
+          },
+          {
+            "id": 17436,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5096,
+        "mark": "Q05096",
+        "name": "下列哪种杂凑算法的输出长度为 160 位？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": " SHA-1 的输出长度为 160 位，MD5 输出为 128 位，SHA-256 和 SHA-3 的输出为 256 位。",
+        "options": "A: SHA-1\nB: SHA-256\nC: SHA-3\nD: MD5",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17437,
+            "name": "SHA-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 17438,
+            "name": "SHA-256",
+            "isAnswer": 0
+          },
+          {
+            "id": 17439,
+            "name": "SHA-3",
+            "isAnswer": 0
+          },
+          {
+            "id": 17440,
+            "name": "MD5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5097,
+        "mark": "Q05097",
+        "name": "在数字签名中，使用杂凑函数的主要目的是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "杂凑函数用于生成消息的固定长度摘要，以便进行签名。这样可以提高签名效率并确保消息的完整性。杂凑函数并不增加签名长度、加密数据或提供随机性。",
+        "options": "A: 增加签名长度\nB: 提供消息摘要\nC: 加密数据\nD: 提供随机性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17441,
+            "name": "增加签名长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 17442,
+            "name": "提供消息摘要",
+            "isAnswer": 1
+          },
+          {
+            "id": 17443,
+            "name": "加密数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 17444,
+            "name": "提供随机性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5098,
+        "mark": "Q05098",
+        "name": "在身份验证中，以下哪种算法最适合用于生成消息认证码（MAC）？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "HMAC 是一种基于杂凑的消息认证码，常用于消息完整性和身份验证。",
+        "options": "A: SHA-256\nB: HMAC\nC: AES\nD: RSA",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17445,
+            "name": "SHA-256",
+            "isAnswer": 0
+          },
+          {
+            "id": 17446,
+            "name": "HMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 17447,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 17448,
+            "name": "RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5099,
+        "mark": "Q05099",
+        "name": "在公钥加密系统中，以下哪种方法可以防止中间人攻击？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "由 CA 签发的证书可以确保公钥的真实性，从而防止中间人伪造公钥。",
+        "options": "A: 使用对称密钥\nB: 使用私钥传输消息\nC: 通过可信任的 CA 颁发证书\nD: 直接公开公钥",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17449,
+            "name": "使用对称密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17450,
+            "name": "使用私钥传输消息",
+            "isAnswer": 0
+          },
+          {
+            "id": 17451,
+            "name": "通过可信任的 CA 颁发证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17452,
+            "name": "直接公开公钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5100,
+        "mark": "Q05100",
+        "name": "以下关于杂凑函数的描述，正确的是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "杂凑函数是一种不可逆的算法，用于生成固定长度的消息摘要。",
+        "options": "A: 杂凑函数总是可逆的\nB: 杂凑函数用于生成固定长度的输出\nC: 杂凑函数需要私钥\nD: 杂凑函数只能用于加密",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17453,
+            "name": "杂凑函数总是可逆的",
+            "isAnswer": 0
+          },
+          {
+            "id": 17454,
+            "name": "杂凑函数用于生成固定长度的输出",
+            "isAnswer": 1
+          },
+          {
+            "id": 17455,
+            "name": "杂凑函数需要私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17456,
+            "name": "杂凑函数只能用于加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5101,
+        "mark": "Q05101",
+        "name": "GCM 工作模式结合了以下哪两种功能",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GCM 是一种对称加密算法的高级工作模式，它在加密的同时生成一个认证标签（Authentication Tag），这个标签用于数据的完整性验证，确保数据未被篡改。",
+        "options": "A: 加密和压缩\nB: 加密和完整性保护\nC: 加密和解密\nD: 完整性保护和认证",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17457,
+            "name": "加密和压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 17458,
+            "name": "加密和完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 17459,
+            "name": "加密和解密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17460,
+            "name": "完整性保护和认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5102,
+        "mark": "Q05102",
+        "name": "在密码学中，以下哪种算法是不可逆的？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SHA-256 是一种不可逆的杂凑算法，无法通过杂凑值恢复原始数据。",
+        "options": "A: AES\nB: RSA\nC: ECC\nD: SHA-256",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17461,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 17462,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 17463,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17464,
+            "name": "SHA-256",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5103,
+        "mark": "Q05103",
+        "name": "数字证书中，以下哪一部分用于验证证书的签发方身份？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数字签名由证书颁发方的私钥生成，用于验证证书的签发方身份。",
+        "options": "A: 公钥\nB: 私钥\nC: 数字签名\nD: 证书序列号",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17465,
+            "name": "公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17466,
+            "name": "私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17467,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 17468,
+            "name": "证书序列号",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5104,
+        "mark": "Q05104",
+        "name": "在数字签名方案中，以下哪一项主要提供不可否认性？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "私钥用于生成数字签名，只有私钥持有者可以生成签名，因此提供不可否认性。",
+        "options": "A: 公钥\nB: 私钥\nC: 杂凑函数需要私钥\nD: 认证中心",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17469,
+            "name": "公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17470,
+            "name": "私钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17471,
+            "name": "杂凑函数需要私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17472,
+            "name": "认证中心",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5105,
+        "mark": "Q05105",
+        "name": "使用 RSA 加密时，如果私钥泄露，以下哪项可能受影响？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "RSA 私钥泄露会导致攻击者可以解密使用该密钥加密的消息内容。",
+        "options": "A: 公钥\nB: 加密的消息内容\nC: 杂凑值\nD: 杂凑算法的安全性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17473,
+            "name": "公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17474,
+            "name": "加密的消息内容",
+            "isAnswer": 1
+          },
+          {
+            "id": 17475,
+            "name": "杂凑值",
+            "isAnswer": 0
+          },
+          {
+            "id": 17476,
+            "name": "杂凑算法的安全性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5106,
+        "mark": "Q05106",
+        "name": "数字签名中的不可否认性主要基于",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "不可否认性基于只有签名者持有私钥，故他人无法伪造签名。",
+        "options": "A: 密钥长度\nB: 私钥的唯一性\nC: 公钥的公开性\nD: 杂凑算法的抗碰撞性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17477,
+            "name": "密钥长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 17478,
+            "name": "私钥的唯一性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17479,
+            "name": "公钥的公开性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17480,
+            "name": "杂凑算法的抗碰撞性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5107,
+        "mark": "Q05107",
+        "name": "以下哪种技术主要用于检测证书是否被吊销？",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "CRL 和 OCSP 用于检查证书的吊销状态，确保证书仍然有效。",
+        "options": "A: OCSP\nB: HMAC\nC: Diffie-Hellman\nD: ECC",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17481,
+            "name": "OCSP",
+            "isAnswer": 1
+          },
+          {
+            "id": 17482,
+            "name": "HMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17483,
+            "name": "Diffie-Hellman",
+            "isAnswer": 0
+          },
+          {
+            "id": 17484,
+            "name": "ECC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5108,
+        "mark": "Q05108",
+        "name": "以下关于 SHA-1 的描述，正确的是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SHA-1 已被证实不安全，容易受到碰撞攻击。",
+        "options": "A: SHA-1 已被证实存在碰撞漏洞\nB: SHA-1 仍然是最安全的杂凑算法\nC: SHA-1 输出为 128 位\nD: SHA-1 是不可逆的对称加密算法",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17485,
+            "name": "SHA-1 已被证实存在碰撞漏洞",
+            "isAnswer": 1
+          },
+          {
+            "id": 17486,
+            "name": "SHA-1 仍然是最安全的杂凑算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 17487,
+            "name": "SHA-1 输出为 128 位",
+            "isAnswer": 0
+          },
+          {
+            "id": 17488,
+            "name": "SHA-1 是不可逆的对称加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5109,
+        "mark": "Q05109",
+        "name": "在 PKI 中，CA 的主要作用是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "CA 主要负责签发数字证书，确保用户身份的可信性。",
+        "options": "A: 签发数字证书\nB: 提供加密算法\nC: 存储用户数据\nD: 管理对称密钥",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17489,
+            "name": "签发数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17490,
+            "name": "提供加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 17491,
+            "name": "存储用户数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 17492,
+            "name": "管理对称密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5110,
+        "mark": "Q05110",
+        "name": "在 HTTPS 通信中，服务器端证书的公钥作用是：",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器公钥主要用于加密会话密钥，从而保障通信的机密性。",
+        "options": "A: 验证服务器身份\nB: 加密通信内容\nC: 验证客户端身份\nD: 加密会话密钥",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17493,
+            "name": "验证服务器身份",
+            "isAnswer": 0
+          },
+          {
+            "id": 17494,
+            "name": "加密通信内容",
+            "isAnswer": 0
+          },
+          {
+            "id": 17495,
+            "name": "验证客户端身份",
+            "isAnswer": 0
+          },
+          {
+            "id": 17496,
+            "name": "加密会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5111,
+        "mark": "Q05111",
+        "name": "密码杂凑算法的主要性质包括：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码杂凑算法的主要性质包括单向性、弱抗碰撞性和强抗碰撞性，但它是不可逆的。",
+        "options": "A: 单向性\nB: 弱抗碰撞性\nC: 强抗碰撞性\nD: 可逆性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17497,
+            "name": "单向性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17498,
+            "name": "弱抗碰撞性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17499,
+            "name": "强抗碰撞性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17500,
+            "name": "可逆性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5112,
+        "mark": "Q05112",
+        "name": "以下关于 MD5 和 SHA-1 的描述正确的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "MD5 输出 128 位，而 SHA-1 输出 160 位。SHA-1 已存在碰撞漏洞，现被更安全的算法（如 SHA-256 和 SM3）替代。",
+        "options": "A: MD5 的输出长度为 128 位\nB: SHA-1 的输出长度为 256 位\nC: SHA-1 已被发现存在碰撞漏洞\nD: MD5 和 SHA-1 现已逐步被更安全的算法替代",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17501,
+            "name": "MD5 的输出长度为 128 位",
+            "isAnswer": 1
+          },
+          {
+            "id": 17502,
+            "name": "SHA-1 的输出长度为 256 位",
+            "isAnswer": 0
+          },
+          {
+            "id": 17503,
+            "name": "SHA-1 已被发现存在碰撞漏洞",
+            "isAnswer": 1
+          },
+          {
+            "id": 17504,
+            "name": "MD5 和 SHA-1 现已逐步被更安全的算法替代",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5113,
+        "mark": "Q05113",
+        "name": "消息鉴别码（MAC）用于提供以下哪种安全属性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "消息鉴别码确保数据的完整性和真实性，但不提供机密性和不可否认性。",
+        "options": "A: 机密性\nB: 完整性\nC: 真实性\nD: 不可否认性",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17505,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17506,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17507,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17508,
+            "name": "不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5114,
+        "mark": "Q05114",
+        "name": "以下哪些算法属于消息鉴别码的实现方式？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "HMAC 和 CMAC 是典型的消息鉴别码实现方式，AES-GCM 结合了加密和鉴别功能，也提供消息鉴别功能。",
+        "options": "A: HMAC\nB: CMAC\nC: SHA-256\nD: AES-GCM",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17509,
+            "name": "HMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 17510,
+            "name": "CMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 17511,
+            "name": "SHA-256",
+            "isAnswer": 0
+          },
+          {
+            "id": 17512,
+            "name": "AES-GCM",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5115,
+        "mark": "Q05115",
+        "name": "以下关于 GCM 工作模式的描述正确的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GCM 是对称加密模式，使用计数器模式实现加密，并提供完整性保护。",
+        "options": "A: GCM 是一种加密模式\nB: GCM 提供数据加密和完整性保护\nC: GCM 使用计数器模式加密数据\nD: GCM 是一种公钥加密算法",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17513,
+            "name": "GCM 是一种加密模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 17514,
+            "name": "GCM 提供数据加密和完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 17515,
+            "name": "GCM 使用计数器模式加密数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 17516,
+            "name": "GCM 是一种公钥加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5116,
+        "mark": "Q05116",
+        "name": "在数字签名中，使用密码杂凑算法的主要目的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码杂凑算法生成固定长度的摘要，有助于减少签名数据量并提高签名效率。它主要用于确保消息完整性，而非“唯一性”，并且不提供机密性。",
+        "options": "A: 确保消息的唯一性\nB: 提供机密性\nC: 减少签名数据量\nD: 加快签名速度",
+        "answer": "CD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17517,
+            "name": "确保消息的唯一性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17518,
+            "name": "提供机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17519,
+            "name": "减少签名数据量",
+            "isAnswer": 1
+          },
+          {
+            "id": 17520,
+            "name": "加快签名速度",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5117,
+        "mark": "Q05117",
+        "name": "在数字签名的应用中，以下哪些属性能够得到保证？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字签名保证数据的完整性、真实性和不可否认性，但不提供机密性。",
+        "options": "A: 完整性\nB: 不可否认性\nC: 机密性\nD: 真实性",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17521,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17522,
+            "name": "不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17523,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17524,
+            "name": "真实性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5118,
+        "mark": "Q05118",
+        "name": "在 PKI 系统中，证书的主要作用包括：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "证书确认公钥的真实性和签发方身份，但本身并不提供机密性或密钥分发功能。",
+        "options": "A: 确认公钥的真实性\nB: 证明签发方的身份\nC: 保护数据的机密性\nD: 提供密钥分发机制",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17525,
+            "name": "确认公钥的真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17526,
+            "name": "证明签发方的身份",
+            "isAnswer": 1
+          },
+          {
+            "id": 17527,
+            "name": "保护数据的机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17528,
+            "name": "提供密钥分发机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5119,
+        "mark": "Q05119",
+        "name": "以下关于数字证书结构的描述正确的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字证书包含持有者的公钥、签名算法和有效期，但不包含签发方的私钥。",
+        "options": "A: 数字证书包含持有者的公钥\nB: 数字证书包含签名算法域\nC: 数字证书包含签发方的私钥\nD: 数字证书包含有效期",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17529,
+            "name": "数字证书包含持有者的公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17530,
+            "name": "数字证书包含签名算法域",
+            "isAnswer": 1
+          },
+          {
+            "id": 17531,
+            "name": "数字证书包含签发方的私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17532,
+            "name": "数字证书包含有效期",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5120,
+        "mark": "Q05120",
+        "name": "在证书吊销过程中，常用的技术包括：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "CRL 和 OCSP 用于证书吊销和状态查询。",
+        "options": "A: CRL\nB: HMAC\nC: OCSP\nD: ECC",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17533,
+            "name": "CRL",
+            "isAnswer": 1
+          },
+          {
+            "id": 17534,
+            "name": "HMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17535,
+            "name": "OCSP",
+            "isAnswer": 1
+          },
+          {
+            "id": 17536,
+            "name": "ECC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5121,
+        "mark": "Q05121",
+        "name": "在 PKI 系统中，认证机构（CA）负责的操作包括：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "CA 负责签发证书、撤销证书，密钥生成和验证证书有效性可以由用户自行完成。",
+        "options": "A: 证书撤销\nB: 签发数字证书\nC: 密钥生成\nD: 验证证书有效性",
+        "answer": "AB",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17537,
+            "name": "证书撤销",
+            "isAnswer": 1
+          },
+          {
+            "id": 17538,
+            "name": "签发数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17539,
+            "name": "密钥生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 17540,
+            "name": "验证证书有效性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5122,
+        "mark": "Q05122",
+        "name": "以下哪些是密码学的基本功能？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码学的基本功能包括机密性、完整性和真实性，但不可逆性并非基本功能。",
+        "options": "A: 机密性\nB: 完整性\nC: 真实性\nD: 可逆性",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17541,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17542,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17543,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17544,
+            "name": "可逆性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5123,
+        "mark": "Q05123",
+        "name": "以下哪种方式可以实现 MAC？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "MAC 可以使用分组密码（如 CMAC）或密码杂凑算法（如 HMAC）实现，公钥加密和椭圆曲线加密不用于实现 MAC。",
+        "options": "A: 使用分组密码实现\nB: 使用公钥加密实现\nC: 使用密码杂凑算法实现\nD: 使用椭圆曲线加密实现",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17545,
+            "name": "使用分组密码实现",
+            "isAnswer": 1
+          },
+          {
+            "id": 17546,
+            "name": "使用公钥加密实现",
+            "isAnswer": 0
+          },
+          {
+            "id": 17547,
+            "name": "使用密码杂凑算法实现",
+            "isAnswer": 1
+          },
+          {
+            "id": 17548,
+            "name": "使用椭圆曲线加密实现",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5124,
+        "mark": "Q05124",
+        "name": "以下关于密码杂凑函数的说法正确的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码杂凑函数生成固定长度散列值，用于完整性验证，具有不可逆性，但不包含密钥。",
+        "options": "A: 杂凑函数用于生成固定长度的散列值\nB: 密码杂凑函数包含密钥\nC: 密码杂凑函数是不可逆的\nD: 密码杂凑函数用于数据完整性验证",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17549,
+            "name": "杂凑函数用于生成固定长度的散列值",
+            "isAnswer": 1
+          },
+          {
+            "id": 17550,
+            "name": "密码杂凑函数包含密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17551,
+            "name": "密码杂凑函数是不可逆的",
+            "isAnswer": 1
+          },
+          {
+            "id": 17552,
+            "name": "密码杂凑函数用于数据完整性验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5125,
+        "mark": "Q05125",
+        "name": "在 PKI 系统中，用户可通过以下哪种方式验证证书的真实性？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "验证证书的真实性可以通过验证签名、检查有效期和 CRL/OCSP 状态。公钥不直接用于验证证书的真实性。",
+        "options": "A: 验证证书上的数字签名\nB: 检查CRL或OCSP状态\nC: 检查证书的有效期\nD: 检查证书的公钥是否相符",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17553,
+            "name": "验证证书上的数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 17554,
+            "name": "检查CRL或OCSP状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 17555,
+            "name": "检查证书的有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 17556,
+            "name": "检查证书的公钥是否相符",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5126,
+        "mark": "Q05126",
+        "name": "以下关于数字签名与消息鉴别码（MAC）的区别描述正确的是：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字签名提供不可否认性和公开验证，使用公钥密码；MAC 使用对称密钥，不适合公开验证。",
+        "options": "A: MAC 使用对称密钥\nB: 数字签名用于提供不可否认性\nC: MAC适合于公开验证\nD: 数字签名使用公钥密码",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17557,
+            "name": "MAC 使用对称密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17558,
+            "name": "数字签名用于提供不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17559,
+            "name": "MAC适合于公开验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 17560,
+            "name": "数字签名使用公钥密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5127,
+        "mark": "Q05127",
+        "name": "在数字签名中，以下哪些步骤是必须的？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字签名生成消息摘要，使用私钥签名，接收方用公钥验证签名。对称密钥不适用于数字签名。",
+        "options": "A: 生成消息摘要\nB: 使用私钥签名摘要\nC: 使用公钥验签摘要\nD: 使用对称密钥验证摘要",
+        "answer": "ABC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17561,
+            "name": "生成消息摘要",
+            "isAnswer": 1
+          },
+          {
+            "id": 17562,
+            "name": "使用私钥签名摘要",
+            "isAnswer": 1
+          },
+          {
+            "id": 17563,
+            "name": "使用公钥验签摘要",
+            "isAnswer": 1
+          },
+          {
+            "id": 17564,
+            "name": "使用对称密钥验证摘要",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5128,
+        "mark": "Q05128",
+        "name": "以下哪些问题可以通过数字证书和 PKI 系统解决？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "数字证书和 PKI 系统确保公钥可信分发、验证信息完整性和身份认证，但不直接提供机密性。",
+        "options": "A: 公钥的可信分发\nB: 验证信息的完整性\nC: 确保通信的机密性\nD: 身份认证",
+        "answer": "ABD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17565,
+            "name": "公钥的可信分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 17566,
+            "name": "验证信息的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17567,
+            "name": "确保通信的机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17568,
+            "name": "身份认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5129,
+        "mark": "Q05129",
+        "name": "消息鉴别码（MAC）在以下哪些情况下容易受到攻击？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "MAC 使用对称密钥，密钥泄露或重放攻击可能使 MAC 失效。如果使用相同密钥生成多个不同消息的 MAC，攻击者也可能收集足够的 MAC值，从而推测密钥或生成新消息的 MAC。由于MAC 生成过程中使用了密钥，应该是不易被预测的。",
+        "options": "A: MAC值可预测\nB: 重放攻击\nC: 密钥泄露\nD: 使用相同密钥生成多条消息的 MAC",
+        "answer": "BC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17569,
+            "name": "MAC值可预测",
+            "isAnswer": 0
+          },
+          {
+            "id": 17570,
+            "name": "重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17571,
+            "name": "密钥泄露",
+            "isAnswer": 1
+          },
+          {
+            "id": 17572,
+            "name": "使用相同密钥生成多条消息的 MAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5130,
+        "mark": "Q05130",
+        "name": "国家密码管理局负责管理全国的商用密码应用安全性评估工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17573,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17574,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5131,
+        "mark": "Q05131",
+        "name": "县级以上地方各级密码管理部门负责管理本行政区域的商用密码应用安全性评估工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17575,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17576,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5132,
+        "mark": "Q05132",
+        "name": "重要网络与信息系统建设阶段，其运营者应当按需求建设密码保障系统，落实商用密码安全防护措施，建设商用密码保障系统。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "重要网络与信息系统建设阶段，其运营者应当按照通过商用密码应用安全性评估的商用密码应用方案组织实施，落实商用密码安全防护措施，建设商用密码保障系统。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17577,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17578,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5133,
+        "mark": "Q05133",
+        "name": "重要网络与信息系统运行前，其运营者应当自行或者委托商用密码检测机构开展商用密码应用安全性评估。网络与信息系统未通过商用密码应用安全性评估的，运营者应当进行改造，改造期间应当加强安全防护，保障系统安全运行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "重要网络与信息系统运行前，其运营者应当自行或者委托商用密码检测机构开展商用密码应用安全性评估。网络与信息系统未通过商用密码应用安全性评估的，运营者应当进行改造，改造期间不得投入运行。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17579,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17580,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5134,
+        "mark": "Q05134",
+        "name": "重要网络与信息系统建成运行后，其运营者应当自行或者委托商用密码检测机构每年至少开展一次商用密码应用安全性评估，确保商用密码保障系统正确有效运行。未通过商用密码应用安全性评估的，运营者应当进行改造，并在改造期间采取必要措施保证网络与信息系统运行安全",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17581,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17582,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5135,
+        "mark": "Q05135",
+        "name": "国家密码管理局或者省、自治区、直辖市密码管理部门对商用密码应用安全性评估结果备案材料进行形式审查。形式审查未通过的，相关运营者应当重新提交备案材料。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17583,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17584,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5136,
+        "mark": "Q05136",
+        "name": "省、自治区、直辖市密码管理部门应当按年度向国家密码管理局报送本地区商用密码应用安全性评估工作开展情况。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "省、自治区、直辖市密码管理部门应当按季度向国家密码管理局报送本地区商用密码应用安全性评估工作开展情况。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17585,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17586,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5137,
+        "mark": "Q05137",
+        "name": "县级以上地方各级密码管理部门、国家机关和涉及商用密码工作的单位可以根据工作需要，对本地区、本机关、本单位或者本系统的重要网络与信息系统商用密码应用安全性评估情况开展专项检查。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17587,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17588,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5138,
+        "mark": "Q05138",
+        "name": "从事商用密码应用安全性评估监督管理工作的人员滥用职权、玩忽职守、徇私舞弊，或者泄露、非法向他人提供在履行职责中知悉的商业秘密、个人隐私、举报人信息的，追究刑事责任。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "从事商用密码应用安全性评估监督管理工作的人员滥用职权、玩忽职守、徇私舞弊，或者泄露、非法向他人提供在履行职责中知悉的商业秘密、个人隐私、举报人信息的，依法给予处分。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17589,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17590,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5139,
+        "mark": "Q05139",
+        "name": "商用密码应用安全性评估管理办法指定的依据有哪些？",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 《中华人民共和国密码法》\nB: 《中华人民共和国数据安全法》\nC: 《商用密码管理条例》\nD: 《中华人民共和国个人信息保护法》",
+        "answer": "AC",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17591,
+            "name": "《中华人民共和国密码法》",
+            "isAnswer": 1
+          },
+          {
+            "id": 17592,
+            "name": "《中华人民共和国数据安全法》",
+            "isAnswer": 0
+          },
+          {
+            "id": 17593,
+            "name": "《商用密码管理条例》",
+            "isAnswer": 1
+          },
+          {
+            "id": 17594,
+            "name": "《中华人民共和国个人信息保护法》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5140,
+        "mark": "Q05140",
+        "name": "商用密码应用安全性评估，是指按照有关法律法规和标准规范，对网络与信息系统使用商用密码技术、产品和服务的（）进行检测分析和评估验证的活动。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 安全性\nB: 合规性\nC: 正确性\nD: 有效性",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17595,
+            "name": "安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17596,
+            "name": "合规性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17597,
+            "name": "正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17598,
+            "name": "有效性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5141,
+        "mark": "Q05141",
+        "name": "从事商用密码应用安全性评估活动，向（）出具具有证明作用的商用密码应用安全性评估数据、结果的机构，应当经国家密码管理局认定，依法取得商用密码检测机构资质。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 国家密码管理\nB: 所属密码管理部门\nC: 资质认定机构\nD: 社会",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17599,
+            "name": "国家密码管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 17600,
+            "name": "所属密码管理部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 17601,
+            "name": "资质认定机构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17602,
+            "name": "社会",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5142,
+        "mark": "Q05142",
+        "name": "法律、行政法规和国家有关规定要求使用商用密码进行保护的网络与信息系统（以下简称重要网络与信息系统），其运营者应当（）并定期开展商用密码应用安全性评估",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使用商用密码进行保护\nB: 制定商用密码应用方案\nC: 配备必要的资金和专业人员\nD: 同步规划、同步建设、同步运行商用密码保障系统",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17603,
+            "name": "使用商用密码进行保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 17604,
+            "name": "制定商用密码应用方案",
+            "isAnswer": 1
+          },
+          {
+            "id": 17605,
+            "name": "配备必要的资金和专业人员",
+            "isAnswer": 1
+          },
+          {
+            "id": 17606,
+            "name": "同步规划、同步建设、同步运行商用密码保障系统",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5143,
+        "mark": "Q05143",
+        "name": "对商用密码应用方案开展商用密码应用安全性评估，应当包括以下内容：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 考量商用密码应用需求的全面性、合理性和针对性，对照相关标准规范选取适用指标的准确性，以及不适用指标论证的充分性；\nB: 分析商用密码应用流程和机制是否具备可实施性、商用密码保护措施是否达到相应的商用密码应用要求、相关描述是否详尽；\nC: 论证商用密码技术、产品和服务选用的合规性，密钥\n管理的安全性，以及使用商用密码解决安全风险的科学性；\nD: 编制形成商用密码应用安全性评估报告。",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17607,
+            "name": "考量商用密码应用需求的全面性、合理性和针对性，对照相关标准规范选取适用指标的准确性，以及不适用指标论证的充分性；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17608,
+            "name": "分析商用密码应用流程和机制是否具备可实施性、商用密码保护措施是否达到相应的商用密码应用要求、相关描述是否详尽；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17609,
+            "name": "论证商用密码技术、产品和服务选用的合规性，密钥\n管理的安全性，以及使用商用密码解决安全风险的科学性；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17610,
+            "name": "编制形成商用密码应用安全性评估报告。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5144,
+        "mark": "Q05144",
+        "name": "对建设完成的网络与信息系统开展商用密码应用安全性评估，应当包括以下内容：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对照商用密码应用方案，了解网络与信息系统基本情\n况，准确划定评估范围；\nB: 确定评估指标及评估对象，论证编制商用密码应用安\n全性评估实施方案；\nC: 依据商用密码应用安全性评估实施方案，开展现场评\n估，做好数据采集和信息汇总，研判商用密码保障系统配置及运\n行情况；\nD: 根据客观凭据逐项对评估指标进行判定，编制形成商\n用密码应用安全性评估报告。",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17611,
+            "name": "对照商用密码应用方案，了解网络与信息系统基本情\n况，准确划定评估范围；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17612,
+            "name": "确定评估指标及评估对象，论证编制商用密码应用安\n全性评估实施方案；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17613,
+            "name": "依据商用密码应用安全性评估实施方案，开展现场评\n估，做好数据采集和信息汇总，研判商用密码保障系统配置及运\n行情况；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17614,
+            "name": "根据客观凭据逐项对评估指标进行判定，编制形成商\n用密码应用安全性评估报告。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5145,
+        "mark": "Q05145",
+        "name": "运营者开展商用密码应用安全性评估活动，应当遵守法律法规、标准规范要求，遵循客观实际、科学公正、诚实信用原则。委托商用密码检测机构开展商用密码应用安全性评估的，不得对评估结果施加不当影响，并应当提供以下支持：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对网络与信息系统的重要数据进行备份；\nB: 提供详细的网络与信息系统商用密码应用方案、密码\n相关管理制度和密码配置、运行、维护记录；\nC: 提供商用密码产品管理入口、网络交换设备接入端口等相关信息、数据接入分析条件，并配合进行数据采集；\nD: 安排网络与信息系统相关网络管理员、系统管理员、\n密钥管理员、密码安全审计员、密码操作员等做好配合；",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17615,
+            "name": "对网络与信息系统的重要数据进行备份；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17616,
+            "name": "提供详细的网络与信息系统商用密码应用方案、密码\n相关管理制度和密码配置、运行、维护记录；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17617,
+            "name": "提供商用密码产品管理入口、网络交换设备接入端口等相关信息、数据接入分析条件，并配合进行数据采集；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17618,
+            "name": "安排网络与信息系统相关网络管理员、系统管理员、\n密钥管理员、密码安全审计员、密码操作员等做好配合；",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5146,
+        "mark": "Q05146",
+        "name": "自行开展商用密码应用安全性评估的网络与信息系统，其运营者应当符合以下要求：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 具有与开展商用密码应用安全性评估活动相适应的设备设施和场地\nB: 具有与开展商用密码应用安全性评估活动相适应的项目管理、质量管理、人员管理、档案管理、安全保密管理等规章\n制度；\nC: 具有与开展商用密码应用安全性评估活动相适应的专业人员\nD: 具有与开展商用密码应用安全性评估活动相适应的专\n业能力",
+        "answer": "BCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17619,
+            "name": "具有与开展商用密码应用安全性评估活动相适应的设备设施和场地",
+            "isAnswer": 0
+          },
+          {
+            "id": 17620,
+            "name": "具有与开展商用密码应用安全性评估活动相适应的项目管理、质量管理、人员管理、档案管理、安全保密管理等规章\n制度；",
+            "isAnswer": 1
+          },
+          {
+            "id": 17621,
+            "name": "具有与开展商用密码应用安全性评估活动相适应的专业人员",
+            "isAnswer": 1
+          },
+          {
+            "id": 17622,
+            "name": "具有与开展商用密码应用安全性评估活动相适应的专\n业能力",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5147,
+        "mark": "Q05147",
+        "name": "国家密码管理局可以对商用密码应用安全性评估结果进行",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 抽样检查\nB: 双随机检查\nC: 飞行检查\nD: 定期抽查",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17623,
+            "name": "抽样检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 17624,
+            "name": "双随机检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 17625,
+            "name": "飞行检查",
+            "isAnswer": 0
+          },
+          {
+            "id": 17626,
+            "name": "定期抽查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5148,
+        "mark": "Q05148",
+        "name": "运营者发现密码相关重大安全事件、重大密码安全隐患或者特殊紧急情况的，应当及时向（）报告，并启动应急处置方案，必要时开展商用密码应用安全性评估。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 国家密码管理局\nB: 网络与信息系统所在地省、自治区、直辖市密码管理部门及公安、网信部门\nC: 相关保密部门\nD: 网络与信息系统所在地省、自治区、直辖市密码管理部门",
+        "answer": "AD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17627,
+            "name": "国家密码管理局",
+            "isAnswer": 1
+          },
+          {
+            "id": 17628,
+            "name": "网络与信息系统所在地省、自治区、直辖市密码管理部门及公安、网信部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 17629,
+            "name": "相关保密部门",
+            "isAnswer": 0
+          },
+          {
+            "id": 17630,
+            "name": "网络与信息系统所在地省、自治区、直辖市密码管理部门",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5149,
+        "mark": "Q05149",
+        "name": "国家密码管理局负责全国商用密码检测机构的资质认定和监督管理。县级以上地方各级密码管理部门负责本行政区域内商用密码检测机构的监督管理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17631,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17632,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5150,
+        "mark": "Q05150",
+        "name": "有下列哪些情形之一的，商用密码检测机构应当自变更之日起 30 日内向国家密码管理局申请办理变更手续：",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机构名称、注册地址、法人性质发生变更的\nB: 法定代表人、最高管理者、技术负责人、质量负责人、 授权签字人发生变更的\nC: 资质认定业务范围发生变更的\nD: 依法需要办理变更的其他事项",
+        "answer": "ABCD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17633,
+            "name": "机构名称、注册地址、法人性质发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 17634,
+            "name": "法定代表人、最高管理者、技术负责人、质量负责人、 授权签字人发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 17635,
+            "name": "资质认定业务范围发生变更的",
+            "isAnswer": 1
+          },
+          {
+            "id": 17636,
+            "name": "依法需要办理变更的其他事项",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5151,
+        "mark": "Q05151",
+        "name": "商用密码检测机构及相关从业人员应当按照法律、行政法规和商用密码检测技术规范、规则，在批准范围内独立、公正、科学、诚信地开展商用密码检测，对出具的检测数据、结果负责，尊重知识产权，恪守职业道德，承担社会责任，保守在工作中知悉的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 国家秘密\nB: 政务数据\nC: 商业秘密\nD: 个人隐私",
+        "answer": "ACD",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17637,
+            "name": "国家秘密",
+            "isAnswer": 1
+          },
+          {
+            "id": 17638,
+            "name": "政务数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 17639,
+            "name": "商业秘密",
+            "isAnswer": 1
+          },
+          {
+            "id": 17640,
+            "name": "个人隐私",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5152,
+        "mark": "Q05152",
+        "name": "加强对本机构人员的监督管理，经常性组织开展安全保密教育和业务培训；本机构从事检测活动的专业人员每年接受保密教育培训的时长不得少于 40 学时，相关情况应当记录留存",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "加强对本机构人员的监督管理，经常性组织开展安全保密教育和业务培训；本机构从事检测活动的专业人员每年接受商用密码教育培训的时长不得少于 40 学时，相关情况应当记录留存",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17641,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17642,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5153,
+        "mark": "Q05153",
+        "name": "商用密码检测机构应当对检测原始记录和检测报告归档留存，保证其具有可追溯性。检测原始记录和检测报告的保存期限不得少于 3 年。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "商用密码检测机构应当对检测原始记录和检测报告归档留存，保证其具有可追溯性。检测原始记录和检测报告的保存期限不得少于 6 年。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17643,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17644,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5154,
+        "mark": "Q05154",
+        "name": "商用密码检测机构应当于每季度通过所在地省、自治区、直辖市密码管理部门向国家密码管理局报送上一季度工作报告以及相关统计数据，包括持续符合资质认定条件和要求、遵守从业规范、开展检测活动、实施标准等情况。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "商用密码检测机构应当于每年 1 月 15 日前通过所在地省、自治区、直辖市密码管理部门向国家密码管理局报送上一年度工作报告以及相关统计数据，包括持续符合资质认定条件和要求、遵守从业规范、开展检测活动、实施标准等情况。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17645,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17646,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5155,
+        "mark": "Q05155",
+        "name": "以欺骗、贿赂等不正当手段取得商用密码检测机构资质的，国家密码管理局应当依法撤销商用密码检测机构资质。该机构在 3 年内不得再次申请商用密码检测机构资质。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17647,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17648,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5156,
+        "mark": "Q05156",
+        "name": "申请商用密码检测机构资质时隐瞒有关情况或者提供虚假材料的，国家密码管理局不予受理或者不予许可。该机构在3 年内不得再次申请商用密码检测机构资质。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "申请商用密码检测机构资质时隐瞒有关情况或者提供虚假材料的，国家密码管理局不予受理或者不予许可。该机构在 1 年内不得再次申请商用密码检测机构资质。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17649,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 17650,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5157,
+        "mark": "Q05157",
+        "name": "从事商用密码检测机构监督管理工作的人员滥用职权、玩忽职守、徇私舞弊，或者泄露、非法向他人提供在履行职责中知悉的商业秘密、个人隐私、举报人信息的，依法给予处分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17651,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17652,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5159,
+        "mark": "Q05159",
+        "name": "公钥密码体制的思想最早是由Diffie和Hellman发表的论文（ ）中提出的。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 《战后密码学的发展方向》\nB: 《保密系统的通信理论》\nC: 《密码学的新方向》\nD: 《公钥密码学理论》",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17659,
+            "name": "《战后密码学的发展方向》",
+            "isAnswer": 0
+          },
+          {
+            "id": 17660,
+            "name": "《保密系统的通信理论》",
+            "isAnswer": 0
+          },
+          {
+            "id": 17661,
+            "name": "《密码学的新方向》",
+            "isAnswer": 1
+          },
+          {
+            "id": 17662,
+            "name": "《公钥密码学理论》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5160,
+        "mark": "Q05160",
+        "name": "我国自主设计的（）密码算法成为了4G移动通信密码算法国际标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ZUC\nB: AES\nC: SNOW 3G\nD: DES",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17663,
+            "name": "ZUC",
+            "isAnswer": 1
+          },
+          {
+            "id": 17664,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 17665,
+            "name": "SNOW 3G",
+            "isAnswer": 0
+          },
+          {
+            "id": 17666,
+            "name": "DES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5161,
+        "mark": "Q05161",
+        "name": "我国商用密码在信息安全领域的应用从无到有，其中SM4算法是（）年发布为国家标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2006\nB: 2012\nC: 2016\nD: 2018",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17667,
+            "name": "2006",
+            "isAnswer": 0
+          },
+          {
+            "id": 17668,
+            "name": "2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 17669,
+            "name": "2016",
+            "isAnswer": 1
+          },
+          {
+            "id": 17670,
+            "name": "2018",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5162,
+        "mark": "Q05162",
+        "name": "我国商用密码在信息安全领域的应用从无到有，其中SM2算法是（）年发布为行业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2010\nB: 2012\nC: 2016\nD: 2018",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17671,
+            "name": "2010",
+            "isAnswer": 0
+          },
+          {
+            "id": 17672,
+            "name": "2012",
+            "isAnswer": 1
+          },
+          {
+            "id": 17673,
+            "name": "2016",
+            "isAnswer": 0
+          },
+          {
+            "id": 17674,
+            "name": "2018",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5163,
+        "mark": "Q05163",
+        "name": "SM4加密算法属于（）密码体制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组\nB: 序列\nC: 置换\nD: 替代",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17675,
+            "name": "分组",
+            "isAnswer": 1
+          },
+          {
+            "id": 17676,
+            "name": "序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 17677,
+            "name": "置换",
+            "isAnswer": 0
+          },
+          {
+            "id": 17678,
+            "name": "替代",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5164,
+        "mark": "Q05164",
+        "name": "SM4加密算法与密钥扩展算法都采用 （）轮非线性迭代结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 12\nB: 14\nC: 16\nD: 32",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17679,
+            "name": "12",
+            "isAnswer": 0
+          },
+          {
+            "id": 17680,
+            "name": "14",
+            "isAnswer": 0
+          },
+          {
+            "id": 17681,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 17682,
+            "name": "32",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5165,
+        "mark": "Q05165",
+        "name": "SM4算法的数组分组长度为（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 64\nB: 128\nC: 192\nD: 256",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17683,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 17684,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 17685,
+            "name": "192",
+            "isAnswer": 0
+          },
+          {
+            "id": 17686,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5166,
+        "mark": "Q05166",
+        "name": "对称密码算法受到广泛应用，其主要优点是运算快速，下列不属于对称密码算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA算法\nB: 3DES算法\nC: SM4算法\nD: IDEA算法",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17687,
+            "name": "RSA算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 17688,
+            "name": "3DES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 17689,
+            "name": "SM4算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 17690,
+            "name": "IDEA算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5167,
+        "mark": "Q05167",
+        "name": "公钥密码体制是使用不同的加密密钥和解密密钥，下面不属于公钥密码体制的有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2\nB: SM4\nC: ELGamal\nD: RSA",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17691,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 17692,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 17693,
+            "name": "ELGamal",
+            "isAnswer": 0
+          },
+          {
+            "id": 17694,
+            "name": "RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5168,
+        "mark": "Q05168",
+        "name": "SM2算法属于（）密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 序列\nB: 对称\nC: 公钥\nD: 杂凑",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17695,
+            "name": "序列",
+            "isAnswer": 0
+          },
+          {
+            "id": 17696,
+            "name": "对称",
+            "isAnswer": 0
+          },
+          {
+            "id": 17697,
+            "name": "公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17698,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5169,
+        "mark": "Q05169",
+        "name": "非对称密钥加密算法相对于对称加密算法，不属于其优点是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密数据的速率较低\nB: 更适合于对长数据的加解密处理\nC: 在大规模节点网络环境下，密钥分配较为方便\nD: 加密和解密的密钥不同",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17699,
+            "name": "加密数据的速率较低",
+            "isAnswer": 0
+          },
+          {
+            "id": 17700,
+            "name": "更适合于对长数据的加解密处理",
+            "isAnswer": 1
+          },
+          {
+            "id": 17701,
+            "name": "在大规模节点网络环境下，密钥分配较为方便",
+            "isAnswer": 0
+          },
+          {
+            "id": 17702,
+            "name": "加密和解密的密钥不同",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5170,
+        "mark": "Q05170",
+        "name": "下列选项中不属于非对称密码体制的有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ECC\nB: RSA\nC: ELGamal\nD: AES",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17703,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 17704,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 17705,
+            "name": "ELGamal",
+            "isAnswer": 0
+          },
+          {
+            "id": 17706,
+            "name": "AES",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5171,
+        "mark": "Q05171",
+        "name": "杂凑算法有多种构造方式，采用海绵结构的算法为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: MD5\nB: SHA-1\nC: SHA-3\nD: SM3",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17707,
+            "name": "MD5",
+            "isAnswer": 0
+          },
+          {
+            "id": 17708,
+            "name": "SHA-1",
+            "isAnswer": 0
+          },
+          {
+            "id": 17709,
+            "name": "SHA-3",
+            "isAnswer": 1
+          },
+          {
+            "id": 17710,
+            "name": "SM3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5172,
+        "mark": "Q05172",
+        "name": "SM3算法单次迭代过程包括（）轮迭代压缩。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 16\nB: 32\nC: 64\nD: 256",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17711,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 17712,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 17713,
+            "name": "64",
+            "isAnswer": 1
+          },
+          {
+            "id": 17714,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5173,
+        "mark": "Q05173",
+        "name": "SM3密码杂凑算法采用（）结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: MD结构\nB: Sponge结构\nC: HAIFA结构\nD: 宽管道结构",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17715,
+            "name": "MD结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 17716,
+            "name": "Sponge结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17717,
+            "name": "HAIFA结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 17718,
+            "name": "宽管道结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5174,
+        "mark": "Q05174",
+        "name": "SM3密码杂凑算法（ ）年公开发布的。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2010\nB: 2012\nC: 2016\nD: 2018",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17719,
+            "name": "2010",
+            "isAnswer": 1
+          },
+          {
+            "id": 17720,
+            "name": "2012",
+            "isAnswer": 0
+          },
+          {
+            "id": 17721,
+            "name": "2016",
+            "isAnswer": 0
+          },
+          {
+            "id": 17722,
+            "name": "2018",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5175,
+        "mark": "Q05175",
+        "name": "根据GM/T 0024《SSL VPN 技术规范》， SSL VPN中分组密码算法用了哪些加密模式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: CTR\nD: OFB",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17723,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 17724,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 17725,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 17726,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5176,
+        "mark": "Q05176",
+        "name": "根据GM/T 0024《SSL VPN 技术规范》， SSL VPN协议中用于数据加密和校验的密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 主密钥\nB: 工作密钥\nC: 服务端密钥\nD: 客户端密钥",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17727,
+            "name": "主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17728,
+            "name": "工作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17729,
+            "name": "服务端密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17730,
+            "name": "客户端密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5177,
+        "mark": "Q05177",
+        "name": "根据GM/T 0024《SSL VPN 技术规范》， SSL VPN协议中ECC和ECDHE的算法为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA\nB: SM1\nC: SM2\nD: SM9",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17731,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 17732,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 17733,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 17734,
+            "name": "SM9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5178,
+        "mark": "Q05178",
+        "name": "SSL是由多个协议组成的两层协议集合，其中协议下层为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 握手协议\nB: 密码规格变更协议\nC: 报警协议\nD: 记录层协议",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17735,
+            "name": "握手协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 17736,
+            "name": "密码规格变更协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 17737,
+            "name": "报警协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 17738,
+            "name": "记录层协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5179,
+        "mark": "Q05179",
+        "name": "根据GM/T 0022《IPSec VPN技术规范》，IPSec VPN安全协议中不包括的协议为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GRE\nB: ESP\nC: IKE\nD: AH",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17739,
+            "name": "GRE",
+            "isAnswer": 1
+          },
+          {
+            "id": 17740,
+            "name": "ESP",
+            "isAnswer": 0
+          },
+          {
+            "id": 17741,
+            "name": "IKE",
+            "isAnswer": 0
+          },
+          {
+            "id": 17742,
+            "name": "AH",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5180,
+        "mark": "Q05180",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，IPSec VPN网关产品应具有实体鉴别的功能，鉴别方式采用（）方式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 口令\nB: MAC消息认证码\nC: 数字证书\nD: 对称加密",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17743,
+            "name": "口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 17744,
+            "name": "MAC消息认证码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17745,
+            "name": "数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17746,
+            "name": "对称加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5181,
+        "mark": "Q05181",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN网关产品应能够在（）协议单独使用时支持NAT穿越。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GRE\nB: ESP\nC: IKE\nD: AH",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17747,
+            "name": "GRE",
+            "isAnswer": 0
+          },
+          {
+            "id": 17748,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 17749,
+            "name": "IKE",
+            "isAnswer": 0
+          },
+          {
+            "id": 17750,
+            "name": "AH",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5182,
+        "mark": "Q05182",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，封装安全载荷ESP能提供（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 可用性与完整性\nB: 完整性与机密性\nC: 授权和完整性\nD: 授权和机密性",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17751,
+            "name": "可用性与完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17752,
+            "name": "完整性与机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 17753,
+            "name": "授权和完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17754,
+            "name": "授权和机密性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5183,
+        "mark": "Q05183",
+        "name": "以下哪个是PKI的全称（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Public Key Institute\nB: Private Key Institute\nC: Private Key Infrastructure\nD: Public Key Infrastructure",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17755,
+            "name": "Public Key Institute",
+            "isAnswer": 0
+          },
+          {
+            "id": 17756,
+            "name": "Private Key Institute",
+            "isAnswer": 0
+          },
+          {
+            "id": 17757,
+            "name": "Private Key Infrastructure",
+            "isAnswer": 0
+          },
+          {
+            "id": 17758,
+            "name": "Public Key Infrastructure",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5184,
+        "mark": "Q05184",
+        "name": "以下哪个是PKI的主要理论基础（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 杂凑密码\nB: 公钥密码\nC: 量子密码\nD: 对称密码",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17759,
+            "name": "杂凑密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17760,
+            "name": "公钥密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 17761,
+            "name": "量子密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17762,
+            "name": "对称密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5185,
+        "mark": "Q05185",
+        "name": "以下关于公钥基础设施PKI的叙述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: PKI的本质是统一的、便于使用的\nB: PKI采用标准的密钥管理规则\nC: PKI是基于对称加密密码体系\nD: PKI是为整体网络应用系统提供的安全基本框架",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17763,
+            "name": "PKI的本质是统一的、便于使用的",
+            "isAnswer": 0
+          },
+          {
+            "id": 17764,
+            "name": "PKI采用标准的密钥管理规则",
+            "isAnswer": 0
+          },
+          {
+            "id": 17765,
+            "name": "PKI是基于对称加密密码体系",
+            "isAnswer": 1
+          },
+          {
+            "id": 17766,
+            "name": "PKI是为整体网络应用系统提供的安全基本框架",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5186,
+        "mark": "Q05186",
+        "name": "数字信封无法保证接收方收到的信息就是指定的发送方发送的，可由（）解决这个问题。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名\nB: 数据加密\nC: 密钥交换\nD: 消息摘要",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17767,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 17768,
+            "name": "数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 17769,
+            "name": "密钥交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 17770,
+            "name": "消息摘要",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5187,
+        "mark": "Q05187",
+        "name": "以下哪个不是GB/T 15843《信息技术安全技术实体鉴别》给出的鉴别机制（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 采用对称加密算法的机制\nB: 采用数字签名技术的机制\nC: 采用密码校验函数的机制\nD: 采用杂凑算法的机制",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17771,
+            "name": "采用对称加密算法的机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 17772,
+            "name": "采用数字签名技术的机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 17773,
+            "name": "采用密码校验函数的机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 17774,
+            "name": "采用杂凑算法的机制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5188,
+        "mark": "Q05188",
+        "name": "以下哪项不属于身份鉴别的主要方法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于口令\nB: 基于硬件Token\nC: 访问控制\nD: 基于生物特征",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17775,
+            "name": "基于口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 17776,
+            "name": "基于硬件Token",
+            "isAnswer": 0
+          },
+          {
+            "id": 17777,
+            "name": "访问控制",
+            "isAnswer": 1
+          },
+          {
+            "id": 17778,
+            "name": "基于生物特征",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5189,
+        "mark": "Q05189",
+        "name": "实体鉴别过程中，如果采用时间值或序号，则单向鉴别需要（）次消息传递。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 1或2\nD: 3",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17779,
+            "name": "1",
+            "isAnswer": 1
+          },
+          {
+            "id": 17780,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 17781,
+            "name": "1或2",
+            "isAnswer": 0
+          },
+          {
+            "id": 17782,
+            "name": "3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5190,
+        "mark": "Q05190",
+        "name": "实体鉴别过程中，如果采用使用随机数的“挑战一响应”方法，单向鉴别需要（）次消息传递。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 1或2",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17783,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 17784,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 17785,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 17786,
+            "name": "1或2",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5191,
+        "mark": "Q05191",
+        "name": "下列哪个算法用于密钥交换（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM4\nB: Diffie-Hellman\nC: DES\nD: AES",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17787,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 17788,
+            "name": "Diffie-Hellman",
+            "isAnswer": 1
+          },
+          {
+            "id": 17789,
+            "name": "DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 17790,
+            "name": "AES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5192,
+        "mark": "Q05192",
+        "name": "以下不是SM9密钥交换协议的辅助函数的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥派生函数\nB: 杂凑函数\nC: 分组密码算法\nD: 随机数发生器",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17791,
+            "name": "密钥派生函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 17792,
+            "name": "杂凑函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 17793,
+            "name": "分组密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 17794,
+            "name": "随机数发生器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5193,
+        "mark": "Q05193",
+        "name": "原始的Diffie-Hellman密钥交换协议易受以下哪种类型的攻击（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 选择密文攻击\nB: 中间人攻击\nC: 被动攻击\nD: 已知明文攻击",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17795,
+            "name": "选择密文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 17796,
+            "name": "中间人攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 17797,
+            "name": "被动攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 17798,
+            "name": "已知明文攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5194,
+        "mark": "Q05194",
+        "name": "Diffie和Hellman在（）年提出公钥密码学概念，并提出了著名的 Diffie-Hellman 密钥交换协议。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1976\nB: 1986\nC: 1978\nD: 1988",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17799,
+            "name": "1976",
+            "isAnswer": 1
+          },
+          {
+            "id": 17800,
+            "name": "1986",
+            "isAnswer": 0
+          },
+          {
+            "id": 17801,
+            "name": "1978",
+            "isAnswer": 0
+          },
+          {
+            "id": 17802,
+            "name": "1988",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5195,
+        "mark": "Q05195",
+        "name": "以下哪项不是密钥生成的方式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥分配\nB: 通过密钥派生函数KDF生成\nC: 利用随机数直接生成\nD: 利用用户口令派生密钥",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17803,
+            "name": "密钥分配",
+            "isAnswer": 1
+          },
+          {
+            "id": 17804,
+            "name": "通过密钥派生函数KDF生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 17805,
+            "name": "利用随机数直接生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 17806,
+            "name": "利用用户口令派生密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5196,
+        "mark": "Q05196",
+        "name": "密钥生成后，（）信息不能明文显示。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥持有者\nB: 密钥长度\nC: 密钥名称\nD: 密钥值",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17807,
+            "name": "密钥持有者",
+            "isAnswer": 0
+          },
+          {
+            "id": 17808,
+            "name": "密钥长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 17809,
+            "name": "密钥名称",
+            "isAnswer": 0
+          },
+          {
+            "id": 17810,
+            "name": "密钥值",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5197,
+        "mark": "Q05197",
+        "name": "KDF可以基于（）算法来构造。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 恺撒密码\nB: 维吉尼亚密码\nC: SM3\nD: CRC",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17811,
+            "name": "恺撒密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17812,
+            "name": "维吉尼亚密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17813,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 17814,
+            "name": "CRC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5198,
+        "mark": "Q05198",
+        "name": "随机数生成后需要进行随机数质量检测，依据的标准是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0003\nB: GM/T 0004\nC: GM/T 0005\nD: GM/T 0006",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17815,
+            "name": "GM/T 0003",
+            "isAnswer": 0
+          },
+          {
+            "id": 17816,
+            "name": "GM/T 0004",
+            "isAnswer": 0
+          },
+          {
+            "id": 17817,
+            "name": "GM/T 0005",
+            "isAnswer": 1
+          },
+          {
+            "id": 17818,
+            "name": "GM/T 0006",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5199,
+        "mark": "Q05199",
+        "name": "下列哪种密钥不应进行密钥归档（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 签名密钥对的公钥\nB: 签名密钥对的私钥\nC: 加密密钥对的公钥\nD: 加密密钥对的私钥",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17819,
+            "name": "签名密钥对的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17820,
+            "name": "签名密钥对的私钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 17821,
+            "name": "加密密钥对的公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17822,
+            "name": "加密密钥对的私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5200,
+        "mark": "Q05200",
+        "name": "以下哪项不是安全的密钥导入和导出方式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 知识拆分\nB: 利用对称加密技术加密传输\nC: 密钥派生\nD: 利用非对称加密技术加密传输",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17823,
+            "name": "知识拆分",
+            "isAnswer": 0
+          },
+          {
+            "id": 17824,
+            "name": "利用对称加密技术加密传输",
+            "isAnswer": 0
+          },
+          {
+            "id": 17825,
+            "name": "密钥派生",
+            "isAnswer": 1
+          },
+          {
+            "id": 17826,
+            "name": "利用非对称加密技术加密传输",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5201,
+        "mark": "Q05201",
+        "name": "不同类型的密钥不能混用，一个密钥不能用于不同用途（加密、签名、MAC 等），主要原因不包含（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 将一个密钥用于不同的用途，可能会降低密钥的安全性\nB: 不同用途的密钥对密钥的要求互不相同\nC: 限制密钥的用途可以降低密钥泄露时可能造成的损害\nD: 密钥用于不同的用途，会增加密钥管理成本",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17827,
+            "name": "将一个密钥用于不同的用途，可能会降低密钥的安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 17828,
+            "name": "不同用途的密钥对密钥的要求互不相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 17829,
+            "name": "限制密钥的用途可以降低密钥泄露时可能造成的损害",
+            "isAnswer": 0
+          },
+          {
+            "id": 17830,
+            "name": "密钥用于不同的用途，会增加密钥管理成本",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5202,
+        "mark": "Q05202",
+        "name": "商用密码产品认证目录第一批目录中共有（）类产品。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 18\nB: 20\nC: 21\nD: 22",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17831,
+            "name": "18",
+            "isAnswer": 0
+          },
+          {
+            "id": 17832,
+            "name": "20",
+            "isAnswer": 0
+          },
+          {
+            "id": 17833,
+            "name": "21",
+            "isAnswer": 0
+          },
+          {
+            "id": 17834,
+            "name": "22",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5203,
+        "mark": "Q05203",
+        "name": "密码产品认证实施程序不包含（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 认证委托\nB: 现场审核\nC: 型式试验\nD: 认证评价与决定",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17835,
+            "name": "认证委托",
+            "isAnswer": 0
+          },
+          {
+            "id": 17836,
+            "name": "现场审核",
+            "isAnswer": 1
+          },
+          {
+            "id": 17837,
+            "name": "型式试验",
+            "isAnswer": 0
+          },
+          {
+            "id": 17838,
+            "name": "认证评价与决定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5204,
+        "mark": "Q05204",
+        "name": "根据现有的认证规则，服务器密码机理论上最高可以申请安全等级（）级。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2\nB: 3\nC: 4\nD: 5",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17839,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 17840,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 17841,
+            "name": "4",
+            "isAnswer": 1
+          },
+          {
+            "id": 17842,
+            "name": "5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5205,
+        "mark": "Q05205",
+        "name": "依据GM/T 0014《数字证书认证系统密码协议规范》，以下关于KM的说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 向LDAP发布证书和证书撤销链\nB: 接收CA的恢复密钥对请求\nC: 接收CA的撤销密钥对请求\nD: 接收CA的申请密钥对请求",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17843,
+            "name": "向LDAP发布证书和证书撤销链",
+            "isAnswer": 1
+          },
+          {
+            "id": 17844,
+            "name": "接收CA的恢复密钥对请求",
+            "isAnswer": 0
+          },
+          {
+            "id": 17845,
+            "name": "接收CA的撤销密钥对请求",
+            "isAnswer": 0
+          },
+          {
+            "id": 17846,
+            "name": "接收CA的申请密钥对请求",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5206,
+        "mark": "Q05206",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，在数字证书认证系统中，CA的作用是什么()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 生成私钥\nB: 验证用户身份\nC: 发布证书\nD: 提供密钥服务",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17847,
+            "name": "生成私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 17848,
+            "name": "验证用户身份",
+            "isAnswer": 0
+          },
+          {
+            "id": 17849,
+            "name": "发布证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 17850,
+            "name": "提供密钥服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5207,
+        "mark": "Q05207",
+        "name": "依据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，证书申请可采用在线或离线两种方式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17851,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17852,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5208,
+        "mark": "Q05208",
+        "name": "依据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，密钥库分为备用库、在用库、历史库等三种类型。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17853,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 17854,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5209,
+        "mark": "Q05209",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机必须至少支持（）层密钥结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17855,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 17856,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 17857,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 17858,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5210,
+        "mark": "Q05210",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机周期检测间隔时间最长不超过（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 6h\nB: 12h\nC: 24h\nD: 36h",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17859,
+            "name": "6h",
+            "isAnswer": 0
+          },
+          {
+            "id": 17860,
+            "name": "12h",
+            "isAnswer": 1
+          },
+          {
+            "id": 17861,
+            "name": "24h",
+            "isAnswer": 0
+          },
+          {
+            "id": 17862,
+            "name": "36h",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5211,
+        "mark": "Q05211",
+        "name": "根据GM/T 0088《云服务器密码机管理接口规范》，CHSM的运行状态包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 就绪状态、初始状态\nB: 初始状态、错误状态\nC: 初始状态\nD: 就绪状态、错误状态",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17863,
+            "name": "就绪状态、初始状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 17864,
+            "name": "初始状态、错误状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 17865,
+            "name": "初始状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 17866,
+            "name": "就绪状态、错误状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5212,
+        "mark": "Q05212",
+        "name": "根据GM/T 0104《云服务器密码机技术规范》，云服务器密码机的随机数发生器应该至少采用（）个独立的物理噪声源芯片。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 4\nD: 8",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17867,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 17868,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 17869,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 17870,
+            "name": "8",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5213,
+        "mark": "Q05213",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》， 签名验签服务器如果支持RSA算法的数字签名功能，则RSA算法的模长至少为（）比特以上。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1024\nB: 2048\nC: 3072\nD: 4096",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17871,
+            "name": "1024",
+            "isAnswer": 0
+          },
+          {
+            "id": 17872,
+            "name": "2048",
+            "isAnswer": 1
+          },
+          {
+            "id": 17873,
+            "name": "3072",
+            "isAnswer": 0
+          },
+          {
+            "id": 17874,
+            "name": "4096",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5214,
+        "mark": "Q05214",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》， 签名验签服务器不应提供日志（）功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 记录\nB: 查看\nC: 删除\nD: 审计",
+        "answer": "C",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17875,
+            "name": "记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 17876,
+            "name": "查看",
+            "isAnswer": 0
+          },
+          {
+            "id": 17877,
+            "name": "删除",
+            "isAnswer": 1
+          },
+          {
+            "id": 17878,
+            "name": "审计",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 5215,
+        "mark": "Q05215",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》， 签名验签服务器的应用管理功能不包括（）。。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设置私钥授权码\nB: 应用实体的注册\nC: 用户信息的存储\nD: 生成管理员",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17879,
+            "name": "设置私钥授权码",
+            "isAnswer": 0
+          },
+          {
+            "id": 17880,
+            "name": "应用实体的注册",
+            "isAnswer": 0
+          },
+          {
+            "id": 17881,
+            "name": "用户信息的存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 17882,
+            "name": "生成管理员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5216,
+        "mark": "Q05216",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》， 签名验签服务器不支持通过管理界面导入应用实体的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 签名证书\nB: 加密证书\nC: 加密密钥对\nD: 签名密钥对",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17883,
+            "name": "签名证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 17884,
+            "name": "加密证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 17885,
+            "name": "加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 17886,
+            "name": "签名密钥对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5217,
+        "mark": "Q05217",
+        "name": "根据GM/T 0025 《SSL VPN网关产品规范》，SSL网关产品管理员的登录口令长度应不小于（）个字符。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 3\nB: 5\nC: 6\nD: 8",
+        "answer": "D",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17887,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 17888,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 17889,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 17890,
+            "name": "8",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 5218,
+        "mark": "Q05218",
+        "name": "根据GM/T 0025 《SSL VPN网关产品规范》，SSL网关产品随机数周期检测间隔应不超过（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 6h\nB: 12h\nC: 24h\nD: 36h",
+        "answer": "B",
+        "categoryId": 0,
+        "category": "",
+        "optionsList": [
+          {
+            "id": 17891,
+            "name": "6h",
+            "isAnswer": 0
+          },
+          {
+            "id": 17892,
+            "name": "12h",
+            "isAnswer": 1
+          },
+          {
+            "id": 17893,
+            "name": "24h",
+            "isAnswer": 0
+          },
+          {
+            "id": 17894,
+            "name": "36h",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

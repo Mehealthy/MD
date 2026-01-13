@@ -1,0 +1,6449 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 601,
+        "mark": "Q00601",
+        "name": "密码学理论研究通常包括哪两个分支（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称加密与非对称加密\nB: 密码编码学与密码分析学\nC: 序列算法与分组算法\nD: DES和RSA",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2137,
+            "name": "对称加密与非对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2138,
+            "name": "密码编码学与密码分析学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2139,
+            "name": "序列算法与分组算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2140,
+            "name": "DES和RSA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 602,
+        "mark": "Q00602",
+        "name": "下列我国商密算法中，被纳入国际标准化组织ISO/IEC的包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2数字签名算法\nB: SM3密码杂凑算法\nC: SM4分组密码算法\nD: 祖冲之密码算法",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2141,
+            "name": "SM2数字签名算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2142,
+            "name": "SM3密码杂凑算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2143,
+            "name": "SM4分组密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2144,
+            "name": "祖冲之密码算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 603,
+        "mark": "Q00603",
+        "name": "以下选项中各种加密算法中不属于对称加密算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: DES算法\nB: SM4算法\nC: AES算法\nD: Diffie-Hellman算法",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2145,
+            "name": "DES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2146,
+            "name": "SM4算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2147,
+            "name": "AES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2148,
+            "name": "Diffie-Hellman算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 604,
+        "mark": "Q00604",
+        "name": "以下选项中各种加密算法中属于非对称加密算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: DES算法\nB: Caesar密码\nC: Vigenere密码\nD: RSA算法",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2149,
+            "name": "DES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2150,
+            "name": "Caesar密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2151,
+            "name": "Vigenere密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2152,
+            "name": "RSA算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 605,
+        "mark": "Q00605",
+        "name": "对RSA算法的描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA算法是对称密\n钥算法\nB: RSA算法是公钥算法\nC: RSA算法是一种流密\n码\nD: RSA算法是杂凑函数\n算法",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2153,
+            "name": "RSA算法是对称密\n钥算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2154,
+            "name": "RSA算法是公钥算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2155,
+            "name": "RSA算法是一种流密\n码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2156,
+            "name": "RSA算法是杂凑函数\n算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 606,
+        "mark": "Q00606",
+        "name": "杂凑函数不可直接应用于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名\nB: 安全存储口令\nC: 加解密\nD: 数字指纹",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2157,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 2158,
+            "name": "安全存储口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 2159,
+            "name": "加解密",
+            "isAnswer": 1
+          },
+          {
+            "id": 2160,
+            "name": "数字指纹",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 607,
+        "mark": "Q00607",
+        "name": "商用密码可以保护的范畴为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 绝密级以下（含绝密级）的国家秘密\nB: 机密级以下（含机密级）的国家秘密\nC: 秘密级以下（含秘密级）的国家秘密\nD: 不属于国家秘密的信息",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2161,
+            "name": "绝密级以下（含绝密级）的国家秘密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2162,
+            "name": "机密级以下（含机密级）的国家秘密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2163,
+            "name": "秘密级以下（含秘密级）的国家秘密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2164,
+            "name": "不属于国家秘密的信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 608,
+        "mark": "Q00608",
+        "name": "一个完整的密码体制，不包括（）要素。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 明文空间\nB: 密文空间\nC: 密钥空间\nD: 数字签名",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2165,
+            "name": "明文空间",
+            "isAnswer": 0
+          },
+          {
+            "id": 2166,
+            "name": "密文空间",
+            "isAnswer": 0
+          },
+          {
+            "id": 2167,
+            "name": "密钥空间",
+            "isAnswer": 0
+          },
+          {
+            "id": 2168,
+            "name": "数字签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 609,
+        "mark": "Q00609",
+        "name": "以下不是SM2算法的应用场景的有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 生成随机数\nB: 协商密钥\nC: 加密数据\nD: 数字签名",
+        "answer": "A",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 2169,
+            "name": "生成随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 2170,
+            "name": "协商密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 2171,
+            "name": "加密数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 2172,
+            "name": "数字签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 610,
+        "mark": "Q00610",
+        "name": "一个序列密码具有很高的安全强度主要取决于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥流生成器的设\n计\nB: 初始向量长度\nC: 明文长度\nD: 加密算法",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2173,
+            "name": "密钥流生成器的设\n计",
+            "isAnswer": 1
+          },
+          {
+            "id": 2174,
+            "name": "初始向量长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 2175,
+            "name": "明文长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 2176,
+            "name": "加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 611,
+        "mark": "Q00611",
+        "name": "以下哪不属于密码学的具体应用的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 人脸识别技术\nB: 消息认证，确保信\n息完整性\nC: 加密技术，保护传\n输信息\nD: 进行身份认证",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2177,
+            "name": "人脸识别技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 2178,
+            "name": "消息认证，确保信\n息完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2179,
+            "name": "加密技术，保护传\n输信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 2180,
+            "name": "进行身份认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 612,
+        "mark": "Q00612",
+        "name": "（）原则上能保证只有发送方与接受方能访问消息内容。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 保密性\nB: 鉴别\nC: 完整性\nD: 数字签名",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2181,
+            "name": "保密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2182,
+            "name": "鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 2183,
+            "name": "完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2184,
+            "name": "数字签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 613,
+        "mark": "Q00613",
+        "name": "存储、处理国家秘密的计算机信息系统按照涉密程度实行（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 专人保护\nB: 分级保护\nC: 重点保护\nD: 特殊保护",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2185,
+            "name": "专人保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 2186,
+            "name": "分级保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 2187,
+            "name": "重点保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 2188,
+            "name": "特殊保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 614,
+        "mark": "Q00614",
+        "name": "目前公开密钥密码主要用来进行数字签名，或用于保护传统密码的密钥，而不主要用于数据加密，主要因为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 公钥密码的密钥太短\nB: 公钥密码的效率比较低\nC: 公钥密码的安全性不好\nD: 公钥密码抗攻击性比较差",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2189,
+            "name": "公钥密码的密钥太短",
+            "isAnswer": 0
+          },
+          {
+            "id": 2190,
+            "name": "公钥密码的效率比较低",
+            "isAnswer": 1
+          },
+          {
+            "id": 2191,
+            "name": "公钥密码的安全性不好",
+            "isAnswer": 0
+          },
+          {
+            "id": 2192,
+            "name": "公钥密码抗攻击性比较差",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 615,
+        "mark": "Q00615",
+        "name": "如果密钥序列的产生独立于明文消息和密文消息，那么此类序列密码称为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 同步序列密码\nB: 非同步序列密码\nC: 自同步序列密码\nD: 移位序列密码",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2193,
+            "name": "同步序列密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2194,
+            "name": "非同步序列密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2195,
+            "name": "自同步序列密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2196,
+            "name": "移位序列密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 616,
+        "mark": "Q00616",
+        "name": "序列密码的安全性取决于（）的安全性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 移位寄存器\nB: S盒\nC: 密钥流\nD: 生成多项式",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2197,
+            "name": "移位寄存器",
+            "isAnswer": 0
+          },
+          {
+            "id": 2198,
+            "name": "S盒",
+            "isAnswer": 0
+          },
+          {
+            "id": 2199,
+            "name": "密钥流",
+            "isAnswer": 1
+          },
+          {
+            "id": 2200,
+            "name": "生成多项式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 617,
+        "mark": "Q00617",
+        "name": "（）密码体制，其原理是加密密钥和解密密钥分离。这样，一个具体用户就可以将自己设计的加密密钥和算法公诸于众，而只保密解密密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称\nB: 私钥\nC: 代换\nD: 公钥",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2201,
+            "name": "对称",
+            "isAnswer": 0
+          },
+          {
+            "id": 2202,
+            "name": "私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 2203,
+            "name": "代换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2204,
+            "name": "公钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 618,
+        "mark": "Q00618",
+        "name": "下列选项中不属于公钥密码体制的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ECC\nB: RSA\nC: ELGamal\nD: DES",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2205,
+            "name": "ECC",
+            "isAnswer": 0
+          },
+          {
+            "id": 2206,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 2207,
+            "name": "ELGamal",
+            "isAnswer": 0
+          },
+          {
+            "id": 2208,
+            "name": "DES",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 619,
+        "mark": "Q00619",
+        "name": "设杂凑函数的输出长度为nbit，则安全的杂凑函数寻找碰撞的复杂度应该为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: O(P(n))\nB: O(2^n)\nC: O(2^{n/2})\nD: O(n)",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2209,
+            "name": "O(P(n))",
+            "isAnswer": 0
+          },
+          {
+            "id": 2210,
+            "name": "O(2^n)",
+            "isAnswer": 0
+          },
+          {
+            "id": 2211,
+            "name": "O(2^{n/2})",
+            "isAnswer": 1
+          },
+          {
+            "id": 2212,
+            "name": "O(n)",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 620,
+        "mark": "Q00620",
+        "name": "原始的Diffie-Hellman密钥交换协议易受（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 中间人攻击\nB: 选择密文攻击\nC: 已知明文攻击\nD: 被动攻击",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2213,
+            "name": "中间人攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2214,
+            "name": "选择密文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2215,
+            "name": "已知明文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2216,
+            "name": "被动攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 621,
+        "mark": "Q00621",
+        "name": "多变量公钥密码的安全性基础是基于（）的困难性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 求解有限域上随机生成的多变量非线性多项式方程组\nB: 大整数分解\nC: 任意线性码的译码问题\nD: 最小整数解问题",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2217,
+            "name": "求解有限域上随机生成的多变量非线性多项式方程组",
+            "isAnswer": 1
+          },
+          {
+            "id": 2218,
+            "name": "大整数分解",
+            "isAnswer": 0
+          },
+          {
+            "id": 2219,
+            "name": "任意线性码的译码问题",
+            "isAnswer": 0
+          },
+          {
+            "id": 2220,
+            "name": "最小整数解问题",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 622,
+        "mark": "Q00622",
+        "name": "使用有效资源对一个密码系统进行分析而未被破译，则该密码是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 计算上安全\nB: 不安全\nC: 无条件安全\nD: 不可破译",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2221,
+            "name": "计算上安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 2222,
+            "name": "不安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 2223,
+            "name": "无条件安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 2224,
+            "name": "不可破译",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 623,
+        "mark": "Q00623",
+        "name": "数字签名能够提供，而消息认证码无法提供的安全属性是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 机密性\nB: 认证\nC: 随机性\nD: 不可否认性",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2225,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2226,
+            "name": "认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 2227,
+            "name": "随机性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2228,
+            "name": "不可否认性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 624,
+        "mark": "Q00624",
+        "name": "下列选项不是密码系统基本部分组成的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 明文空间\nB: 密码算法\nC: 初始化\nD: 密钥",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2229,
+            "name": "明文空间",
+            "isAnswer": 0
+          },
+          {
+            "id": 2230,
+            "name": "密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2231,
+            "name": "初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 2232,
+            "name": "密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 625,
+        "mark": "Q00625",
+        "name": "下面属于杂凑函数算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: MD5\nB: SHA-1\nC: SHA-2\nD: ECC",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2233,
+            "name": "MD5",
+            "isAnswer": 1
+          },
+          {
+            "id": 2234,
+            "name": "SHA-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 2235,
+            "name": "SHA-2",
+            "isAnswer": 1
+          },
+          {
+            "id": 2236,
+            "name": "ECC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 626,
+        "mark": "Q00626",
+        "name": "密码技术能提供的安全服务有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密\nB: 机密性\nC: 完整性\nD: 可靠性",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2237,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2238,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2239,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2240,
+            "name": "可靠性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 627,
+        "mark": "Q00627",
+        "name": "我国涉密人员分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 核心涉密人员\nB: 非常重要涉密人员\nC: 重要涉密人员\nD: 一般涉密人员",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2241,
+            "name": "核心涉密人员",
+            "isAnswer": 1
+          },
+          {
+            "id": 2242,
+            "name": "非常重要涉密人员",
+            "isAnswer": 0
+          },
+          {
+            "id": 2243,
+            "name": "重要涉密人员",
+            "isAnswer": 1
+          },
+          {
+            "id": 2244,
+            "name": "一般涉密人员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 628,
+        "mark": "Q00628",
+        "name": "一个完整的密码体制，包括以下（）要素。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 明文空间\nB: 密文空间\nC: 数字签名\nD: 密钥空间",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2245,
+            "name": "明文空间",
+            "isAnswer": 1
+          },
+          {
+            "id": 2246,
+            "name": "密文空间",
+            "isAnswer": 1
+          },
+          {
+            "id": 2247,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 2248,
+            "name": "密钥空间",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 629,
+        "mark": "Q00629",
+        "name": "以下攻击方式属于基本攻击类型的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 选择明文攻击\nB: 已知明文攻击\nC: 选择密文攻击\nD: 唯密文攻击",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2249,
+            "name": "选择明文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2250,
+            "name": "已知明文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2251,
+            "name": "选择密文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2252,
+            "name": "唯密文攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 630,
+        "mark": "Q00630",
+        "name": "1976年，提出公钥密码学系统的学者是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Diffie\nB: Shamir\nC: Hellman\nD: Hill",
+        "answer": "AC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2253,
+            "name": "Diffie",
+            "isAnswer": 1
+          },
+          {
+            "id": 2254,
+            "name": "Shamir",
+            "isAnswer": 0
+          },
+          {
+            "id": 2255,
+            "name": "Hellman",
+            "isAnswer": 1
+          },
+          {
+            "id": 2256,
+            "name": "Hill",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 631,
+        "mark": "Q00631",
+        "name": "关于对称加密和非对称加密，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称加密的安全性较高\nB: 对称加密一定比非\n对称加密的安全性高\nC: 对称加密的效率较高\nD: 非对称加密的效率较高",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2257,
+            "name": "对称加密的安全性较高",
+            "isAnswer": 0
+          },
+          {
+            "id": 2258,
+            "name": "对称加密一定比非\n对称加密的安全性高",
+            "isAnswer": 0
+          },
+          {
+            "id": 2259,
+            "name": "对称加密的效率较高",
+            "isAnswer": 1
+          },
+          {
+            "id": 2260,
+            "name": "非对称加密的效率较高",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 632,
+        "mark": "Q00632",
+        "name": "下列攻击行式中，属于主动攻击的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 伪造\nB: 篡改\nC: 中断\nD: 监听",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2261,
+            "name": "伪造",
+            "isAnswer": 1
+          },
+          {
+            "id": 2262,
+            "name": "篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 2263,
+            "name": "中断",
+            "isAnswer": 1
+          },
+          {
+            "id": 2264,
+            "name": "监听",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 633,
+        "mark": "Q00633",
+        "name": "密码学的基本属性包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 信息的机密性\nB: 信息的真实性\nC: 数据的完整性\nD: 行为的不可否认性",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2265,
+            "name": "信息的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2266,
+            "name": "信息的真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2267,
+            "name": "数据的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2268,
+            "name": "行为的不可否认性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 634,
+        "mark": "Q00634",
+        "name": "古典密码主要包括（）等形式。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 置换密码\nB: 分组密码\nC: 转轮密码\nD: 代换密码",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2269,
+            "name": "置换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2270,
+            "name": "分组密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2271,
+            "name": "转轮密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2272,
+            "name": "代换密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 635,
+        "mark": "Q00635",
+        "name": "下列选项属于针对密码协议的常见攻击方法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 重放攻击\nB: 并行会话攻击\nC: 中间人攻击\nD: 预言者会话攻击",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2273,
+            "name": "重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2274,
+            "name": "并行会话攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2275,
+            "name": "中间人攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2276,
+            "name": "预言者会话攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 636,
+        "mark": "Q00636",
+        "name": "量子密码与传统的密码系统不同，它主要依赖物理学的相关技术。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2277,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2278,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 637,
+        "mark": "Q00637",
+        "name": "量子密钥分发是现阶段量子保密通信最主要的应用方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2279,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2280,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 638,
+        "mark": "Q00638",
+        "name": "一般来说，密码学中可能的攻击方式可以归纳为三种攻击策略:根据密码系统所依据的基本原理中存在的漏洞进行攻击的策略；根据密码分析者所获取的有效信息进行攻击的策略；根据密码系统结构上的漏洞进行攻击的策略。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2281,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2282,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 639,
+        "mark": "Q00639",
+        "name": "在密码学中，需要被变换的原消息被称为密文。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2283,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2284,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 640,
+        "mark": "Q00640",
+        "name": "古典密码体制中，移位密码属于置换密码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2285,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2286,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 641,
+        "mark": "Q00641",
+        "name": "机密信息是重要的国家秘密，泄露会使国家安全和利益遭受严重的损害。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2287,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2288,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 642,
+        "mark": "Q00642",
+        "name": "多表代换密码是以一系列代换表一次对明文消息的字母序列进行代换的加密方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2289,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2290,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 643,
+        "mark": "Q00643",
+        "name": "移位加密是一种无密钥的加密方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2291,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2292,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 644,
+        "mark": "Q00644",
+        "name": "完善保密加密最初是由香农（Shannon）提出并进行研究的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2293,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2294,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 645,
+        "mark": "Q00645",
+        "name": "简单来说，差分分析就是系统地研究明文中的一个细小变化是如何影响密文的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2295,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2296,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 646,
+        "mark": "Q00646",
+        "name": "在置换密码算法中，密文所包含的字符集与明文的字符集是相同的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2297,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2298,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 647,
+        "mark": "Q00647",
+        "name": "商用密码用于保护属于国家秘密的信息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2299,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2300,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 648,
+        "mark": "Q00648",
+        "name": "“一次一密”的随机密码序列体制在理论上是不可破译的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2301,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2302,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 649,
+        "mark": "Q00649",
+        "name": "我国国家密码管理局公布的第一个商用密码算法为ZUC-128算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 2303,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2304,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 650,
+        "mark": "Q00650",
+        "name": "代换密码与置换密码是同一种密码体制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2305,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2306,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 651,
+        "mark": "Q00651",
+        "name": "一个密码系统是无条件安全又称为可证明安全。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2307,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2308,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 652,
+        "mark": "Q00652",
+        "name": "现代密码的安全性不应该依赖于密码算法的保密性，而应该依赖密钥的保密性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2309,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2310,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 653,
+        "mark": "Q00653",
+        "name": "以下关于对称密钥加密的说法正确的是()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称加密算法的密钥易于管理\nB: 加解密双方使用同样的密钥\nC: DES算法属于对称加密算法\nD: 相对于非对称加密算法，加解密处理速度比较快",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2311,
+            "name": "对称加密算法的密钥易于管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 2312,
+            "name": "加解密双方使用同样的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2313,
+            "name": "DES算法属于对称加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2314,
+            "name": "相对于非对称加密算法，加解密处理速度比较快",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 654,
+        "mark": "Q00654",
+        "name": "相对于对称加密算法，非对称密钥加密算法()。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密数据的速率较低\nB: 更适合于对长数据的加解密处理\nC: 在大规模节点网络环境下，密钥分配较为方便\nD: 加密和解密的密钥不同",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2315,
+            "name": "加密数据的速率较低",
+            "isAnswer": 1
+          },
+          {
+            "id": 2316,
+            "name": "更适合于对长数据的加解密处理",
+            "isAnswer": 0
+          },
+          {
+            "id": 2317,
+            "name": "在大规模节点网络环境下，密钥分配较为方便",
+            "isAnswer": 1
+          },
+          {
+            "id": 2318,
+            "name": "加密和解密的密钥不同",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 655,
+        "mark": "Q00655",
+        "name": "密码分析是研究密码体制的破译问题，根据密码分析者所获得的数据资源，可以将密码攻击分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 唯密文攻击\nB: 已知明文攻击\nC: 选择明文攻击\nD: 选择密文攻击",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2319,
+            "name": "唯密文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2320,
+            "name": "已知明文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2321,
+            "name": "选择明文攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2322,
+            "name": "选择密文攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 656,
+        "mark": "Q00656",
+        "name": "常见的后量子密码（或抗量子密码）技术的研究领域都包含哪些包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 基于编码后量子密码\nB: 基于多变量后量子密码\nC: 基于格后量子密码\nD: 基于杂凑算法后量子密码",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2323,
+            "name": "基于编码后量子密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2324,
+            "name": "基于多变量后量子密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2325,
+            "name": "基于格后量子密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2326,
+            "name": "基于杂凑算法后量子密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 657,
+        "mark": "Q00657",
+        "name": "基于格理论密码是重要的后量子密码技术之一。下述属于格理论困难问题的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 最短向量问题(ShortestVectorProblem,SVP)\nB: 最近向量问\n题,ClosestVectorProblem\nC: 容错学习(LearningWithErrors,LWE)\nD: 最小整数解(SmallIntergerSolution)",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2327,
+            "name": "最短向量问题(ShortestVectorProblem,SVP)",
+            "isAnswer": 1
+          },
+          {
+            "id": 2328,
+            "name": "最近向量问\n题,ClosestVectorProblem",
+            "isAnswer": 1
+          },
+          {
+            "id": 2329,
+            "name": "容错学习(LearningWithErrors,LWE)",
+            "isAnswer": 1
+          },
+          {
+            "id": 2330,
+            "name": "最小整数解(SmallIntergerSolution)",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 658,
+        "mark": "Q00658",
+        "name": "下述关于密码学论述的观点正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码学的属性包括机密性、完整性、真实性、不可否认性\nB: 密码学的两大分支是密码编码学和密码分析学\nC: 密码学中存在一次一密的密码体制，理论上它是绝对安全的\nD: 密码技术并不是提供安全的唯一手段",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2331,
+            "name": "密码学的属性包括机密性、完整性、真实性、不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2332,
+            "name": "密码学的两大分支是密码编码学和密码分析学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2333,
+            "name": "密码学中存在一次一密的密码体制，理论上它是绝对安全的",
+            "isAnswer": 1
+          },
+          {
+            "id": 2334,
+            "name": "密码技术并不是提供安全的唯一手段",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 659,
+        "mark": "Q00659",
+        "name": "属于密码在信息安全领域的具体应用的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 生成所有网络协议\nB: 消息鉴别，确保信息完整性和真实性\nC: 加密保护，保护传输信息的机密性\nD: 身份鉴别",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2335,
+            "name": "生成所有网络协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 2336,
+            "name": "消息鉴别，确保信息完整性和真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2337,
+            "name": "加密保护，保护传输信息的机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2338,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 660,
+        "mark": "Q00660",
+        "name": "密码学发展的三个阶段（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 代换、置换密码\nB: 古典密码\nC: 近代密码\nD: 现代密码",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2339,
+            "name": "代换、置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2340,
+            "name": "古典密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2341,
+            "name": "近代密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2342,
+            "name": "现代密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 661,
+        "mark": "Q00661",
+        "name": "量子密钥分发（QKD）技术采用（）作为信息载体，经由量子通道在合法的用户之间传送密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数据\nB: 电流\nC: 量子态\nD: 文本",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2343,
+            "name": "数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 2344,
+            "name": "电流",
+            "isAnswer": 0
+          },
+          {
+            "id": 2345,
+            "name": "量子态",
+            "isAnswer": 1
+          },
+          {
+            "id": 2346,
+            "name": "文本",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 662,
+        "mark": "Q00662",
+        "name": "置换（permutation）密码是把明文中的各字符（）得到密文的一种密码体制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 位置次序重新排列\nB: 替换为其他字符\nC: 增加其他字符\nD: 减少其他字符",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2347,
+            "name": "位置次序重新排列",
+            "isAnswer": 1
+          },
+          {
+            "id": 2348,
+            "name": "替换为其他字符",
+            "isAnswer": 0
+          },
+          {
+            "id": 2349,
+            "name": "增加其他字符",
+            "isAnswer": 0
+          },
+          {
+            "id": 2350,
+            "name": "减少其他字符",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 663,
+        "mark": "Q00663",
+        "name": "代换（substitution）密码是把明文中的各字符（）得到密文的一种密码体制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 位置次序重新排列\nB: 替换为其他字符\nC: 增加其他字符\nD: 减少其他字符",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2351,
+            "name": "位置次序重新排列",
+            "isAnswer": 0
+          },
+          {
+            "id": 2352,
+            "name": "替换为其他字符",
+            "isAnswer": 1
+          },
+          {
+            "id": 2353,
+            "name": "增加其他字符",
+            "isAnswer": 0
+          },
+          {
+            "id": 2354,
+            "name": "减少其他字符",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 664,
+        "mark": "Q00664",
+        "name": "一个密码系统由明文、密文、加密算法、解密算法和密钥5部分组成，而其安全性主要是由（）的保密性决定的。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密算法\nB: 解密算法\nC: 加解密算法\nD: 密钥",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2355,
+            "name": "加密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2356,
+            "name": "解密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2357,
+            "name": "加解密算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2358,
+            "name": "密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 665,
+        "mark": "Q00665",
+        "name": "对于一个密码系统，若利用已有的最好计算方法，破译它的所需要的代价超出了破译者的破译能力（如时间、空间、资金等资源），那么该密码系统的安全性是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 无条件安全\nB: 计算安全\nC: 可证明安全\nD: 理论安全",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2359,
+            "name": "无条件安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 2360,
+            "name": "计算安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 2361,
+            "name": "可证明安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 2362,
+            "name": "理论安全",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 666,
+        "mark": "Q00666",
+        "name": "SM2算法是（）密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 序列密码\nB: 对称密码算法\nC: 公钥密码\nD: 密码杂凑函数",
+        "answer": "C",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 2363,
+            "name": "序列密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2364,
+            "name": "对称密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2365,
+            "name": "公钥密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2366,
+            "name": "密码杂凑函数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 667,
+        "mark": "Q00667",
+        "name": "我国SM2公钥密码算法包含的3个算法是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数字签名算法\nB: 密钥封装算法\nC: 密钥交换协议\nD: 公钥加密解密算法",
+        "answer": "ACD",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 2367,
+            "name": "数字签名算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2368,
+            "name": "密钥封装算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2369,
+            "name": "密钥交换协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 2370,
+            "name": "公钥加密解密算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 668,
+        "mark": "Q00668",
+        "name": "不可否认性一般使用（）密码技术实现。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称加密\nB: MAC码\nC: 数字信封\nD: 数字签名",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2371,
+            "name": "对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2372,
+            "name": "MAC码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2373,
+            "name": "数字信封",
+            "isAnswer": 0
+          },
+          {
+            "id": 2374,
+            "name": "数字签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 669,
+        "mark": "Q00669",
+        "name": "以下哪种情况可以实现对消息完整性的认证，也提供消息源真实性鉴别（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对消息进行SM3杂凑计算，将消息和杂凑值一并发送给接受者\nB: 对消息进行SM4-CTR计算，将密文发送给接受者\nC: 对消息进行SM2签名计算，将消息和签名一并发送给接受者\nD: 对消息进行SM3杂凑计算，将消息发送给接受者，并通过可靠的方式将消息的摘要离线发送接受者，保证摘要值无法被攻击者篡改",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2375,
+            "name": "对消息进行SM3杂凑计算，将消息和杂凑值一并发送给接受者",
+            "isAnswer": 0
+          },
+          {
+            "id": 2376,
+            "name": "对消息进行SM4-CTR计算，将密文发送给接受者",
+            "isAnswer": 0
+          },
+          {
+            "id": 2377,
+            "name": "对消息进行SM2签名计算，将消息和签名一并发送给接受者",
+            "isAnswer": 1
+          },
+          {
+            "id": 2378,
+            "name": "对消息进行SM3杂凑计算，将消息发送给接受者，并通过可靠的方式将消息的摘要离线发送接受者，保证摘要值无法被攻击者篡改",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 670,
+        "mark": "Q00670",
+        "name": "以下关于完整性保护实现机制描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 开发人员使用SM4-CBC算法对不定长消息计算MAC值。\nB: 开发人员使用SM3-HMAC对消息计算MAC值，HMAC计算过程中使用了3次杂凑计算。\nC: 基于对称密码或者杂凑算法的MAC机制能够确保接收者接收消息之前的消息完整性，但是不能防止接收者对消息的伪造。\nD: 当采用数字签名方式时，验证方仅使用签名值和签名私钥相应的公钥证书即可完成签名验证\n。",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2379,
+            "name": "开发人员使用SM4-CBC算法对不定长消息计算MAC值。",
+            "isAnswer": 0
+          },
+          {
+            "id": 2380,
+            "name": "开发人员使用SM3-HMAC对消息计算MAC值，HMAC计算过程中使用了3次杂凑计算。",
+            "isAnswer": 0
+          },
+          {
+            "id": 2381,
+            "name": "基于对称密码或者杂凑算法的MAC机制能够确保接收者接收消息之前的消息完整性，但是不能防止接收者对消息的伪造。",
+            "isAnswer": 1
+          },
+          {
+            "id": 2382,
+            "name": "当采用数字签名方式时，验证方仅使用签名值和签名私钥相应的公钥证书即可完成签名验证\n。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 671,
+        "mark": "Q00671",
+        "name": "查看数据库发现一段密文长度为256比特，则可以确定使用的密码算法为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: 无法判断",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2383,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 2384,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 2385,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 2386,
+            "name": "无法判断",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 672,
+        "mark": "Q00672",
+        "name": "GB/T15852《信息技术安全技术消息鉴别码》标准中定义的消息鉴别码可以基于（）机制实现。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 分组密码\nB: 泛杂凑函数\nC: 非对称密码\nD: 专用杂凑函数",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2387,
+            "name": "分组密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2388,
+            "name": "泛杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 2389,
+            "name": "非对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2390,
+            "name": "专用杂凑函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 673,
+        "mark": "Q00673",
+        "name": "量子计算中的Shor算法，对哪些传统密码算法安全性产生较大威胁（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA\nB: DSA\nC: AES\nD: SM3",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2391,
+            "name": "RSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 2392,
+            "name": "DSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 2393,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 2394,
+            "name": "SM3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 674,
+        "mark": "Q00674",
+        "name": "以下哪个算法在量子攻击下不再安全（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: AES-256\nB: SHA-512\nC: RSA-15360\nD: ZUC-256",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2395,
+            "name": "AES-256",
+            "isAnswer": 0
+          },
+          {
+            "id": 2396,
+            "name": "SHA-512",
+            "isAnswer": 0
+          },
+          {
+            "id": 2397,
+            "name": "RSA-15360",
+            "isAnswer": 1
+          },
+          {
+            "id": 2398,
+            "name": "ZUC-256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 675,
+        "mark": "Q00675",
+        "name": "主动攻击者可以通过将事先保存的正确MAC值不断重放来发动攻击。以下哪几种方法可以防御重放攻击（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 每次都对发送的消息赋予一个递增的编号（序号），并且在计算MAC值时将序号也包含在消息中\nB: 在发送消息时包含当前的时间，如果收到以前的消息，即便MAC值正确也将其当做错误的消息来处理\nC: 在通信之前，接收者先向发送者发送一个一次性的随机数，发送者在消息中包含这个nonce并计算MAC值\nD: 每次都对发送的消息携带发送者的唯一身份标识，并且在计算MAC值时该标识也包含在消息中",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2399,
+            "name": "每次都对发送的消息赋予一个递增的编号（序号），并且在计算MAC值时将序号也包含在消息中",
+            "isAnswer": 1
+          },
+          {
+            "id": 2400,
+            "name": "在发送消息时包含当前的时间，如果收到以前的消息，即便MAC值正确也将其当做错误的消息来处理",
+            "isAnswer": 1
+          },
+          {
+            "id": 2401,
+            "name": "在通信之前，接收者先向发送者发送一个一次性的随机数，发送者在消息中包含这个nonce并计算MAC值",
+            "isAnswer": 1
+          },
+          {
+            "id": 2402,
+            "name": "每次都对发送的消息携带发送者的唯一身份标识，并且在计算MAC值时该标识也包含在消息中",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 676,
+        "mark": "Q00676",
+        "name": "在可证明安全理论中，不可预测远远强于伪随机性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2403,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2404,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 677,
+        "mark": "Q00677",
+        "name": "ZUC序列密码算法主要用于加密手机终端与基站之间的传输的语音和数据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 24,
+        "category": "算法相关-ZUC",
+        "optionsList": [
+          {
+            "id": 2405,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2406,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 678,
+        "mark": "Q00678",
+        "name": "国家支持社会团体、企业利用自主创新技术制定（）国家标准、行业标准相关技术要求的商用密码团体标准、企业标准。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 低于\nB: 等于\nC: 高于\nD: 相当于",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2407,
+            "name": "低于",
+            "isAnswer": 0
+          },
+          {
+            "id": 2408,
+            "name": "等于",
+            "isAnswer": 0
+          },
+          {
+            "id": 2409,
+            "name": "高于",
+            "isAnswer": 1
+          },
+          {
+            "id": 2410,
+            "name": "相当于",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 679,
+        "mark": "Q00679",
+        "name": "在密码的实际应用中，通常使用下列哪种方法来实现不可否认性（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密\nB: 数字签名\nC: 时间戳\nD: 数字指纹",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2411,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2412,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 2413,
+            "name": "时间戳",
+            "isAnswer": 0
+          },
+          {
+            "id": 2414,
+            "name": "数字指纹",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 680,
+        "mark": "Q00680",
+        "name": "IDEA加密算法是一种（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组密码\nB: 序列密码\nC: 置换密码\nD: 代替密码",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2415,
+            "name": "分组密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2416,
+            "name": "序列密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2417,
+            "name": "置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2418,
+            "name": "代替密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 681,
+        "mark": "Q00681",
+        "name": "ECC（EllipseCurveCtyptography）是一种基于椭圆曲线密码体制，属于哪一类密码体制（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组密码\nB: 对称密码\nC: 序列密码\nD: 非对称密码",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2419,
+            "name": "分组密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2420,
+            "name": "对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2421,
+            "name": "序列密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2422,
+            "name": "非对称密码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 682,
+        "mark": "Q00682",
+        "name": "在1977年，美国国家标准局将（）设计的的Tuchman-Meyer方案确定为数据加密标准，即DES（DataEncryptionStandard）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 苹果公司\nB: 谷歌公司\nC: IBM公司\nD: 惠普公司",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2423,
+            "name": "苹果公司",
+            "isAnswer": 0
+          },
+          {
+            "id": 2424,
+            "name": "谷歌公司",
+            "isAnswer": 0
+          },
+          {
+            "id": 2425,
+            "name": "IBM公司",
+            "isAnswer": 1
+          },
+          {
+            "id": 2426,
+            "name": "惠普公司",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 683,
+        "mark": "Q00683",
+        "name": "在密码体制的分类中，根据密钥的特点，可将密码体制分为对称和非对称两种，如（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RSA等是对称密码体制，Vernam密码、ElGamal等是非对称密码体制\nB: ElGamal等是对称密码体制，Vernam密码、AES等是非对称密码体制\nC: Vernam、AES等是对称密码体制，RSA密码、ElGamal等是非对称密码体制\nD: Vernam、ElGamal等是对称密码体制，RSA密码、AES等是非对称密码体制",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2427,
+            "name": "RSA等是对称密码体制，Vernam密码、ElGamal等是非对称密码体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 2428,
+            "name": "ElGamal等是对称密码体制，Vernam密码、AES等是非对称密码体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 2429,
+            "name": "Vernam、AES等是对称密码体制，RSA密码、ElGamal等是非对称密码体制",
+            "isAnswer": 1
+          },
+          {
+            "id": 2430,
+            "name": "Vernam、ElGamal等是对称密码体制，RSA密码、AES等是非对称密码体制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 684,
+        "mark": "Q00684",
+        "name": "以下属于现代密码学范畴的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: DES\nB: Vigenere密码\nC: Caesar密码\nD: RSA",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2431,
+            "name": "DES",
+            "isAnswer": 1
+          },
+          {
+            "id": 2432,
+            "name": "Vigenere密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2433,
+            "name": "Caesar密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2434,
+            "name": "RSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 685,
+        "mark": "Q00685",
+        "name": "以下属于非对称密码体制的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: AES\nB: Vigenere\nC: ElGamal\nD: RSA",
+        "answer": "CD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2435,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 2436,
+            "name": "Vigenere",
+            "isAnswer": 0
+          },
+          {
+            "id": 2437,
+            "name": "ElGamal",
+            "isAnswer": 1
+          },
+          {
+            "id": 2438,
+            "name": "RSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 686,
+        "mark": "Q00686",
+        "name": "以下属于典型的古典密码体制的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Caesar密码\nB: Vigenere密码\nC: RSA算法\nD: AES算法",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2439,
+            "name": "Caesar密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2440,
+            "name": "Vigenere密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2441,
+            "name": "RSA算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2442,
+            "name": "AES算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 687,
+        "mark": "Q00687",
+        "name": "代换（substitution）密码分为以下哪些类型（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 单表代换密码\nB: 多表代换密码\nC: 循环移位密码\nD: 置换密码",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2443,
+            "name": "单表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2444,
+            "name": "多表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2445,
+            "name": "循环移位密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2446,
+            "name": "置换密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 688,
+        "mark": "Q00688",
+        "name": "在我国商用密码中，密码系统通常由明文、密文、加密算法、解密算法和密钥五部分组成，其中可以公开的部分是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密算法\nB: 解密算法\nC: 密文\nD: 密钥",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2447,
+            "name": "加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2448,
+            "name": "解密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2449,
+            "name": "密文",
+            "isAnswer": 1
+          },
+          {
+            "id": 2450,
+            "name": "密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 689,
+        "mark": "Q00689",
+        "name": "维吉利亚密码是古典密码体制比较有代表性的一种密码，其采用的加密变换方法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 置换\nB: 单表代换\nC: 多表代换\nD: 仿射变换",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2451,
+            "name": "置换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2452,
+            "name": "单表代换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2453,
+            "name": "多表代换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2454,
+            "name": "仿射变换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 690,
+        "mark": "Q00690",
+        "name": "以下关于置换（permutation）密码说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 置换密码又称为换位密码\nB: 置换密码分为列置换密码、行置换密码\nC: 周期置换密码是将明文串按固定长度分组，然后对每组中的子串按某个置换重新排列位置从而得到密文\nD: 著名的古典凯撒密码是置换密码",
+        "answer": "AC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2455,
+            "name": "置换密码又称为换位密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2456,
+            "name": "置换密码分为列置换密码、行置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2457,
+            "name": "周期置换密码是将明文串按固定长度分组，然后对每组中的子串按某个置换重新排列位置从而得到密文",
+            "isAnswer": 1
+          },
+          {
+            "id": 2458,
+            "name": "著名的古典凯撒密码是置换密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 691,
+        "mark": "Q00691",
+        "name": "我国商用密码杂凑函数SM3迭代结构是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 平衡Fesitel网络结构\nB: 非平衡Fesitel网络结\n构\nC: SP结构\nD: MD结构",
+        "answer": "D",
+        "categoryId": 25,
+        "category": "算法相关-SM3",
+        "optionsList": [
+          {
+            "id": 2459,
+            "name": "平衡Fesitel网络结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2460,
+            "name": "非平衡Fesitel网络结\n构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2461,
+            "name": "SP结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2462,
+            "name": "MD结构",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 692,
+        "mark": "Q00692",
+        "name": "以下加密算法中不属于古典加密算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Caesar密码\nB: DES算法\nC: IDEA算法\nD: Differ-Hellman算法",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2463,
+            "name": "Caesar密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2464,
+            "name": "DES算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2465,
+            "name": "IDEA算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2466,
+            "name": "Differ-Hellman算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 693,
+        "mark": "Q00693",
+        "name": "与量子密码相对应，经典密码学包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码编码学\nB: 密码分析学\nC: 后（抗）量子密码\n学\nD: 量子密码",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2467,
+            "name": "密码编码学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2468,
+            "name": "密码分析学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2469,
+            "name": "后（抗）量子密码\n学",
+            "isAnswer": 0
+          },
+          {
+            "id": 2470,
+            "name": "量子密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 694,
+        "mark": "Q00694",
+        "name": "仿射密码的加密算法是线性变换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2471,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2472,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 695,
+        "mark": "Q00695",
+        "name": "置换（permutation）密码采用线性变换对明文进行处理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2473,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2474,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 696,
+        "mark": "Q00696",
+        "name": "在置换（permutation）密码算法中，密文所包含的字符集与明文的字符集是相同的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2475,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2476,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 697,
+        "mark": "Q00697",
+        "name": "古典Vigenere密码是一个单表代换密码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2477,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2478,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 698,
+        "mark": "Q00698",
+        "name": "多表代换密码是以多个不同的代换表对明文消息的字母序列进代换的密码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2479,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2480,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 699,
+        "mark": "Q00699",
+        "name": "周期置换密码是将明文串按固定长度分组，然后对每个分组中的子串按某个置换重新排列组合从而得到密文。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2481,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2482,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 700,
+        "mark": "Q00700",
+        "name": "Hill密码是重要古典密码之一，其加密的核心思想的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 线性变换\nB: 非线性变换\nC: 循环移位\nD: 移位",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2483,
+            "name": "线性变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2484,
+            "name": "非线性变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2485,
+            "name": "循环移位",
+            "isAnswer": 0
+          },
+          {
+            "id": 2486,
+            "name": "移位",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 701,
+        "mark": "Q00701",
+        "name": "著名的Kerckhoff原则是指（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 系统的保密性不但依赖于对加密体制或算法的保密，而且依赖于密钥\nB: 系统的保密性不依赖于对加密体制或算法的保密，而依赖于密钥\nC: 系统的保密性既不依赖于对加密体制或算法的保密，也不依赖于密钥\nD: 系统的保密性只与其使用的安全算法的复杂性有关",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2487,
+            "name": "系统的保密性不但依赖于对加密体制或算法的保密，而且依赖于密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 2488,
+            "name": "系统的保密性不依赖于对加密体制或算法的保密，而依赖于密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2489,
+            "name": "系统的保密性既不依赖于对加密体制或算法的保密，也不依赖于密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 2490,
+            "name": "系统的保密性只与其使用的安全算法的复杂性有关",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 702,
+        "mark": "Q00702",
+        "name": "下面哪种密码可以抵抗频率分析攻击（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 置换密码\nB: 仿射密码\nC: 多表代换密码\nD: 凯撒密码",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2491,
+            "name": "置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2492,
+            "name": "仿射密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2493,
+            "name": "多表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2494,
+            "name": "凯撒密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 703,
+        "mark": "Q00703",
+        "name": "《保密系统的通信理论》这篇论文把密码学置于坚实的数学基础之上，标志着密码学作为一门学科的形成，该论文的作者是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 香农\nB: 图灵\nC: 布尔\nD: 迪菲",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2495,
+            "name": "香农",
+            "isAnswer": 1
+          },
+          {
+            "id": 2496,
+            "name": "图灵",
+            "isAnswer": 0
+          },
+          {
+            "id": 2497,
+            "name": "布尔",
+            "isAnswer": 0
+          },
+          {
+            "id": 2498,
+            "name": "迪菲",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 704,
+        "mark": "Q00704",
+        "name": "从密码学的角度来看，凯撒密码属于（）加密。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 单字母表替换\nB: 单字母表混淆\nC: 多字母表替换\nD: 多字母表混淆",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2499,
+            "name": "单字母表替换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2500,
+            "name": "单字母表混淆",
+            "isAnswer": 0
+          },
+          {
+            "id": 2501,
+            "name": "多字母表替换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2502,
+            "name": "多字母表混淆",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 705,
+        "mark": "Q00705",
+        "name": "1949年香农发表的学术论文（）标志着现代密码学的真正开始。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 《密码学的新方向\n》\nB: 《保密系统的通信\n理论》\nC: 《战后密码学的发\n展方向》\nD: 《公钥密码学理论\n》",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2503,
+            "name": "《密码学的新方向\n》",
+            "isAnswer": 0
+          },
+          {
+            "id": 2504,
+            "name": "《保密系统的通信\n理论》",
+            "isAnswer": 1
+          },
+          {
+            "id": 2505,
+            "name": "《战后密码学的发\n展方向》",
+            "isAnswer": 0
+          },
+          {
+            "id": 2506,
+            "name": "《公钥密码学理论\n》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 706,
+        "mark": "Q00706",
+        "name": "1976年，Diffie和Hellman发表了一篇著名论文（），提出了著名的公钥密码体制的思想。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 《密码学的新方向\n》\nB: 《保密系统的通信理论》\nC: 《战后密码学的发展方向》\nD: 《公钥密码学理论\n》",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2507,
+            "name": "《密码学的新方向\n》",
+            "isAnswer": 1
+          },
+          {
+            "id": 2508,
+            "name": "《保密系统的通信理论》",
+            "isAnswer": 0
+          },
+          {
+            "id": 2509,
+            "name": "《战后密码学的发展方向》",
+            "isAnswer": 0
+          },
+          {
+            "id": 2510,
+            "name": "《公钥密码学理论\n》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 707,
+        "mark": "Q00707",
+        "name": "评价密码系统安全性主要有以下哪些方法（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 计算安全性\nB: 无条件安全性\nC: 加密安全性\nD: 可证明安全性",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2511,
+            "name": "计算安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2512,
+            "name": "无条件安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2513,
+            "name": "加密安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2514,
+            "name": "可证明安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 708,
+        "mark": "Q00708",
+        "name": "对分组密码分析，时间-存储权衡攻击是由以下哪些方法混合而成（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 强力攻击\nB: 字典攻击\nC: 查表攻击\nD: 穷尽密钥搜索攻击",
+        "answer": "CD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2515,
+            "name": "强力攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2516,
+            "name": "字典攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2517,
+            "name": "查表攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2518,
+            "name": "穷尽密钥搜索攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 709,
+        "mark": "Q00709",
+        "name": "作为分组密码的分析方法，多线性逼近方法是由以下哪些作者提出的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Kaliski\nB: Shamir\nC: Rivest\nD: Robshaw",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2519,
+            "name": "Kaliski",
+            "isAnswer": 1
+          },
+          {
+            "id": 2520,
+            "name": "Shamir",
+            "isAnswer": 0
+          },
+          {
+            "id": 2521,
+            "name": "Rivest",
+            "isAnswer": 0
+          },
+          {
+            "id": 2522,
+            "name": "Robshaw",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 710,
+        "mark": "Q00710",
+        "name": "下列可以预防重放攻击的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 时间戳\nB: nonce\nC: 序号\nD: 明文填充",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2523,
+            "name": "时间戳",
+            "isAnswer": 1
+          },
+          {
+            "id": 2524,
+            "name": "nonce",
+            "isAnswer": 1
+          },
+          {
+            "id": 2525,
+            "name": "序号",
+            "isAnswer": 1
+          },
+          {
+            "id": 2526,
+            "name": "明文填充",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 711,
+        "mark": "Q00711",
+        "name": "下列哪些参数决定了穷举攻击所消耗的时间（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥空间\nB: 密钥长度\nC: 主机运算速度\nD: 主机显存容量",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2527,
+            "name": "密钥空间",
+            "isAnswer": 1
+          },
+          {
+            "id": 2528,
+            "name": "密钥长度",
+            "isAnswer": 1
+          },
+          {
+            "id": 2529,
+            "name": "主机运算速度",
+            "isAnswer": 1
+          },
+          {
+            "id": 2530,
+            "name": "主机显存容量",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 712,
+        "mark": "Q00712",
+        "name": "下列属于NP问题的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 背包问题\nB: 整数分解问题\nC: 矩阵覆盖问题\nD: 陪集重量问题",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2531,
+            "name": "背包问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 2532,
+            "name": "整数分解问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 2533,
+            "name": "矩阵覆盖问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 2534,
+            "name": "陪集重量问题",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 713,
+        "mark": "Q00713",
+        "name": "下列密码分析方法属于已知明文攻击的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "时间-存储权衡攻击 （Time/memory/data tradeoff attack）是选择明文攻击。间/内存/数据权衡攻击主要包括两个阶段：\n预处理阶段： 攻击者深入分析密码系统的结构，预先计算并存储大量可能的密钥或中间结果。这一阶段可能耗时较长，但为后续的实时攻击奠定基础。\n实时阶段： 在获取实际的加密数据后，攻击者利用预处理阶段生成的表格或数据，快速匹配并找到对应的密钥或明文，从而实现高效破解。 其中，选择明文攻击和已知明文攻击，最大的区别就是获取明密文对的能力，选择明密文攻击这是主动攻击，可以随机构造。已知是被动收集获取明密文对。根据攻击算法的描述，时间-存储权衡攻击是选择明文攻击。  感谢桑瑞彤同学的贡献！",
+        "options": "A: 最佳放射逼近分析\n方法\nB: 线性密码分析方法\nC: 分别征服分析方法\nD: 时间-存储权衡攻击",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2535,
+            "name": "最佳放射逼近分析\n方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2536,
+            "name": "线性密码分析方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2537,
+            "name": "分别征服分析方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2538,
+            "name": "时间-存储权衡攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 714,
+        "mark": "Q00714",
+        "name": "一般而言，密码体制可以对信息提供的主要功能有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机密性\nB: 真实性\nC: 完整性\nD: 不可否认性",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2539,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2540,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2541,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2542,
+            "name": "不可否认性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 715,
+        "mark": "Q00715",
+        "name": "我国SM2算法系列标准中，不包含对于以下哪种密码应用的使用规范。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 公钥加密\nB: 数字签名\nC: 密钥交换\nD: 身份认证",
+        "answer": "D",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 2543,
+            "name": "公钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2544,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 2545,
+            "name": "密钥交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2546,
+            "name": "身份认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 716,
+        "mark": "Q00716",
+        "name": "以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM4的密钥长度为128比特，那么用暴力破解找到正确密钥需要平均尝试约2的127次方\nB: 通过PBKDF（口令为16位随机数字）生成的128比特密钥的密钥空间等同于SM4算法密钥空间\nC: MQV密钥交换协议无法抵抗中间人攻击，但SM2密钥交换协议可以抵抗该攻击\nD: AES-256-CBC加密\n模式的IV值要求是随机值且保密",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2547,
+            "name": "SM4的密钥长度为128比特，那么用暴力破解找到正确密钥需要平均尝试约2的127次方",
+            "isAnswer": 1
+          },
+          {
+            "id": 2548,
+            "name": "通过PBKDF（口令为16位随机数字）生成的128比特密钥的密钥空间等同于SM4算法密钥空间",
+            "isAnswer": 0
+          },
+          {
+            "id": 2549,
+            "name": "MQV密钥交换协议无法抵抗中间人攻击，但SM2密钥交换协议可以抵抗该攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2550,
+            "name": "AES-256-CBC加密\n模式的IV值要求是随机值且保密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 717,
+        "mark": "Q00717",
+        "name": "后量子密码是指（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于量子原理设计的密码算法\nB: 能够攻破量子计算机的密码\nC: 能够抵抗量子计算机攻击的密码\nD: 具有量子不确定特性的密码算法",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2551,
+            "name": "基于量子原理设计的密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2552,
+            "name": "能够攻破量子计算机的密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2553,
+            "name": "能够抵抗量子计算机攻击的密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2554,
+            "name": "具有量子不确定特性的密码算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 718,
+        "mark": "Q00718",
+        "name": "一个安全的密码杂凑函数需要能够抵抗生日攻击等强抗碰撞性攻击。生日攻击即：在随机抽出的N个人中，N至少为（），就能保证至少两个人生日一样（排除2月29日的情况）的概率大于二分之一。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 20\nB: 23\nC: 150\nD: 182",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2555,
+            "name": "20",
+            "isAnswer": 0
+          },
+          {
+            "id": 2556,
+            "name": "23",
+            "isAnswer": 1
+          },
+          {
+            "id": 2557,
+            "name": "150",
+            "isAnswer": 0
+          },
+          {
+            "id": 2558,
+            "name": "182",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 719,
+        "mark": "Q00719",
+        "name": "基于Hash的消息认证码的输出长度与消息的长度无关，而与选用的Hash函数有关。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2559,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2560,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 720,
+        "mark": "Q00720",
+        "name": "在相同的硬件平台和软件环境下，相同密钥长度的RSA在加密时硬件实现速度比DES快。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2561,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2562,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 721,
+        "mark": "Q00721",
+        "name": "消息鉴别码中使用的密钥是发送者和接收者之间共享的密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2563,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2564,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 722,
+        "mark": "Q00722",
+        "name": "非线性密码的目的是为了降低线性密码分析的复杂度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2565,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2566,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 723,
+        "mark": "Q00723",
+        "name": "凯撒密码可以通过暴力破解来破译。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2567,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2568,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 724,
+        "mark": "Q00724",
+        "name": "以下属于密码学的分析方法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 差分分析\nB: 线性分析\nC: 序列分析\nD: 结构分析",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2569,
+            "name": "差分分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 2570,
+            "name": "线性分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 2571,
+            "name": "序列分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 2572,
+            "name": "结构分析",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 725,
+        "mark": "Q00725",
+        "name": "一个密码系统的安全性包含哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密安全性\nB: 解密安全性\nC: 可证明安全性\nD: 计算安全性",
+        "answer": "CD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2573,
+            "name": "加密安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2574,
+            "name": "解密安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2575,
+            "name": "可证明安全性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2576,
+            "name": "计算安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 726,
+        "mark": "Q00726",
+        "name": "密码学在信息安全中的应用是多样的，以下不属于密码学的具体应用是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 网络协议生成\nB: 完整性验证\nC: 加密保护\nD: 身份鉴别",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2577,
+            "name": "网络协议生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 2578,
+            "name": "完整性验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 2579,
+            "name": "加密保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 2580,
+            "name": "身份鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 727,
+        "mark": "Q00727",
+        "name": "密码在信息安全中有广泛的应用，不属于密码具体应用是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 信息的可用性\nB: 信息的完整性\nC: 信息的机密性\nD: 信息的真实性",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2581,
+            "name": "信息的可用性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2582,
+            "name": "信息的完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2583,
+            "name": "信息的机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2584,
+            "name": "信息的真实性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 728,
+        "mark": "Q00728",
+        "name": "重合指数密码分析法对以下古典密码算法有效的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 置换密码\nB: 单表代换密码\nC: 多表代换密码\nD: 序列密码",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2585,
+            "name": "置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2586,
+            "name": "单表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2587,
+            "name": "多表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2588,
+            "name": "序列密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 729,
+        "mark": "Q00729",
+        "name": "量子密码与传统的密码系统不同，它主要依赖于（）作为安全模式的关键方面。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数学\nB: 物理学\nC: 化学\nD: 电磁",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2589,
+            "name": "数学",
+            "isAnswer": 0
+          },
+          {
+            "id": 2590,
+            "name": "物理学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2591,
+            "name": "化学",
+            "isAnswer": 0
+          },
+          {
+            "id": 2592,
+            "name": "电磁",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 730,
+        "mark": "Q00730",
+        "name": "2009年是同态加密的里程碑之年,Gentry在他的博士论文中首次提出了（）加密的构造框架。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 同态\nB: 部分同态\nC: 全同态\nD: 加法同态",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2593,
+            "name": "同态",
+            "isAnswer": 0
+          },
+          {
+            "id": 2594,
+            "name": "部分同态",
+            "isAnswer": 0
+          },
+          {
+            "id": 2595,
+            "name": "全同态",
+            "isAnswer": 1
+          },
+          {
+            "id": 2596,
+            "name": "加法同态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 731,
+        "mark": "Q00731",
+        "name": "最佳仿射逼近分析方法是一种（）的攻击方法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 选择密文攻击\nB: 唯密文攻击\nC: 选择明文攻击\nD: 已知明文攻击",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2597,
+            "name": "选择密文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2598,
+            "name": "唯密文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2599,
+            "name": "选择明文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2600,
+            "name": "已知明文攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 732,
+        "mark": "Q00732",
+        "name": "下列攻击方法可用于对消息鉴别码攻击的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 选择密文攻击\nB: 字典攻击\nC: 查表攻击\nD: 密钥推测攻击",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2601,
+            "name": "选择密文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2602,
+            "name": "字典攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2603,
+            "name": "查表攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2604,
+            "name": "密钥推测攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 733,
+        "mark": "Q00733",
+        "name": "下列是密码杂凑算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: MD5\nB: SHA-1\nC: SHA-3\nD: SM3",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2605,
+            "name": "MD5",
+            "isAnswer": 1
+          },
+          {
+            "id": 2606,
+            "name": "SHA-1",
+            "isAnswer": 1
+          },
+          {
+            "id": 2607,
+            "name": "SHA-3",
+            "isAnswer": 1
+          },
+          {
+            "id": 2608,
+            "name": "SM3",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 734,
+        "mark": "Q00734",
+        "name": "密码设备的各组成部件既可以在多个不同芯片上实现，也可以在单芯片上实现。而模块中常见的属于单芯片构成的密码设备包括以下哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 智能卡\nB: USBKey\nC: 密码加速卡\nD: 安全芯片",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2609,
+            "name": "智能卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 2610,
+            "name": "USBKey",
+            "isAnswer": 1
+          },
+          {
+            "id": 2611,
+            "name": "密码加速卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 2612,
+            "name": "安全芯片",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 735,
+        "mark": "Q00735",
+        "name": "对DES的三种主要攻击方法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 暴力攻击\nB: 生日攻击\nC: 差分密码分析\nD: 线性密码分析",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2613,
+            "name": "暴力攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2614,
+            "name": "生日攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2615,
+            "name": "差分密码分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 2616,
+            "name": "线性密码分析",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 736,
+        "mark": "Q00736",
+        "name": "密码学（cryptology）是研究秘密通信的原理和破译密码的方法的一门科学，密码学包含两个相互独立的分支（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称密码\nB: 非对称密码\nC: 密码编码学\nD: 密码分析学",
+        "answer": "CD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2617,
+            "name": "对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2618,
+            "name": "非对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2619,
+            "name": "密码编码学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2620,
+            "name": "密码分析学",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 737,
+        "mark": "Q00737",
+        "name": "密码算法主要分为三类：对称密码算法、非对称密码算法、密码杂凑算法。以下哪两种密码算法属于同一类密码体制（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RC4和RC5\nB: RSA和DSA\nC: SM4和AES\nD: SM2和SM9",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2621,
+            "name": "RC4和RC5",
+            "isAnswer": 1
+          },
+          {
+            "id": 2622,
+            "name": "RSA和DSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 2623,
+            "name": "SM4和AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 2624,
+            "name": "SM2和SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 738,
+        "mark": "Q00738",
+        "name": "公钥密码体制使用不同的加密密钥和解密密钥。以下密码算法是公钥密码体制的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2\nB: SM4\nC: Rabin\nD: RSA",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2625,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 2626,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 2627,
+            "name": "Rabin",
+            "isAnswer": 1
+          },
+          {
+            "id": 2628,
+            "name": "RSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 739,
+        "mark": "Q00739",
+        "name": "杂凑函数是一种将任意长度的消息压缩到某一固定长度的消息摘要的函数。以下关于杂凑函数的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 输入x可以为任意长度；输出数据串长度固定\nB: 给定任何x，容易算出H（x）=h；而给出一个杂凑值h，很难找到一特定输入x，使h=H（x）\nC: 给出一个消息x，找出另一个消息y使H\n（x）=H（y）是计算上不可行的\nD: 可以找到两个消息x\n、y，使得H（x）=H\n（y）",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2629,
+            "name": "输入x可以为任意长度；输出数据串长度固定",
+            "isAnswer": 1
+          },
+          {
+            "id": 2630,
+            "name": "给定任何x，容易算出H（x）=h；而给出一个杂凑值h，很难找到一特定输入x，使h=H（x）",
+            "isAnswer": 1
+          },
+          {
+            "id": 2631,
+            "name": "给出一个消息x，找出另一个消息y使H\n（x）=H（y）是计算上不可行的",
+            "isAnswer": 1
+          },
+          {
+            "id": 2632,
+            "name": "可以找到两个消息x\n、y，使得H（x）=H\n（y）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 740,
+        "mark": "Q00740",
+        "name": "消息鉴别是用来验证消息完整性的一种机制或服务。消息鉴别的内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证实消息的信源\nB: 证实消息内容是否被篡改\nC: 保护消息的机密性\nD: 保护用户隐私",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2633,
+            "name": "证实消息的信源",
+            "isAnswer": 1
+          },
+          {
+            "id": 2634,
+            "name": "证实消息内容是否被篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 2635,
+            "name": "保护消息的机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2636,
+            "name": "保护用户隐私",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 741,
+        "mark": "Q00741",
+        "name": "密码杂凑函数是指对不同的输入值，通过密码杂凑函数进行计算，得到固定长度的输出值。对密码杂凑函数的攻击方法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 字典攻击\nB: 生日攻击\nC: 彩虹表攻击\nD: 穷举攻击",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2637,
+            "name": "字典攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2638,
+            "name": "生日攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2639,
+            "name": "彩虹表攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2640,
+            "name": "穷举攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 742,
+        "mark": "Q00742",
+        "name": "零知识证明包括（）两类。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 交互式零知识证明\nB: 非交互式零知识证\n明\nC: POW共识机制\nD: POS共识机制",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2641,
+            "name": "交互式零知识证明",
+            "isAnswer": 1
+          },
+          {
+            "id": 2642,
+            "name": "非交互式零知识证\n明",
+            "isAnswer": 1
+          },
+          {
+            "id": 2643,
+            "name": "POW共识机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 2644,
+            "name": "POS共识机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 743,
+        "mark": "Q00743",
+        "name": "一个有新鲜性的值是指这个值是刚产生的，而不是重放的。常用的保证新鲜性的机制有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 时间戳\nB: 一次性随机数\nC: 计数器\nD: 将时间戳和计数器结合使用的方法",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2645,
+            "name": "时间戳",
+            "isAnswer": 1
+          },
+          {
+            "id": 2646,
+            "name": "一次性随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 2647,
+            "name": "计数器",
+            "isAnswer": 1
+          },
+          {
+            "id": 2648,
+            "name": "将时间戳和计数器结合使用的方法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 744,
+        "mark": "Q00744",
+        "name": "根据加、解密时使用密钥的不同，密码体制一般分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称密码体制\nB: 非对称密码体制\nC: 分组密码\nD: 流密码",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2649,
+            "name": "对称密码体制",
+            "isAnswer": 1
+          },
+          {
+            "id": 2650,
+            "name": "非对称密码体制",
+            "isAnswer": 1
+          },
+          {
+            "id": 2651,
+            "name": "分组密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2652,
+            "name": "流密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 745,
+        "mark": "Q00745",
+        "name": "古典密码的主要方法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 代换\nB: 加密\nC: 隐藏\nD: 置换",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2653,
+            "name": "代换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2654,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2655,
+            "name": "隐藏",
+            "isAnswer": 0
+          },
+          {
+            "id": 2656,
+            "name": "置换",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 746,
+        "mark": "Q00746",
+        "name": "现代密码阶段大约是指20世纪50年代以来的时期。现代密码技术的特点是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 基于密钥安全\nB: 加解密算法公开\nC: 加密算法保密\nD: 基于置换算法",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2657,
+            "name": "基于密钥安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 2658,
+            "name": "加解密算法公开",
+            "isAnswer": 1
+          },
+          {
+            "id": 2659,
+            "name": "加密算法保密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2660,
+            "name": "基于置换算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 747,
+        "mark": "Q00747",
+        "name": "下列密码体制为计算安全的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA\nB: ECC\nC: AES\nD: 一次一密系统",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2661,
+            "name": "RSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 2662,
+            "name": "ECC",
+            "isAnswer": 1
+          },
+          {
+            "id": 2663,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 2664,
+            "name": "一次一密系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 748,
+        "mark": "Q00748",
+        "name": "如果密文中有某一比特始终为常数，则该密文不具备伪随机性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2665,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2666,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 749,
+        "mark": "Q00749",
+        "name": "如果密文中有某一部分比特始终为常数，则该密文一定不具备不可预测性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2667,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2668,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 750,
+        "mark": "Q00750",
+        "name": "只使用一个密钥的CBC类MAC，无法保护消息的完整性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2669,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2670,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 751,
+        "mark": "Q00751",
+        "name": "HMAC是一种消息鉴别码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2671,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2672,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 752,
+        "mark": "Q00752",
+        "name": "以下哪些算法在正确的使用时，同样的密钥对同样的数据执行同样的运算，其结果可能也是不同的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2签名\nB: HMAC-SM3\nC: SM4-ECB\nD: SM2加密",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2673,
+            "name": "SM2签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 2674,
+            "name": "HMAC-SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 2675,
+            "name": "SM4-ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 2676,
+            "name": "SM2加密",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 753,
+        "mark": "Q00753",
+        "name": "在相同的硬件平台和软件环境下，相同密钥长度的RSA和AES加密速度相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2677,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2678,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 754,
+        "mark": "Q00754",
+        "name": "对称密码算法只能C语言实现而不能用其它程序设计语言实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2679,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2680,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 755,
+        "mark": "Q00755",
+        "name": "一般来说，常见的加密算法都能用软件实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2681,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2682,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 756,
+        "mark": "Q00756",
+        "name": "密码系统的安全性不应取决于不易改变的算法，而应取决于可随时改变的密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2683,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2684,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 757,
+        "mark": "Q00757",
+        "name": "置换密码又叫换位密码，常见的置换密码有栅栏密码等。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2685,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2686,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 758,
+        "mark": "Q00758",
+        "name": "字母频率分析法对（）算法最有效。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 置换密码\nB: 单表代换密码\nC: 多表代换密码\nD: 序列密码",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2687,
+            "name": "置换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2688,
+            "name": "单表代换密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2689,
+            "name": "多表代换密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2690,
+            "name": "序列密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 759,
+        "mark": "Q00759",
+        "name": "GM/Z4001《密码术语》中，保证信息不被泄露给非授权的个人、进程等实体的性质称为密码的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 真实性\nB: 完整性\nC: 机密性\nD: 不可否认性",
+        "answer": "C",
+        "categoryId": 26,
+        "category": "GM-Z 4001《密码术语》",
+        "optionsList": [
+          {
+            "id": 2691,
+            "name": "真实性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2692,
+            "name": "完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2693,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 2694,
+            "name": "不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 760,
+        "mark": "Q00760",
+        "name": "GM/T0006《密码应用标识规范》中的标识符在跨平台传输时，应采用（）字节顺序进行传输。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 网络字节顺序(Big-endian)\nB: 小端(Little-endian)\nC: 网络字节序或小端\nD: 其它顺序",
+        "answer": "A",
+        "categoryId": 27,
+        "category": "GM-T 0006《密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2695,
+            "name": "网络字节顺序(Big-endian)",
+            "isAnswer": 1
+          },
+          {
+            "id": 2696,
+            "name": "小端(Little-endian)",
+            "isAnswer": 0
+          },
+          {
+            "id": 2697,
+            "name": "网络字节序或小端",
+            "isAnswer": 0
+          },
+          {
+            "id": 2698,
+            "name": "其它顺序",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 761,
+        "mark": "Q00761",
+        "name": "GM/T0006《密码应用标识规范》定义的标识中，不包括的数据编码格式是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: DER编码\nB: Huffman编码\nC: Base64编码\nD: PEM编码",
+        "answer": "B",
+        "categoryId": 27,
+        "category": "GM-T 0006《密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2699,
+            "name": "DER编码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2700,
+            "name": "Huffman编码",
+            "isAnswer": 1
+          },
+          {
+            "id": 2701,
+            "name": "Base64编码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2702,
+            "name": "PEM编码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 762,
+        "mark": "Q00762",
+        "name": "GM/Z4001《密码术语》中，一种利用大量互相对应的明文和密文进行分析的密码攻击方法称为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 线性密码分析\nB: 选择明文攻击\nC: 选择密文攻击\nD: 已知明文攻击",
+        "answer": "D",
+        "categoryId": 26,
+        "category": "GM-Z 4001《密码术语》",
+        "optionsList": [
+          {
+            "id": 2703,
+            "name": "线性密码分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 2704,
+            "name": "选择明文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2705,
+            "name": "选择密文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2706,
+            "name": "已知明文攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 763,
+        "mark": "Q00763",
+        "name": "现代密码学中，为了保证安全性，密码算法应该进行保密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2707,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2708,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 764,
+        "mark": "Q00764",
+        "name": "SM2、SM4、ZUC算法都是对称密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 23,
+        "category": "算法相关-SM2",
+        "optionsList": [
+          {
+            "id": 2709,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2710,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 765,
+        "mark": "Q00765",
+        "name": "衡量一个密码系统的安全性中的无条件安全又称为可证明安全。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2711,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2712,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 766,
+        "mark": "Q00766",
+        "name": "代换密码分为单表代换密码、多表代换密码、转轮密码机。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2713,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2714,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 767,
+        "mark": "Q00767",
+        "name": "GM/T0006《密码应用标识规范》的用途是对密码算法或数据实体等标识进行统一，以便于密码协议、密码接口间的互联互通。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 27,
+        "category": "GM-T 0006《密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2715,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2716,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 768,
+        "mark": "Q00768",
+        "name": "GM/T0006《密码应用标识规范》定义了C和Java等语言实现密码算法时的密钥结构体等具体数据结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 27,
+        "category": "GM-T 0006《密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2717,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2718,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 769,
+        "mark": "Q00769",
+        "name": "Merkle-Hellman密码体制是背包加密体制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2719,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2720,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 770,
+        "mark": "Q00770",
+        "name": "生日攻击方法利用了Hash函数的结构和代数弱性质。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2721,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2722,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 771,
+        "mark": "Q00771",
+        "name": "抵抗生日攻击方法需要消息摘要必须足够的长。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2723,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2724,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 772,
+        "mark": "Q00772",
+        "name": "时间-存储权衡攻击是一种唯密文攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2725,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2726,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 773,
+        "mark": "Q00773",
+        "name": "NP问题是指用非确定性算法在多项式时间内解决的问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2727,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2728,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 774,
+        "mark": "Q00774",
+        "name": "最短向量问题是格上的困难问题。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2729,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2730,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 775,
+        "mark": "Q00775",
+        "name": "消息认证（报文鉴别）不能抵抗（）攻击。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 内容篡改\nB: 数据包顺序篡改\nC: 伪造消息\nD: 侧信道攻击",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2731,
+            "name": "内容篡改",
+            "isAnswer": 0
+          },
+          {
+            "id": 2732,
+            "name": "数据包顺序篡改",
+            "isAnswer": 0
+          },
+          {
+            "id": 2733,
+            "name": "伪造消息",
+            "isAnswer": 0
+          },
+          {
+            "id": 2734,
+            "name": "侧信道攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 776,
+        "mark": "Q00776",
+        "name": "打扑克是一种流行于全世界的休闲类游戏，玩扑克之前首先要进行洗牌，从密码学的角度看，可以将洗牌理解为一种加密运算，目的是让玩家猜不到牌的顺序，那么这种加密运算属于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 置换加密\nB: 代换加密\nC: 公钥加密\nD: 序列加密",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2735,
+            "name": "置换加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 2736,
+            "name": "代换加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2737,
+            "name": "公钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 2738,
+            "name": "序列加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 777,
+        "mark": "Q00777",
+        "name": "下列关于未来密码学的发展说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 量子计算机能够实现电子计算机所做不到的并行算法\nB: 量子计算机能够破解RSA、ECC等密码\nC: 进入量子计算时代，仍然需要保护信息的安全，目前使用的密码算法和密钥长度仍然能够保证安全\nD: 量子密码的安全性不依赖传统的计算安全",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2739,
+            "name": "量子计算机能够实现电子计算机所做不到的并行算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2740,
+            "name": "量子计算机能够破解RSA、ECC等密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2741,
+            "name": "进入量子计算时代，仍然需要保护信息的安全，目前使用的密码算法和密钥长度仍然能够保证安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 2742,
+            "name": "量子密码的安全性不依赖传统的计算安全",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 778,
+        "mark": "Q00778",
+        "name": "根据有限域的描述，下列（）是有限域。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 模素数n的剩余类集\nB: GF(2的8次方）\nC: 整数集\nD: 有理数集",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2743,
+            "name": "模素数n的剩余类集",
+            "isAnswer": 1
+          },
+          {
+            "id": 2744,
+            "name": "GF(2的8次方）",
+            "isAnswer": 1
+          },
+          {
+            "id": 2745,
+            "name": "整数集",
+            "isAnswer": 0
+          },
+          {
+            "id": 2746,
+            "name": "有理数集",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 779,
+        "mark": "Q00779",
+        "name": "GB/T33560-2017《信息安全技术密码应用标识规范》定义的标识中，包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 算法标识\nB: 密钥标识\nC: 设备标识\nD: 协议标识",
+        "answer": "ABCD",
+        "categoryId": 28,
+        "category": "GB-T 33560-2017《信息安全技术 密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2747,
+            "name": "算法标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 2748,
+            "name": "密钥标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 2749,
+            "name": "设备标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 2750,
+            "name": "协议标识",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 780,
+        "mark": "Q00780",
+        "name": "GB/T33560-2017《信息安全技术密码应用标识规范》中，包括（）的公钥密码算法的标识。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA\nB: SM2\nC: ECDSA\nD: SM9",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2751,
+            "name": "RSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 2752,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 2753,
+            "name": "ECDSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 2754,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 781,
+        "mark": "Q00781",
+        "name": "GB/T33560-2017《信息安全技术密码应用标识规范》》中，包括（）的接口标识。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: OpenSSL接口\nB: 密码设备应用接口\nC: 通用密码服务接口\nD: 智能IC卡及智能密码钥匙接口",
+        "answer": "BCD",
+        "categoryId": 28,
+        "category": "GB-T 33560-2017《信息安全技术 密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2755,
+            "name": "OpenSSL接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 2756,
+            "name": "密码设备应用接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 2757,
+            "name": "通用密码服务接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 2758,
+            "name": "智能IC卡及智能密码钥匙接口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 782,
+        "mark": "Q00782",
+        "name": "GB/T33560-2017《信息安全技术密码应用标识规范》中，包括（）密钥操作标识。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥生成\nB: 密钥分发\nC: 密钥导入\nD: 密钥销毁",
+        "answer": "ABCD",
+        "categoryId": 28,
+        "category": "GB-T 33560-2017《信息安全技术 密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2759,
+            "name": "密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 2760,
+            "name": "密钥分发",
+            "isAnswer": 1
+          },
+          {
+            "id": 2761,
+            "name": "密钥导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 2762,
+            "name": "密钥销毁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 783,
+        "mark": "Q00783",
+        "name": "GB/T33560-2017《信息安全技术密码应用标识规范》中，包括（）的密钥分类标识。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 主密钥\nB: 设备密钥\nC: 用户密钥\nD: 密钥加密密钥",
+        "answer": "ABCD",
+        "categoryId": 28,
+        "category": "GB-T 33560-2017《信息安全技术 密码应用标识规范》",
+        "optionsList": [
+          {
+            "id": 2763,
+            "name": "主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2764,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2765,
+            "name": "用户密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2766,
+            "name": "密钥加密密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 784,
+        "mark": "Q00784",
+        "name": "下列可以防止重放攻击的方式有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 时间戳\nB: 鉴别方验证序列号\n没有重复\nC: 采用“挑战-响应”机\n制\nD: 数字签名",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2767,
+            "name": "时间戳",
+            "isAnswer": 1
+          },
+          {
+            "id": 2768,
+            "name": "鉴别方验证序列号\n没有重复",
+            "isAnswer": 1
+          },
+          {
+            "id": 2769,
+            "name": "采用“挑战-响应”机\n制",
+            "isAnswer": 1
+          },
+          {
+            "id": 2770,
+            "name": "数字签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 785,
+        "mark": "Q00785",
+        "name": "以下关于密钥的描述，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在消息认证码中，发送者和接收者使用共享的密钥来进行认证\nB: 在数字签名中，签名的生成和验证使用不同的密钥\nC: 消息认证码所使用的密钥，是用于认证的密钥\nD: 对称密码和非对称加密的密钥都可以用于机密性保护",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2771,
+            "name": "在消息认证码中，发送者和接收者使用共享的密钥来进行认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 2772,
+            "name": "在数字签名中，签名的生成和验证使用不同的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2773,
+            "name": "消息认证码所使用的密钥，是用于认证的密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 2774,
+            "name": "对称密码和非对称加密的密钥都可以用于机密性保护",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 786,
+        "mark": "Q00786",
+        "name": "以下关于完整性保护的说法错误的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在特殊应用中，在确保杂凑值无法被修改时，也可以单纯采用杂凑算法保护数据的完整性\nB: 基于公钥密码技术的数字签名可以防止敌手对消息进行篡改，但不能防止接收者对消息进行伪造\nC: 基于对称密码或者杂凑算法的完整性保护机制既能确保接收者接收消息之前的消息完整性，也能防止接收者对消息的伪造\nD: HMAC可以避免单独使用杂凑算法可能会遭受中间人攻击的弊端",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2775,
+            "name": "在特殊应用中，在确保杂凑值无法被修改时，也可以单纯采用杂凑算法保护数据的完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2776,
+            "name": "基于公钥密码技术的数字签名可以防止敌手对消息进行篡改，但不能防止接收者对消息进行伪造",
+            "isAnswer": 1
+          },
+          {
+            "id": 2777,
+            "name": "基于对称密码或者杂凑算法的完整性保护机制既能确保接收者接收消息之前的消息完整性，也能防止接收者对消息的伪造",
+            "isAnswer": 1
+          },
+          {
+            "id": 2778,
+            "name": "HMAC可以避免单独使用杂凑算法可能会遭受中间人攻击的弊端",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 787,
+        "mark": "Q00787",
+        "name": "密码学是研究通信安全保密的科学，它包含两个相对独立的分支（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码编码学\nB: 密码分析学\nC: 密钥破译学\nD: 密码编译学",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2779,
+            "name": "密码编码学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2780,
+            "name": "密码分析学",
+            "isAnswer": 1
+          },
+          {
+            "id": 2781,
+            "name": "密钥破译学",
+            "isAnswer": 0
+          },
+          {
+            "id": 2782,
+            "name": "密码编译学",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 788,
+        "mark": "Q00788",
+        "name": "下列方法可用于对消息认证码攻击的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 重放攻击\nB: 密钥推测攻击\nC: 已知明文攻击\nD: 选择密文攻击",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2783,
+            "name": "重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2784,
+            "name": "密钥推测攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 2785,
+            "name": "已知明文攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 2786,
+            "name": "选择密文攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 789,
+        "mark": "Q00789",
+        "name": "被周恩来总理称为“龙潭三杰”的地下情报战斗小组，他们是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 毛泽覃\nB: 钱壮飞\nC: 李克农\nD: 胡底",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2787,
+            "name": "毛泽覃",
+            "isAnswer": 0
+          },
+          {
+            "id": 2788,
+            "name": "钱壮飞",
+            "isAnswer": 1
+          },
+          {
+            "id": 2789,
+            "name": "李克农",
+            "isAnswer": 1
+          },
+          {
+            "id": 2790,
+            "name": "胡底",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 790,
+        "mark": "Q00790",
+        "name": "散列函数的定义中的“任意消息长度”是指实际中存在的任意消息长度，而不是理论上的任意消息长度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2791,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2792,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 791,
+        "mark": "Q00791",
+        "name": "散列函数的单向性是指根据已知的散列值不能推出相应的消息原文。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2793,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2794,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 792,
+        "mark": "Q00792",
+        "name": "以下场景利用了密码的不可否认功能的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 网银用户对交易信息进行签名\nB: 电子证照\nC: 服务端对挑战值进行签名\nD: SSL协议中对会话计算MAC",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2795,
+            "name": "网银用户对交易信息进行签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 2796,
+            "name": "电子证照",
+            "isAnswer": 1
+          },
+          {
+            "id": 2797,
+            "name": "服务端对挑战值进行签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 2798,
+            "name": "SSL协议中对会话计算MAC",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 793,
+        "mark": "Q00793",
+        "name": "实现和验证不可否认性过程中可能会用到（）密码元素。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 杂凑函数\nB: 时间戳\nC: 数字证书验证\nD: 签名验签",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2799,
+            "name": "杂凑函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 2800,
+            "name": "时间戳",
+            "isAnswer": 1
+          },
+          {
+            "id": 2801,
+            "name": "数字证书验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 2802,
+            "name": "签名验签",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 794,
+        "mark": "Q00794",
+        "name": "古典密码体制的分析方法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 统计分析法\nB: 明文-密文分析法\nC: 穷举分析法\nD: 重合指数法",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2803,
+            "name": "统计分析法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2804,
+            "name": "明文-密文分析法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2805,
+            "name": "穷举分析法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2806,
+            "name": "重合指数法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 795,
+        "mark": "Q00795",
+        "name": "美国数据加密标准DES算法迭代结构是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 平衡Fesitel网络结构\nB: 非平衡Fesitel网络结\n构\nC: SP结构\nD: MD结构",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2807,
+            "name": "平衡Fesitel网络结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 2808,
+            "name": "非平衡Fesitel网络结\n构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2809,
+            "name": "SP结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2810,
+            "name": "MD结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 796,
+        "mark": "Q00796",
+        "name": "多表代换密码是以单个代换表对多组明文进行加密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2811,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2812,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 797,
+        "mark": "Q00797",
+        "name": "古典密码体制的统计分析法是指某种语言中各个字符出现的频率不一样，表现出一定的统计规律。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2813,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2814,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 798,
+        "mark": "Q00798",
+        "name": "公开密钥加密（public-keycryptography）也称为非对称密钥加密（asymmetriccryptography），是一种密码学算法类型。下列算法属于公钥密码算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA算法\nB: ElGamal算法\nC: AES算法\nD: ECC（椭圆曲线密码）算法",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2815,
+            "name": "RSA算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2816,
+            "name": "ElGamal算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 2817,
+            "name": "AES算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 2818,
+            "name": "ECC（椭圆曲线密码）算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 799,
+        "mark": "Q00799",
+        "name": "多表代换密码是以一系列代换表一次对明文消息的字母序列进行代换的加密方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2819,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2820,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 800,
+        "mark": "Q00800",
+        "name": "AES密码算法的迭代结构是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 平衡Fesitel网络结构\nB: 非平衡Fesitel网络结\n构\nC: SP结构\nD: MD结构",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2821,
+            "name": "平衡Fesitel网络结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2822,
+            "name": "非平衡Fesitel网络结\n构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2823,
+            "name": "SP结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 2824,
+            "name": "MD结构",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

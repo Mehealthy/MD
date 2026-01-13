@@ -1,0 +1,6239 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 4202,
+        "mark": "Q04202",
+        "name": "一般对数据进行随机性检测的内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0005-2012《随机性检测规范》",
+        "options": "A: 单比特频数检测\nB: 块内频数检测\nC: 块间频数检测\nD: 扑克检测",
+        "answer": "ABD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14317,
+            "name": "单比特频数检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 14318,
+            "name": "块内频数检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 14319,
+            "name": "块间频数检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 14320,
+            "name": "扑克检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4203,
+        "mark": "Q04203",
+        "name": "以下可用于协议数据采集的工具有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Wireshark\nB: tcpdump\nC: BusHound\nD: Fiddler",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14321,
+            "name": "Wireshark",
+            "isAnswer": 1
+          },
+          {
+            "id": 14322,
+            "name": "tcpdump",
+            "isAnswer": 1
+          },
+          {
+            "id": 14323,
+            "name": "BusHound",
+            "isAnswer": 1
+          },
+          {
+            "id": 14324,
+            "name": "Fiddler",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4204,
+        "mark": "Q04204",
+        "name": "AES密码算法支持哪些密钥长度（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "《商用密码应用与安全性评估》40页表1-3",
+        "options": "A: 128比特\nB: 192比特\nC: 512比特\nD: 256比特",
+        "answer": "ABD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14325,
+            "name": "128比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 14326,
+            "name": "192比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 14327,
+            "name": "512比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 14328,
+            "name": "256比特",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4205,
+        "mark": "Q04205",
+        "name": "证书撤销列表CRL的数据结构中包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》 ",
+        "options": "A: tbsCertList\nB: tbsCertificate\nC: signatureAlgorithm\nD: signatureValue",
+        "answer": "ACD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14329,
+            "name": "tbsCertList",
+            "isAnswer": 1
+          },
+          {
+            "id": 14330,
+            "name": "tbsCertificate",
+            "isAnswer": 0
+          },
+          {
+            "id": 14331,
+            "name": "signatureAlgorithm",
+            "isAnswer": 1
+          },
+          {
+            "id": 14332,
+            "name": "signatureValue",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4206,
+        "mark": "Q04206",
+        "name": "对数字证书格式进行分析时，可以分析数字证书的各个字段，一个数字证书的数据结构包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》 ",
+        "options": "A: tbsCertList\nB: tbsCertificate\nC: signatureAlgorithm\nD: signatureValue",
+        "answer": "BCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14333,
+            "name": "tbsCertList",
+            "isAnswer": 0
+          },
+          {
+            "id": 14334,
+            "name": "tbsCertificate",
+            "isAnswer": 1
+          },
+          {
+            "id": 14335,
+            "name": "signatureAlgorithm",
+            "isAnswer": 1
+          },
+          {
+            "id": 14336,
+            "name": "signatureValue",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4207,
+        "mark": "Q04207",
+        "name": "在测评时发现某信息系统数据库中某数据杂凑值长度为256比特，则其使用的算法可能为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SHA-1算法生成的杂凑值长度为160位，即20字节。\nSHA3算法生成的杂凑值长度可以是224位、256位、384位或512位，分别对应28字节、32字节、48字节和64字节。在SHA3系列中，数字表示杂凑值位数。例如，SHA3-224生成224位（28字节）的杂凑值，SHA3-256生成256位（32字节）的杂凑值，以此类推。根据需求，可以选择不同长度的杂凑值进行应用。\nSHA-256算法生成的杂凑值长度为256位，即32字节。\nSM3算法生成的杂凑值长度为256位，即32字节。这与SHA-256相同，都是生成256位的杂凑值。SM3是中国商用密码算法，广泛应用于加密和杂凑算法领域。",
+        "options": "A: SHA3-256\nB: SM3\nC: SHA-256\nD: SHA1",
+        "answer": "ABC",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14337,
+            "name": "SHA3-256",
+            "isAnswer": 1
+          },
+          {
+            "id": 14338,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 14339,
+            "name": "SHA-256",
+            "isAnswer": 1
+          },
+          {
+            "id": 14340,
+            "name": "SHA1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4208,
+        "mark": "Q04208",
+        "name": "在测评时发现某信息系统数据库中某数据密文长度为160字节，则其使用的算法可能为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4\nB: AES-128\nC: AES-192\nD: DES",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14341,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 14342,
+            "name": "AES-128",
+            "isAnswer": 1
+          },
+          {
+            "id": 14343,
+            "name": "AES-192",
+            "isAnswer": 1
+          },
+          {
+            "id": 14344,
+            "name": "DES",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4209,
+        "mark": "Q04209",
+        "name": "Base64是基于64个可打印的字符来表示二进制数据的一种方法，以下属于64个可打印字符的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "以下是Base64所使用的64个可打印字符：\nABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",
+        "options": "A: A到Z\nB: 0至9\nC: a到z\nD: $",
+        "answer": "ABC",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14345,
+            "name": "A到Z",
+            "isAnswer": 1
+          },
+          {
+            "id": 14346,
+            "name": "0至9",
+            "isAnswer": 1
+          },
+          {
+            "id": 14347,
+            "name": "a到z",
+            "isAnswer": 1
+          },
+          {
+            "id": 14348,
+            "name": "$",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4210,
+        "mark": "Q04210",
+        "name": "一般数字证书的后缀名是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "一般数字证书的后缀名是\".cer\"或者\".crt\"。这两个后缀都表示证书文件，其中\".cer\"通常用于公钥证书，而\".crt\"用于通用的证书格式。\n.pem:采用PEM编码格式的X.509证书的文件扩展名；\n.der:采用DER编码格式的X.509证书的文件扩展名；\n.crt:即certificate的缩写，常见于类UNIX系统，有可能是PEM编码，也有可能是DER编码，但绝大多数情况下此格式证书都是采用PEM编码；\n.cer:也是certificate的缩写，常见于Windows系统，同样地，可能是PEM编码，也可能是DER编码，但绝大多数情况下此格式证书都是采用DER编码；",
+        "options": "A: cer\nB: crt\nC: der\nD: pem",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14349,
+            "name": "cer",
+            "isAnswer": 1
+          },
+          {
+            "id": 14350,
+            "name": "crt",
+            "isAnswer": 1
+          },
+          {
+            "id": 14351,
+            "name": "der",
+            "isAnswer": 1
+          },
+          {
+            "id": 14352,
+            "name": "pem",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4211,
+        "mark": "Q04211",
+        "name": "数字证书格式中，keyUsage扩展项可以判断证书的用途，当设置了（）位中的一位时，表示该证书为签名证书。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》 ",
+        "options": "A: digitalSignature\nB: nonRepudiation\nC: keyAgreement\nD: keyEncipherment",
+        "answer": "AB",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14353,
+            "name": "digitalSignature",
+            "isAnswer": 1
+          },
+          {
+            "id": 14354,
+            "name": "nonRepudiation",
+            "isAnswer": 1
+          },
+          {
+            "id": 14355,
+            "name": "keyAgreement",
+            "isAnswer": 0
+          },
+          {
+            "id": 14356,
+            "name": "keyEncipherment",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4212,
+        "mark": "Q04212",
+        "name": "对数字证书分析，一般要分析哪些内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 查看数字证书格式\nB: 查看数字证书密钥用法\nC: 验证数字证书数字签名\nD: 验证数字证书链",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14357,
+            "name": "查看数字证书格式",
+            "isAnswer": 1
+          },
+          {
+            "id": 14358,
+            "name": "查看数字证书密钥用法",
+            "isAnswer": 1
+          },
+          {
+            "id": 14359,
+            "name": "验证数字证书数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 14360,
+            "name": "验证数字证书链",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4213,
+        "mark": "Q04213",
+        "name": "通过对网络信道中的SSL协议数据包进行分析，能够看到以下哪些信息（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 查看Hello消息的密码套件\nB: 查看派生出的主密钥\nC: 解密ESP封装的报文\nD: 查看服务端证书",
+        "answer": "AD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14361,
+            "name": "查看Hello消息的密码套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 14362,
+            "name": "查看派生出的主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 14363,
+            "name": "解密ESP封装的报文",
+            "isAnswer": 0
+          },
+          {
+            "id": 14364,
+            "name": "查看服务端证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4214,
+        "mark": "Q04214",
+        "name": "根据GM/T 0005《随机性检测规范》，可以对被测数据的（）进行分析。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0005《随机性检测规范》",
+        "options": "A: 单比特频数检测\nB: 自相关性\nC: 完整性\nD: 不可否认性",
+        "answer": "AB",
+        "categoryId": 106,
+        "category": "GM-T 0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 14365,
+            "name": "单比特频数检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 14366,
+            "name": "自相关性",
+            "isAnswer": 1
+          },
+          {
+            "id": 14367,
+            "name": "完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14368,
+            "name": "不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4215,
+        "mark": "Q04215",
+        "name": "CA对RSA公钥数字证书进行签名的算法可能是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》",
+        "options": "A: RSA-2048\nB: HMAC-SHA256\nC: SM2\nD: ECDSA",
+        "answer": "ACD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14369,
+            "name": "RSA-2048",
+            "isAnswer": 1
+          },
+          {
+            "id": 14370,
+            "name": "HMAC-SHA256",
+            "isAnswer": 0
+          },
+          {
+            "id": 14371,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 14372,
+            "name": "ECDSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4216,
+        "mark": "Q04216",
+        "name": "通过对网络信道中的IPSec协议数据包进行分析，密评人员可以获得以下哪些信息（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: IPSec协议建立过程中双方协商的密码算法\nB: IPSec协议建立过程中双方的证书\nC: IPSec协议建立过程中双方协商的会话密钥\nD: IPSec协议的报文封装协议",
+        "answer": "ABD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14373,
+            "name": "IPSec协议建立过程中双方协商的密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 14374,
+            "name": "IPSec协议建立过程中双方的证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 14375,
+            "name": "IPSec协议建立过程中双方协商的会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 14376,
+            "name": "IPSec协议的报文封装协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4217,
+        "mark": "Q04217",
+        "name": "在密评中，使用Wireshark对网络通道的SSL协议数据进行抓取，描述不正确的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可接入到安装有国密SSL安全浏览器的客户端，捕获SSL协议建立过程的数据包\nB: 一定可以查看到握手协议中双方的身份证书\nC: 可查看到双方协商的用于密钥协商的算法\nD: 可以在不需要双方公私钥对的情况下，解密SSL协议记录层保护的数据",
+        "answer": "BD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14377,
+            "name": "可接入到安装有国密SSL安全浏览器的客户端，捕获SSL协议建立过程的数据包",
+            "isAnswer": 0
+          },
+          {
+            "id": 14378,
+            "name": "一定可以查看到握手协议中双方的身份证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 14379,
+            "name": "可查看到双方协商的用于密钥协商的算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 14380,
+            "name": "可以在不需要双方公私钥对的情况下，解密SSL协议记录层保护的数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4218,
+        "mark": "Q04218",
+        "name": "密码算法合规性检测，包括对（）的检测。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM3\nB: 虹膜识别算法\nC: ZUC\nD: SM9",
+        "answer": "ACD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14381,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 14382,
+            "name": "虹膜识别算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 14383,
+            "name": "ZUC",
+            "isAnswer": 1
+          },
+          {
+            "id": 14384,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4219,
+        "mark": "Q04219",
+        "name": "通过数字证书格式的分析，可以对数字证书解析出以下信息（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CA的签名算法\nB: 证书有效期\nC: 该证书公钥值\nD: 密钥用法",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14385,
+            "name": "CA的签名算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 14386,
+            "name": "证书有效期",
+            "isAnswer": 1
+          },
+          {
+            "id": 14387,
+            "name": "该证书公钥值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14388,
+            "name": "密钥用法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4220,
+        "mark": "Q04220",
+        "name": "下列（）选项是Base64编码的优点。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "Base64编码有以下优点：\n\n可打印性：Base64编码将二进制数据转换成一组由可打印字符组成的字符串，这意味着编码后的数据可以在多种系统和应用中进行传输和存储，而不会因为二进制数据的不可打印性而出现问题。\n\n广泛支持：Base64编码被广泛支持和使用，几乎所有的编程语言和网络协议都提供了Base64编码和解码的函数或库。这使得不同系统之间的数据交换和互操作变得更加容易。\n\n数据完整性：Base64编码不会修改数据的内容，它只是将二进制数据转换为可打印字符，并保持数据的原始格式和长度。这确保了在数据传输和存储过程中数据的完整性和一致性。\n\n减少传输大小：Base64编码将二进制数据转换成字符串时，会稍微增加数据的大小。然而，相比于原始二进制数据，Base64编码后的数据通常更紧凑，因为它使用的字符集比二进制数据的字节表示使用的位数更少。\n\n存储和处理的便利性：在某些情况下，使用Base64编码可以更方便地存储和处理数据，特别是当涉及到文本处理工具和文本编辑器时。Base64编码后的数据可以直接嵌入到文本文件中，并且可以使用文本处理工具进行编辑和处理。\n\n尽管Base64编码有以上优点，但需要注意的是，Base64编码会增加数据的大小，并且编码后的数据不再是原始数据的原始表示形式，因此在某些特定场景下需要考虑使用Base64编码引入的额外开销和改变。重新生成回应\n",
+        "options": "A: 可以将二进制数据转换为可打印字 符，方便传输\nB: 编码后的数据比原始数据更小，减少传输流量\nC: 可以用于加密数 据，保护数据安全\nD: 可以避免传输中特殊字符被截断或转义的问题",
+        "answer": "AD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14389,
+            "name": "可以将二进制数据转换为可打印字 符，方便传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 14390,
+            "name": "编码后的数据比原始数据更小，减少传输流量",
+            "isAnswer": 0
+          },
+          {
+            "id": 14391,
+            "name": "可以用于加密数 据，保护数据安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 14392,
+            "name": "可以避免传输中特殊字符被截断或转义的问题",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4221,
+        "mark": "Q04221",
+        "name": "某数据库中存储的口令杂凑字段，长度为256比特，而且所有数据中存在少许相同的杂凑值，以下推断正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可能采用了SHA-1算法进行口令杂凑\nB: 可能采用了SM3算法进行口令杂凑\nC: 口令杂凑的过程 中，可能使用了每个用户不同的盐值\nD: 口令杂凑的过程 中，可能未加入盐值",
+        "answer": "BD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14393,
+            "name": "可能采用了SHA-1算法进行口令杂凑",
+            "isAnswer": 0
+          },
+          {
+            "id": 14394,
+            "name": "可能采用了SM3算法进行口令杂凑",
+            "isAnswer": 1
+          },
+          {
+            "id": 14395,
+            "name": "口令杂凑的过程 中，可能使用了每个用户不同的盐值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14396,
+            "name": "口令杂凑的过程 中，可能未加入盐值",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4222,
+        "mark": "Q04222",
+        "name": "以下关于Wireshark过滤规则的说法，（）是正确的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "udp.dstport字段用于匹配UDP目标端口号而不是目标MAC地址",
+        "options": "A: icmp and ip.dst==192.168.1.1可以用于获取目标IP地址为192.168.1.1并且协议为ICMP的所有数据包\nB: dns.dstport==53 and ip.src==192.168.1.1用于获取所有源IP地址为192.168.1.1并且目标端口号为53的所有DNS请求数据包\nC: udp.dstport==00:11:2 2:33:44:55 可以用于获取目标MAC地址为00:11:22:33:44:55并且协议为UDP的所有数据包\nD: eth.dst==00:11:22:33:44:55可以用于获取所有目标MAC地址为00:11:22:33:44:55的数据包",
+        "answer": "ABD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14397,
+            "name": "icmp and ip.dst==192.168.1.1可以用于获取目标IP地址为192.168.1.1并且协议为ICMP的所有数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14398,
+            "name": "dns.dstport==53 and ip.src==192.168.1.1用于获取所有源IP地址为192.168.1.1并且目标端口号为53的所有DNS请求数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14399,
+            "name": "udp.dstport==00:11:2 2:33:44:55 可以用于获取目标MAC地址为00:11:22:33:44:55并且协议为UDP的所有数据包",
+            "isAnswer": 0
+          },
+          {
+            "id": 14400,
+            "name": "eth.dst==00:11:22:33:44:55可以用于获取所有目标MAC地址为00:11:22:33:44:55的数据包",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4223,
+        "mark": "Q04223",
+        "name": "某信息系统在网络边界处部署了SSL VPN网关，为互联网终端访问内网资源建立安全传输通道，测评人员在以下接入点（）无法捕获SSL协议通信数据包。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SSL VPN网关上\nB: SSL VPN网关与互联网终端之间的交换机上\nC: 信息系统内的应用服务器上\nD: SSL VPN网关与信息系统应用服务器之间的核心交换机上",
+        "answer": "CD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14401,
+            "name": "SSL VPN网关上",
+            "isAnswer": 0
+          },
+          {
+            "id": 14402,
+            "name": "SSL VPN网关与互联网终端之间的交换机上",
+            "isAnswer": 0
+          },
+          {
+            "id": 14403,
+            "name": "信息系统内的应用服务器上",
+            "isAnswer": 1
+          },
+          {
+            "id": 14404,
+            "name": "SSL VPN网关与信息系统应用服务器之间的核心交换机上",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4224,
+        "mark": "Q04224",
+        "name": "测评人员通过数字证书格式进行，可以分析数字证书的以下信息（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 版本号\nB: 序列号\nC: 签名算法\nD: 主体信息",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14405,
+            "name": "版本号",
+            "isAnswer": 1
+          },
+          {
+            "id": 14406,
+            "name": "序列号",
+            "isAnswer": 1
+          },
+          {
+            "id": 14407,
+            "name": "签名算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 14408,
+            "name": "主体信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4225,
+        "mark": "Q04225",
+        "name": "某信息系统用户口令使用加盐后再计算杂凑值的方式进行存储保护，杂凑算法为SHA-256，测评人员如果想验证杂凑值计算的正确性，需要知道以下信息（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 盐值\nB: 口令明文\nC: 杂凑值\nD: 盐值与口令的组合方式",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14409,
+            "name": "盐值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14410,
+            "name": "口令明文",
+            "isAnswer": 1
+          },
+          {
+            "id": 14411,
+            "name": "杂凑值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14412,
+            "name": "盐值与口令的组合方式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4226,
+        "mark": "Q04226",
+        "name": "某机构A与分支机构B之间通过成对部署IPSec VPN网关建立安全传输通道，测评人员想要捕获两个IPSec VPN之间的通信数据包，可在以下位置（）接入数据采集工具。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机构A部署的IPSec VPN\nB: 分支机构B部署的IPSEC VPN\nC: 机构A的用户PC端\nD: 机构B的用户PC端",
+        "answer": "AB",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14413,
+            "name": "机构A部署的IPSec VPN",
+            "isAnswer": 1
+          },
+          {
+            "id": 14414,
+            "name": "分支机构B部署的IPSEC VPN",
+            "isAnswer": 1
+          },
+          {
+            "id": 14415,
+            "name": "机构A的用户PC端",
+            "isAnswer": 0
+          },
+          {
+            "id": 14416,
+            "name": "机构B的用户PC端",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4227,
+        "mark": "Q04227",
+        "name": "某信息系统管理员通过远程管理终端访问SSL VPN，再通过VPN访问堡垒机，最后通过堡垒机对通用服务器进行远程管理。以下哪个接入点能够捕获远程管理终端与SSL VPN网关之间的通信数据（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 远程管理终端\nB: SSL VPN\nC: 堡垒机\nD: 通用服务器",
+        "answer": "AB",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14417,
+            "name": "远程管理终端",
+            "isAnswer": 1
+          },
+          {
+            "id": 14418,
+            "name": "SSL VPN",
+            "isAnswer": 1
+          },
+          {
+            "id": 14419,
+            "name": "堡垒机",
+            "isAnswer": 0
+          },
+          {
+            "id": 14420,
+            "name": "通用服务器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4228,
+        "mark": "Q04228",
+        "name": "以下可能通过Wireshark解析出的密码套件有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECDHE_SM4_CBC_SM3\nB: ECDHE_SM4_GCM_SM3\nC: IBC_SM4_CBC_SM3\nD: ECC_SM4_CBC_SM3",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14421,
+            "name": "ECDHE_SM4_CBC_SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 14422,
+            "name": "ECDHE_SM4_GCM_SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 14423,
+            "name": "IBC_SM4_CBC_SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 14424,
+            "name": "ECC_SM4_CBC_SM3",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4229,
+        "mark": "Q04229",
+        "name": "对于Wireshark的使用，以下方式合理的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使用tcpdump采集通信数据后，再用 Wireshark分析通信数据包的密码应用情况\nB: 在用户PC端所连接的交换机通过端口镜像的方式采集数据，再离线使用 Wireshark对通信数据包的密码应用情况进行分析\nC: 在用户PC端使用 Wireshark对PC端与 SSL VPN之间的通信数据进行采集和分析\nD: 将Wireshark安装到应用服务器上，对互联网用户通过SSL VPN访问内网资源的网络层通信数据进行采集分析",
+        "answer": "ABC",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14425,
+            "name": "使用tcpdump采集通信数据后，再用 Wireshark分析通信数据包的密码应用情况",
+            "isAnswer": 1
+          },
+          {
+            "id": 14426,
+            "name": "在用户PC端所连接的交换机通过端口镜像的方式采集数据，再离线使用 Wireshark对通信数据包的密码应用情况进行分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 14427,
+            "name": "在用户PC端使用 Wireshark对PC端与 SSL VPN之间的通信数据进行采集和分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 14428,
+            "name": "将Wireshark安装到应用服务器上，对互联网用户通过SSL VPN访问内网资源的网络层通信数据进行采集分析",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4230,
+        "mark": "Q04230",
+        "name": "ASN.1中支持哪些基本类型（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: INTEGER\nB: BOOLEAN\nC: OCTET STRING\nD: SET",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14429,
+            "name": "INTEGER",
+            "isAnswer": 1
+          },
+          {
+            "id": 14430,
+            "name": "BOOLEAN",
+            "isAnswer": 1
+          },
+          {
+            "id": 14431,
+            "name": "OCTET STRING",
+            "isAnswer": 1
+          },
+          {
+            "id": 14432,
+            "name": "SET",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4231,
+        "mark": "Q04231",
+        "name": "一个数据的ASN.1 编码如下： {0x02,0x12 ， ……}，那么以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 这是一个整数（INTEGER）\nB: 这是一个序列（SEQUENCE）\nC: 其实际数据长度是12字节\nD: 其实际数据长度是18字节",
+        "answer": "AD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14433,
+            "name": "这是一个整数（INTEGER）",
+            "isAnswer": 1
+          },
+          {
+            "id": 14434,
+            "name": "这是一个序列（SEQUENCE）",
+            "isAnswer": 0
+          },
+          {
+            "id": 14435,
+            "name": "其实际数据长度是12字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 14436,
+            "name": "其实际数据长度是18字节",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4232,
+        "mark": "Q04232",
+        "name": "一个数据的ASN.1 编码如下： {0x30,0x12 ， ……}，那么以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 这个类型是一个无序的结构\nB: 这是一个序列（SEQUENCE）\nC: 其实际数据长度是18字节\nD: 其实际数据长度是12字节",
+        "answer": "BC",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14437,
+            "name": "这个类型是一个无序的结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 14438,
+            "name": "这是一个序列（SEQUENCE）",
+            "isAnswer": 1
+          },
+          {
+            "id": 14439,
+            "name": "其实际数据长度是18字节",
+            "isAnswer": 1
+          },
+          {
+            "id": 14440,
+            "name": "其实际数据长度是12字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4233,
+        "mark": "Q04233",
+        "name": "一个数据的ASN.1编码如下：{0x30,0x81,OxFF,……}，那么以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 这是一个序列（SEQUENCE）\nB: 其实际数据长度是81字节\nC: 其实际数据长度是255字节\nD: 其实际数据长度是129字节",
+        "answer": "AC",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14441,
+            "name": "这是一个序列（SEQUENCE）",
+            "isAnswer": 1
+          },
+          {
+            "id": 14442,
+            "name": "其实际数据长度是81字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 14443,
+            "name": "其实际数据长度是255字节",
+            "isAnswer": 1
+          },
+          {
+            "id": 14444,
+            "name": "其实际数据长度是129字节",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4234,
+        "mark": "Q04234",
+        "name": "一  个  数  据  的  ASN.1   编  码  如  下  ：{0x30,0x82,Ox01,0x00,……}，那么以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 这是一个序列（SEQUENCE）\nB: 其实际数据长度是82字节\nC: 其实际数据长度是100字节\nD: 其实际数据长度是256字节",
+        "answer": "AD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14445,
+            "name": "这是一个序列（SEQUENCE）",
+            "isAnswer": 1
+          },
+          {
+            "id": 14446,
+            "name": "其实际数据长度是82字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 14447,
+            "name": "其实际数据长度是100字节",
+            "isAnswer": 0
+          },
+          {
+            "id": 14448,
+            "name": "其实际数据长度是256字节",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4235,
+        "mark": "Q04235",
+        "name": "以下关于Wireshark过滤规则的说法，（）是正确的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: tcp.port==80可以用于获取所有目标端口为80的TCP数据包\nB: ip.src==192.168.1.1and ip.dst==192.168.1.2可以用于获取源IP地址为192.168.1.1，目标IP地址为192.168.1.2的所有数据包\nC: ip.addr==192.168.1.1 and not tcp.port==22可以用于获取目标IP地址为192.168.1.1且不是SSH协议的所有数据包\nD: ip.addr==192.168.1.1 and ip.addr==192.168.1.2可以用于获取源IP地址为192.168.1.1且目标IP地址为192.168.1.2的所有数据包",
+        "answer": "ABC",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14449,
+            "name": "tcp.port==80可以用于获取所有目标端口为80的TCP数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14450,
+            "name": "ip.src==192.168.1.1and ip.dst==192.168.1.2可以用于获取源IP地址为192.168.1.1，目标IP地址为192.168.1.2的所有数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14451,
+            "name": "ip.addr==192.168.1.1 and not tcp.port==22可以用于获取目标IP地址为192.168.1.1且不是SSH协议的所有数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14452,
+            "name": "ip.addr==192.168.1.1 and ip.addr==192.168.1.2可以用于获取源IP地址为192.168.1.1且目标IP地址为192.168.1.2的所有数据包",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4236,
+        "mark": "Q04236",
+        "name": "以下关于Wireshark过滤规则的说法，（）是正确的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: tcp.port==443可以用于获取所有目标端口为443的TCP数据包\nB: ip.addr==192.168.1.1可以用于获取源或目标IP地址为 192.168.1.1的所有数据包\nC: arp.src.hw_mac==00: 11:22:33:44:55可以用于获取源MAC地址为 00:11:22:33:44:55的ARP数据包\nD: http.response.code== 200可以用于获取所有HTTP响应状态码为200的数据包",
+        "answer": "ABCD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14453,
+            "name": "tcp.port==443可以用于获取所有目标端口为443的TCP数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14454,
+            "name": "ip.addr==192.168.1.1可以用于获取源或目标IP地址为 192.168.1.1的所有数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14455,
+            "name": "arp.src.hw_mac==00: 11:22:33:44:55可以用于获取源MAC地址为 00:11:22:33:44:55的ARP数据包",
+            "isAnswer": 1
+          },
+          {
+            "id": 14456,
+            "name": "http.response.code== 200可以用于获取所有HTTP响应状态码为200的数据包",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4237,
+        "mark": "Q04237",
+        "name": "当测评工具接入信息系统条件不成熟时，应与被测单位协商，生成必要的离线数据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14457,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14458,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4238,
+        "mark": "Q04238",
+        "name": "如果证书相关的算法标识符合要求，则认为该证书是合规的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14459,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14460,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4239,
+        "mark": "Q04239",
+        "name": "IPSec协议分析时主要是分析IPSec协议使用的密码算法信息，不需要对证书进行分析。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14461,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14462,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4240,
+        "mark": "Q04240",
+        "name": "在密评实施过程中，由于无法获取密钥，因此除了密码杂凑算法的测试外，其他算法的正确性测试均无法开展。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14463,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14464,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4241,
+        "mark": "Q04241",
+        "name": "对SM2签名结果的正确性进行测试时，如果可以获取SM2私钥，那么可以根据GB/T32918.2《信息安全技术 SM2椭圆曲线公钥密码算法 第二部分：数字签名算法》，重新进行SM2签名生成，比对生成的SM2 签名是否与被测试的SM2 签名值一致，如果不一致，则说明使用的不是SM2算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14465,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14466,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4242,
+        "mark": "Q04242",
+        "name": "对SM2加密进行测试时，可以根据GB/T32918.4《信息安全技术 SM2椭圆曲线公钥密码算法 第四部分：公钥加密算法》，进行SM2密文的生成，比对生成的SM2 密文是否与被测试的SM2 密文一致，如果不一致，则说明使用的不是SM2加密算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14467,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14468,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4243,
+        "mark": "Q04243",
+        "name": "在对数字证书进行分析时，发现用户的加密证书和签名证书虽然证书内容不同，但Key Usage均相同，这是一种正常情况。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "KeyUsage是数字证书中的一个扩展字段，它描述了证书持有者可以使用密钥的用途范围，例如加密、数字签名等。加密证书通常用于保护机密性，而签名证书用于验证数据的完整性和身份认证。根据RSALaboratories的推荐，加密证书和签名证书的KeyUsage应当有所不同。加密证书的KeyUsage应包括keyEncipherment，而签名证书的KeyUsage应包括digitalSignature。这样确保了对密钥的使用方式在加密和签名领域上的合规性。如果发现用户的加密证书和签名证书的KeyUsage相同，这可能是数字证书配置错误或操作失误导致的。在分析数字证书时，应进一步验证证书的有效性和合规性，并确认证书是否满足预期的使用要求。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14469,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14470,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4244,
+        "mark": "Q04244",
+        "name": "如果IPSec VPN使用的是预共享密钥（PSK）方式，那么在采用Wireshark进行分析时抓取不到证书是正常的， 也可以满足GM/T  0022  《IPSec VPN技术规范》的相关要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 14471,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14472,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4245,
+        "mark": "Q04245",
+        "name": "测评工具均基于确定的密码算法、协议等实现，因而不需要校准。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14473,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14474,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4246,
+        "mark": "Q04246",
+        "name": "协议分析和端口扫描是等级保护测评时常用的测评实施方式，在密码应用安全性评估过程中不涉及上述实施方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14475,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14476,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4247,
+        "mark": "Q04247",
+        "name": "对同一数据分别使用SHA-224和SHA3-224算法计算杂凑值，其输出长度是不一样的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对同一数据分别使用SHA-224和SHA3-224算法计算杂凑值，其输出长度实际上是一样的。无论是SHA-224还是SHA3-224，它们的输出长度都是224位。所以，这两个算法在输出长度上是相同的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14477,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14478,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4248,
+        "mark": "Q04248",
+        "name": "对同一数据分别使用SHA-256和SHA3-256算法计算杂凑值，其输出长度是不一样的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对同一数据分别使用SHA-256和SHA3-256算法计算杂凑值，其输出长度实际上是一样的。无论是SHA-256还是SHA3-256，它们的输出长度都是256位，也就是32字节。所以，这两个算法在输出长度上是相同的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14479,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14480,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4249,
+        "mark": "Q04249",
+        "name": "对同一数据分别使用SHA-224和SHA-512/224算法计算杂凑值，其输出长度是一样的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14481,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14482,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4250,
+        "mark": "Q04250",
+        "name": "对同一数据分别使用SHA-256和SHA-512/256算法计算杂凑值，其输出长度是一样的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14483,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14484,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4251,
+        "mark": "Q04251",
+        "name": "对同一数据分别使用MD5和SHA1算法计算杂凑值，其输出长度是一样的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "无论是使用MD5（128位）还是SHA1（160位）算法，对同一数据进行杂凑计算时，其输出长度将保持不变。这是因为杂凑算法的输出长度是固定的，不受输入数据的长度影响。\n\n对于MD5算法，无论输入数据是多长，其计算后的杂凑值都将是128位长度的十六进制字符串。\n\n对于SHA1算法，无论输入数据是多长，其计算后的杂凑值都将是160位长度的十六进制字符串。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14485,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14486,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4252,
+        "mark": "Q04252",
+        "name": "ISAKMP快速模式中的载荷（除ISAKMP 头外）可以通过Wireshark进行解析。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14487,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14488,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4253,
+        "mark": "Q04253",
+        "name": "通过Wireshark可以解析ESP协议中的数据字段。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14489,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14490,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4254,
+        "mark": "Q04254",
+        "name": "通过Wireshark可以解析SSL协议中记录层的字段。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14491,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14492,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4255,
+        "mark": "Q04255",
+        "name": "CA机构 可以为同一个实体以相同的甄别名称（Distinguished Name,DN）签发多张数字证书。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》5.2.3.6",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14493,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14494,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4256,
+        "mark": "Q04256",
+        "name": "解 析 数 字 证 书 中 的keyUsage 扩 展 项 ， 如 果keyCertSign位被置为1，则表示该证书为CA证书。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14495,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14496,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4257,
+        "mark": "Q04257",
+        "name": "用Windows系统自带解析工具查看数字证书，其中解析出的“指纹”字段即表示CA对该证书数字签名的结果。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "数字证书中的指纹不能代表签名结果。指纹（Fingerprint）是通过将证书中的公钥进行哈希算法运算生成的一个固定长度的字符串，用于唯一标识证书。指纹通常用于快速比对和验证证书的完整性，但它并不能直接表示签名结果。\n\n数字证书的签名结果是通过将证书中的某些关键字段（包括证书的主题、有效期、公钥等）使用证书颁发者的私钥进行数字签名来生成的。验证数字证书的真实性和完整性需要使用相应的公钥对签名进行解密，并与信任的证书颁发机构的公钥进行比对验证。\n\n因此，指纹和签名结果是不同的概念，在数字证书中具有不同的作用和含义。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14497,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14498,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4258,
+        "mark": "Q04258",
+        "name": "GB/T 20518《信息安全技术 公钥基础设施 数字证书格式》规定CRL数据结构若包含version 字段，必须是v2。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》附录A.2基本证书域\n",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14499,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14500,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4259,
+        "mark": "Q04259",
+        "name": "证书撤销列表CRL数据结构中的nextUpdate字段表明下一次CRL发布的时间不能早于该时间。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GB/T20518《信息安全技术公钥基础设施数字证书格式》附录C.5证书撤销列表内容\n",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14501,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14502,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4260,
+        "mark": "Q04260",
+        "name": "证书撤销列表CRL中列出了被撤销的数字证书的完整内容。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》66页，证书撤销列表CRL，包含了当前所有被撤销证书的标识，验证者根据最新的CRL就能判断证书是否被撤销。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14503,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14504,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4261,
+        "mark": "Q04261",
+        "name": "一 个 签 名 证 书 的 keyUsage  扩 展 项 中 的digitalSignature和nonRepudiation中的1位须置为1。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T001539页",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14505,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14506,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4262,
+        "mark": "Q04262",
+        "name": "使用Wireshark获取的SSL协议数据，Server Hello中显示密码套件ID为{0xe0,0x13}，则表示双方所协商的密钥交换算法为SM2公钥加密，加密算法为SM4。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》第206页，ECC SM2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14507,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14508,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4263,
+        "mark": "Q04263",
+        "name": "使用Wireshark获取的SSL协议数据，Server Hello中显示密码套件ID为{0xe0,0x11}，则表示双方所协商的密钥交换算法为SM2密钥交换，加密算法为SM4。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》第206页，ECDHESM2",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14509,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14510,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4264,
+        "mark": "Q04264",
+        "name": "在IPSec VPN中，如果采用隧道模式，则ESP协议的加密范围和认证范围是一致的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "使用传输模式时，ESP头放在原IP头之后，上层协议之前，为ESP头后的载荷提供保密性保护，为原P头后的内容提供认证保护;使用隧道模式时，ESP头放在新建外部IP头之后，原IP数据报文之前，为整个原IP报文提供保密性保护，为新建外部IP头后的内容提供认证保护。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14511,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14512,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4265,
+        "mark": "Q04265",
+        "name": "在IPSec VPN中，如果采用传输模式，则ESP协议的加密范围和认证范围是不一致的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "使用传输模式时，ESP头放在原IP头之后，上层协议之前，为ESP头后的载荷提供保密性保护，为原P头后的内容提供认证保护;使用隧道模式时，ESP头放在新建外部IP头之后，原IP数据报文之前，为整个原IP报文提供保密性保护，为新建外部IP头后的内容提供认证保护。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14513,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14514,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4266,
+        "mark": "Q04266",
+        "name": "Wireshark是对网络和通信安全层面进行测评常用的工具。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14515,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14516,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4267,
+        "mark": "Q04267",
+        "name": "随机性检测应包括GM/T 0005《随机性检测规范》中的单比特频数检测、扑克检测等12项检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GM/T0005共计15项",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 106,
+        "category": "GM-T 0005《随机性检测规范》",
+        "optionsList": [
+          {
+            "id": 14517,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14518,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4268,
+        "mark": "Q04268",
+        "name": "如果一张数字证书的公钥字段是RSA2048，那么签发这张证书的签名算法不可能是SM3withSM2。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14519,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14520,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4269,
+        "mark": "Q04269",
+        "name": "Wireshark可以帮助密评人员核实在IPSec 协议Hello消息中，通信双方协商的密码算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14521,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14522,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4270,
+        "mark": "Q04270",
+        "name": "密评人员可通过Wireshark，确认SSL协议握手阶段采用的是单向鉴别还是双向鉴别机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14523,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14524,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4271,
+        "mark": "Q04271",
+        "name": "分析数字证书格式时，通过ASN.1 DER格式展示证书签名值（采用SM2签名算法），该字段TLV三元组长度为64字节。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14525,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14526,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4272,
+        "mark": "Q04272",
+        "name": "在做SM2签名验证时，提供以下数据：消息/摘要值、公钥值、签名值、随机数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "没有随机数",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14527,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14528,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4273,
+        "mark": "Q04273",
+        "name": "密评人员在对密码算法进行分析时，若遇到SM4- CBC加密模式，应进一步确认算法的填充方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14529,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14530,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4274,
+        "mark": "Q04274",
+        "name": "测评人员在对某三级信息系统进行密评时，发现测评工具接入被测信息系统条件还不成熟，因此测评人员只能等到条件成熟时才能继续开展测评。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "可以搭建模拟环境进行检测",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14531,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14532,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4275,
+        "mark": "Q04275",
+        "name": "在使用Wireshark进行信息系统密码应用测评时， Wireshark只能从被测信息系统边界设备上接入并进行数据采集。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "只要有数据包流量的任何设备都可以进行连接",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14533,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14534,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4276,
+        "mark": "Q04276",
+        "name": "在对信息系统进行密评时，测评人员需要获取存储在密码机内部的密钥，并分析该密钥的随机性进而确定密钥生成是否符合要求，以此作为“密钥管理安全性”判定结果的考虑依据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "内部密钥不能流出本机，导致密钥泄露",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14535,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14536,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4277,
+        "mark": "Q04277",
+        "name": "移动终端用户通过互联网经SSL VPN访问内网资源，测评人员可以在移动终端上接入Wireshark，对移动终端用户与SSL VPN网关之间通信信道密码应用的合规、正确和有效性进行分析。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "正常接入方式",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14537,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14538,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4278,
+        "mark": "Q04278",
+        "name": "密评时对SSL协议进行抓包分析以验证密码算法合规性，主要抓取的是记录层协议的数据包。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "《商用密码应用与安全性评估》第81页记录层协议只是安全通信层，需要抓取握手协议、密码规格变更协议、报警协议等",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14539,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14540,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4279,
+        "mark": "Q04279",
+        "name": "若某信息系统中“应急处置”层面所有测评指标都不适用，而其他各层面均为适用的测评指标，根据《商用密码应用安全性评估量化评估规则（2023版）》进行量化评估时，密码应用管理要求分值计算公式的分母为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化规则(4)，所有指标不适用，该层面不参与量化评估过程，应急处置6分，分母为24。",
+        "options": "A: 20\nB: 22\nC: 24\nD: 30",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14541,
+            "name": "20",
+            "isAnswer": 0
+          },
+          {
+            "id": 14542,
+            "name": "22",
+            "isAnswer": 0
+          },
+          {
+            "id": 14543,
+            "name": "24",
+            "isAnswer": 1
+          },
+          {
+            "id": 14544,
+            "name": "30",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4280,
+        "mark": "Q04280",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，若信息系统使用认证合格的密码产品基于SM4-CBC算法实现了重要数据存储机密性保护，但该密码产品的密码模块安全等级低于应达到的安全等级要求，则其“重要数据存储机密性”测评单元的量化评估结果可能为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "存储机密性DAK结果是√√×，0.5，Rk的可能取值1.2（三级用一级），1.5（四级用二级），其他情况为1",
+        "options": "A: 0.3\nB: 0.6\nC: 0.25\nD: 1",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14545,
+            "name": "0.3",
+            "isAnswer": 0
+          },
+          {
+            "id": 14546,
+            "name": "0.6",
+            "isAnswer": 1
+          },
+          {
+            "id": 14547,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14548,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4281,
+        "mark": "Q04281",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某信息系统使用签名验证服务器（获得商用密码产品认证证书）实现SM2数字签名功能，在设备和计算层面对签名验签服务器进行量化评估时，其结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "题干未提有效性和秘钥管理，无从判定。",
+        "options": "A: 1\nB: 0.5\nC: 0\nD: 无法判断",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14549,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14550,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14551,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14552,
+            "name": "无法判断",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4282,
+        "mark": "Q04282",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对某四级信息系统进行量化评时，物理和环境安全层面身份鉴别、电子门禁记录数据存储完整性、视频记录数据存储完整性三个测评单元得分分别为0.5分、0.5分、0.5分，则该层面量化评估的最终得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化评估表2，权重为1、0.7、0.7。\n（0.5*1+0.5*0.7+0.5*0.7）/2.4=0.5",
+        "options": "A: 0.6296\nB: 0.6667\nC: 0.8333\nD: 0.5",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14553,
+            "name": "0.6296",
+            "isAnswer": 0
+          },
+          {
+            "id": 14554,
+            "name": "0.6667",
+            "isAnswer": 0
+          },
+          {
+            "id": 14555,
+            "name": "0.8333",
+            "isAnswer": 0
+          },
+          {
+            "id": 14556,
+            "name": "0.5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4283,
+        "mark": "Q04283",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对某三级信息系统进行量化评估时，物理和环境安全层面身份鉴别、电子门禁记录数据存储完整性、视频记录数据存储完整性三个测评单元得分分别为不适用、0.5分、1分，则该层面量化评估的得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化评估表2，权重为1、0.7、0.7，若指标不适用，则不参与量化评估过程。",
+        "options": "A: 0.75\nB: 0.6667\nC: 0.4375\nD: 0.5",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14557,
+            "name": "0.75",
+            "isAnswer": 1
+          },
+          {
+            "id": 14558,
+            "name": "0.6667",
+            "isAnswer": 0
+          },
+          {
+            "id": 14559,
+            "name": "0.4375",
+            "isAnswer": 0
+          },
+          {
+            "id": 14560,
+            "name": "0.5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4284,
+        "mark": "Q04284",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对某三级信息系统进行量化评估时，共选取了四条通信信道作为网络和通信安全层面测评对象，在身份鉴别测评单元中，四条通信信道的测评结果分别为1分、0.25分、0.5分、不适用，则身份鉴别测评单元的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化规则5第（2），测评单元的测评结果量化评估求算数平均值，不适用项不参与计算。",
+        "options": "A: 0.25\nB: 0.4375\nC: 0.5833\nD: 0.6667",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14561,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14562,
+            "name": "0.4375",
+            "isAnswer": 0
+          },
+          {
+            "id": 14563,
+            "name": "0.5833",
+            "isAnswer": 1
+          },
+          {
+            "id": 14564,
+            "name": "0.6667",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4285,
+        "mark": "Q04285",
+        "name": "对某三级信息系统进行量化评估时，设备和计算层面某一个测评对象涉及2台设备，这2台设备在日志记录完整性测评单元测评结果得分分别为0.5分、0.25分。根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评对象在日志记录完整性测评单元的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化规则5第（1），求最小值。",
+        "options": "A: 0.25\nB: 0.375\nC: 0.5\nD: 无法判断",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14565,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14566,
+            "name": "0.375",
+            "isAnswer": 1
+          },
+          {
+            "id": 14567,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14568,
+            "name": "无法判断",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4286,
+        "mark": "Q04286",
+        "name": "某信息系统调用经检测认证合格的签名验签服务器，使用SM3算法对数据库存储的重要数据进行完整性保护，该签名验签服务器符合相应的密码模块安全等级要求。根据《商用密码应用安全性评估量化评估规则（2023版）》，“重要数据存储完整性”测评单元的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "根据量化评估规则-表1量化评估表-密码适用有效性D不符合，SM3不能实现完成性，分值为0。",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14569,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14570,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14571,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14572,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4287,
+        "mark": "Q04287",
+        "name": "某信息系统基于OpenSSL软件实现的RSA-2048算法，对用户登录口令的传输机密性进行保护。根据《商用密码应用安全性评估量化评估规则（2023版）》，该信息系统在应用和数据安全层面的身份鉴别的量化评估结果可能为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "RSA-2048能实现身份鉴别有效性D符合，密码算法/技术合规性A不符合，密钥管理安全K（OPEN SSL实现）不符合，分值为0.25。\n",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14573,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14574,
+            "name": "0.25",
+            "isAnswer": 1
+          },
+          {
+            "id": 14575,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14576,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4288,
+        "mark": "Q04288",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级信息系统采用经检测认证合格的服务器密码机（密码模块安全等级为一级），通过SM4算法对用户登录口令的传输进行机密性保护，其应用和数据安全层面的数据传输机密性指标的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥管理K为0，其他符合，得分为0.5Rk。",
+        "options": "A: 0\nB: 0.5\nC: 0.6\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14577,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14578,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14579,
+            "name": "0.6",
+            "isAnswer": 1
+          },
+          {
+            "id": 14580,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4289,
+        "mark": "Q04289",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某信息系统测评时，网络和通信安全层面整体不适用，但其他安全层面得分均为满分，则对该信息系统量化评估时，结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化规则(4)，所有指标不适用，该层面不参与量化评估过程",
+        "options": "A: 80\nB: 85\nC: 90\nD: 100",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14581,
+            "name": "80",
+            "isAnswer": 0
+          },
+          {
+            "id": 14582,
+            "name": "85",
+            "isAnswer": 0
+          },
+          {
+            "id": 14583,
+            "name": "90",
+            "isAnswer": 0
+          },
+          {
+            "id": 14584,
+            "name": "100",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4290,
+        "mark": "Q04290",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级信息系统密评时所有安全层面均适用，建设运行层面五个测评单元得分分别为1分、0.5分、0.5分、1分、0分，则该层面量化评估的得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全层面的测评结果量化评估规则为加权平均，该层面三级权重为1、1、0.7、1、0.7。",
+        "options": "A: 0.3064\nB: 0.6477\nC: 0.8001\nD: 0.9112",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14585,
+            "name": "0.3064",
+            "isAnswer": 0
+          },
+          {
+            "id": 14586,
+            "name": "0.6477",
+            "isAnswer": 1
+          },
+          {
+            "id": 14587,
+            "name": "0.8001",
+            "isAnswer": 0
+          },
+          {
+            "id": 14588,
+            "name": "0.9112",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4291,
+        "mark": "Q04291",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级信息系统密评时所有安全层面均适用，建设运行层面五个测评单元得分分别为1分、0.5分、0.5分、1分、不适用，单元指标权重分别是1，1，0.7，1，0.7，则该层面量化评估的得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全层面的测评结果量化评估规则为加权平均，不适用不参与计算，该层面三级权重为1、1、0.7、1、0.7。",
+        "options": "A: 0.3064\nB: 0.5011\nC: 0.7703\nD: 0.9112",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14589,
+            "name": "0.3064",
+            "isAnswer": 0
+          },
+          {
+            "id": 14590,
+            "name": "0.5011",
+            "isAnswer": 0
+          },
+          {
+            "id": 14591,
+            "name": "0.7703",
+            "isAnswer": 1
+          },
+          {
+            "id": 14592,
+            "name": "0.9112",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4292,
+        "mark": "Q04292",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级信息系统中，用户登录过程中使用智能密码钥匙（经检测认证的二级密码模块）进行签名，服务器使用服务器密码机（经检测认证的一级密码模块）进行签名验证，同时智能密码钥匙使用获得电子认证服务密码使用许可证的CA机构签发的SM2数字证书，该登录用户的身份鉴别过程量化评估结果较为合理的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "验签环节不合规，取最低",
+        "options": "A: 0\nB: 0.25\nC: 0.6\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14593,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14594,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14595,
+            "name": "0.6",
+            "isAnswer": 1
+          },
+          {
+            "id": 14596,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4293,
+        "mark": "Q04293",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级信息系统密评时所有安全层面均适用，经测评，“物理和环境安全”、“网络和通信安全”、“设备和计算安全”、“应用和数据安全”量化评估结果分别为0.5、0.75、0.3333， 0.6667，该系统上述4个层面整体量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 41.25\nB: 43.33\nC: 58.93\nD: 61.9",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14597,
+            "name": "41.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14598,
+            "name": "43.33",
+            "isAnswer": 1
+          },
+          {
+            "id": 14599,
+            "name": "58.93",
+            "isAnswer": 0
+          },
+          {
+            "id": 14600,
+            "name": "61.9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4294,
+        "mark": "Q04294",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，从DAK三个角度对信息系统进行量化评估，其中D表示（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "量化评估表1，密码使用有效性D、密码算法/技术合规性A、密钥管理安全K。",
+        "options": "A: 密码算法合规性\nB: 密码算法有效性\nC: 密码使用合规性\nD: 密码使用有效性",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14601,
+            "name": "密码算法合规性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14602,
+            "name": "密码算法有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14603,
+            "name": "密码使用合规性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14604,
+            "name": "密码使用有效性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4295,
+        "mark": "Q04295",
+        "name": "某三级测绘系统用户基于SM2数字证书登录系统，SM2数字证书存储在智能密码钥匙（经检测认证的二级密码模块）中，数字证书由具有电子认证服务密码使用许可证的第三方CA机构签发，并且用户与服务器之间的身份鉴别过程符合相关标准规范要求。根据《商用密码应用安全性评估量化评估规则（2023版）》，该用户的身份鉴别量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14605,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14606,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14607,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14608,
+            "name": "1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4296,
+        "mark": "Q04296",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，若三级信息系统使用密码产品（经检测认证合格）中的AES-256算法实现身份鉴别数据的存储机密性保护，同时使用该密码产品中的SM4算法实现重要业务数据的存储机密性保护，则身份鉴别数据存储机密性和重要业务数据存储机密性的分值分别最多为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "AES-256算法D、K满足，A不满足要求，为0.5；SM4均满足。\n\n\n不好判定，产品模块等级未说明；若符合二级模块，选C",
+        "options": "A: 0，0\nB: 0.25，0.5\nC: 0.5，1\nD: 0.5，0.5",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14609,
+            "name": "0，0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14610,
+            "name": "0.25，0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14611,
+            "name": "0.5，1",
+            "isAnswer": 1
+          },
+          {
+            "id": 14612,
+            "name": "0.5，0.5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4297,
+        "mark": "Q04297",
+        "name": "某三级电力系统通过部署安全认证网关（经检测认证的二级密码模块）实现通信数据安全传输。经抓包分析，该通信信道上采用了电力专用的 SSF09算法实现通信数据的机密性保护，经咨询行业主管部门和密码主管部门，SSF09算法属于密码主管部门批准使用的算法，则根据《商用密码应用安全性评估量化评估规则（2023版）》，该通信信道上数据传输机密性保护的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "D、A、K均满足要求。",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14613,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14614,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14615,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14616,
+            "name": "1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4298,
+        "mark": "Q04298",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，信息系统在对应用和数据安全层面测评过程中发现重要业务数据使用SM3算法实现数据存储的完整性保护，则该测评对象的“数据存储完整性保护”的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM3无法实现数据存储完整性，D×，0分",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14617,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14618,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14619,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14620,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4299,
+        "mark": "Q04299",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级信息系统在对网络和通信安全层面测评过程中发现，非国密浏览器（未通过商用密码检测认证）和安全认证网关（经检测认证的二级密码模块）之间通信信道使用自签的 RSA-2048数字证书进行身份鉴别，则该测评对象在“身份鉴别”的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "单向身份鉴别，D有效",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14621,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14622,
+            "name": "0.25",
+            "isAnswer": 1
+          },
+          {
+            "id": 14623,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14624,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4300,
+        "mark": "Q04300",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某二级信息系统对应用和数据安全层面测评过程中发现，系统通过调用服务器密码机（经检测认证的一级密码模块）使用AES- 256算法实现个人敏感信息存储的机密性保护，则该测评对象的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码算法/技术合规性A不满足，D、K满足。",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14625,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14626,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14627,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14628,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4301,
+        "mark": "Q04301",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在对某三级信息系统进行“建立上岗人员培训制度”测评单元测评时，若仅制定了相关人员培训制度，但未提供《培训内容纪要》和《培训人员签到表》，则该测评单元的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "有制度，无相关记录，判定结果为部分符合",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14629,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14630,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14631,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14632,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4302,
+        "mark": "Q04302",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某三级网银系统用户通过智能密码钥匙（经检测认证的二级密码模块）使用美国 GlobalSign 颁发的SHA-256WtihRSA-2048 算法数字证书登录网银系统，则该测评对象分值最合理的是为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "D/A/K的A不符合",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14633,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14634,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14635,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14636,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4303,
+        "mark": "Q04303",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，以下哪个方面不属于量化评估需要考虑的方面（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码使用有效性\nB: 密码算法/技术合规性\nC: 密钥管理安全\nD: 密码算法/技术实现正确性",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14637,
+            "name": "密码使用有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14638,
+            "name": "密码算法/技术合规性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14639,
+            "name": "密钥管理安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 14640,
+            "name": "密码算法/技术实现正确性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4304,
+        "mark": "Q04304",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在量化评估框架中，字母D表示（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CryptographyDeployment Effectiveness\nB: Cryptography Data Security\nC: Key Distribution Security\nD: Cryptography Deployment Security",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14641,
+            "name": "CryptographyDeployment Effectiveness",
+            "isAnswer": 1
+          },
+          {
+            "id": 14642,
+            "name": "Cryptography Data Security",
+            "isAnswer": 0
+          },
+          {
+            "id": 14643,
+            "name": "Key Distribution Security",
+            "isAnswer": 0
+          },
+          {
+            "id": 14644,
+            "name": "Cryptography Deployment Security",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4305,
+        "mark": "Q04305",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在量化评估框架中，字母K表示（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Cryptography Key Security\nB: Key management security\nC: Key confidentiality\nD: Cryptographic key lifecycle management",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14645,
+            "name": "Cryptography Key Security",
+            "isAnswer": 0
+          },
+          {
+            "id": 14646,
+            "name": "Key management security",
+            "isAnswer": 1
+          },
+          {
+            "id": 14647,
+            "name": "Key confidentiality",
+            "isAnswer": 0
+          },
+          {
+            "id": 14648,
+            "name": "Cryptographic key lifecycle management",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4306,
+        "mark": "Q04306",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在量化评估框架中，字母A表示（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "CryptographyAlgorithm/Techniquecompliance",
+        "options": "A: Adherence to cryptographic algorithm standards\nB: Cryptographic algorithm validation\nC: Cryptography Algorithm compliance\nD: Algorithmic review and approval",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14649,
+            "name": "Adherence to cryptographic algorithm standards",
+            "isAnswer": 0
+          },
+          {
+            "id": 14650,
+            "name": "Cryptographic algorithm validation",
+            "isAnswer": 0
+          },
+          {
+            "id": 14651,
+            "name": "Cryptography Algorithm compliance",
+            "isAnswer": 1
+          },
+          {
+            "id": 14652,
+            "name": "Algorithmic review and approval",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4307,
+        "mark": "Q04307",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在密码应用技术各层面的测评对象的量化评估结果可能是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: {0,0.5,1}\nB: {05,0.25,0.5,1}\nC: {0,1}\nD: {0,0.5,0.75,1}",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14653,
+            "name": "{0,0.5,1}",
+            "isAnswer": 0
+          },
+          {
+            "id": 14654,
+            "name": "{05,0.25,0.5,1}",
+            "isAnswer": 1
+          },
+          {
+            "id": 14655,
+            "name": "{0,1}",
+            "isAnswer": 0
+          },
+          {
+            "id": 14656,
+            "name": "{0,0.5,0.75,1}",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4308,
+        "mark": "Q04308",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在密码应用技术层面中，某个测评单元量化评估通常为该单元内所有测评对象结果的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 最大值\nB: 加权平均值\nC: 算术平均值\nD: 几何平均值",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14657,
+            "name": "最大值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14658,
+            "name": "加权平均值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14659,
+            "name": "算术平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14660,
+            "name": "几何平均值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4309,
+        "mark": "Q04309",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，测评单元量化结果的小数处理采取的方法是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "四舍五入，取小数点后4位",
+        "options": "A: 向上取整\nB: 向下取整\nC: 直接舍弃\nD: 四舍五入",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14661,
+            "name": "向上取整",
+            "isAnswer": 0
+          },
+          {
+            "id": 14662,
+            "name": "向下取整",
+            "isAnswer": 0
+          },
+          {
+            "id": 14663,
+            "name": "直接舍弃",
+            "isAnswer": 0
+          },
+          {
+            "id": 14664,
+            "name": "四舍五入",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4310,
+        "mark": "Q04310",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在对某三级信息系统测评时，应用和数据安全层面，某个测评对象测评对象原始分值为0.25。在网络和通信安全层面，通过部署经商用密码检测认证的安全认证网关建立安全传输通道（算法套件ECC-SM4-SM3），对传输数据进行机密性保护，经弥补后，该测评对象可能分值为。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "管理要求中，符合为1分，不符合为0分，部分符合为0.5分",
+        "options": "A: 0.25\nB: 0.5\nC: 0.125\nD: 1",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14665,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14666,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14667,
+            "name": "0.125",
+            "isAnswer": 0
+          },
+          {
+            "id": 14668,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4311,
+        "mark": "Q04311",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，某个安全层面的量化评值通常为该安全层面内所有测评单元结果的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 最大值\nB: 加权平均值\nC: 算术平均值\nD: 几何平均值",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14669,
+            "name": "最大值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14670,
+            "name": "加权平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14671,
+            "name": "算术平均值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14672,
+            "name": "几何平均值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4312,
+        "mark": "Q04312",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，各安全层面的量化结果的小数处理采取的方法是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "四舍五入，取小数点后4位",
+        "options": "A: 向上取整\nB: 向下取整\nC: 直接舍弃\nD: 四舍五入",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14673,
+            "name": "向上取整",
+            "isAnswer": 0
+          },
+          {
+            "id": 14674,
+            "name": "向下取整",
+            "isAnswer": 0
+          },
+          {
+            "id": 14675,
+            "name": "直接舍弃",
+            "isAnswer": 0
+          },
+          {
+            "id": 14676,
+            "name": "四舍五入",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4313,
+        "mark": "Q04313",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，安全层面的测评结果需要保留小数点后（）位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14677,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14678,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 14679,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 14680,
+            "name": "4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4314,
+        "mark": "Q04314",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，已知某个测评单元有5个测评对象，量化评估结果分别为1，1，1，1，0，则该测评单元得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "测评单元结果取算数平均值",
+        "options": "A: 1\nB: 0\nC: 0.8\nD: 0.5",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14681,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14682,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14683,
+            "name": "0.8",
+            "isAnswer": 1
+          },
+          {
+            "id": 14684,
+            "name": "0.5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4315,
+        "mark": "Q04315",
+        "name": "在物理和物理和环境安全层面，某个信息系统所在机房，采用指纹技术对进入机房的用户进行身份鉴别，根据《商用密码应用安全性评估量化评估规则（2023版）》，该对象的量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "未使用密码技术，密码使用有效性D判定不符合",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14685,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14686,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14687,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14688,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4316,
+        "mark": "Q04316",
+        "name": "在物理和环境安全层面，某个机房采用具有商用密码产品认证证书的门禁系统，满足GM/T 0036《采用非接触卡的门禁系统密码应用技术指南》的要求，并采用HMAC-SM3算法实现日志的完整性保护(调用的密码设备具备认证证书且达到相应安全等级)，根据《商用密码应用安全性评估量化评估规则（2023版）》，该“电子门禁记录数据完整性”的量化评估结果最合理的为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 无法判定\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "D",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 14689,
+            "name": "无法判定",
+            "isAnswer": 0
+          },
+          {
+            "id": 14690,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14691,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14692,
+            "name": "1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4317,
+        "mark": "Q04317",
+        "name": "在某个政务三级信息系统的网络和通信安全层面测评过程中，发现该系统采用获得电子认证服务密码使用许可证的CA机构签发的数字证书，该证书存放在智能钥匙（经检测认证的二级密码模块 ） 中 ， 证 书 的 签 名 算 法 Oid  标 识 为 1.2.156.10197.1.501，证书在有效期内，身份鉴别过程采用SM2算法，根据《商用密码应用安全性评估量化评估规则（2023版）》，该层面的身份鉴别量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "题中OID标识内容为：\"SM2\"signingwith\"SM3\" ",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14693,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14694,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14695,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14696,
+            "name": "1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4318,
+        "mark": "Q04318",
+        "name": "在某个政务三级信息系统的网络和通信安全层面测评过程中，发现采用了SSL VPN设备（经检测认证的二级密码模块）实现通信链路数据的安全传输。 通过抓包分析， 采用的密码套件为 RSA_SM4_SM3，根据《商用密码应用安全性评估量化评估规则（2023版）》，该层面的“身份鉴别”的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "除特殊情况（如国际互联互通），vpn套件的公钥密码算法应使用SM2或SM9，0024中规定ECC和ECDHE的算法为SM2，IBC和IBSDH的算法为SM9，RSA算法使用应符合国家密码管理部门要求\nRSA数字证书，非国密，DAK为√×√",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14697,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14698,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14699,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14700,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4319,
+        "mark": "Q04319",
+        "name": "在某个政务三级信息系统的设备和计算层面测评过程中，发现采用了具有商用密码产品认证证书的SSL VPN设备，根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评对象“日志记录完整性”的的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0\nB: 0.5\nC: 1\nD: 不确定",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14701,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14702,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14703,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14704,
+            "name": "不确定",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4320,
+        "mark": "Q04320",
+        "name": "某三级信息系统在设备和计算安全层面测评过程中，对某个密码设备（经检测认证的二级密码模块）进行测评时，发现设备的登录采用了WEB登录方式，登录界面需要输入用户名+口令，口令经过加盐使用SM3计算杂凑后传输，根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评对象的“身份鉴别”的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "口令加盐杂凑传输对应的是数据传输安全，而非身份鉴别，身份鉴别环节使用的口令，未采用密码技术，得分为0",
+        "options": "A: 0\nB: 0.5\nC: 1\nD: 不确定",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14705,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14706,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14707,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14708,
+            "name": "不确定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4321,
+        "mark": "Q04321",
+        "name": "对于某三级系统，在设备和计算安全层面测评过程中，对某个密码设备（经检测认证的二级密码模块），发现设备的登录采用了WEB登录方式，登录界面需要输入用户名+口令，口令经过加盐并用SHA256计算杂凑后传输，根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评对象的“身份鉴别”的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "未使用密码技术进行身份鉴别，不符合GM/T01156.3.1中测评实施的要求",
+        "options": "A: 0\nB: 0.5\nC: 1\nD: 不确定",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14709,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14710,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14711,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14712,
+            "name": "不确定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4322,
+        "mark": "Q04322",
+        "name": "在某个政务三级信息系统的设备和计算层面测评过程中，发现采用了具有商用密码产品认证证书的SSL VPN设备，根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评对象“系统资源访问控制信息完整性”的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0\nB: 0.5\nC: 1\nD: 不确定",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14713,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14714,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14715,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14716,
+            "name": "不确定",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4323,
+        "mark": "Q04323",
+        "name": "在对某信息系统进行设备和计算层面测评过程中，某个测评单元具有3个测评对象，量化得分分别为1、1、0.5，根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评单元的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "取平均值",
+        "options": "A: 0\nB: 0.5\nC: 0.8333\nD: 1",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14717,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14718,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14719,
+            "name": "0.8333",
+            "isAnswer": 1
+          },
+          {
+            "id": 14720,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4324,
+        "mark": "Q04324",
+        "name": "在某信息系统进行设备和计算层面测评过程中，某个测评对象对应3个具体的设备，每个设备的 D/A/K得分分别为1、0、0.5，根据《商用密码应用安全性评估量化评估规则（2023版）》，该测评对象的量化结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "依据FAQ7判定，包含多个设备的测评对象，量化评估结果取最低分值",
+        "options": "A: 0\nB: 0.25\nC: 0.5\nD: 1",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14721,
+            "name": "0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14722,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14723,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14724,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4325,
+        "mark": "Q04325",
+        "name": "在三级信息系统测评中，在网络和通信层面，身份鉴别、通信数据完整性、通信过程中重要数据的机密性、网络边界访问控制信息的完整性、安全接入认证各测评单元得分为0、0.5、0.5、0、不适用， 指标权重分别为， 1 、0.7 、1 、0.4 、 0.4，根据《商用密码应用安全性评估量化评估规则（2023版）》，该安全层面的量化得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0.625\nB: 0.725\nC: 0.5\nD: 0.2741",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14725,
+            "name": "0.625",
+            "isAnswer": 0
+          },
+          {
+            "id": 14726,
+            "name": "0.725",
+            "isAnswer": 0
+          },
+          {
+            "id": 14727,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14728,
+            "name": "0.2741",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4326,
+        "mark": "Q04326",
+        "name": "在三级信息系统测评中，在网络和通信层面，身份鉴别、通信数据完整性、通信过程中重要数据的机密性、网络边界访问控制信息的完整性、安全接入认证各测评单元得分为0、0.5、0.5、0、 0，指标权重分别为1、0.7、1、0.4、0.4，根据《商用密码应用安全性评估量化评估规则（2023版）》，该安全层面的量化得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0.6247\nB: 0.2429\nC: 0.5\nD: 0.725",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14729,
+            "name": "0.6247",
+            "isAnswer": 0
+          },
+          {
+            "id": 14730,
+            "name": "0.2429",
+            "isAnswer": 1
+          },
+          {
+            "id": 14731,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14732,
+            "name": "0.725",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4327,
+        "mark": "Q04327",
+        "name": "某三级信息系统于2019年10月建设完成并投入运行。2021年7月，该系统制定了密码应用改造方案并通过专家评审，2021年12月完成系统密码应用改造。根据《商用密码应用安全性评估量化评估规则（2023版）》，2022年1月，密评机构在对“制定密码应用方案”进行测评时，该测评单元的量化评估得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "已投入运行的系统，不必追溯到系统初始规划方案",
+        "options": "A: 0\nB: 0.5\nC: 1\nD: 不适用",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14733,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14734,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14735,
+            "name": "1",
+            "isAnswer": 1
+          },
+          {
+            "id": 14736,
+            "name": "不适用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4328,
+        "mark": "Q04328",
+        "name": "在三级系统测评中，某系被测信息系统为已在建运行系统，投入运行时间为2019年1月，该次测评为首次密评，则根据《商用密码应用安全性评估量化评估规则（2023版）》，建设运行层面“投入运行前进行密码应用安全性评估”测评项的量化得分为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "以密码法实施时间为界限。2020年1月1日前投入运行的系统，首次密评时该项可判定“不适用”，非首次密评如满足按时定期进行密评要求，该项可判定“符合”:2020年1月1日之后投入运行的系统，首次密评时该项判定为“不符合”，非首次密评，且前期密评时该项达到要求，可判定“符合”。",
+        "options": "A: 0\nB: 0.5\nC: 1\nD: 不适用",
+        "answer": "D",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14737,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 14738,
+            "name": "0.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14739,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14740,
+            "name": "不适用",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4329,
+        "mark": "Q04329",
+        "name": "某三级信息系统在测评过程中，物理和环境安全层面为0.5，网络和通信安全层面为0.625，设备和计算安全层面分值为0.4，应用和数据安全层面分值为0.5，安全管理四个层面分值均为1，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该系统整体量化评估结果为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "整体量化评估取小数点后两位",
+        "options": "A: 61.5\nB: 66.4999\nC: 66.50\nD: 63.3333",
+        "answer": "C",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14741,
+            "name": "61.5",
+            "isAnswer": 0
+          },
+          {
+            "id": 14742,
+            "name": "66.4999",
+            "isAnswer": 0
+          },
+          {
+            "id": 14743,
+            "name": "66.50",
+            "isAnswer": 1
+          },
+          {
+            "id": 14744,
+            "name": "63.3333",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4330,
+        "mark": "Q04330",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，量化评估从（）方面进行。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码使用正确性\nB: 密码使用有效性\nC: 密码算法/技术合规性\nD: 密钥管理安全",
+        "answer": "BCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14745,
+            "name": "密码使用正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 14746,
+            "name": "密码使用有效性",
+            "isAnswer": 1
+          },
+          {
+            "id": 14747,
+            "name": "密码算法/技术合规性",
+            "isAnswer": 1
+          },
+          {
+            "id": 14748,
+            "name": "密钥管理安全",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4331,
+        "mark": "Q04331",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在密码应用技术层面中，某个测评单元量化评估结果可以是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "B选项，如三个测评对象一个符合，两个不符合",
+        "options": "A: 0.25\nB: 0.3333\nC: 0.5\nD: 1",
+        "answer": "ABCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14749,
+            "name": "0.25",
+            "isAnswer": 1
+          },
+          {
+            "id": 14750,
+            "name": "0.3333",
+            "isAnswer": 1
+          },
+          {
+            "id": 14751,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14752,
+            "name": "1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4332,
+        "mark": "Q04332",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，以下关于量化评估过程，说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在判定密码使用有效性时，需综合考虑密码算法/技术合规性和密钥管理安全导致的风险\nB: 在判定密码使用有效性时，无需综合考虑密码算法/技术合规性和密钥管理安全导致的风险\nC: 若密码算法/技术合规性判定为不符 合，则无需对密码使用有效性、密钥管理安全进行判定\nD: 若密码使用有效性判定为不符合，则无需对密码算法/技术合规性、密钥管理安全进行判定",
+        "answer": "BD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14753,
+            "name": "在判定密码使用有效性时，需综合考虑密码算法/技术合规性和密钥管理安全导致的风险",
+            "isAnswer": 0
+          },
+          {
+            "id": 14754,
+            "name": "在判定密码使用有效性时，无需综合考虑密码算法/技术合规性和密钥管理安全导致的风险",
+            "isAnswer": 1
+          },
+          {
+            "id": 14755,
+            "name": "若密码算法/技术合规性判定为不符 合，则无需对密码使用有效性、密钥管理安全进行判定",
+            "isAnswer": 0
+          },
+          {
+            "id": 14756,
+            "name": "若密码使用有效性判定为不符合，则无需对密码算法/技术合规性、密钥管理安全进行判定",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4333,
+        "mark": "Q04333",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，以下密评量化评估结果中，应取小数点后4位的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "测评对象结果{0，0.25，0.5，1}\n整体测评结果小数点后两位",
+        "options": "A: 测评对象\nB: 测评单元\nC: 安全层面\nD: 整体量化评估结果",
+        "answer": "ABC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14757,
+            "name": "测评对象",
+            "isAnswer": 1
+          },
+          {
+            "id": 14758,
+            "name": "测评单元",
+            "isAnswer": 1
+          },
+          {
+            "id": 14759,
+            "name": "安全层面",
+            "isAnswer": 1
+          },
+          {
+            "id": 14760,
+            "name": "整体量化评估结果",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4334,
+        "mark": "Q04334",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 若某测评指标不适用，则不参与量化评估过程\nB: 若某测评指标为特殊指标，则不参与量化评估过程\nC: 量化评估规则为每个测评单元分配了相应的权重，该权重与信息系统等级情况无关\nD: 量化评估规则为每个安全层面分配了相应的权重，该权重与信息系统等级情况无关",
+        "answer": "AD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14761,
+            "name": "若某测评指标不适用，则不参与量化评估过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 14762,
+            "name": "若某测评指标为特殊指标，则不参与量化评估过程",
+            "isAnswer": 0
+          },
+          {
+            "id": 14763,
+            "name": "量化评估规则为每个测评单元分配了相应的权重，该权重与信息系统等级情况无关",
+            "isAnswer": 0
+          },
+          {
+            "id": 14764,
+            "name": "量化评估规则为每个安全层面分配了相应的权重，该权重与信息系统等级情况无关",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4335,
+        "mark": "Q04335",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在测评对象量化评估中，以下得分可能为0.5的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: D（√）A（√）K（√）\nB: D（√）A（√）K（×）\nC: D（√）A（×）K（√）\nD: D（√）A（×）K（×）",
+        "answer": "BC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14765,
+            "name": "D（√）A（√）K（√）",
+            "isAnswer": 0
+          },
+          {
+            "id": 14766,
+            "name": "D（√）A（√）K（×）",
+            "isAnswer": 1
+          },
+          {
+            "id": 14767,
+            "name": "D（√）A（×）K（√）",
+            "isAnswer": 1
+          },
+          {
+            "id": 14768,
+            "name": "D（√）A（×）K（×）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4336,
+        "mark": "Q04336",
+        "name": "某三级信息系统， 在内网接入区通过部署SSL VPN网关（经检测认证的二级密码模块）、国密浏览器（经检测认证的一级密码模块），实现对办公内网通道的密码应用改造。上述使用的密码产品均进行了正确的配置。根据《商用密码应用安全性评估量化评估规则（2023版）》，以下量化评估描述中，正确的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 测评时使用国密览器访问系统时，发现其HTTPS协议使用的加密算法为 SM4-GCM，该通道通信过程中重要数据的机密性测评单元量化评估结果为 0.6\nB: 测评时使用国密浏览器访问系统时，发现其HTTPS协议使用的数字签名算法为RSA，该通道身份鉴别测评单元量化评估结果为0.5\nC: 测评时使用国密览器访问系统时，发现其HTTPS协议使用的MAC算法为 HMAC-SM3，该通道通信过程中重要数据的机密性测评单元量化评估结果为1\nD: 测评时使用谷歌览器访问系统时，发现其HTTPS协议使用的MAC算法为 HMAC-SHA1，该通道通信过程中重要数据的机密性测评单元量化评估结果为0.25",
+        "answer": "AB",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14769,
+            "name": "测评时使用国密览器访问系统时，发现其HTTPS协议使用的加密算法为 SM4-GCM，该通道通信过程中重要数据的机密性测评单元量化评估结果为 0.6",
+            "isAnswer": 1
+          },
+          {
+            "id": 14770,
+            "name": "测评时使用国密浏览器访问系统时，发现其HTTPS协议使用的数字签名算法为RSA，该通道身份鉴别测评单元量化评估结果为0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14771,
+            "name": "测评时使用国密览器访问系统时，发现其HTTPS协议使用的MAC算法为 HMAC-SM3，该通道通信过程中重要数据的机密性测评单元量化评估结果为1",
+            "isAnswer": 0
+          },
+          {
+            "id": 14772,
+            "name": "测评时使用谷歌览器访问系统时，发现其HTTPS协议使用的MAC算法为 HMAC-SHA1，该通道通信过程中重要数据的机密性测评单元量化评估结果为0.25",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4337,
+        "mark": "Q04337",
+        "name": "对于双活机房间的物理裸光纤数据传输通道，根据《商用密码应用安全性评估量化评估规则（2023版）》，以下做法正确的包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密评机构应将该通道做为网络和通信安全层面的测评对象，进行量化评估和风险评估\nB: 若该通道在通过专家评审的密码应用方案中被列为不适用，且方案描述的保护措施与现场情况一致，密评时该通道可做为不适用\nC: 密评机构可根据系统情况、该通传输道数据重要性，酌情判定该通道为适用或不适用\nD: 若双活机房间使用的为运营商专线，密评机构应将该通道做为网络和通信安全层面的测评对象，进行量化评估和风险评估",
+        "answer": "ABD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14773,
+            "name": "密评机构应将该通道做为网络和通信安全层面的测评对象，进行量化评估和风险评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 14774,
+            "name": "若该通道在通过专家评审的密码应用方案中被列为不适用，且方案描述的保护措施与现场情况一致，密评时该通道可做为不适用",
+            "isAnswer": 1
+          },
+          {
+            "id": 14775,
+            "name": "密评机构可根据系统情况、该通传输道数据重要性，酌情判定该通道为适用或不适用",
+            "isAnswer": 0
+          },
+          {
+            "id": 14776,
+            "name": "若双活机房间使用的为运营商专线，密评机构应将该通道做为网络和通信安全层面的测评对象，进行量化评估和风险评估",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4338,
+        "mark": "Q04338",
+        "name": "对运行在云平台上的云应用进行密评时，根据《商用密码应用安全性评估量化评估规则（2023版）》，以下关于量化评估的说法错误的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "参照FAQ22判定",
+        "options": "A: 若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被完全评估的支撑能力，云上应用对应的测评对象必须直接按照云平台的量化评估结果进行量化评价\nB: 若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被完全评估的支撑能力，云上应用对应的测评对象可以判定为不适用\nC: 若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被部分评估的支撑能力，云上应用对应的测评对象的量化评估结论需要结合现场测评和云平台支撑能力说明给定结果\nD: 若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被部分评估的支撑能力，云上应用对应的测评对象可直接取云平台的量化评估结果的一半分数做为量化评价结果",
+        "answer": "AD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14777,
+            "name": "若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被完全评估的支撑能力，云上应用对应的测评对象必须直接按照云平台的量化评估结果进行量化评价",
+            "isAnswer": 1
+          },
+          {
+            "id": 14778,
+            "name": "若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被完全评估的支撑能力，云上应用对应的测评对象可以判定为不适用",
+            "isAnswer": 0
+          },
+          {
+            "id": 14779,
+            "name": "若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被部分评估的支撑能力，云上应用对应的测评对象的量化评估结论需要结合现场测评和云平台支撑能力说明给定结果",
+            "isAnswer": 0
+          },
+          {
+            "id": 14780,
+            "name": "若云平台和云上应用均定级为三级且云平台已通过密 评，针对云平台密评时被部分评估的支撑能力，云上应用对应的测评对象可直接取云平台的量化评估结果的一半分数做为量化评价结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4339,
+        "mark": "Q04339",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，以下说法错误的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 无论哪个安全层 面，测评单元的量化评估结果共有{0，0.25，0.5，1}四种情况\nB: 在技术要求中，测评单元的量化评估结果介于[0,1]之间，取小数点后4位\nC: 在密码应用技术各层面中，测评单元的量化评估结果介于[0,1]之间，取小数点后2位\nD: 在密码应用管理各层面中，测评单元的量化评估结果共有{0，0.25，0.5， 1}四种情况",
+        "answer": "ACD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14781,
+            "name": "无论哪个安全层 面，测评单元的量化评估结果共有{0，0.25，0.5，1}四种情况",
+            "isAnswer": 1
+          },
+          {
+            "id": 14782,
+            "name": "在技术要求中，测评单元的量化评估结果介于[0,1]之间，取小数点后4位",
+            "isAnswer": 0
+          },
+          {
+            "id": 14783,
+            "name": "在密码应用技术各层面中，测评单元的量化评估结果介于[0,1]之间，取小数点后2位",
+            "isAnswer": 1
+          },
+          {
+            "id": 14784,
+            "name": "在密码应用管理各层面中，测评单元的量化评估结果共有{0，0.25，0.5， 1}四种情况",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4340,
+        "mark": "Q04340",
+        "name": "某信息系统部署在跨两地的主备机房，关于两个机房物理和环境安全层面的量化评估，根据《商用密码应用安全性评估量化评估规则（2023版）》，以下说法正确的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 应选取两个机房作为测评对象，每项测评单元量化评估结果应为两机房量化评估分数的较低值\nB: 应选取两个机房作为测评对象，每项测评单元量化评估结果应为两机房量化评估分数的算术平均值\nC: 若已通过专家评估的密码应用方案中将备份机房列为不适用，密评时应选取主机房做为测评对象（备份机房作为不适用），每项测评单元量化评估结果应为主机房对应测评单元的量化结果\nD: 应选取两个机房作为测评对象，但应为两个机房分配不同的权重，每项测评单元量化评估结果应为两机房量化评估分数的加权平均值",
+        "answer": "BC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14785,
+            "name": "应选取两个机房作为测评对象，每项测评单元量化评估结果应为两机房量化评估分数的较低值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14786,
+            "name": "应选取两个机房作为测评对象，每项测评单元量化评估结果应为两机房量化评估分数的算术平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14787,
+            "name": "若已通过专家评估的密码应用方案中将备份机房列为不适用，密评时应选取主机房做为测评对象（备份机房作为不适用），每项测评单元量化评估结果应为主机房对应测评单元的量化结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 14788,
+            "name": "应选取两个机房作为测评对象，但应为两个机房分配不同的权重，每项测评单元量化评估结果应为两机房量化评估分数的加权平均值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4341,
+        "mark": "Q04341",
+        "name": "密评联委会发布的《商用密码应用安全性评估量化评估规则（2023版）》，适用于指导、规范信息系统密码应用的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 立项、启动\nB: 规划、建设\nC: 运行、测评\nD: 验收、维护",
+        "answer": "BC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14789,
+            "name": "立项、启动",
+            "isAnswer": 0
+          },
+          {
+            "id": 14790,
+            "name": "规划、建设",
+            "isAnswer": 1
+          },
+          {
+            "id": 14791,
+            "name": "运行、测评",
+            "isAnswer": 1
+          },
+          {
+            "id": 14792,
+            "name": "验收、维护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4342,
+        "mark": "Q04342",
+        "name": "下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "B项：不包括设备和计算安全层面\n",
+        "options": "A: 《商用密码应用安全性评估量化评估规则（2021版）》应遵循法律法规和最新相关指导性文件的总体要求\nB: 根据《商用密码应用安全性评估量化评估规则（2021 版）》，强调优先在网络和通信安全层面、设备和计算安全层面和应用和数据安全层面推进密码技术应用\nC: 根据《商用密码应用安全性评估量化评估规则（2021 版）》，强调特别鼓励使用合规的密码算法/产品/服务\nD: 通用要求和密码应用技术要求各安全层面的“密码服务”和 “密码产品”指标不单独评价",
+        "answer": "ACD",
+        "categoryId": 104,
+        "category": "密码测评相关",
+        "optionsList": [
+          {
+            "id": 14793,
+            "name": "《商用密码应用安全性评估量化评估规则（2021版）》应遵循法律法规和最新相关指导性文件的总体要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 14794,
+            "name": "根据《商用密码应用安全性评估量化评估规则（2021 版）》，强调优先在网络和通信安全层面、设备和计算安全层面和应用和数据安全层面推进密码技术应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 14795,
+            "name": "根据《商用密码应用安全性评估量化评估规则（2021 版）》，强调特别鼓励使用合规的密码算法/产品/服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 14796,
+            "name": "通用要求和密码应用技术要求各安全层面的“密码服务”和 “密码产品”指标不单独评价",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4343,
+        "mark": "Q04343",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 若一个测评对象涉及多个密码算法/产品/服务/密钥， D/A/K都按照最低分值给分\nB: 密码应用管理要求不针对各个测评对象的测评结果进行量化评估，其中符合为1分，不符合为 0分，部分符合为0.5分\nC: 通用要求和密码应用技术要求各安全层面的“密码服务”和 “密码产品”指标不单独评价\nD: 若某测评对象使用了经检测认证的密码产品且满足相应的密码模块要求，但使用的密码算法/技术不合规，则为部分符合，该测评对象量化评估结果为0.5",
+        "answer": "ABCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14797,
+            "name": "若一个测评对象涉及多个密码算法/产品/服务/密钥， D/A/K都按照最低分值给分",
+            "isAnswer": 1
+          },
+          {
+            "id": 14798,
+            "name": "密码应用管理要求不针对各个测评对象的测评结果进行量化评估，其中符合为1分，不符合为 0分，部分符合为0.5分",
+            "isAnswer": 1
+          },
+          {
+            "id": 14799,
+            "name": "通用要求和密码应用技术要求各安全层面的“密码服务”和 “密码产品”指标不单独评价",
+            "isAnswer": 1
+          },
+          {
+            "id": 14800,
+            "name": "若某测评对象使用了经检测认证的密码产品且满足相应的密码模块要求，但使用的密码算法/技术不合规，则为部分符合，该测评对象量化评估结果为0.5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4344,
+        "mark": "Q04344",
+        "name": "某三级信息系统的个人身份信息使用服务器密码机（经检测认证合格）基于SM4算法实现数据存储的机密性保护，而重要业务数据使用了自研且未提供安全性证据的算法实现数据存储的机密性保护，根据《商用密码应用安全性评估量化评估规则（2023版）》，则个人身份信息和重要业务数据的存储机密性量化评估结果可能是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "重要业务数据存储机密性判定为不符合\n",
+        "options": "A: 0.5，0\nB: 1，0\nC: 0.25，0.25\nD: 0.5，0.25",
+        "answer": "AB",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14801,
+            "name": "0.5，0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14802,
+            "name": "1，0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14803,
+            "name": "0.25，0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14804,
+            "name": "0.5，0.25",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4345,
+        "mark": "Q04345",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "量化评估规则\n5.量化规则（2）B\n(3)C\n表2 D",
+        "options": "A: 密码应用技术要求和密码应用管理要求的量化评估方法不相同\nB: 密码应用技术要求中，某个安全层面的某个测评单元的量化评估结果为该测评单元内所有测评对象测评结果的算术平均值\nC: 安全层面的不适用测评指标不参与量化评估过程\nD: 对同一个测评指 标，二级信息系统和三级信息的指标权重不一定相同",
+        "answer": "ABCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14805,
+            "name": "密码应用技术要求和密码应用管理要求的量化评估方法不相同",
+            "isAnswer": 1
+          },
+          {
+            "id": 14806,
+            "name": "密码应用技术要求中，某个安全层面的某个测评单元的量化评估结果为该测评单元内所有测评对象测评结果的算术平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14807,
+            "name": "安全层面的不适用测评指标不参与量化评估过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 14808,
+            "name": "对同一个测评指 标，二级信息系统和三级信息的指标权重不一定相同",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4346,
+        "mark": "Q04346",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，下列说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对同一个测评指 标，二级信息系统和三级信息的指标权重不一定相同\nB: 二级信息系统和三级信息系统（所有安全层面均适用的情况下）安全层面权重一定相同\nC: 若该系统物理和环境安全层面、设备和计算安全层面不适用，则该系统其他安全层面总权重之和为75\nD: 密码应用管理各安全层面的权重均相同",
+        "answer": "CD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14809,
+            "name": "对同一个测评指 标，二级信息系统和三级信息的指标权重不一定相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 14810,
+            "name": "二级信息系统和三级信息系统（所有安全层面均适用的情况下）安全层面权重一定相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 14811,
+            "name": "若该系统物理和环境安全层面、设备和计算安全层面不适用，则该系统其他安全层面总权重之和为75",
+            "isAnswer": 1
+          },
+          {
+            "id": 14812,
+            "name": "密码应用管理各安全层面的权重均相同",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4347,
+        "mark": "Q04347",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，下列说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 网络和通信安全、设备和计算安全和应用和数据安全三个层面“访问控制信息完整性”量化评估权重相同\nB: 若信息系统未制定密码应用方案，则可判定该系统建设运行层面各测评单元量化评估分值一定为0\nC: 若信息系统未制定密码应用方案，已知信息系统于2021年2月1日上线运 行，则该系统建设运行中“投入运行前进行密码应用安全性评估”量化评估分值为1\nD: 若信息系统测评时发现，其使用的服务器密码机采购时间在商用密码产品认证证书的有效期内，但测评时该证书已过期，则对测评单元评估时，K为×",
+        "answer": "BCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14813,
+            "name": "网络和通信安全、设备和计算安全和应用和数据安全三个层面“访问控制信息完整性”量化评估权重相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 14814,
+            "name": "若信息系统未制定密码应用方案，则可判定该系统建设运行层面各测评单元量化评估分值一定为0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14815,
+            "name": "若信息系统未制定密码应用方案，已知信息系统于2021年2月1日上线运 行，则该系统建设运行中“投入运行前进行密码应用安全性评估”量化评估分值为1",
+            "isAnswer": 1
+          },
+          {
+            "id": 14816,
+            "name": "若信息系统测评时发现，其使用的服务器密码机采购时间在商用密码产品认证证书的有效期内，但测评时该证书已过期，则对测评单元评估时，K为×",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4348,
+        "mark": "Q04348",
+        "name": "某三级信息系统应用和数据安全层面测评过程中发现，用户身份鉴别数据（即用户口令）和重要业务数据均通过调用服务器密码机（具有二级商密产品认证证书）进行保护，使用SM3带盐杂凑和HMAC-SM3对身份鉴别数据进行存储机密性保护和存储完整性保护，使用SM4-CBC、SM3算法实现重要业务数据存储机密性和存储完整性保护，则根据《商用密码应用安全性评估量化评估规则（2023版）》，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "身份鉴别：存储机密性0，完整性1\n关键业务数据：存储1，完整性0",
+        "options": "A: 重要业务数据存储机密性和存储完整性，量化评估分值相同\nB: 重要业务数据存储机密性和存储完整性，量化评估分值不相同\nC: 若该系统应用层仅涉及身份鉴别数据、重要业务数据，则数据存储机密性测评单元的量化评估分值为0.5\nD: 若该系统应用层仅涉及这两类关键数据，则数据存储完整性测评单元的量化评估分值为0.5",
+        "answer": "BCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14817,
+            "name": "重要业务数据存储机密性和存储完整性，量化评估分值相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 14818,
+            "name": "重要业务数据存储机密性和存储完整性，量化评估分值不相同",
+            "isAnswer": 1
+          },
+          {
+            "id": 14819,
+            "name": "若该系统应用层仅涉及身份鉴别数据、重要业务数据，则数据存储机密性测评单元的量化评估分值为0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14820,
+            "name": "若该系统应用层仅涉及这两类关键数据，则数据存储完整性测评单元的量化评估分值为0.5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4349,
+        "mark": "Q04349",
+        "name": "在测评某三级信息系统应用和数据安全层面重要数据存储时发现，该系统个人敏感信息使用SM4- GCM算法实现数据存储保护，重要业务数据使用AES-256、HMAC-SHA-256算法实现数据存储保护，且所有密码算法均通过调用具有二级商密产品认证证书的密码设备实现，根据《商用密码应用安全性评估量化评估规则（2023版）》，下列说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "相同0.75\nD选项，变化后，0.6，0.25",
+        "options": "A: 该系统应用和数据安全层面重要数据存储机密性测评单元分值为0.75\nB: 该系统应用和数据安全层面重要数据存储完整性保护测评单元分值为0.25\nC: 该系统应用和数据安全层面重要数据存储机密性和完整性保护两个测评单元分值不同\nD: 若信息系统改用一级商密产品认证证书的密码设备实现重要数据存储的机密性和完整性保 护，则量化评估分值不变",
+        "answer": "BCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14821,
+            "name": "该系统应用和数据安全层面重要数据存储机密性测评单元分值为0.75",
+            "isAnswer": 0
+          },
+          {
+            "id": 14822,
+            "name": "该系统应用和数据安全层面重要数据存储完整性保护测评单元分值为0.25",
+            "isAnswer": 1
+          },
+          {
+            "id": 14823,
+            "name": "该系统应用和数据安全层面重要数据存储机密性和完整性保护两个测评单元分值不同",
+            "isAnswer": 1
+          },
+          {
+            "id": 14824,
+            "name": "若信息系统改用一级商密产品认证证书的密码设备实现重要数据存储的机密性和完整性保 护，则量化评估分值不变",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4350,
+        "mark": "Q04350",
+        "name": "在对某三级信息系统设备和安全层面“身份鉴别”进行测评时，该系统三台操作系统和硬件型号均相同的服务器密码机分值分别为0.25、0.5、0，根据《商用密码应用安全性评估量化评估规则（2023版）》，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 三台服务器密码机可能均具有商用密码产品认证证书\nB: 三台服务器密码机可能均不具有商用密码产品认证证书\nC: 三台密码机作为同一测评对象时的分值为0\nD: 三台密码机作为同一测评对象时的分值为0.5",
+        "answer": "ABC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14825,
+            "name": "三台服务器密码机可能均具有商用密码产品认证证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 14826,
+            "name": "三台服务器密码机可能均不具有商用密码产品认证证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 14827,
+            "name": "三台密码机作为同一测评对象时的分值为0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14828,
+            "name": "三台密码机作为同一测评对象时的分值为0.5",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4351,
+        "mark": "Q04351",
+        "name": "某三级信息系统在测评过程中发现物理和环境安全层面分值为0， 网络和通信安全层面分值为 0.75，设备和计算安全层面分值为0.6，应用和数据安全层面分值为0.325，根据《商用密码应用安全性评估量化评估规则（2023版）》，以下说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 如果安全管理四个层面分值均为1，该系统量化评估分值为60.75\nB: 安全管理四个层面分值均为1，该系统量化评估分值为 67.50\nC: 若该系统安全管理所有层面得分均为 0，该系统量化评估分值为30.75\nD: 若该系统安全管理所有层面得分均为 0，该系统量化评估分值为37.50",
+        "answer": "BD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14829,
+            "name": "如果安全管理四个层面分值均为1，该系统量化评估分值为60.75",
+            "isAnswer": 0
+          },
+          {
+            "id": 14830,
+            "name": "安全管理四个层面分值均为1，该系统量化评估分值为 67.50",
+            "isAnswer": 1
+          },
+          {
+            "id": 14831,
+            "name": "若该系统安全管理所有层面得分均为 0，该系统量化评估分值为30.75",
+            "isAnswer": 0
+          },
+          {
+            "id": 14832,
+            "name": "若该系统安全管理所有层面得分均为 0，该系统量化评估分值为37.50",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4352,
+        "mark": "Q04352",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，以下（）情况下，测评对象的量化结果不低于0.5。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "D最多0.25",
+        "options": "A: 在网络边界部署采用具有密码产品认证证书的VPN设备（满足密码模块二级要求），并使用 ECC_SM4_SM3套件\nB: 在网络边界部署采用具有密码产品认证证书的VPN设备（满足密码模块二级要求），并使用TLS_ECDHE_RSA_ WITH_AES_128_GCM_SHA256套件\nC: 在三级系统中，在网络边界部署相应的安全模块（满足密码模块一级要求），并使用ECC_SM4_SM3套件\nD: 在网络边界部署未经检测认证的VPN设备，并使用TLS1.2 协议",
+        "answer": "ABC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14833,
+            "name": "在网络边界部署采用具有密码产品认证证书的VPN设备（满足密码模块二级要求），并使用 ECC_SM4_SM3套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 14834,
+            "name": "在网络边界部署采用具有密码产品认证证书的VPN设备（满足密码模块二级要求），并使用TLS_ECDHE_RSA_ WITH_AES_128_GCM_SHA256套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 14835,
+            "name": "在三级系统中，在网络边界部署相应的安全模块（满足密码模块一级要求），并使用ECC_SM4_SM3套件",
+            "isAnswer": 1
+          },
+          {
+            "id": 14836,
+            "name": "在网络边界部署未经检测认证的VPN设备，并使用TLS1.2 协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4353,
+        "mark": "Q04353",
+        "name": "已知应急处置安全层面所有测评单元的结果没有不符合，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该安全层面可能的得分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "应急处置包括三个测评单元，权重分别为1/0.7/0.7,测评结果分别为1和0.5",
+        "options": "A: 0.25\nB: 0.5\nC: 0.6458\nD: 0.8542",
+        "answer": "BCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14837,
+            "name": "0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14838,
+            "name": "0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14839,
+            "name": "0.6458",
+            "isAnswer": 1
+          },
+          {
+            "id": 14840,
+            "name": "0.8542",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4354,
+        "mark": "Q04354",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在某次测评中，物理和环境安全层面分值为0分，以下（）是可能发生的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 该系统最终得分大于90分\nB: 该系统最终测评结论为不符合\nC: 该系统最终测评结论为符合\nD: 该安全层面属于密码应用技术要求维度",
+        "answer": "BD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14841,
+            "name": "该系统最终得分大于90分",
+            "isAnswer": 0
+          },
+          {
+            "id": 14842,
+            "name": "该系统最终测评结论为不符合",
+            "isAnswer": 1
+          },
+          {
+            "id": 14843,
+            "name": "该系统最终测评结论为符合",
+            "isAnswer": 0
+          },
+          {
+            "id": 14844,
+            "name": "该安全层面属于密码应用技术要求维度",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4355,
+        "mark": "Q04355",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，量化评估计算过程中需要考虑的量化内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 各测评对象的测评结果\nB: 测评单元的测评结果\nC: 安全层面的测评结果\nD: 整体测评结果",
+        "answer": "ABCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14845,
+            "name": "各测评对象的测评结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 14846,
+            "name": "测评单元的测评结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 14847,
+            "name": "安全层面的测评结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 14848,
+            "name": "整体测评结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4356,
+        "mark": "Q04356",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对于密码技术要求的量化规则，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 只有DAK全部符合的测评对象得分为1分\nB: 密码使用有效，具备安全的密钥管理机制，但使用的密码算法/技术不符合法律法规的规定和密码相关国家标准、行业标准的有关规定的得分为0.5分\nC: 密码使用有效，但使用的密码算法/技术不符合法律法规的规定和密码相关国家标准、行业标准的有关规定，相关的密钥管理机制存在问题得分为0.5分\nD: 密码使用有效，使用的密码算法/技术符合法律法规的规定和密码相关国家标准、行业标准的有关规定，相关的密钥管理机制存在问题判定为0分",
+        "answer": "AB",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14849,
+            "name": "只有DAK全部符合的测评对象得分为1分",
+            "isAnswer": 1
+          },
+          {
+            "id": 14850,
+            "name": "密码使用有效，具备安全的密钥管理机制，但使用的密码算法/技术不符合法律法规的规定和密码相关国家标准、行业标准的有关规定的得分为0.5分",
+            "isAnswer": 1
+          },
+          {
+            "id": 14851,
+            "name": "密码使用有效，但使用的密码算法/技术不符合法律法规的规定和密码相关国家标准、行业标准的有关规定，相关的密钥管理机制存在问题得分为0.5分",
+            "isAnswer": 0
+          },
+          {
+            "id": 14852,
+            "name": "密码使用有效，使用的密码算法/技术符合法律法规的规定和密码相关国家标准、行业标准的有关规定，相关的密钥管理机制存在问题判定为0分",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4357,
+        "mark": "Q04357",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对测评对象的测评结果量化评估规则，以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 通用要求和密码应用技术要求各安全层面的“密码服务”和 “密码产品” 指标需单独评价\nB: 密码技术要求和应用管理要求都需要对各个测评对象的测评结果进行量化评估\nC: 密码技术要求和应用管理要求的分值取值都是{0, 0.25,0.5,1}\nD: 密码技术要求中对各测评对象符合性表述均为符合、部分符合、不符合",
+        "answer": "ABCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14853,
+            "name": "通用要求和密码应用技术要求各安全层面的“密码服务”和 “密码产品” 指标需单独评价",
+            "isAnswer": 1
+          },
+          {
+            "id": 14854,
+            "name": "密码技术要求和应用管理要求都需要对各个测评对象的测评结果进行量化评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 14855,
+            "name": "密码技术要求和应用管理要求的分值取值都是{0, 0.25,0.5,1}",
+            "isAnswer": 1
+          },
+          {
+            "id": 14856,
+            "name": "密码技术要求中对各测评对象符合性表述均为符合、部分符合、不符合",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4358,
+        "mark": "Q04358",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对测评对象的测评结果量化评估规则，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在密码技术要求测评过程中，对于单个测评对象对应的多个实体按照每个实体的DAK的算术平均计算测评对象值\nB: 在密码技术要求测评过程中，对于单个测评对象涉及多个实体，按照多个实体的DAK最小值作为测评对象值\nC: 使用的密码服务是否安全直接影响 DAK的A的符合性判定\nD: 密码应用管理要求不对各个测评对象的测评结果进行量化评估",
+        "answer": "BD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14857,
+            "name": "在密码技术要求测评过程中，对于单个测评对象对应的多个实体按照每个实体的DAK的算术平均计算测评对象值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14858,
+            "name": "在密码技术要求测评过程中，对于单个测评对象涉及多个实体，按照多个实体的DAK最小值作为测评对象值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14859,
+            "name": "使用的密码服务是否安全直接影响 DAK的A的符合性判定",
+            "isAnswer": 0
+          },
+          {
+            "id": 14860,
+            "name": "密码应用管理要求不对各个测评对象的测评结果进行量化评估",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4359,
+        "mark": "Q04359",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对测评单元的测评结果量化评估规则，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码应用技术要求中，测评单元的量化评估结果为该测评单元内所有测评对象测评结果的算术平均值\nB: 密码应用技术要求中，测评单元的量化评估结果需要保留小数点后4位\nC: 密码应用管理要求的测评单元得分为各测评对象的算术平均值\nD: 密码应用管理要求的符合性判定需要根据GM/T 0115给出判定结果",
+        "answer": "ABD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14861,
+            "name": "密码应用技术要求中，测评单元的量化评估结果为该测评单元内所有测评对象测评结果的算术平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14862,
+            "name": "密码应用技术要求中，测评单元的量化评估结果需要保留小数点后4位",
+            "isAnswer": 1
+          },
+          {
+            "id": 14863,
+            "name": "密码应用管理要求的测评单元得分为各测评对象的算术平均值",
+            "isAnswer": 0
+          },
+          {
+            "id": 14864,
+            "name": "密码应用管理要求的符合性判定需要根据GM/T 0115给出判定结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4360,
+        "mark": "Q04360",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对安全层面的测评结果量化评估规则，以下说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码应用技术要求中，安全层面的量化评估结果为层面内各测评单元的算术平均值\nB: 密码应用管理要求的安全层面得分为各测评单元的算术平均值\nC: 密码应用技术要求中，安全层面的量化评估结果需要保留小数点后2位\nD: 某测评指标不适 用，则该安全层面的得分为0",
+        "answer": "ABCD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14865,
+            "name": "密码应用技术要求中，安全层面的量化评估结果为层面内各测评单元的算术平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14866,
+            "name": "密码应用管理要求的安全层面得分为各测评单元的算术平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14867,
+            "name": "密码应用技术要求中，安全层面的量化评估结果需要保留小数点后2位",
+            "isAnswer": 1
+          },
+          {
+            "id": 14868,
+            "name": "某测评指标不适 用，则该安全层面的得分为0",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4361,
+        "mark": "Q04361",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对整体结果量化评估规则，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "本文件为每个安全层面分配了相应的权重wi，如表2所示。量化评估结果S为所有8个安全层面测评结果S的加权平均值(四舍五入，取小数点后2位)，",
+        "options": "A: 密码应用技术要求中，最终的量化评估结果为各安全层面的加权平均值\nB: 若某个安全层面的大部分测评指标都不适用，则该安全层面不参与量化评估过程\nC: 密码应用技术要求中，安全层面的量化评估结果需要保留小数点后4位\nD: 在计算整体结果量化过程中，作为分母的权重值总和总是100分",
+        "answer": "AC",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14869,
+            "name": "密码应用技术要求中，最终的量化评估结果为各安全层面的加权平均值",
+            "isAnswer": 1
+          },
+          {
+            "id": 14870,
+            "name": "若某个安全层面的大部分测评指标都不适用，则该安全层面不参与量化评估过程",
+            "isAnswer": 0
+          },
+          {
+            "id": 14871,
+            "name": "密码应用技术要求中，安全层面的量化评估结果需要保留小数点后4位",
+            "isAnswer": 1
+          },
+          {
+            "id": 14872,
+            "name": "在计算整体结果量化过程中，作为分母的权重值总和总是100分",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4362,
+        "mark": "Q04362",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对最终的结论，以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 信息系统的最终结论需要同时参考量化评估的结果和风险判定结果\nB: 对于分值大于阈值分的系统，如果经风险评估发现存在风险即判定为不符合\nC: 对于分值小于阈值分的系统或存在高风险的系统，最终结论都是不符合\nD: 只有整体量化评估结果为 100 分的系统才能判定最终结论为符合",
+        "answer": "ACD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14873,
+            "name": "信息系统的最终结论需要同时参考量化评估的结果和风险判定结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 14874,
+            "name": "对于分值大于阈值分的系统，如果经风险评估发现存在风险即判定为不符合",
+            "isAnswer": 0
+          },
+          {
+            "id": 14875,
+            "name": "对于分值小于阈值分的系统或存在高风险的系统，最终结论都是不符合",
+            "isAnswer": 1
+          },
+          {
+            "id": 14876,
+            "name": "只有整体量化评估结果为 100 分的系统才能判定最终结论为符合",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4363,
+        "mark": "Q04363",
+        "name": "对于某个三级系统，已知安全管理要求中，管理制度、人员管理、建设运行、应急处置的得分均为0.5，根据《商用密码应用安全性评估量化评估规则（2023版）》，以下（）是可能出现且整体结论正确的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为不适用、不适用、不适用、0.4，总分为45.00分\nB: 物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为不适用、不适用、不适用、0.4，总分为43分\nC: 物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为不适用、0.6、不适用、0.4，总分为48.75分\nD: 物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为0.4、不适用、 0.2、0.6，总分为48.60分",
+        "answer": "BD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14877,
+            "name": "物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为不适用、不适用、不适用、0.4，总分为45.00分",
+            "isAnswer": 0
+          },
+          {
+            "id": 14878,
+            "name": "物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为不适用、不适用、不适用、0.4，总分为43分",
+            "isAnswer": 1
+          },
+          {
+            "id": 14879,
+            "name": "物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为不适用、0.6、不适用、0.4，总分为48.75分",
+            "isAnswer": 0
+          },
+          {
+            "id": 14880,
+            "name": "物理和环境安全、网络和通信安全、设备和计算安全、应用和数据安全分别为0.4、不适用、 0.2、0.6，总分为48.60分",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4364,
+        "mark": "Q04364",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码应用管理要求中，第i个安全层面的第测评单元，根据GM/T115-2021给出判\n定结果S,符合为1分，不符合为0分，部分符合为0.5分",
+        "options": "A: 密码应用管理要求不针对各个测评对象的测评结果进行量化评估\nB: 适用于指导、规范信息系统密码应用的规划、建设、运行及测评\nC: 信息系统在进行测评过程中，若测评对象的D不符合，则分值为0.5分\nD: 信息系统测评结果无高风险且分值不低于阈值，该信息系统的测评结果不一定为基本符合",
+        "answer": "ABD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14881,
+            "name": "密码应用管理要求不针对各个测评对象的测评结果进行量化评估",
+            "isAnswer": 1
+          },
+          {
+            "id": 14882,
+            "name": "适用于指导、规范信息系统密码应用的规划、建设、运行及测评",
+            "isAnswer": 1
+          },
+          {
+            "id": 14883,
+            "name": "信息系统在进行测评过程中，若测评对象的D不符合，则分值为0.5分",
+            "isAnswer": 0
+          },
+          {
+            "id": 14884,
+            "name": "信息系统测评结果无高风险且分值不低于阈值，该信息系统的测评结果不一定为基本符合",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4365,
+        "mark": "Q04365",
+        "name": "对于某个三级信息系统，在应用和数据安全层面测评过程中，发现设备的登录使用通用浏览器登录，登录界面需要输入用户名+口令，口令经过加盐并利用SM3做杂凑，根据《商用密码应用安全性评估量化评估规则（2023版）》，则以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "身份鉴别：未使用密码技术0分\n传输机密性：软实现密钥管理不合规\n重要数据的存储方式未提及",
+        "options": "A: “身份鉴别”的量化结果分别为 0\nB: “身份鉴别”的量化结果分别为 0.25\nC: “重要数据传输机密性”的量化结果可能为0.5\nD: “重要数据存储机密性”的量化结果可能为1",
+        "answer": "ACD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14885,
+            "name": "“身份鉴别”的量化结果分别为 0",
+            "isAnswer": 1
+          },
+          {
+            "id": 14886,
+            "name": "“身份鉴别”的量化结果分别为 0.25",
+            "isAnswer": 0
+          },
+          {
+            "id": 14887,
+            "name": "“重要数据传输机密性”的量化结果可能为0.5",
+            "isAnswer": 1
+          },
+          {
+            "id": 14888,
+            "name": "“重要数据存储机密性”的量化结果可能为1",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4366,
+        "mark": "Q04366",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，对三级系统，各安全层面权重值正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 物理和环境安全层面权重为10\nB: 网络和通信安全层面权重为15\nC: 设备和计算安全层面权重为15\nD: 应用和数据安全层面权重为30",
+        "answer": "AD",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14889,
+            "name": "物理和环境安全层面权重为10",
+            "isAnswer": 1
+          },
+          {
+            "id": 14890,
+            "name": "网络和通信安全层面权重为15",
+            "isAnswer": 0
+          },
+          {
+            "id": 14891,
+            "name": "设备和计算安全层面权重为15",
+            "isAnswer": 0
+          },
+          {
+            "id": 14892,
+            "name": "应用和数据安全层面权重为30",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4367,
+        "mark": "Q04367",
+        "name": "若某测评指标不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该安全层面不参与量化评估过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "该指标不参与量化评估",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14893,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14894,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4368,
+        "mark": "Q04368",
+        "name": "若某个安全层面的所有测评指标都不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该安全层面得分为0。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "该安全层面不适用",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14895,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14896,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4369,
+        "mark": "Q04369",
+        "name": "若某个安全层面的所有测评指标都不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该安全层面不参与量化评估过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14897,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14898,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4370,
+        "mark": "Q04370",
+        "name": "若某二级被测信息系统整体量化评估结果为 83.26，根据《商用密码应用安全性评估量化评估规则（2023版）》，则可直接判定被测信息系统密评结论为“基本符合”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "需考虑风险情况",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14899,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14900,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4371,
+        "mark": "Q04371",
+        "name": "某第二级信息系统密评时，若“应急处置”中“事件处置”测评指标做为适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则“事件处置”测评指标应参与量化评估。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14901,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14902,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4372,
+        "mark": "Q04372",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在密码应用管理要求中，部分符合的测评单元得分一定为0.5分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14903,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14904,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4373,
+        "mark": "Q04373",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，在密码应用技术要求中，部分符合的测评单元得分一定为0.5分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14905,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14906,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4374,
+        "mark": "Q04374",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，各安全层面的测评结果量化评估结果，应四舍五入取小数点后4位。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14907,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14908,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4375,
+        "mark": "Q04375",
+        "name": "GB/T 39786规定的第一级信息系统密码应用要求中无“视频记录数据存储完整性”，因此针对第一级信息系统进行量化评估时，根据《商用密码应用安全性评估量化评估规则（2023版）》，该指标不参与量化评估过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14909,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14910,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4376,
+        "mark": "Q04376",
+        "name": "GB/T 39786规定的第二级信息系统密码应用要求中，“网络边界访问控制信息完整性”应用要求为“可”，因此针对第二级信息系统进行量化评估时，根据《商用密码应用安全性评估量化评估规则（2023版）》，该指标一定不参与量化评估过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14911,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14912,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4377,
+        "mark": "Q04377",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，低于100分、不低于阈值（目前是60分），且经风险评估发现没有高风险，则判定被测信息系统“基本符合”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14913,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14914,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4378,
+        "mark": "Q04378",
+        "name": "若某信息系统管理安全层面的所有指标都不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则整体量化评估结果满分不足 100分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14915,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14916,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4379,
+        "mark": "Q04379",
+        "name": "若信息系统中某测评单元不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则整体量化评估结果满分不足100分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14917,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14918,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4380,
+        "mark": "Q04380",
+        "name": "若某安全层面的所有指标都不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该安全层面不影响整体量化评估结果。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14919,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14920,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4381,
+        "mark": "Q04381",
+        "name": "在判定D、K安全三个维度时，根据《商用密码应用安全性评估量化评估规则（2023版）》，应进行综合考虑和独立判定。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14921,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14922,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4382,
+        "mark": "Q04382",
+        "name": "在判定D、K安全三个维度时，根据《商用密码应用安全性评估量化评估规则（2023版）》，均进行独立判定。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "注：在判定密码使用有效性、密码算法/技术合规性、密钥管理安全三个维度时，均进行独立判定，比如：\n在单独判定密码使用有效性维度时，不考虑由于密码算法/技术合规性和密钥管理安全导致的风险",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14923,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14924,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4383,
+        "mark": "Q04383",
+        "name": "若一个信息系统测评完成后，分值为60分，且无高风险，根据《商用密码应用安全性评估量化评估规则（2023版）》，则可判定该系统的测评结论为“符合”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14925,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14926,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4384,
+        "mark": "Q04384",
+        "name": "《商用密码应用安全性评估量化评估规则（2023版）》中的原则包括优先在设备和计算安全、应用和数据安全层面推进密码技术应用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "优先在网络与通信安全、应用和数据安全层面推进",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14927,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14928,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4385,
+        "mark": "Q04385",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，通用要求和密码应用技术要求各安全层面的“密码服务”和“密码产品”指标均应单独评价。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14929,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14930,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4386,
+        "mark": "Q04386",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，针对三级信息系统，设备和计算安全层面、应用和数据安全层面“重要信息资源安全标记完整性”的指标权重是一样的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14931,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14932,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4387,
+        "mark": "Q04387",
+        "name": "《商用密码应用安全性评估量化评估规则（2023版）》中测评单元的测评结果量化评估规则，针对密码应用技术要求和密码应用管理要求的判定规则完全相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "测评单元量化：技术要求用加权平均，管理要求只有1/0.5/0三个结果",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14933,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14934,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4388,
+        "mark": "Q04388",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，针对三级信息系统，在量化评估的过程中，安全管理要求所有测评单元的指标权重一定为0.7或1。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14935,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14936,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4389,
+        "mark": "Q04389",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，三级信息系统和四级信息系统在安全管理要求的四个安全层面的指标权重均一致。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14937,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14938,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4390,
+        "mark": "Q04390",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，若信息系统存在特殊指标项，则该特殊指标不参与量化评估过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14939,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14940,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4391,
+        "mark": "Q04391",
+        "name": "某三级信息系统用户通过智能密码钥匙（具有二级商密产品认证证书），通过和数据库比对智能密码钥匙证书字符串信息的方式实现身份鉴别，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该测评对象分值为0.5。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14941,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14942,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4392,
+        "mark": "Q04392",
+        "name": "某二级信息系统使用具有商密产品认证证书的密钥管理系统（软件），且进行了正确的部署，根据《商用密码应用安全性评估量化评估规则（2023版）》，密钥管理系统所运行的服务器在设备和计算安全层面“日志记录完整性”量化评估分值一定为1分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "整机类才判定符合",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14943,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14944,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4393,
+        "mark": "Q04393",
+        "name": "某第三级信息系统普通用户使用智能密码钥匙（具有二级商密产品认证证书）进行身份鉴别，但未使用获得电子认证服务密码使用许可证的机构颁发的数字证书，根据《商用密码应用安全性评估量化评估规则（2023版）》，量化评估时， K为不符合。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14945,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14946,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4394,
+        "mark": "Q04394",
+        "name": "针对信息系统设备和安全层面“日志记录完整性 ”，某信息系统有三台操作系统和硬件型号均相同的应用服务器，量化评估后分值分别为0.25、0.5、0.25，根据《商用密码应用安全性评估量化评估规则（2023版）》，则这三台应用服务器作为一个测评对象量化评估分值为0.3333。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "取最低分",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14947,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14948,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4395,
+        "mark": "Q04395",
+        "name": "若某个安全层面的部分测评指标不适用，根据《商用密码应用安全性评估量化评估规则（2023版）》，则该安全层面不参与量化评估过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14949,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14950,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4396,
+        "mark": "Q04396",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，密码应用管理要求不针对各个测评对象的测评结果进行量化评估。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14951,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14952,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4397,
+        "mark": "Q04397",
+        "name": "整体量化评估结果为 100 分，根据《商用密码应用安全性评估量化评估规则（2023版）》，则判定被测信息系统的测评结果为“符合”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14953,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14954,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4398,
+        "mark": "Q04398",
+        "name": "整体量化评估结果低于 100 分但不低于阈值，根据《商用密码应用安全性评估量化评估规则（2023版）》，则判定被测信息系统测评结果为“基本符合”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14955,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14956,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4399,
+        "mark": "Q04399",
+        "name": "整体量化评估结果低于阈值，或经风险评估发现存在高风险，根据《商用密码应用安全性评估量化评估规则（2023版）》，则判定被测信息系统不符合GB/T39786相应等级要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14957,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 14958,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 4400,
+        "mark": "Q04400",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，经认证合格的密码产品，在应用和数据层面测评过程中可直接对DAK中的K直接判定为“符合”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "根据FAQ2.0不能直接判定为“符合”。信息系统采用经认证合格的密码产品仅仅是密钥管理安全性判\n定为“符合”的必要条件，还应当对以下内容进行核查：\n（1）该密码产品的安全级别是否满足GB/T39786-2021相应等级的要求，如GB/T39786第三级的信息系统应当采用满足GB/T37092-2018第二级及以上安全要求的密码产品；\n（2）如果被测系统有密码应用方案，应核查系统密钥管理机制是否与方案一致；如果被测系统无密码应用方案，应分析其密钥体系设计是否合理、实现是否正确；\n（3）由密码产品产生的密钥在该密码产品外部进行管理，是否进行了相应保护，如密钥在外部数据库中存储/备份/归档时是否进行了机密性和完整性保护；\n（4）该密码产品是否按照产品配套的安全策略文档进行部署和使用，信息系统的密钥管理制度是否能够保证该密码产品被正确地部署和使用等。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14959,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14960,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 4401,
+        "mark": "Q04401",
+        "name": "根据《商用密码应用安全性评估量化评估规则（2023版）》，若一个测评对象，涉及多个密码算法/产品/服务/密钥， D/A/K按照平均值给分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码应用技术要求中，第i个安全层面的第j测评单元的第k测评对象Ti,j,k，其量化评估结果Si,j,k∈{0,0.25,0.5,1}，其中0表示不符合，1表示符合，其它表示部分符合。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 107,
+        "category": "商用密码应用安全性评估量化评估规则（2021版）",
+        "optionsList": [
+          {
+            "id": 14961,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 14962,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

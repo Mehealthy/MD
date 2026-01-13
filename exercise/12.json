@@ -1,0 +1,6349 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 2201,
+        "mark": "Q02201",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机应在启动过程中进行自检，在其它时间也可进行周期或手动自检，自检项目有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码运算部件等关键部件进行正确性检查\nB: 随机数进行随机性检查\nC: 存储的密钥等敏感信息进行完整性检查\nD: 网络连接情况检查",
+        "answer": "ABC",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7565,
+            "name": "密码运算部件等关键部件进行正确性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7566,
+            "name": "随机数进行随机性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7567,
+            "name": "存储的密钥等敏感信息进行完整性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7568,
+            "name": "网络连接情况检查",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2202,
+        "mark": "Q02202",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中的密钥应分层保护，保护原则为“自下向上逐层保护”。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数据密码机中的密钥采用“自上而下的逐层保护”的分层保护原则，即主密钥保护次主密钥，次主密钥保护数据密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7569,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7570,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2203,
+        "mark": "Q02203",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机应设置独立的服务接口和管理接口，分别用于密码服务和设备管理，接口的功能不能交叉混用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数据密码机应设置独立的服务接口和管理接口，分别用于密码服务和设备管理，接口的功能不能交叉混用",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7571,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7572,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2204,
+        "mark": "Q02204",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机应具备至少（） 个服务端口，（）个管理端口",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1，1\nB: 1，2\nC: 2，1\nD: 2，2",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7573,
+            "name": "1，1",
+            "isAnswer": 1
+          },
+          {
+            "id": 7574,
+            "name": "1，2",
+            "isAnswer": 0
+          },
+          {
+            "id": 7575,
+            "name": "2，1",
+            "isAnswer": 0
+          },
+          {
+            "id": 7576,
+            "name": "2，2",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2205,
+        "mark": "Q02205",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，如果没有进行初始化配置，则金融数据密码机启动时应通过（）进行报警，提示用户进行初始化。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "如果没有进行过初始化配置，金融数据密码机启动时应通过指示灯和声音进行报警，提示用户进行 初始化，此时金融数据密码机不能提供密码服务",
+        "options": "A: 指示灯\nB: 报警声\nC: 指示灯或报警声\nD: 指示灯和报警声",
+        "answer": "D",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7577,
+            "name": "指示灯",
+            "isAnswer": 0
+          },
+          {
+            "id": 7578,
+            "name": "报警声",
+            "isAnswer": 0
+          },
+          {
+            "id": 7579,
+            "name": "指示灯或报警声",
+            "isAnswer": 0
+          },
+          {
+            "id": 7580,
+            "name": "指示灯和报警声",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2206,
+        "mark": "Q02206",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机生成的（）作为测试样本，进行随机数质量检测。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机生成的随机数比特流作为测试样本，",
+        "options": "A: PIN转加密结果\nB: 随机比特流\nC: 鉴别数据\nD: 加密数据",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7581,
+            "name": "PIN转加密结果",
+            "isAnswer": 0
+          },
+          {
+            "id": 7582,
+            "name": "随机比特流",
+            "isAnswer": 1
+          },
+          {
+            "id": 7583,
+            "name": "鉴别数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 7584,
+            "name": "加密数据",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2207,
+        "mark": "Q02207",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的关键安全操作应由（）授权后才能进行。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机的关键安全操作应由管理员授权后才能进行",
+        "options": "A: 管理员\nB: 审计员\nC: 用户\nD: 操作员",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7585,
+            "name": "管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7586,
+            "name": "审计员",
+            "isAnswer": 0
+          },
+          {
+            "id": 7587,
+            "name": "用户",
+            "isAnswer": 0
+          },
+          {
+            "id": 7588,
+            "name": "操作员",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2208,
+        "mark": "Q02208",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机随机数自检中的使用检测包括周期检测与（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "其中使用检测包括周期检测和单次检测",
+        "options": "A: 上电检测\nB: 出厂检测\nC: 初始化检测\nD: 单次检测",
+        "answer": "D",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7589,
+            "name": "上电检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7590,
+            "name": "出厂检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7591,
+            "name": "初始化检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7592,
+            "name": "单次检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2209,
+        "mark": "Q02209",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机手工自检通过（）执行。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "手工自检在金融数据密码机启动后通过管理界面执行",
+        "options": "A: 管理界面\nB: 预设代码\nC: 业务接口调用\nD: 外部管理指令输入",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7593,
+            "name": "管理界面",
+            "isAnswer": 1
+          },
+          {
+            "id": 7594,
+            "name": "预设代码",
+            "isAnswer": 0
+          },
+          {
+            "id": 7595,
+            "name": "业务接口调用",
+            "isAnswer": 0
+          },
+          {
+            "id": 7596,
+            "name": "外部管理指令输入",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2210,
+        "mark": "Q02210",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，如果自检失败，金融数据密码机应报告检测结果并且（）对外提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "如果自检失败，金融数据密码机应报告检测结果并且停止对外提供密码服务。",
+        "options": "A: 询问后停止\nB: 停止\nC: 继续\nD: 有限的提供",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7597,
+            "name": "询问后停止",
+            "isAnswer": 0
+          },
+          {
+            "id": 7598,
+            "name": "停止",
+            "isAnswer": 1
+          },
+          {
+            "id": 7599,
+            "name": "继续",
+            "isAnswer": 0
+          },
+          {
+            "id": 7600,
+            "name": "有限的提供",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2211,
+        "mark": "Q02211",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的（）接口测试正确，认为检测通过。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: IC卡接口、磁条卡接口、密码管理接口\nB: 状态类接口、设备类接口、管理类接口\nC: 密码服务类接口、密码管理类接口\nD: 业务类接口、状态类接口、管理类接口",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7601,
+            "name": "IC卡接口、磁条卡接口、密码管理接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 7602,
+            "name": "状态类接口、设备类接口、管理类接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7603,
+            "name": "密码服务类接口、密码管理类接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7604,
+            "name": "业务类接口、状态类接口、管理类接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2212,
+        "mark": "Q02212",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，如果没有进行初始化配置，则此时金融数据密码机不能提供（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "如果没有进行过初始化配置，金融数据密码机启动时应通过指示灯和声音进行报警，提示用户进行 初始化，此时金融数据密码机不能提供密码服务",
+        "options": "A: 管理服务\nB: 密码服务\nC: 显示版本号服务\nD: 状态查询服务",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7605,
+            "name": "管理服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 7606,
+            "name": "密码服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 7607,
+            "name": "显示版本号服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 7608,
+            "name": "状态查询服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2213,
+        "mark": "Q02213",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，经过初始化配置的金融数据密码机，可（）进入工作状态。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "可自动进入工作状态，提供密码服务",
+        "options": "A: 手动\nB: 自动\nC: 重启后\nD: 延迟十分钟后",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7609,
+            "name": "手动",
+            "isAnswer": 0
+          },
+          {
+            "id": 7610,
+            "name": "自动",
+            "isAnswer": 1
+          },
+          {
+            "id": 7611,
+            "name": "重启后",
+            "isAnswer": 0
+          },
+          {
+            "id": 7612,
+            "name": "延迟十分钟后",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2214,
+        "mark": "Q02214",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的管理工具按照指定的参数生成主密钥，应以安全的方法存储到（）中。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "管理工具按照指定的参数生成主密钥，并以安全的方法存储到安全介质中",
+        "options": "A: 硬盘\nB: 移动介质\nC: 内存\nD: 安全介质",
+        "answer": "D",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7613,
+            "name": "硬盘",
+            "isAnswer": 0
+          },
+          {
+            "id": 7614,
+            "name": "移动介质",
+            "isAnswer": 0
+          },
+          {
+            "id": 7615,
+            "name": "内存",
+            "isAnswer": 0
+          },
+          {
+            "id": 7616,
+            "name": "安全介质",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2215,
+        "mark": "Q02215",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的如果密钥存储采用微电保护存储方式，密码机（）情况下打开机箱，密钥需被自动销毁。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加电\nB: 不加电\nC: 加电或不加电\nD: 加电和不加电",
+        "answer": "D",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7617,
+            "name": "加电",
+            "isAnswer": 0
+          },
+          {
+            "id": 7618,
+            "name": "不加电",
+            "isAnswer": 0
+          },
+          {
+            "id": 7619,
+            "name": "加电或不加电",
+            "isAnswer": 0
+          },
+          {
+            "id": 7620,
+            "name": "加电和不加电",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2216,
+        "mark": "Q02216",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机采用（）层密钥机制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主、次、数据密钥",
+        "options": "A: 一\nB: 二\nC: 三\nD: 四",
+        "answer": "C",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7621,
+            "name": "一",
+            "isAnswer": 0
+          },
+          {
+            "id": 7622,
+            "name": "二",
+            "isAnswer": 0
+          },
+          {
+            "id": 7623,
+            "name": "三",
+            "isAnswer": 1
+          },
+          {
+            "id": 7624,
+            "name": "四",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2217,
+        "mark": "Q02217",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的密钥管理工具不应提供（）功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 产生主密钥\nB: 导入主密钥\nC: 导出主密钥\nD: 查询主密钥",
+        "answer": "C",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7625,
+            "name": "产生主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7626,
+            "name": "导入主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7627,
+            "name": "导出主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7628,
+            "name": "查询主密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2218,
+        "mark": "Q02218",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机初始化应支持（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0046—20166.3.1初始化检测——金融数据密码机初始化应支持：a）未初始化状态指示；b）管理员的生成；c）金融数据密码机服务端口配置，如IP地址、掩码的配置及查询；d）金融数据密码机管理端口配置。",
+        "options": "A: 未初始化状态指示\nB: 管理员生成\nC: 服务端口配置\nD: 管理端口配置",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7629,
+            "name": "未初始化状态指示",
+            "isAnswer": 1
+          },
+          {
+            "id": 7630,
+            "name": "管理员生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 7631,
+            "name": "服务端口配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7632,
+            "name": "管理端口配置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2219,
+        "mark": "Q02219",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机至少应支持的密码算法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2密码算法\nB: SM3密码算法\nC: SM4密码算法\nD: SM9密码算法",
+        "answer": "ABC",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7633,
+            "name": "SM2密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7634,
+            "name": "SM3密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7635,
+            "name": "SM4密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7636,
+            "name": "SM9密码算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2220,
+        "mark": "Q02220",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的关键安全操作应由管理员授权后执行，这些安全操作包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "关键安全操作包括：密钥注入、密钥备份／恢复、密钥产生、密钥分散、密钥导入／导出、密钥归档、密钥销毁；",
+        "options": "A: 密钥注入\nB: 密钥备份与恢复\nC: 密钥导入与导出\nD: 密钥销毁",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7637,
+            "name": "密钥注入",
+            "isAnswer": 1
+          },
+          {
+            "id": 7638,
+            "name": "密钥备份与恢复",
+            "isAnswer": 1
+          },
+          {
+            "id": 7639,
+            "name": "密钥导入与导出",
+            "isAnswer": 1
+          },
+          {
+            "id": 7640,
+            "name": "密钥销毁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2221,
+        "mark": "Q02221",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的日志内容应包括（）的记录。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ａ）管理员操作行为，包括登录认证、系统配置、密钥管理等操作；ｂ）异常事件，包括自检失败、认证失败、非法访问等异常事件的记录。",
+        "options": "A: 登录认证\nB: 系统配置\nC: 密钥管理\nD: 非法访问",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7641,
+            "name": "登录认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 7642,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7643,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7644,
+            "name": "非法访问",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2222,
+        "mark": "Q02222",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机密钥不允许以明文形态完整地出现在密码机之外，在通过（）等形式输出时，应具有完整的管理措施保证非授权人员不能接触到明文密钥。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密钥通常以明文形态（采用物理保护措施），用密码信封等非电子手段分发的一种密钥分发方式",
+        "options": "A: 密码信封\nB: 码单\nC: IC卡\nD: 智能密码钥匙",
+        "answer": "ABCD",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7645,
+            "name": "密码信封",
+            "isAnswer": 1
+          },
+          {
+            "id": 7646,
+            "name": "码单",
+            "isAnswer": 1
+          },
+          {
+            "id": 7647,
+            "name": "IC卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 7648,
+            "name": "智能密码钥匙",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2223,
+        "mark": "Q02223",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机对称算法的工作模式至少应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB模式\nB: CBC模式\nC: OFB模式\nD: CFB模式",
+        "answer": "AB",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7649,
+            "name": "ECB模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 7650,
+            "name": "CBC模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 7651,
+            "name": "OFB模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 7652,
+            "name": "CFB模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2224,
+        "mark": "Q02224",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的管理权限应有明确的角色划分，至少具备（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "管理权限有明确的角色划分，至少具备管理员、审计员、操作员三类角色",
+        "options": "A: 管理员\nB: 审计员\nC: 用户\nD: 操作员",
+        "answer": "ABD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7653,
+            "name": "管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7654,
+            "name": "审计员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7655,
+            "name": "用户",
+            "isAnswer": 0
+          },
+          {
+            "id": 7656,
+            "name": "操作员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2225,
+        "mark": "Q02225",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的随机数检测内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "随机数检测内容包括：出厂检测、上电检测和使用检测，其中使用检测包括周期检测和单次检测。检测方法为审查源代码，以确认随机数的生成、自检和使用是否符合标准要求",
+        "options": "A: 出厂检测\nB: 上电检测\nC: 使用检测\nD: 关机检测",
+        "answer": "ABC",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7657,
+            "name": "出厂检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7658,
+            "name": "上电检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7659,
+            "name": "使用检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7660,
+            "name": "关机检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2226,
+        "mark": "Q02226",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机设备自检应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码算法正确性检查\nB: 关键部件正确性检测\nC: 存储密钥和数据完整性检查\nD: 随机数发生器检查",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7661,
+            "name": "密码算法正确性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7662,
+            "name": "关键部件正确性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7663,
+            "name": "存储密钥和数据完整性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7664,
+            "name": "随机数发生器检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2227,
+        "mark": "Q02227",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，以下（）属于金融数据密码机性能测试内容。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PIN加密性能测试\nB: PIN转加密性能测试\nC: MAC计算性能测试\nD: SM4 ARQC验证性能测试",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7665,
+            "name": "PIN加密性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 7666,
+            "name": "PIN转加密性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 7667,
+            "name": "MAC计算性能测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 7668,
+            "name": "SM4 ARQC验证性能测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2228,
+        "mark": "Q02228",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机应提供日志审计功能，包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "金融数据密码机应提供日志记录、查看和导出功能。",
+        "options": "A: 日志记录\nB: 日志查看\nC: 日志导入\nD: 日志导出",
+        "answer": "ABD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7669,
+            "name": "日志记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 7670,
+            "name": "日志查看",
+            "isAnswer": 1
+          },
+          {
+            "id": 7671,
+            "name": "日志导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 7672,
+            "name": "日志导出",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2229,
+        "mark": "Q02229",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机密钥管理包括密钥的产生、注入、导入/导出、备份/恢复、查询和销毁。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥管理包括密钥的产生、注入、导入／导出、备份／恢复、查询和销毁",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7673,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7674,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2230,
+        "mark": "Q02230",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机管理工具应具备以下功能：产生主密钥、导入主密钥、查询主密钥、销毁密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7675,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7676,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2231,
+        "mark": "Q02231",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机可不具备真随机数生成功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数据密码机应具备真随机数生成功能",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7677,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7678,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2232,
+        "mark": "Q02232",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机的密钥的产生和初始PIN的产生可不使用真随机数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "应使用真随机数",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7679,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7680,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2233,
+        "mark": "Q02233",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机宜具有备份内部存储密钥到安全介质的功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "通过密钥管理工具以安全的方法备份内部存储密钥到安全介质",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7681,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7682,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2234,
+        "mark": "Q02234",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机管理操作授权要有严格的身份认证机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "管理操作授权有严格的身份认证机制",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7683,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7684,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2235,
+        "mark": "Q02235",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机服务端口的授权访问机制是可选的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数据密码机服务端口应设计有授权访问机制",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7685,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7686,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2236,
+        "mark": "Q02236",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机设备安全性测试应遵照GM/T 0039《密码模块安全检测要求》。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7687,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7688,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2237,
+        "mark": "Q02237",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，当调用金融数据密码机业务报文接口时，如调用环境和调用过程不正确，应返回相应的错误代码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "API函数应返回相应的错误代码",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7689,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7690,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2238,
+        "mark": "Q02238",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机如果密钥存储采用微电保护存储方式，应具备密钥自毁机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "如果密钥存储采用微电保护存储方式，应具备密钥自毁机制",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7691,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7692,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2239,
+        "mark": "Q02239",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中，在对金融数据密码机进行外观结构检查时，根据产品的物理参数，对金融数据密码机的外观、尺寸、内部部件及附件进行检查。以下不属于必备部件或端口是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "宜具备ＵＳＢ端口",
+        "options": "A: 电源指示灯\nB: 具备至少1个服务端口\nC: 具备至少1个管理端口\nD: USB接口",
+        "answer": "D",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7693,
+            "name": "电源指示灯",
+            "isAnswer": 0
+          },
+          {
+            "id": 7694,
+            "name": "具备至少1个服务端口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7695,
+            "name": "具备至少1个管理端口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7696,
+            "name": "USB接口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2240,
+        "mark": "Q02240",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中，金融数据密码机设备安全性检测遵照（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0039 《密码模块安全检测要求》\nB: GM/T 0046《金融数据密码机检测规范》\nC: GM/T 0028《密码模块安全技术要求》\nD: GM/T 0059《 服务器密码机检测规范》",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7697,
+            "name": "GM/T 0039 《密码模块安全检测要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 7698,
+            "name": "GM/T 0046《金融数据密码机检测规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7699,
+            "name": "GM/T 0028《密码模块安全技术要求》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7700,
+            "name": "GM/T 0059《 服务器密码机检测规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2241,
+        "mark": "Q02241",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中，金融数据密码机检测项目中，如果任意一项必须具备的功能项检测结果不合格，判定为产品不合格。以下选项属于检测合格必须具备的功能项是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在本标准6.2,6.3.1,6.3,2、6.3.3,6.3.4,6.3.5,6.3.8,6.3.9,6.5.1和第7章所规定的检测项目中,如果任意一项必须具备的功能项检测结果不合格,判定为产品不合格。",
+        "options": "A: 密码运算检测合格\nB: 送检文档符合检测要求\nC: 设备安全性检测符合GM/T 0039\nD: 随机数检测符合检测要求",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7701,
+            "name": "密码运算检测合格",
+            "isAnswer": 1
+          },
+          {
+            "id": 7702,
+            "name": "送检文档符合检测要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 7703,
+            "name": "设备安全性检测符合GM/T 0039",
+            "isAnswer": 1
+          },
+          {
+            "id": 7704,
+            "name": "随机数检测符合检测要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2242,
+        "mark": "Q02242",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中规定的金融数据密码机检测项目主要包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "检测内容包括外观和结构检查、提交文档的检查、功能检测、性能检测、环境适应性检测和稳定性检测等。",
+        "options": "A: 设备外观和结构检查\nB: 功能检测\nC: 性能检测\nD: 环境适应性和稳定性检测",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7705,
+            "name": "设备外观和结构检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7706,
+            "name": "功能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7707,
+            "name": "性能检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7708,
+            "name": "环境适应性和稳定性检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2243,
+        "mark": "Q02243",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中，金融数据密码机功能检测主要有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 初始化和访问控制检测\nB: 密码运算和密钥管理检测\nC: 数据报文接口和随机数检测\nD: 日志审计和设备自检检测",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7709,
+            "name": "初始化和访问控制检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7710,
+            "name": "密码运算和密钥管理检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7711,
+            "name": "数据报文接口和随机数检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7712,
+            "name": "日志审计和设备自检检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2244,
+        "mark": "Q02244",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中，金融数据密码机检测规范中，要求对密码机进行性能检测，检测项目有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "性能检测的内容包括：对称密码算法性能、非对称密码算法性能、杂凑算法性能、常用计算方法性能",
+        "options": "A: 对称密码算法性能\nB: 非对称密码算法性能\nC: 杂凑算法性能\nD: 常用计算方法性能(PIN、MAC)",
+        "answer": "ABCD",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7713,
+            "name": "对称密码算法性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 7714,
+            "name": "非对称密码算法性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 7715,
+            "name": "杂凑算法性能",
+            "isAnswer": 1
+          },
+          {
+            "id": 7716,
+            "name": "常用计算方法性能(PIN、MAC)",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2245,
+        "mark": "Q02245",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，如果没有进行过初始化配置，金融数据密码机启动时应通过指示灯和声音进行报警，提示用户进行初始化，此时金融数据密码机不能提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "如果没有进行过初始化配置，金融数据密码机启动时应通过指示灯和声音进行报警，提示用户进行 初始化，此时金融数据密码机不能提供密码服务",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7717,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7718,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2246,
+        "mark": "Q02246",
+        "name": "根据GM/T 0046《金融数据密码机检测规范》，金融数据密码机在进行密码运算功能检测时，需预置测试密钥，测试密钥由送检厂商来确定。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数据密码机在进行密码运算功能检测时，需预置测试密钥，测试密钥由检测平台来确定",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7719,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7720,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2247,
+        "mark": "Q02247",
+        "name": "在GM/T 0046《金融数据密码机检测规范》中，密码机应具备密钥自毁机制。如果密钥存储采用微电保护存储方式，密码机加电与不加电两种情况下打开机箱，密钥都必须能被自动销毁。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥自毁机制。如果密钥存储采用微电保护存储方式，密码机加电与不加电两种情况下打开机箱，密钥都必须能被自动销毁。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 61,
+        "category": "GM-T 0046《金融数据密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7721,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7722,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2248,
+        "mark": "Q02248",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，非对称运算算法性能单位统一为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "９．４．２非对称密码算法的加解密性能测试",
+        "options": "A: tps\nB: Mb/s\nC: KB/s\nD: kb/s",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7723,
+            "name": "tps",
+            "isAnswer": 1
+          },
+          {
+            "id": 7724,
+            "name": "Mb/s",
+            "isAnswer": 0
+          },
+          {
+            "id": 7725,
+            "name": "KB/s",
+            "isAnswer": 0
+          },
+          {
+            "id": 7726,
+            "name": "kb/s",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2249,
+        "mark": "Q02249",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，以下哪一项不属于服务器密码机的密钥管理功能（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机应具有对所有密钥的产生、安装、存储、使用、销毁以及备份和恢复等功能",
+        "options": "A: 产生\nB: 安装\nC: 派生\nD: 存储",
+        "answer": "C",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7727,
+            "name": "产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 7728,
+            "name": "安装",
+            "isAnswer": 0
+          },
+          {
+            "id": 7729,
+            "name": "派生",
+            "isAnswer": 1
+          },
+          {
+            "id": 7730,
+            "name": "存储",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2250,
+        "mark": "Q02250",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，以下关于SM2非对称密钥公钥和私钥的说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "排除法",
+        "options": "A: 非对称密码算法中可以公开的密钥称为公钥\nB: 非对称密码算法中只能由拥有者使用的不公开的密钥称为私钥\nC: 一对SM2密钥由公钥和私钥组成\nD: SM2私钥可以用来做对称运算",
+        "answer": "D",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7731,
+            "name": "非对称密码算法中可以公开的密钥称为公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7732,
+            "name": "非对称密码算法中只能由拥有者使用的不公开的密钥称为私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7733,
+            "name": "一对SM2密钥由公钥和私钥组成",
+            "isAnswer": 0
+          },
+          {
+            "id": 7734,
+            "name": "SM2私钥可以用来做对称运算",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2251,
+        "mark": "Q02251",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机对外应该提供（）和管理接口。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机应分别提供服务接口和管理接口",
+        "options": "A: 服务接口\nB: 输入接口\nC: 输出接口\nD: 统计接口",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7735,
+            "name": "服务接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 7736,
+            "name": "输入接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7737,
+            "name": "输出接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7738,
+            "name": "统计接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2252,
+        "mark": "Q02252",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，已安装设备密钥的服务器密码机应处于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "未安装设备密钥的服务器密码机应处于初始状态，已安装设备密钥的服务器密码机应处于就绪状态",
+        "options": "A: 启动状态\nB: 运行状态\nC: 输出状态\nD: 就绪状态",
+        "answer": "D",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7739,
+            "name": "启动状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 7740,
+            "name": "运行状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 7741,
+            "name": "输出状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 7742,
+            "name": "就绪状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2253,
+        "mark": "Q02253",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，密钥加密密钥是定期更换的对称密钥，用于在预分配密钥情况下，对（）的保护。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥加密密钥：是定期更换的对称密钥，用于在预分配密钥情况下，对会话密钥的保护。",
+        "options": "A: 会话密钥\nB: 设备密钥\nC: 非对称密钥\nD: 管理密钥",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7743,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7744,
+            "name": "设备密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7745,
+            "name": "非对称密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7746,
+            "name": "管理密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2254,
+        "mark": "Q02254",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机必须至少支持三层密钥结构：管理密钥、用户密钥/设备密钥/密钥加密密钥、（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机必须至少支持三层密钥结构：管理密钥、用户密钥/设备密钥/密钥加密密钥、会话密钥",
+        "options": "A: 非对称密钥\nB: 对称密钥\nC: 会话密钥\nD: 管理密钥",
+        "answer": "C",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7747,
+            "name": "非对称密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7748,
+            "name": "对称密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7749,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7750,
+            "name": "管理密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2255,
+        "mark": "Q02255",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机的随机数发生器应支持什么检测方式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "随机数发生器应支持出厂检测、上电检测、使用检测三种检测方式",
+        "options": "A: 使用检测\nB: 出厂检测\nC: 上电检测\nD: 故障检测",
+        "answer": "ABC",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7751,
+            "name": "使用检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7752,
+            "name": "出厂检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7753,
+            "name": "上电检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7754,
+            "name": "故障检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2256,
+        "mark": "Q02256",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机的远程管理功能只能用于远程监控，包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机的远程管理功能只能用于远程监控，包括参数和状态查询等",
+        "options": "A: 参数查询\nB: 密钥备份\nC: 状态查询\nD: 密钥恢复",
+        "answer": "AC",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7755,
+            "name": "参数查询",
+            "isAnswer": 1
+          },
+          {
+            "id": 7756,
+            "name": "密钥备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 7757,
+            "name": "状态查询",
+            "isAnswer": 1
+          },
+          {
+            "id": 7758,
+            "name": "密钥恢复",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2257,
+        "mark": "Q02257",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机的日志内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机的日志内容包括：管理员操作行为，包括登录认证、系统配置、密钥管理等操作",
+        "options": "A: 登录认证\nB: 系统配置\nC: 密钥管理\nD: 业务数据",
+        "answer": "ABC",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7759,
+            "name": "登录认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 7760,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7761,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7762,
+            "name": "业务数据",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2258,
+        "mark": "Q02258",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，密码运算检测的范围包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码运算检测的范围必须包括服务器密码机提供的每个对称密码算法、非对称密码算法和杂凑算法的每个功能函数",
+        "options": "A: 对称密码算法\nB: 非对称密码算法\nC: 杂凑算法\nD: 共识算法",
+        "answer": "ABC",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7763,
+            "name": "对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7764,
+            "name": "非对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7765,
+            "name": "杂凑算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7766,
+            "name": "共识算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2259,
+        "mark": "Q02259",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机在密钥管理方面，应满足以下哪些要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机在密钥管理方面，应满足以下要求：1) 管理密钥的使用不对应用系统开放；2)除公钥外，所有密钥均不能以明文形式出现在服务器密码机外；3)服务器密码机内部存储的密钥应具备防止解剖、探测和非法读取有效的密钥保护机制；4)服务器密码机内部存储的密钥应具备防止非法使用和导出的权限控制机制；5)服务器密码机内部存储的密钥应具备安全销毁功能。",
+        "options": "A: 管理密钥的使用可以对应用系统开放\nB: 除公钥外，所有密钥均不能以明文形式出现在服务器密码机外\nC: 服务器密码机内部存储的密钥应具备防止解剖、探测和非法读取有效的密钥保护机制\nD: 服务器密码机内部存储的密钥应具备防止非法使用和导出的权限控制机制",
+        "answer": "BCD",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7767,
+            "name": "管理密钥的使用可以对应用系统开放",
+            "isAnswer": 0
+          },
+          {
+            "id": 7768,
+            "name": "除公钥外，所有密钥均不能以明文形式出现在服务器密码机外",
+            "isAnswer": 1
+          },
+          {
+            "id": 7769,
+            "name": "服务器密码机内部存储的密钥应具备防止解剖、探测和非法读取有效的密钥保护机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 7770,
+            "name": "服务器密码机内部存储的密钥应具备防止非法使用和导出的权限控制机制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2260,
+        "mark": "Q02260",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机在对称密码算法上必须至少支持 SM4分组密码算法,包括电子密本(ECB)、密码分组链接(CBC)、输出反馈(OFB)三种模式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对称密码算法：服务器密码机必须至少支持SM4分组密码算法，包括电子密本(ECB)和密码分组链接(CBC)两种模式",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7771,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7772,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2261,
+        "mark": "Q02261",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机应具有密钥的产生、安装、存储、使用、销毁以及备份和恢复等功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥管理功能：服务器密码机应具有对所有密钥的产生、安装、存储、使用、销毁以及备份和恢复等功能",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7773,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7774,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2262,
+        "mark": "Q02262",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机必须至少支持三层密钥结构：管理密钥、用户密钥/设备密钥/密钥加密密钥、会话密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥结构：服务器密码机必须至少支持三层密钥结构：管理密钥、用户密钥/设备密钥/密钥加密密钥、会话密钥",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7775,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7776,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2263,
+        "mark": "Q02263",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机应提供日志记录、查看和导出功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "日志审计：服务器密码机应提供日志记录、查看和导出功能",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7777,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7778,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2264,
+        "mark": "Q02264",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，用户密钥分为签名密钥和加密密钥,签名密钥由服务器密码机生成，加密密钥通过密钥管理系统下发到设备中。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "用户密钥：用户密钥分为签名密钥和加密密钥，签名密钥由服务器密码机生成或安装，必须支持使用物理噪声源芯片生成，必须支持使用强素数；加密密钥由密钥管理系统下发到设备中",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7779,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7780,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2265,
+        "mark": "Q02265",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，服务器密码机必须至少支持SM1 、SM2 、SM3 、 SM4四种算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机必须至少支持SM4分组密码算法；服务器密码机必须至少支持SM2公钥密码算法；服务器密码机必须至少支持SM3密码杂凑算法",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7781,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7782,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2266,
+        "mark": "Q02266",
+        "name": "根据GM/T 0030《服务器密码机技术规范》，对称密码算法的加解密性能单位为：tps（次/每秒）。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对称密码算法的加解密性能单位统一为Mbit/s   (兆比特每秒)",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7783,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7784,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2267,
+        "mark": "Q02267",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机必须至少支持几层密钥结构（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机必须至少支持三层密钥结构：管理密钥、用户密钥/设备密钥/密钥加密密钥、会话密钥。",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7785,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 7786,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 7787,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 7788,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2268,
+        "mark": "Q02268",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机必须至少支持哪几层密钥结构（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机必须至少支持三层密钥结构：管理密钥、用户密钥/设备密钥/密钥加密密钥、会话密钥。",
+        "options": "A: 管理密钥\nB: 用户密钥\nC: 出厂密钥\nD: 会话密钥",
+        "answer": "ABD",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7789,
+            "name": "管理密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7790,
+            "name": "用户密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7791,
+            "name": "出厂密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7792,
+            "name": "会话密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2269,
+        "mark": "Q02269",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机日志的内容包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "日志内容包括：a) 管理员操作行为，包括登录认证、系统配置、密钥管理等操作；b)异常事件，包括认证失败、非法访问等异常事件的记录；c)如与设备管理中心连接，则对相应操作进行记录",
+        "options": "A: 登录认证\nB: 异常事件\nC: 系统配置\nD: 与设备管理中心连接情况",
+        "answer": "ABCD",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7793,
+            "name": "登录认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 7794,
+            "name": "异常事件",
+            "isAnswer": 1
+          },
+          {
+            "id": 7795,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7796,
+            "name": "与设备管理中心连接情况",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2270,
+        "mark": "Q02270",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，以下属于服务器密码机可提供的算法工作模式的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "对称密码算法的检测必须测试服务器密码机支持的各种工作模式，如：ECB、CBC、CFB、OFB等",
+        "options": "A: CRL\nB: OFB\nC: CBC\nD: ECB",
+        "answer": "BCD",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7797,
+            "name": "CRL",
+            "isAnswer": 0
+          },
+          {
+            "id": 7798,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 7799,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 7800,
+            "name": "ECB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2271,
+        "mark": "Q02271",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机需要满足以下哪几项功能要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非对称密码运算\nB: 对称密码运算\nC: 密钥管理\nD: 随机数生成",
+        "answer": "ABCD",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7801,
+            "name": "非对称密码运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 7802,
+            "name": "对称密码运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 7803,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7804,
+            "name": "随机数生成",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2272,
+        "mark": "Q02272",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机平均无故障工作时间应不低于7*24小时。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机的平均无故障工作时间应不低于7*24h",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7805,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7806,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2273,
+        "mark": "Q02273",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机应提供日志记录、查看和导出的功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "日志审计检测：服务器密码机应提供日志记录、查看和导出功能。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7807,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7808,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2274,
+        "mark": "Q02274",
+        "name": "根据GM/T 0030-2014 《服务器密码机技术规范》，服务器密码机可以仅提供服务接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机应分别提供服务接口和管理接口",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 62,
+        "category": "GM-T 0030《服务器密码机技术规范》",
+        "optionsList": [
+          {
+            "id": 7809,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7810,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2275,
+        "mark": "Q02275",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机首次加电启动， 应自动进入（）状态，此时密码机不能提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机首次加电启动，应自动进入初始状态，此时密码机不能提供密码服务。",
+        "options": "A: 自检\nB: 初始\nC: 运行\nD: 就绪",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7811,
+            "name": "自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 7812,
+            "name": "初始",
+            "isAnswer": 1
+          },
+          {
+            "id": 7813,
+            "name": "运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 7814,
+            "name": "就绪",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2276,
+        "mark": "Q02276",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，经过初始化配置的密码机加电启动，可自动进入（）状态，密码机方可提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "经过初始化配置的密码机加电启动，可自动进入就绪状态，密码机方可提供密码服务",
+        "options": "A: 自检\nB: 初始\nC: 运行\nD: 就绪",
+        "answer": "D",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7815,
+            "name": "自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 7816,
+            "name": "初始",
+            "isAnswer": 0
+          },
+          {
+            "id": 7817,
+            "name": "运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 7818,
+            "name": "就绪",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2277,
+        "mark": "Q02277",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，在设备随机数质量检测中的使用检测阶段，单次检测中根据实际应用时每次所采随机数的长度不应低于多少比特（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "单次检测> 检测量：根据实际应用时每次所采随机数大小确定，但长度不应低于128比特，且已通过检测的未用序列可继续用",
+        "options": "A: 64\nB: 128\nC: 192\nD: 256",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7819,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 7820,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 7821,
+            "name": "192",
+            "isAnswer": 0
+          },
+          {
+            "id": 7822,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2278,
+        "mark": "Q02278",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，管理密钥应在（）态由服务器密码机厂家提供的管理工具生成或安装，且安全地存储在密码机内部。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "管理密钥应在初始态由服务器密码机厂家提供的管理工具生成或安装，且安全地存储在密码机内部",
+        "options": "A: 自检\nB: 初始\nC: 运行\nD: 就绪",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7823,
+            "name": "自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 7824,
+            "name": "初始",
+            "isAnswer": 1
+          },
+          {
+            "id": 7825,
+            "name": "运行",
+            "isAnswer": 0
+          },
+          {
+            "id": 7826,
+            "name": "就绪",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2279,
+        "mark": "Q02279",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，密码机的远程管理接口检测不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码机的远程管理接口检测应包括以下11类：a) 初始化设备管理环境；b)退出设备管理环境；c)获取被管设备总数；d)根据设备号得到设备标识和信息；e) 批量获取设备属性值；f) 设置设备属性值；g)导出设备证书；h)发送数据；i)获得告警信息数量；j) 获得一条告警信息；k) 设置告警信息为已处理",
+        "options": "A: 初始化设备管理环境\nB: 导出设备证书\nC: 获取私钥\nD: 设置告警信息为已处理",
+        "answer": "C",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7827,
+            "name": "初始化设备管理环境",
+            "isAnswer": 0
+          },
+          {
+            "id": 7828,
+            "name": "导出设备证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 7829,
+            "name": "获取私钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7830,
+            "name": "设置告警信息为已处理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2280,
+        "mark": "Q02280",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，批量获取设备属性值属于（）检测项目。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "设备远程管理接口检测",
+        "options": "A: 设备远程管理接口检测\nB: 设备访问控制检测\nC: 设备应用接口检测\nD: 设备配置管理检测",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7831,
+            "name": "设备远程管理接口检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7832,
+            "name": "设备访问控制检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7833,
+            "name": "设备应用接口检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7834,
+            "name": "设备配置管理检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2281,
+        "mark": "Q02281",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机常规检测环境中，服务器密码机与服务器之间的通信协议是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机常规检测环境拓扑图",
+        "options": "A: TCP/IP\nB: NTP\nC: FTP\nD: SNMP",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7835,
+            "name": "TCP/IP",
+            "isAnswer": 1
+          },
+          {
+            "id": 7836,
+            "name": "NTP",
+            "isAnswer": 0
+          },
+          {
+            "id": 7837,
+            "name": "FTP",
+            "isAnswer": 0
+          },
+          {
+            "id": 7838,
+            "name": "SNMP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2282,
+        "mark": "Q02282",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机的日志内容可以包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机的日志内容应包括：a) 管理员操作行为，包括登录认证、系统配置、密钥管理等操作；b)异常事件，包括认证失败、非法访问等异常事件的记录。服务器密码机的日志内容宜包括：a) 如与设备管理中心连接，则对相应操作进行记录；b)对应用接口中密钥管理相关调用记录日志。",
+        "options": "A: 管理员操作行为，包括登录认证、系统配置、密钥管理等操作\nB: 异常事件，包括认证失败、非法访问等异常事件的记录\nC: 如与设备管理中心连接，则对相应操作进行记录\nD: 对应用接口中密钥管理相关调用记录日志",
+        "answer": "ABCD",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7839,
+            "name": "管理员操作行为，包括登录认证、系统配置、密钥管理等操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 7840,
+            "name": "异常事件，包括认证失败、非法访问等异常事件的记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 7841,
+            "name": "如与设备管理中心连接，则对相应操作进行记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 7842,
+            "name": "对应用接口中密钥管理相关调用记录日志",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2283,
+        "mark": "Q02283",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，密码机权限配置宜具备（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码机权限配置宜具备：a) 管理员、安全员、操作员三类角色管理；b) 管理员负责安全员和操作员的添加、修改和注销；c) 安全员负责操作员的权限管理以及日志审计；d) 操作员负责密码机的常规配置操作。",
+        "options": "A: 管理员、安全员、操作员三类角色管理\nB: 管理员负责安全员和操作员的添加、修改和注销\nC: 安全员负责操作员的权限管理以及日志审计\nD: 操作员负责密码机的常规配置操作",
+        "answer": "ABCD",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7843,
+            "name": "管理员、安全员、操作员三类角色管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7844,
+            "name": "管理员负责安全员和操作员的添加、修改和注销",
+            "isAnswer": 1
+          },
+          {
+            "id": 7845,
+            "name": "安全员负责操作员的权限管理以及日志审计",
+            "isAnswer": 1
+          },
+          {
+            "id": 7846,
+            "name": "操作员负责密码机的常规配置操作",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2284,
+        "mark": "Q02284",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机应具备哪些主要部件或接口（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机应具备以下主要部件或接口：a) 应支持状态指示灯，目测状态灯能区分出正常工作状态和故障状态；b) 应支持电源指示灯，目测能区分设备是否上电；c) 应支持至少2个RJ45网络接口。",
+        "options": "A: 应支持状态指示灯，目测状态灯能区分出正常工作状态和故障状态\nB: 应支持电源指示灯，目测能区分设备是否上电\nC: 应支持至少2个RJ45网络接口\nD: 可支持USB接口",
+        "answer": "ABC",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7847,
+            "name": "应支持状态指示灯，目测状态灯能区分出正常工作状态和故障状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 7848,
+            "name": "应支持电源指示灯，目测能区分设备是否上电",
+            "isAnswer": 1
+          },
+          {
+            "id": 7849,
+            "name": "应支持至少2个RJ45网络接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 7850,
+            "name": "可支持USB接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2285,
+        "mark": "Q02285",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，管理应支持哪几个主要功能（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "管理界面应支持下面几个主要管理功能：a) 应支持密钥管理功能，密钥管理功能应包括密钥产生、密钥存储、密钥备份、密钥恢复和密钥销毁等子功能；b)应支持设备唯一标识符查询；c) 应支持设备状态管理功能，设备状态管理应包括设备状态查询功能，宜包括硬件部件状态、软件状态和版本状态等状态管理功能。",
+        "options": "A: 应支持密钥管理功能，密钥管理功能应包括密钥产生、密钥存储、密钥备份、密钥恢复和密钥销毁等子功能；\nB: 应支持设备唯一标识符查询\nC: 应支持设备状态管理功能，设备状态管理应包括设备状态查询功能，宜包括硬件部件状态、软件状态和版本状态等状态管理功能\nD: 宜支持日志管理，日志管理功能应包含日志记录、日志查询和日志导出等功能",
+        "answer": "ABC",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7851,
+            "name": "应支持密钥管理功能，密钥管理功能应包括密钥产生、密钥存储、密钥备份、密钥恢复和密钥销毁等子功能；",
+            "isAnswer": 1
+          },
+          {
+            "id": 7852,
+            "name": "应支持设备唯一标识符查询",
+            "isAnswer": 1
+          },
+          {
+            "id": 7853,
+            "name": "应支持设备状态管理功能，设备状态管理应包括设备状态查询功能，宜包括硬件部件状态、软件状态和版本状态等状态管理功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 7854,
+            "name": "宜支持日志管理，日志管理功能应包含日志记录、日志查询和日志导出等功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2286,
+        "mark": "Q02286",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机的设备配置管理可分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机应包含但不限于密码机权限配置、密码机网络配置以及密码机访问控制配置等管理功能",
+        "options": "A: 权限配置\nB: 网络配置\nC: 访问控制配置\nD: 应用配置",
+        "answer": "ABC",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7855,
+            "name": "权限配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7856,
+            "name": "网络配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7857,
+            "name": "访问控制配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7858,
+            "name": "应用配置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2287,
+        "mark": "Q02287",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机采用远程管理方式时，管理机与密码机之间应建立安全通道。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机采用远程管理方式时，管理机与密码机之间应建立安全通道",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7859,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7860,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2288,
+        "mark": "Q02288",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，密码机应支持密钥备份和密钥恢复，备份文件应以明文形式存放在安全的存储介质中。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码机应支持密钥备份和密钥恢复，备份文件应以密文形式存放在安全的存储介质中，且同厂家的同型号密码机应能够支持相互间进行备份和恢复",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7861,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7862,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2289,
+        "mark": "Q02289",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机应具备自检状态和待机状态两种状态，且只能由待机状态向自检状态转换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7863,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7864,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2290,
+        "mark": "Q02290",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，就绪状态的密码机只能通过触发毁钥机制并断电重启后，才能再次进入初始状态，不能通过管理界面、控制口、人机交互部件或其他方式将密码机的状态从就绪状态转换到初始状态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "就绪状态的密码机只能通过触发毁钥机制并断电重启后，才能再次进入初始状态，不能通过管理界面、控制口、人机交互部件或其它方式将密码机的状态从就绪状态转换到初始状态",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7865,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7866,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2291,
+        "mark": "Q02291",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，登录服务器密码机应具备完善的身份认证机制，不同的管理操作应有不同的操作权限，但允许有一个权限最高管理员可进行全部操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "登录服务器密码机应具备完善的身份认证机制，不同的管理操作应有不同的操作权限。密码机应拒绝任何不具备相应权限的访问或操作，防止未经授权的恶意人员登录，破坏密码机的安全性",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7867,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7868,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2292,
+        "mark": "Q02292",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机应支持管理功能和密码服务功能，不同功能采用分开的物理接口访问。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机应支持管理功能和密码服务功能，不同功能采用分开的物理接口访问",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7869,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7870,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2293,
+        "mark": "Q02293",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，密码机权限配置中的角色管理包括管理员、安全员、操作员三类角色。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码机权限配置宜具备：a) 管理员、安全员、操作员三类角色管理；b) 管理员负责安全员和操作员的添加、修改和注销；c) 安全员负责操作员的权限管理以及日志审计；d) 操作员负责密码机的常规配置操作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7871,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7872,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2294,
+        "mark": "Q02294",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，密码机的每一项性能检测都应进行多次检测，结果取去掉最大值和最小值后的中位数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码机的每一项性能检测都应进行多次检测，结果取各次的平均值",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7873,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7874,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2295,
+        "mark": "Q02295",
+        "name": "服务器密码机随机数质量检测中如果有1项不通过检测标准，则告警检测不通过。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "设备随机数质量检测的使用检测中，如果有一项不通过检测标准，则告警检测不合格",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 7875,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7876,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2296,
+        "mark": "Q02296",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机应具备随机数生成功能，应至少具备 1个独立的物理噪声源。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机应具备随机数生成功能，应至少具备2个独立的物理噪声源。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7877,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7878,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2297,
+        "mark": "Q02297",
+        "name": "根据GM/T 0059-2018 《服务器密码机检测规范》，服务器密码机应具备完善的密钥管理功能，应至少支持（）层密钥结构。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务器密码机应具备完善的密钥管理功能，应至少支持三层密钥结构。",
+        "options": "A: 一\nB: 二\nC: 三\nD: 四",
+        "answer": "C",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7879,
+            "name": "一",
+            "isAnswer": 0
+          },
+          {
+            "id": 7880,
+            "name": "二",
+            "isAnswer": 0
+          },
+          {
+            "id": 7881,
+            "name": "三",
+            "isAnswer": 1
+          },
+          {
+            "id": 7882,
+            "name": "四",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2298,
+        "mark": "Q02298",
+        "name": "根据GM/T 0059-2018 《服务器密码机检测规范》，服务器密码机状态包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机应具备初始状态和就绪状态两种状态，且只能由初始状态向就绪状态转换",
+        "options": "A: 初始状态\nB: 就绪状态\nC: 未初始化状态\nD: 正常状态",
+        "answer": "AB",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7883,
+            "name": "初始状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 7884,
+            "name": "就绪状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 7885,
+            "name": "未初始化状态",
+            "isAnswer": 0
+          },
+          {
+            "id": 7886,
+            "name": "正常状态",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2299,
+        "mark": "Q02299",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机应支持自检功能，自检应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "服务器密码机应支持自检功能，自检应包括上电/复位自检、周期自检和接受指令后的自检，自检内容包括物理噪声源有效性自检、密码运算单元有效性自检、随机数自检、密码算法正确性自检、静态存储数据的完整性校验等",
+        "options": "A: 上电/复位自检\nB: 软件自检\nC: 周期自检\nD: 接受指令后的自检",
+        "answer": "ACD",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7887,
+            "name": "上电/复位自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 7888,
+            "name": "软件自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 7889,
+            "name": "周期自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 7890,
+            "name": "接受指令后的自检",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2300,
+        "mark": "Q02300",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机权限配置宜具备哪些类角色管理（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码机权限配置宜具备：a) 管理员、安全员、操作员三类角色管理；b) 管理员负责安全员和操作员的添加、修改和注销；c) 安全员负责操作员的权限管理以及日志审计；d) 操作员负责密码机的常规配置操作。",
+        "options": "A: 管理员\nB: 安全员\nC: 统计员\nD: 操作员",
+        "answer": "ABD",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7891,
+            "name": "管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7892,
+            "name": "安全员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7893,
+            "name": "统计员",
+            "isAnswer": 0
+          },
+          {
+            "id": 7894,
+            "name": "操作员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2301,
+        "mark": "Q02301",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，服务器密码机的 API 接口检测应包括以下哪几类（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密码机的API接口检测应包括以下6类：a)设备管理类函数；b)密钥管理类函数；c)对称算法运算类函数；d)非对称算法运算类函数；e)杂凑运算类函数；f)用户文件操作类函数。",
+        "options": "A: 设备管理类函数\nB: 对称算法运算类函数\nC: 用户文件操作类函数\nD: 杂凑运算类函数",
+        "answer": "ABCD",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7895,
+            "name": "设备管理类函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7896,
+            "name": "对称算法运算类函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7897,
+            "name": "用户文件操作类函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7898,
+            "name": "杂凑运算类函数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2302,
+        "mark": "Q02302",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，对于存储在服务器密码机内部的公钥，应持有正确的私钥访问控制码才能使用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "原文“对于存储在密码机内部的私钥，应持有正确的私钥访问控制码才能使用”，没有提到公钥相关内容。标准第九页。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7899,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7900,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2303,
+        "mark": "Q02303",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，未经过初始化配置的服务器密码机加电启动，可自动进入就绪状态，服务器密码机可提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务器密码机首次加电启动，自动进入初始状态，此时不能提供密码服务，配置完成后重启，自动进入就绪状态，方可提供密码服务",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7901,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7902,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2304,
+        "mark": "Q02304",
+        "name": "根据GM/T 0059《服务器密码机检测规范》，自检成功，服务器密码机应进入就绪状态；自检失败，服务器密码机应记录日志并报警，并立即停止对外提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准原文“自检结束后应报告检测结果。自检成功，密码机应进入就绪状态；自检失败，密码机应记录日志并报警，并立即停止对外提供密码服务”",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 63,
+        "category": "GM-T 0059《服务器密码机检测规范》",
+        "optionsList": [
+          {
+            "id": 7903,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7904,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2305,
+        "mark": "Q02305",
+        "name": "根据GM/T 0029-2014《签名验签服务器技术规范》，在签名验签服务器中，应该支持用户证书、根证书或者证书链的导入，导入时应对证书的有效性进行验证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.4.2用户证书导入和存储签名验签服务器应支持用户证书、根证书或证书链的导入,导入时应对证书的有效性进行验证。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7905,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7906,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2306,
+        "mark": "Q02306",
+        "name": "根据GM/T 0029-2014《签名验签服务器技术规范》，签名验签服务器能够配置时间源服务器，自动同步时间。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.9NTP时间源同步功能签名验签服务器能够配置时间源服务器，自动同步时间。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7907,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7908,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2307,
+        "mark": "Q02307",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器是用于服务端的，为应用实体提供基于PKI体系和数字证书的数字签名、验证签名等运算功能的服务器，下列哪项不是签名验签服务器保证关键业务信息的功能（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "3.1节，签名验签服务器：用于服务端的,为应用实体提供基于PKI体系和数字证书的数字签名、验证签名等运算功能的服务器,可以保证关键业务信息的真实性、完整性和不可否认性。",
+        "options": "A: 真实性\nB: 完整性\nC: 不可否认性\nD: 准确性",
+        "answer": "D",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7909,
+            "name": "真实性",
+            "isAnswer": 0
+          },
+          {
+            "id": 7910,
+            "name": "完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 7911,
+            "name": "不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 7912,
+            "name": "准确性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2308,
+        "mark": "Q02308",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务的消息协议接口采用什么模式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "附录A：签名验签服务的消息协议接口采用请求响应模式",
+        "options": "A: 请求响应\nB: 输出反馈\nC: UDP模式\nD: 后进先出",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7913,
+            "name": "请求响应",
+            "isAnswer": 1
+          },
+          {
+            "id": 7914,
+            "name": "输出反馈",
+            "isAnswer": 0
+          },
+          {
+            "id": 7915,
+            "name": "UDP模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 7916,
+            "name": "后进先出",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2309,
+        "mark": "Q02309",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器是用于（）的，为应用实体提供基于PKI体系和数字证书的数字签名、验证签名等运算功能的服务器。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "3.1节，签名验签服务器：用于服务端的,为应用实体提供基于PKI体系和数字证书的数字签名、验证签名等运算功能的服务器,可以保证关键业务信息的真实性、完整性和不可否认性。",
+        "options": "A: 服务端\nB: 客户端\nC: 终端\nD: 前端",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7917,
+            "name": "服务端",
+            "isAnswer": 1
+          },
+          {
+            "id": 7918,
+            "name": "客户端",
+            "isAnswer": 0
+          },
+          {
+            "id": 7919,
+            "name": "终端",
+            "isAnswer": 0
+          },
+          {
+            "id": 7920,
+            "name": "前端",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2310,
+        "mark": "Q02310",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，（）是签名验签服务器的服务对象，可以是个人、机构或系统，其私钥存储在签名验签服务器的密码设备中，能够使用签名验签服务器进行签名及验签运算。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "3.2：应用实体签名验签服务器的服务对象,可以是个人、机构或系统,其私钥存储在签名验签服务器的密码设备中,能够使用签名验签服务器进行签名及验签运算。",
+        "options": "A: 客户\nB: 终端\nC: 用户\nD: 应用实体",
+        "answer": "D",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7921,
+            "name": "客户",
+            "isAnswer": 0
+          },
+          {
+            "id": 7922,
+            "name": "终端",
+            "isAnswer": 0
+          },
+          {
+            "id": 7923,
+            "name": "用户",
+            "isAnswer": 0
+          },
+          {
+            "id": 7924,
+            "name": "应用实体",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2311,
+        "mark": "Q02311",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器的管理界面应具备完善的身份鉴别机制，通过智能密码钥匙、智能IC卡与（）相结合的方式实现管理员身份的鉴别。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "6.4.2管理员和审计员应采用智能密码钥匙、智能IC卡等硬件装置与登录口令相结合的方式登录系统,并使用证书进行身份验证。各类管理员通过身份鉴别后执行相关管理操作。",
+        "options": "A: 密码\nB: 口令\nC: 函数\nD: 数字",
+        "answer": "B",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7925,
+            "name": "密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 7926,
+            "name": "口令",
+            "isAnswer": 1
+          },
+          {
+            "id": 7927,
+            "name": "函数",
+            "isAnswer": 0
+          },
+          {
+            "id": 7928,
+            "name": "数字",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2312,
+        "mark": "Q02312",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应支持通过管理界面导入应用实体的签名证书、加密证书和（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "5.4.1应用实体的密钥产生、证书申请在签名验签服务器注册的应用实体,应由签名验签服务器产生应用实体的签名密钥对和证书请求，并支持通过管理界面导入应用实体的签名证书、加密证书和加密密钥对。",
+        "options": "A: 加密密钥对\nB: 签名密钥对\nC: 加密密钥\nD: 签名密钥",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7929,
+            "name": "加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 7930,
+            "name": "签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 7931,
+            "name": "加密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7932,
+            "name": "签名密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2313,
+        "mark": "Q02313",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，以应用程序接口方式提供服务的签名验签服务器，其接口应遵循哪个规范（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "标准6.7节，以应用程序接口提供服务的签名验签服务器,其接口应遵循GM/T0020的要求",
+        "options": "A: GM/T 0016《智能密码钥匙密码应用接口规范》\nB: GM/T 0017《智能密码钥匙密码应用接口数据格式规范》\nC: GM/T 0018《密码设备应用接口规范》\nD: GM/T 0020《证书应用综合服务接口规范》",
+        "answer": "D",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7933,
+            "name": "GM/T 0016《智能密码钥匙密码应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7934,
+            "name": "GM/T 0017《智能密码钥匙密码应用接口数据格式规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7935,
+            "name": "GM/T 0018《密码设备应用接口规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7936,
+            "name": "GM/T 0020《证书应用综合服务接口规范》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2314,
+        "mark": "Q02314",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器的应用管理功能主要包括（），并按照安全机制对应用实体的信息进行安全存储。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "签名验签服务器的应用管理功能主要包括应用实体的注册、配置密钥、设置私钥授权码等,并按照安全机制对应用实体的信息进行安全存储。",
+        "options": "A: 应用实体的注册\nB: 配置密钥\nC: 设置私钥授权码\nD: 生成管理员",
+        "answer": "ABC",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7937,
+            "name": "应用实体的注册",
+            "isAnswer": 1
+          },
+          {
+            "id": 7938,
+            "name": "配置密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7939,
+            "name": "设置私钥授权码",
+            "isAnswer": 1
+          },
+          {
+            "id": 7940,
+            "name": "生成管理员",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2315,
+        "mark": "Q02315",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，应用实体注册的内容可包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "签名验签服务器的应用管理功能主要包括应用实体的注册、配置密钥、设置私钥授权码等，并按照安全机制对应用实体的信息进行安全存储,应用实体注册的内容应包括设置应用实体名称、配置密钥索引号、导入证书、设置IP地址(可选)等",
+        "options": "A: 设置应用实体名称\nB: 配置密钥索引号\nC: 导入证书\nD: 设置IP地址",
+        "answer": "ABCD",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7941,
+            "name": "设置应用实体名称",
+            "isAnswer": 1
+          },
+          {
+            "id": 7942,
+            "name": "配置密钥索引号",
+            "isAnswer": 1
+          },
+          {
+            "id": 7943,
+            "name": "导入证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 7944,
+            "name": "设置IP地址",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2316,
+        "mark": "Q02316",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应提供日志（）功能，具备相应的配置管理和查看界面。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.7签名验签服务器应提供日志记录、查看、审计和导出功能,具备相应的配置管理和查看界面。日志内容分为系统管理日志、异常事件、系统服务日志等,包括登录认证、系统配置、密钥管理等操作,认证失败、非法访问等异常事件的记录,以及与设备管理中心连接,对相应操作进行记录,对应用接口的调用进行日志记录。",
+        "options": "A: 记录\nB: 查看\nC: 审计\nD: 导出",
+        "answer": "ABCD",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7945,
+            "name": "记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 7946,
+            "name": "查看",
+            "isAnswer": 1
+          },
+          {
+            "id": 7947,
+            "name": "审计",
+            "isAnswer": 1
+          },
+          {
+            "id": 7948,
+            "name": "导出",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2317,
+        "mark": "Q02317",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器的自检包括密码设备的自检和自身的自检，对（）进行检查。在检查不通过时应报警并停止工作。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.8能够进行密码算法正确性检查、随机数发生器检查、存储密钥和数据的完整性检查等。签名验签服务器的自身自检包括密码功能检测、存储信息的完整性检查等。",
+        "options": "A: 密码运算功能\nB: 随机数发生器\nC: 存储的敏感信息\nD: 管理功能",
+        "answer": "ABC",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7949,
+            "name": "密码运算功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 7950,
+            "name": "随机数发生器",
+            "isAnswer": 1
+          },
+          {
+            "id": 7951,
+            "name": "存储的敏感信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 7952,
+            "name": "管理功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2318,
+        "mark": "Q02318",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器的日志内容可以为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.7日志内容分为系统管理日志、异常事件、系统服务日志等,包括登录认证、系统配置、密钥管理等操作,认证失败、非法访问等异常事件的记录,以及与设备管理中心连接,对相应操作进行记录,对应用接口的调用进行日志记录。",
+        "options": "A: 登录认证\nB: 系统配置\nC: 密钥管理\nD: 应用接口的调用",
+        "answer": "ABCD",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7953,
+            "name": "登录认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 7954,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7955,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7956,
+            "name": "应用接口的调用",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2319,
+        "mark": "Q02319",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，管理员登录成功后，通过管理界面进行（）管理操作。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "签名验签服务器的管理界面应具备完善的身份认证机制，通过智能密码钥匙、智能1C卡与口令相结合的方式实现管理员身份的认证。管理员登录成功后，通过管理界面进行初始化、应用管理、证书管理、系统配置以及日志查询等管理操作.",
+        "options": "A: 应用管理\nB: 证书管理\nC: 系统配置\nD: 日志查询",
+        "answer": "ABCD",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7957,
+            "name": "应用管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7958,
+            "name": "证书管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7959,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7960,
+            "name": "日志查询",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2320,
+        "mark": "Q02320",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应具有对（）导入、存储、验证、使用以及备份和恢复等功能。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "签名验签服务器应具有对应用实体证书、用户证书、根证书或证书链的导入、存储、验证、使用以及备份和恢复等功能。签名验签服务器管理的证书包括应用实体证书和用户证书。",
+        "options": "A: 应用实体证书\nB: 用户证书\nC: 根证书\nD: 证书链",
+        "answer": "ABCD",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7961,
+            "name": "应用实体证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 7962,
+            "name": "用户证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 7963,
+            "name": "根证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 7964,
+            "name": "证书链",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2321,
+        "mark": "Q02321",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应支持与CA基础设施的连接功能，包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "7.3.2与CA基础设施的连接功能检测签名验签服务器的与CA基础设施的连接功能检测范围包括CRL连接配置、OCSP连接配置等操作,通过使用签名验签服务器的管理工具进行测试。对签名验签服务器进行与CA基础设施的连接功能的检测结果应符合5.2的要求",
+        "options": "A: CRL连接配置\nB: OCSP连接配置\nC: RA链接配置\nD: KM链接配置",
+        "answer": "AB",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7965,
+            "name": "CRL连接配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7966,
+            "name": "OCSP连接配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7967,
+            "name": "RA链接配置",
+            "isAnswer": 0
+          },
+          {
+            "id": 7968,
+            "name": "KM链接配置",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2322,
+        "mark": "Q02322",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应部署在局域网内，只为局域网内的应用实体和用户服务，不能为局域网外的用户使用，不能连接互联网。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "6.6网络部署要求签名验签服务器应部署在局域网内,只为局域网内的应用实体和用户服务,不能为局域网外的用户使用,不能连接互联网。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7969,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7970,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2323,
+        "mark": "Q02323",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，在签名验签服务器注册的应用实体，应由签名验签服务器产生应用实体的加密密钥对和证书请求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.4.1应用实体的密钥产生、证书申请在签名验签服务器注册的应用实体,应由签名验签服务器产生应用实体的签名密钥对和证书请求，并支持通过管理界面导入应用实体的签名证书、加密证书和加密密钥对。加密密钥对的导入参见GM/T0014.",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7971,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7972,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2324,
+        "mark": "Q02324",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应支持CRL连接配置功能，通过配置管理界面，提供从CRL发布点获取CRL、导入CRL等功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.2.1CRL连接配置签名验签服务器应支持CRL连接配置功能,通过配置管理界面,提供从CRL发布点获取CRL、导人CRL等功能。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7973,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7974,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2325,
+        "mark": "Q02325",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器可支持OCSP连接配置功能，通过配置管理界面，进行OCSP服务的连接配置管理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.2.2OCSP连接配置签名验签服务器可支持OCSP连接配置功能,通过配置管理界面,进行OCSP服务的连接配置管理。OCSP连接配置应遵循GB/T19713-2005。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7975,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7976,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2326,
+        "mark": "Q02326",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，应用实体的证书更新时不用保存原来的证书。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.4.3应用实体的证书更新应用实体的证书更新时必须保存原来的证书,以防止以前的签名不能验证.",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7977,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7978,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2327,
+        "mark": "Q02327",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器所使用的操作系统应进行安全加固，裁减一切不需要的模块，关闭所有不需要的端口和服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "6.2系统要求签名验签服务器所使用的操作系统应进行安全加固,裁减一切不需要的模块,关闭所有不需要的端口和服务。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7979,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7980,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2328,
+        "mark": "Q02328",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器应用实体必须保存原来自己的（），以防止以前的签名不能验证。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "5.4.3应用实体的证书更新应用实体的证书更新时必须保存原来的证书,以防止以前的签名不能验证.",
+        "options": "A: 公钥\nB: 私钥\nC: 密钥对\nD: 证书",
+        "answer": "D",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7981,
+            "name": "公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7982,
+            "name": "私钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7983,
+            "name": "密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 7984,
+            "name": "证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2329,
+        "mark": "Q02329",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器的初始化主要包括（）、生成管理员等。使设备处于正常的工作状态。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "5.1初始化功能签名验签服务器的初始化主要包括系统配置、生成管理员等,使设备处于正常工作状态",
+        "options": "A: 系统配置\nB: 证书导入\nC: 密钥导入\nD: 日志记录",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7985,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7986,
+            "name": "证书导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 7987,
+            "name": "密钥导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 7988,
+            "name": "日志记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2330,
+        "mark": "Q02330",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，关于签名验签服务器的身份鉴别机制，可以通过（）与口令相结合的方式实现身份鉴别。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "6.4.2管理员和审计员应采用智能密码钥匙、智能IC卡等硬件装置与登录口令相结合的方式登录系统,并使用证书进行身份验证。各类管理员通过身份鉴别后执行相关管理操作。",
+        "options": "A: 智能密码钥匙\nB: 智能IC卡\nC: 口令\nD: 证书链",
+        "answer": "AB",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7989,
+            "name": "智能密码钥匙",
+            "isAnswer": 1
+          },
+          {
+            "id": 7990,
+            "name": "智能IC卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 7991,
+            "name": "口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 7992,
+            "name": "证书链",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2331,
+        "mark": "Q02331",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器的（）等均应由用户方管理人员完成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "6.4.3.1设备初始化签名验签服务器的初始化,除必须由厂商进行的操作外,系统配置、密钥的生成(恢复)与安装、生成管理员和审计员等均应由用户方设备管理人员完成。",
+        "options": "A: 系统配置\nB: 密钥生成\nC: 密钥安装\nD: 管理员设置",
+        "answer": "ABCD",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7993,
+            "name": "系统配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7994,
+            "name": "密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 7995,
+            "name": "密钥安装",
+            "isAnswer": 1
+          },
+          {
+            "id": 7996,
+            "name": "管理员设置",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2332,
+        "mark": "Q02332",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器不需要设置审计员。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7997,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7998,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2333,
+        "mark": "Q02333",
+        "name": "根据GM/T 0029《签名验签服务器技术规范》，签名验签服务器能够配置时间源服务器，自动同步时间。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5.9NTP时间源同步功能签名验签服务器能够配置时间源服务器，自动同步时间",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 64,
+        "category": "GM-T 0029-2014《签名验签服务器技术规范》",
+        "optionsList": [
+          {
+            "id": 7999,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8000,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2334,
+        "mark": "Q02334",
+        "name": "GM/T 0033《时间戳接口规范》适用范围是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "本标准适用于规范基于公钥密码基础设施应用技术体系框架内的时间戳服务相关产品,以及时间戳服务的集成和应用。",
+        "options": "A: 基于对称加密算法的产品和应用\nB: 基于公钥密码基础设施应用技术体系框架内的时间戳服务相关产品和应用\nC: 基于哈希算法的产品和应用\nD: 所有密码学相关产品和应用",
+        "answer": "B",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8001,
+            "name": "基于对称加密算法的产品和应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 8002,
+            "name": "基于公钥密码基础设施应用技术体系框架内的时间戳服务相关产品和应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 8003,
+            "name": "基于哈希算法的产品和应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 8004,
+            "name": "所有密码学相关产品和应用",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2335,
+        "mark": "Q02335",
+        "name": "根据GM/T 0033《时间戳接口规范》，下列选项中是证书机构的缩略语的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "证书认证机构CA，CertificationAuthority",
+        "options": "A: CA\nB: TS\nC: GA\nD: RA",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8005,
+            "name": "CA",
+            "isAnswer": 1
+          },
+          {
+            "id": 8006,
+            "name": "TS",
+            "isAnswer": 0
+          },
+          {
+            "id": 8007,
+            "name": "GA",
+            "isAnswer": 0
+          },
+          {
+            "id": 8008,
+            "name": "RA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2336,
+        "mark": "Q02336",
+        "name": "根据GM/T 0033《时间戳接口规范》，时间戳机构的英文缩写是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "时间戳服务中心TSA",
+        "options": "A: TS\nB: TSA\nC: TSP\nD: TSS",
+        "answer": "B",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8009,
+            "name": "TS",
+            "isAnswer": 0
+          },
+          {
+            "id": 8010,
+            "name": "TSA",
+            "isAnswer": 1
+          },
+          {
+            "id": 8011,
+            "name": "TSP",
+            "isAnswer": 0
+          },
+          {
+            "id": 8012,
+            "name": "TSS",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2337,
+        "mark": "Q02337",
+        "name": "根据GM/T 0033《时间戳接口规范》，时间戳请求消息格式包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "请求消息的格式：请求头+请求体",
+        "options": "A: 请求头、请求体\nB: 响应头、响应体\nC: 请求头、响应头\nD: 请求体、响应体",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8013,
+            "name": "请求头、请求体",
+            "isAnswer": 1
+          },
+          {
+            "id": 8014,
+            "name": "响应头、响应体",
+            "isAnswer": 0
+          },
+          {
+            "id": 8015,
+            "name": "请求头、响应头",
+            "isAnswer": 0
+          },
+          {
+            "id": 8016,
+            "name": "请求体、响应体",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2338,
+        "mark": "Q02338",
+        "name": "根据GM/T 0033《时间戳接口规范》，时间戳与时间戳系统的通信方式不包含的方式有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "8.时间戳服务与时间戳系统的通信方式包括电子邮件方式、文件、Socket、HTTP、SOAP方式",
+        "options": "A: 电子邮件方式\nB: 文件方式\nC: socket方式\nD: HTML方式",
+        "answer": "D",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8017,
+            "name": "电子邮件方式",
+            "isAnswer": 0
+          },
+          {
+            "id": 8018,
+            "name": "文件方式",
+            "isAnswer": 0
+          },
+          {
+            "id": 8019,
+            "name": "socket方式",
+            "isAnswer": 0
+          },
+          {
+            "id": 8020,
+            "name": "HTML方式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2339,
+        "mark": "Q02339",
+        "name": "根据GM/T 0033《时间戳接口规范》，时间戳响应中必须包含有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: TimeStampReq\nB: TimeStampToken\nC: TimeStampRes\nD: TSTInfo",
+        "answer": "C",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8021,
+            "name": "TimeStampReq",
+            "isAnswer": 0
+          },
+          {
+            "id": 8022,
+            "name": "TimeStampToken",
+            "isAnswer": 0
+          },
+          {
+            "id": 8023,
+            "name": "TimeStampRes",
+            "isAnswer": 1
+          },
+          {
+            "id": 8024,
+            "name": "TSTInfo",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2340,
+        "mark": "Q02340",
+        "name": "根据GM/T 0033《时间戳接口规范》，时间戳请求消息体部分包括的字段有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "排除C选项，时间戳请求消息不需要给出请求方的身份标识。标准里明确提到的有AB。",
+        "options": "A: 请求时间戳算法标识符\nB: 请求时间戳信息摘要值\nC: 请求证书序列号\nD: 请求签名值",
+        "answer": "AB",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8025,
+            "name": "请求时间戳算法标识符",
+            "isAnswer": 1
+          },
+          {
+            "id": 8026,
+            "name": "请求时间戳信息摘要值",
+            "isAnswer": 1
+          },
+          {
+            "id": 8027,
+            "name": "请求证书序列号",
+            "isAnswer": 0
+          },
+          {
+            "id": 8028,
+            "name": "请求签名值",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2341,
+        "mark": "Q02341",
+        "name": "在GM/T 0033《时间戳接口规范》中，提及的时间戳响应消息体部分有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 时间戳信息摘要值\nB: 时间戳证书序列号\nC: 时间戳签名值\nD: 时间戳签名算法标识符",
+        "answer": "ABCD",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8029,
+            "name": "时间戳信息摘要值",
+            "isAnswer": 1
+          },
+          {
+            "id": 8030,
+            "name": "时间戳证书序列号",
+            "isAnswer": 1
+          },
+          {
+            "id": 8031,
+            "name": "时间戳签名值",
+            "isAnswer": 1
+          },
+          {
+            "id": 8032,
+            "name": "时间戳签名算法标识符",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2342,
+        "mark": "Q02342",
+        "name": "根 据 GM/T   0033 《 时 间 戳 接 口 规 范 》 ，STF_GetTSInfo获取时间戳主要信息包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "参数:hTSHandle[IN]:时间戳环境句柄pucTSResponse[IN]:获取的时间戳响应uiTSResponseLength[IN]:时间戳响应的长度pucIssuerName[OUT]:TSA的通用名puiIssuerNameLength[IN/OUT]:TSA通用名的长度pucTime[OUT]:时间戳标注的时间值puiTimeLength[IN/OUT]:时间截标注的时间值长度",
+        "options": "A: TSA的通用名\nB: 时间精度\nC: 时间戳标注的时间值\nD: 响应方式",
+        "answer": "AC",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8033,
+            "name": "TSA的通用名",
+            "isAnswer": 1
+          },
+          {
+            "id": 8034,
+            "name": "时间精度",
+            "isAnswer": 0
+          },
+          {
+            "id": 8035,
+            "name": "时间戳标注的时间值",
+            "isAnswer": 1
+          },
+          {
+            "id": 8036,
+            "name": "响应方式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2343,
+        "mark": "Q02343",
+        "name": "GM/T 0033《时间戳接口规范》中，数字签名可用于确认待签名数据的完整性、签名者身份的真实性和签名行为的抗抵赖性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "GMT0033-2014时间戳接口规范中3.3数字签名 P1 中写签名者使用私钥对待签名数据的杂凑值做密码运算得到的结果,该结果只能用签名者的公钥进行验证,用于确认待签名数据的完整性、签名者身份的真实性和签名行为的抗抵赖性。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8037,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8038,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2344,
+        "mark": "Q02344",
+        "name": "根据GM/T 0033《时间戳接口规范》，采用文件方式通信时，用户将申请消息存储在一个扩展名为.tsq的文件中传送给TSA，TSA同样将产生的响应消息保存在一个扩展名为.tsr的文件中返回给用户。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "采用文件方式时,用户将申请消息存储在一个扩展名为“.tsq”的文件中传送给TSA,TSA同样将立生的响应消息保存在一个扩展名为“.tsr”的文件中返回给用户。请求文件和响应文件只包含消息的DER编码，文件的传送应采用可信赖的方法。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8039,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8040,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2345,
+        "mark": "Q02345",
+        "name": "根据GM/T 0033《时间戳接口规范》，TSA在收到申请消息后，无论申请成功还是失败，都要给请求方返回一个响应消息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "7.2响应格式TSA在收到申请消息后,无论申请成功还是失败,都要给请求方返回一个响应消息。该响应消息或者是正确的时间戳,或者是包含了失败信息的时间戳。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8041,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8042,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2346,
+        "mark": "Q02346",
+        "name": "GM/T 0033《时间戳接口规范》中规定了（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "标准里都有规定",
+        "options": "A: 接口函数\nB: 消息格式\nC: 传输方式\nD: 标识及常量",
+        "answer": "ABCD",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8043,
+            "name": "接口函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 8044,
+            "name": "消息格式",
+            "isAnswer": 1
+          },
+          {
+            "id": 8045,
+            "name": "传输方式",
+            "isAnswer": 1
+          },
+          {
+            "id": 8046,
+            "name": "标识及常量",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2347,
+        "mark": "Q02347",
+        "name": "GM/T 0033《时间戳接口规范》中，时间戳请求被拒绝的原因可能是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "failInfo用来说明时间戳请求被拒绝的具体原因，具体值如下:申请使用了不支持的算法非法的申请数据格式错误TSA的可信时间源出现问题不支持申请消息中声明的策略申请消息中包括了不支持的扩展有不理解或不可用的附加信息系统内部错误",
+        "options": "A: 使用了不支持的算法\nB: 非法的申请\nC: 可信时间源出现问题\nD: 有不理解的附加信息",
+        "answer": "ABCD",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8047,
+            "name": "使用了不支持的算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 8048,
+            "name": "非法的申请",
+            "isAnswer": 1
+          },
+          {
+            "id": 8049,
+            "name": "可信时间源出现问题",
+            "isAnswer": 1
+          },
+          {
+            "id": 8050,
+            "name": "有不理解的附加信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2348,
+        "mark": "Q02348",
+        "name": "GM/T 0033《时间戳接口规范》中规定的环境函数包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GMT0033-2014时间戳接口规范9.1章节（P9）环境函数包括：初始化环境、清除环境\nBC属于时间戳服务函数",
+        "options": "A: 初始化环境\nB: 验证时间戳有效性\nC: 获取环境信息\nD: 清除环境",
+        "answer": "AD",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8051,
+            "name": "初始化环境",
+            "isAnswer": 1
+          },
+          {
+            "id": 8052,
+            "name": "验证时间戳有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 8053,
+            "name": "获取环境信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 8054,
+            "name": "清除环境",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2349,
+        "mark": "Q02349",
+        "name": "GM/T 0033《时间戳接口规范》中，关于时间戳请求消息描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "extension为扩展域,用于给申请消息添加额外信息。对于一个扩展,无论其是否为关键扩展，只要它在请求消息中出现,且又无法被TSA识别,则TSA应该不生成时间截且返回一个失败消息(unacceptedExtension)。certReq域用于请求TSA公钥证书",
+        "options": "A: nonce域是一个随机数\nB: 扩展域extension中的非关键扩展无法识别，仍可以生成时间戳\nC: 不需要给出请求方的身份标识\nD: certReq域用于验证 TSA公钥证书",
+        "answer": "AC",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8055,
+            "name": "nonce域是一个随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 8056,
+            "name": "扩展域extension中的非关键扩展无法识别，仍可以生成时间戳",
+            "isAnswer": 0
+          },
+          {
+            "id": 8057,
+            "name": "不需要给出请求方的身份标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 8058,
+            "name": "certReq域用于验证 TSA公钥证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2350,
+        "mark": "Q02350",
+        "name": "GM/T 0033《时间戳接口规范》中，时间戳请求消息的nonce域用于在没有可靠的本地时钟的情况下检验响应消息的合法性并防止重放攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "nonce域是一个随机数,用于在没有可靠的本地时钟的情况下检验响应消息的合法性并防止重放攻击。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8059,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8060,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2351,
+        "mark": "Q02351",
+        "name": "GM/T 0033《时间戳接口规范》中，时间戳响应消息无论成功还是失败都将返回一个时间戳响应。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "7.2响应格式TSA在收到申请消息后,无论申请成功还是失败,都要给请求方返回一个响应消息。该响应消息或者是正确的时间戳,或者是包含了失败信息的时间戳。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8061,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8062,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2352,
+        "mark": "Q02352",
+        "name": "GM/T 0033《时间戳接口规范》中，时间戳请求消息应进行双向身份鉴别。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "时间戳请求消息不需要给出请求方的身份标识。如果TSA需要鉴别请求方的身份,应另外进行双句身份鉴别，双向身份鉴别的实现不在本标准中规定。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 8063,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8064,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2353,
+        "mark": "Q02353",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，初始化操作不包括（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "时间戳服务器的初始化操作主要包括系统初始配置、初始化管理员或操作员、初始密钥生成(或恢复)与安装。只有在初始化操作完成之后才能提供密码服务。经过初始化配置的时间截服务器,可自动进入就绪状态之后，提供密码服务。",
+        "options": "A: 系统配置\nB: 初始化管理员或操作员\nC: 初始密钥恢复\nD: 提供密码服务",
+        "answer": "D",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8065,
+            "name": "系统配置",
+            "isAnswer": 0
+          },
+          {
+            "id": 8066,
+            "name": "初始化管理员或操作员",
+            "isAnswer": 0
+          },
+          {
+            "id": 8067,
+            "name": "初始密钥恢复",
+            "isAnswer": 0
+          },
+          {
+            "id": 8068,
+            "name": "提供密码服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2354,
+        "mark": "Q02354",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，SM2签名算法使用的对象标识符为（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在25018-2018里面找到最接近的1.2.156,10197.1.301，SM2圆曲线公钥密码算法。",
+        "options": "A: SM2-1数字签名算法 1.2.156.10197.1.301.1\nB: 公钥密码算法1.2.156.10197.1.300\nC: 基于SM2算法和SM3算法的签名 1.2.156.10197.1.501\nD: 《SM2椭圆曲线公钥密码算法》 1.2.156.10197.6.1.1.3",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8069,
+            "name": "SM2-1数字签名算法 1.2.156.10197.1.301.1",
+            "isAnswer": 1
+          },
+          {
+            "id": 8070,
+            "name": "公钥密码算法1.2.156.10197.1.300",
+            "isAnswer": 0
+          },
+          {
+            "id": 8071,
+            "name": "基于SM2算法和SM3算法的签名 1.2.156.10197.1.501",
+            "isAnswer": 0
+          },
+          {
+            "id": 8072,
+            "name": "《SM2椭圆曲线公钥密码算法》 1.2.156.10197.6.1.1.3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2355,
+        "mark": "Q02355",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，SM3杂凑算法使用的对象标识符为",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在25018-2018里面，1.2.156.10197.1.501，SM3WithSM2Encryption",
+        "options": "A: SM3密码杂凑算法，无密钥使用 1.2.156.10197.1.401.1\nB: SM3密码杂凑算法 1.2.156.10197.1.401\nC: 基于SM2算法和SM3算法的签名 1.2.156.10197.1.501\nD: 《SM3密码杂凑算法》1.2.156.10197.6.1.1.4",
+        "answer": "C",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8073,
+            "name": "SM3密码杂凑算法，无密钥使用 1.2.156.10197.1.401.1",
+            "isAnswer": 0
+          },
+          {
+            "id": 8074,
+            "name": "SM3密码杂凑算法 1.2.156.10197.1.401",
+            "isAnswer": 0
+          },
+          {
+            "id": 8075,
+            "name": "基于SM2算法和SM3算法的签名 1.2.156.10197.1.501",
+            "isAnswer": 1
+          },
+          {
+            "id": 8076,
+            "name": "《SM3密码杂凑算法》1.2.156.10197.6.1.1.4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2356,
+        "mark": "Q02356",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器应具备（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "6.3.2管理员管理检测时间截服务器应能够设置管理员和审计员,管理员和审计员应采用智能密码钥匙、智能IC卡等硬件装置与登录口令相结合的方式登录系统，并使用证书进行身份验证",
+        "options": "A: 不少于管理员、审计员、维护员三类角色管理\nB: 不少于管理员、审计员两类角色管理\nC: 管理员负责设备的日志管理操作\nD: 维护员负责设备的维护",
+        "answer": "B",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8077,
+            "name": "不少于管理员、审计员、维护员三类角色管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 8078,
+            "name": "不少于管理员、审计员两类角色管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 8079,
+            "name": "管理员负责设备的日志管理操作",
+            "isAnswer": 0
+          },
+          {
+            "id": 8080,
+            "name": "维护员负责设备的维护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2357,
+        "mark": "Q02357",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，应采用（）的方式登录系统",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "管理员和审计员应采用智能密码钥匙、智能IC卡等硬件装置与登录口令相结合的方式登录系统，并使用证书进行身份验证",
+        "options": "A: 用户名与登录口令、生物特征相结合\nB: 用户名与登录口令、生物特征、智能密码钥匙相结合\nC: 智能密码钥匙、智能IC卡等硬件装置与登录口令相结合\nD: 智能密码钥匙、智能IC卡等硬件装置与用户名、登录口令相结合",
+        "answer": "C",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8081,
+            "name": "用户名与登录口令、生物特征相结合",
+            "isAnswer": 0
+          },
+          {
+            "id": 8082,
+            "name": "用户名与登录口令、生物特征、智能密码钥匙相结合",
+            "isAnswer": 0
+          },
+          {
+            "id": 8083,
+            "name": "智能密码钥匙、智能IC卡等硬件装置与登录口令相结合",
+            "isAnswer": 1
+          },
+          {
+            "id": 8084,
+            "name": "智能密码钥匙、智能IC卡等硬件装置与用户名、登录口令相结合",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2358,
+        "mark": "Q02358",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器（）检测不合格，判定产品不合格",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "除了ABC之外的检测任意一项不合格，则产品不合格",
+        "options": "A: 性能检测\nB: 设备可靠性检测\nC: 设备环境适应性检测\nD: 设备安全性检测",
+        "answer": "D",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8085,
+            "name": "性能检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 8086,
+            "name": "设备可靠性检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 8087,
+            "name": "设备环境适应性检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 8088,
+            "name": "设备安全性检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2359,
+        "mark": "Q02359",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，可信时间的源头应来源于（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "可信时间的源头应来源于国家权威时间部门(如国家授时中心),或者使用国家权威时间部门认可的硬件和方法获取的时间",
+        "options": "A: 国家权威时间部门（如国家授时中心）\nB: 使用国家权威时间部门认可的硬件和方法获取的时间\nC: 硬件系统时间\nD: CDMA",
+        "answer": "AB",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8089,
+            "name": "国家权威时间部门（如国家授时中心）",
+            "isAnswer": 1
+          },
+          {
+            "id": 8090,
+            "name": "使用国家权威时间部门认可的硬件和方法获取的时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 8091,
+            "name": "硬件系统时间",
+            "isAnswer": 0
+          },
+          {
+            "id": 8092,
+            "name": "CDMA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2360,
+        "mark": "Q02360",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器应使用（）进行管理员身份验证",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "管理员和审计员应采用智能密码钥匙、智能IC卡等硬件装置与登录口令相结合的方式登录系统，并使用证书进行身份验证",
+        "options": "A: 生物特征识别\nB: 登录口令\nC: 基于数字证书的数字签名\nD: 验证码",
+        "answer": "C",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8093,
+            "name": "生物特征识别",
+            "isAnswer": 0
+          },
+          {
+            "id": 8094,
+            "name": "登录口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 8095,
+            "name": "基于数字证书的数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 8096,
+            "name": "验证码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2361,
+        "mark": "Q02361",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，以下为密码运算检测项目的是（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "标准中密码运算检测项目包括：非对称算法检测、杂凑算法检测",
+        "options": "A: 非对称算法检测\nB: 对称算法检测\nC: 杂凑算法检测\nD: 序列算法检测",
+        "answer": "AC",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8097,
+            "name": "非对称算法检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 8098,
+            "name": "对称算法检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 8099,
+            "name": "杂凑算法检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 8100,
+            "name": "序列算法检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2362,
+        "mark": "Q02362",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，要求时间戳服务器至少支持的算法有（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "至少应该支持SM2、SM3",
+        "options": "A: SM4算法\nB: SM2密码算法\nC: SM3密码算法\nD: SM9密码算法",
+        "answer": "BC",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8101,
+            "name": "SM4算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 8102,
+            "name": "SM2密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 8103,
+            "name": "SM3密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 8104,
+            "name": "SM9密码算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2363,
+        "mark": "Q02363",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，要求时间戳服务器应具有的主要部件或接口有（）",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "时间戳服务器应具备以下主要部件或接口:电源指示灯;状态指示灯,用于指示初始状态、就绪状态、错误状态等;故障指示灯或其他故障指示方式;至少2个网终接口(RJ45或光口):经商用密码检测认证的密码部件或模块，如加密卡、安全芯片等",
+        "options": "A: 电源指示灯\nB: 仅1个网络接口\nC: TCM可信计算模块\nD: 签名验签服务器",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8105,
+            "name": "电源指示灯",
+            "isAnswer": 1
+          },
+          {
+            "id": 8106,
+            "name": "仅1个网络接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 8107,
+            "name": "TCM可信计算模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 8108,
+            "name": "签名验签服务器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2364,
+        "mark": "Q02364",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器宜支持的主要部件或接口有（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "时间戳服务器宜支持以下主要部件或接口:人机交互部件；冗余电源;手动密钥销毁开关;串口;授时天线。",
+        "options": "A: 授时天线\nB: 串口\nC: 冗余电源\nD: 手动密钥销毁开关",
+        "answer": "ABCD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8109,
+            "name": "授时天线",
+            "isAnswer": 1
+          },
+          {
+            "id": 8110,
+            "name": "串口",
+            "isAnswer": 1
+          },
+          {
+            "id": 8111,
+            "name": "冗余电源",
+            "isAnswer": 1
+          },
+          {
+            "id": 8112,
+            "name": "手动密钥销毁开关",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2365,
+        "mark": "Q02365",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，设备自检包括（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "自检应包括上电/复位自检、周期自检和接收指令后的自检",
+        "options": "A: 上电自检\nB: 周期自检\nC: 复位自检\nD: 接收指令后自检",
+        "answer": "ABCD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8113,
+            "name": "上电自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 8114,
+            "name": "周期自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 8115,
+            "name": "复位自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 8116,
+            "name": "接收指令后自检",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2366,
+        "mark": "Q02366",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器的证书管理和验证功能检测范围包括对应用实体证书、根证书或证书链的（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "时间戳服务器的证书管理和验证功能检测范围包括对应用实体证书、根证书或证书链的导入、存储、验证、使用、删除以及备份和恢复等操作,通过使用管理工具进行测试。",
+        "options": "A: 导入\nB: 使用\nC: 备份\nD: 验证",
+        "answer": "ABCD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8117,
+            "name": "导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 8118,
+            "name": "使用",
+            "isAnswer": 1
+          },
+          {
+            "id": 8119,
+            "name": "备份",
+            "isAnswer": 1
+          },
+          {
+            "id": 8120,
+            "name": "验证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2367,
+        "mark": "Q02367",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，应至少支持用户通过的通信方式包括（）发送时间戳申请",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "时间戳服务器应至少支持用户通过电子邮件、文件、Socket,HTTP、SOAP中一种通信方式发送时间戳申请,并且通过相同方式向用户返回时间戳响应,应符合GM/T0033一2014中第8章的要求。",
+        "options": "A: 电子邮件\nB: 文件\nC: HTTP\nD: SOAP",
+        "answer": "ABCD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8121,
+            "name": "电子邮件",
+            "isAnswer": 1
+          },
+          {
+            "id": 8122,
+            "name": "文件",
+            "isAnswer": 1
+          },
+          {
+            "id": 8123,
+            "name": "HTTP",
+            "isAnswer": 1
+          },
+          {
+            "id": 8124,
+            "name": "SOAP",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2368,
+        "mark": "Q02368",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，可信时间的源头可以来源于（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "可以使用以下的一种或多种方法获得时间。A)使用某种无线接收装置,通过无线手段获得国家权威时间部门的时间发布,如长波信号、卫星a信号等。B)使用某种时间同步协议从一个指定网络地址获得时间。该网络地址发布的时间和使用的时间司步协议都应是可信的，且通过了国家权威时间部门认可。C)使用某种通过国家权威时间部门认证的硬件获取时间,如使用原子钟等。",
+        "options": "A: 通过无线手段获得国家权威时间部门的时间发布\nB: 通过长波信号获得国家权威时间部门的时间发布\nC: 通过国家权威时间部门认证的原子钟\nD: 通过了国家权威时间部门认可的NTP时间源网络地址获得",
+        "answer": "ABCD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8125,
+            "name": "通过无线手段获得国家权威时间部门的时间发布",
+            "isAnswer": 1
+          },
+          {
+            "id": 8126,
+            "name": "通过长波信号获得国家权威时间部门的时间发布",
+            "isAnswer": 1
+          },
+          {
+            "id": 8127,
+            "name": "通过国家权威时间部门认证的原子钟",
+            "isAnswer": 1
+          },
+          {
+            "id": 8128,
+            "name": "通过了国家权威时间部门认可的NTP时间源网络地址获得",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2369,
+        "mark": "Q02369",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器应提供日志（）功能",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "时间戳服务器应提供日志记录、查看和导出功能,应对日志信息进行审计,防止日志内容被非法修改",
+        "options": "A: 记录\nB: 查看\nC: 导出\nD: 导入",
+        "answer": "ABC",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8129,
+            "name": "记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 8130,
+            "name": "查看",
+            "isAnswer": 1
+          },
+          {
+            "id": 8131,
+            "name": "导出",
+            "isAnswer": 1
+          },
+          {
+            "id": 8132,
+            "name": "导入",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2370,
+        "mark": "Q02370",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器的日志内容应包括（）",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "时间截服务器的日志内容应包括:A)管理员操作行为，包括登录认证、系统配置、密钥管理等操作;B)异常事件，包括认证失败、非法访问等异常事件的记录;C)对应用接口的调用进行日志记录",
+        "options": "A: 管理员操作行为\nB: 异常事件\nC: 敏感参数\nD: 对应用接口的调用进行日志记录",
+        "answer": "ABD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8133,
+            "name": "管理员操作行为",
+            "isAnswer": 1
+          },
+          {
+            "id": 8134,
+            "name": "异常事件",
+            "isAnswer": 1
+          },
+          {
+            "id": 8135,
+            "name": "敏感参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 8136,
+            "name": "对应用接口的调用进行日志记录",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2371,
+        "mark": "Q02371",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务检测包括（）项目",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "包括通信方式、请求和响应格式检测、时间戳接口、可信时间源",
+        "options": "A: 通信方式\nB: 请求和响应格式检测\nC: 时间戳接口\nD: 可信时间源",
+        "answer": "ABCD",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8137,
+            "name": "通信方式",
+            "isAnswer": 1
+          },
+          {
+            "id": 8138,
+            "name": "请求和响应格式检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 8139,
+            "name": "时间戳接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 8140,
+            "name": "可信时间源",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2372,
+        "mark": "Q02372",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，初始化功能实现设备的初始状态到就绪状态的转换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准原文：时间戳服务器应具备初始化功能,实现设备的初始状态到就绪状态的转换",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8141,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8142,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2373,
+        "mark": "Q02373",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，应采用经检测认证的具有物理噪声源功能的 1个独立芯片，用于实现随机数生成功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "6.2.5随机数检测时间戳服务器应具备随机数生成功能。应采用经检测认证的具有物理噪声源功能的两个及以上独立芯片,用于实现随机数生成功能。采集1000个128KB大小的随机数文件,对所采集的随机数文件进行检测,检测结果应符合GM/T0005的要求。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8143,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8144,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2374,
+        "mark": "Q02374",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳签名私钥应在设备外部安全存储。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "时间截签名密钥对的生成应采用经商用密码检测认证的密码部件或模块。时间截签名私钥应安全存储在密码部件或模块内。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8145,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8146,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2375,
+        "mark": "Q02375",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳签名密钥对的生成应采用经检测认证的2路独立噪声源或密码模块产生",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准里面提到的是“随机数”，并没有说签名密钥对的事情。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8147,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8148,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2376,
+        "mark": "Q02376",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，随机数自检应符合GM/T 0062中的E类产品的上电检测和使用检测要求",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "随机数自检应符合GM/T0062中的E类产品的上电检测和使用检测要求;自检失败,应停止提供密码服务，进入错误状态,输出错误指示",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8149,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8150,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2377,
+        "mark": "Q02377",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器的证书管理和验证功能检测时，SM2证书格式应符合GB/T 20518的要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准6.2.6：时间戳服务器的证书管理和验证功能检测时,SM2证书应符合GB/T20518的要求。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8151,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8152,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2378,
+        "mark": "Q02378",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器响应的时间格式应是UTC格式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准6.2.7.2节：时间戳服务器反馈的时间格式应是UTC格式",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8153,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8154,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2379,
+        "mark": "Q02379",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器使用的签名算法标识应符合GB/T 33560",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准6.2.7.3节：时间戳服务器使用的签名算法标识应符合GB/T33560,SM2签名算法数据的构应符合GB/T35275",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8155,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8156,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2380,
+        "mark": "Q02380",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，可信时间的源头可以来源于国家权威时间部门认可的硬件和方法获取的时间",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "6.2.8可信时间源可信时间的源头应来源于国家权威时间部门(如国家授时中心),或者使用国家权威时间部门认可的硬件和方法获取的时间",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8157,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8158,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2381,
+        "mark": "Q02381",
+        "name": "在GM/T 0123 《时间戳服务器密码检测规范》中，时间戳服务器安全性检测应符合GM/T 0039《密码模块安全检测要求》的规定。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "6.5设备安全性检测时间戳服务器安全性检测应符合GM/T0039的规定",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 66,
+        "category": "GM-T 0123 《时间戳服务器密码检测规范》",
+        "optionsList": [
+          {
+            "id": 8159,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8160,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2382,
+        "mark": "Q02382",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，非接触门禁卡一般包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "标准中《门禁系统中密码应用结构图》，门禁卡包括射频接口、数字与存储电路、密码模块",
+        "options": "A: 射频接口\nB: 数字与存储电路\nC: 密码模块\nD: 以上都有",
+        "answer": "D",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8161,
+            "name": "射频接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 8162,
+            "name": "数字与存储电路",
+            "isAnswer": 0
+          },
+          {
+            "id": 8163,
+            "name": "密码模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 8164,
+            "name": "以上都有",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2383,
+        "mark": "Q02383",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，非接触卡门禁系统中使用的 SM4算法是一种（）算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "2规范性引用文件GM/T0002-2012SM4分组密码算法",
+        "options": "A: 分组密码\nB: 非对称密码\nC: 密码杂凑\nD: 流加密",
+        "answer": "A",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8165,
+            "name": "分组密码",
+            "isAnswer": 1
+          },
+          {
+            "id": 8166,
+            "name": "非对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 8167,
+            "name": "密码杂凑",
+            "isAnswer": 0
+          },
+          {
+            "id": 8168,
+            "name": "流加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2384,
+        "mark": "Q02384",
+        "name": "GM/T 0036《采用非接触卡的门禁系统密码应用技术指南》中的应用系统，一般通过各设备内的（）对系统提供密码安全保护。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "5.2应用系统在应用系统中，一般由门禁卡、门禁读卡器和后台管理系统构成,通过各设备内的密码模块对系统提供密码安全保护",
+        "options": "A: 存储模块\nB: 密码模块\nC: 通信模块\nD: 计算模块",
+        "answer": "B",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8169,
+            "name": "存储模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 8170,
+            "name": "密码模块",
+            "isAnswer": 1
+          },
+          {
+            "id": 8171,
+            "name": "通信模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 8172,
+            "name": "计算模块",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2385,
+        "mark": "Q02385",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，在非接卡门禁系统中下列组件包含密码模块的有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "标准中《门禁系统中密码应用结构图》",
+        "options": "A: 门禁卡\nB: 后台管理系统\nC: 门禁读卡器\nD: 以上都有",
+        "answer": "D",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8173,
+            "name": "门禁卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 8174,
+            "name": "后台管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 8175,
+            "name": "门禁读卡器",
+            "isAnswer": 0
+          },
+          {
+            "id": 8176,
+            "name": "以上都有",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2386,
+        "mark": "Q02386",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，关于非接触门禁卡的唯一标识符，下列选项中正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "3.23唯一标识符uniqueidentifier由电子标签芯片制造商固化在电子标签芯片内的唯一标识符,包含芯片生产序列号、经注册的厂商代码等唯一性信息",
+        "options": "A: 唯一性标识符是由用户写入电子标签芯片的\nB: 唯一性标识符是由电子标签芯片制造商固化在电子标签芯片内的。\nC: 唯一性标识符就是经注册的厂商代码。\nD: 以上都对",
+        "answer": "B",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8177,
+            "name": "唯一性标识符是由用户写入电子标签芯片的",
+            "isAnswer": 0
+          },
+          {
+            "id": 8178,
+            "name": "唯一性标识符是由电子标签芯片制造商固化在电子标签芯片内的。",
+            "isAnswer": 1
+          },
+          {
+            "id": 8179,
+            "name": "唯一性标识符就是经注册的厂商代码。",
+            "isAnswer": 0
+          },
+          {
+            "id": 8180,
+            "name": "以上都对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2387,
+        "mark": "Q02387",
+        "name": "关于GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》附录A中，在进行安全模块发行时，后台管理系统使用（）中的密码设备生成门禁系统根密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "A.3.1后台管理系统使用密钥管理子系统密码设备生成门禁系统根密钥。",
+        "options": "A: 密钥管理子系统\nB: 门禁卡\nC: 应用系统\nD: 门禁读卡器",
+        "answer": "A",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8181,
+            "name": "密钥管理子系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 8182,
+            "name": "门禁卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 8183,
+            "name": "应用系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 8184,
+            "name": "门禁读卡器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2388,
+        "mark": "Q02388",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，未使用密码技术的非接触卡主要包含的缺点有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "标准中，多处提到泄露、篡改",
+        "options": "A: 容易被复制\nB: 容易被篡改\nC: 容易泄露敏感数据\nD: 以上都有",
+        "answer": "D",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8185,
+            "name": "容易被复制",
+            "isAnswer": 0
+          },
+          {
+            "id": 8186,
+            "name": "容易被篡改",
+            "isAnswer": 0
+          },
+          {
+            "id": 8187,
+            "name": "容易泄露敏感数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 8188,
+            "name": "以上都有",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2389,
+        "mark": "Q02389",
+        "name": "GM/T 0036《采用非接触卡的门禁系统密码应用技术指南》附录中，采用基于SM1/SM4算法的非接触CPU卡的方案方式与基于SM7算法的非接触式逻辑加密卡所采用的方案类似，主要不同点有（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM7方案：门禁读卡器上传门禁卡身份鉴别的结果给后台管理系统,用于控制门禁功能的执行SM1/SM4方案：读卡器不负责鉴别门禁卡的合法性,而是在获得门禁卡产生的身份鉴别信息后,将该需要鉴别的信息反馈给门禁控制后台管理系统。这个方案中又分为2种方式。方式1：与基于SM7算法的非接触式逻辑加密卡所采用的方案类似,主要不同点在于安全模块只需支持SM1/SM4算法；方式2,适用于门禁读卡器实时在线操作的情况，门禁读卡器中不需包含带有SM1/SM4算法的安全模块",
+        "options": "A: 安全模块只需支持SM1/SM4算法\nB: 门禁卡需要实现一卡一密\nC: 门禁卡与非接触读卡器间需要进行身份鉴别\nD: 门禁卡与非接触读卡器间需要进行数据加密通讯",
+        "answer": "A",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8189,
+            "name": "安全模块只需支持SM1/SM4算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 8190,
+            "name": "门禁卡需要实现一卡一密",
+            "isAnswer": 0
+          },
+          {
+            "id": 8191,
+            "name": "门禁卡与非接触读卡器间需要进行身份鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 8192,
+            "name": "门禁卡与非接触读卡器间需要进行数据加密通讯",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2390,
+        "mark": "Q02390",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，RFID的中文是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "无线射频识别（radiofrequencyidentificationdevices）",
+        "options": "A: 射频识别\nB: 射频身份\nC: 射频号\nD: 射频电路",
+        "answer": "A",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8193,
+            "name": "射频识别",
+            "isAnswer": 1
+          },
+          {
+            "id": 8194,
+            "name": "射频身份",
+            "isAnswer": 0
+          },
+          {
+            "id": 8195,
+            "name": "射频号",
+            "isAnswer": 0
+          },
+          {
+            "id": 8196,
+            "name": "射频电路",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2391,
+        "mark": "Q02391",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，基于非接触式IC卡的门禁系统的密码应用涉及（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.1系统构成包括应用系统、密钥管理及发卡系统",
+        "options": "A: 应用系统\nB: 密钥管理及发卡系统\nC: 整合系统\nD: 学习系统",
+        "answer": "AB",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8197,
+            "name": "应用系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 8198,
+            "name": "密钥管理及发卡系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 8199,
+            "name": "整合系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 8200,
+            "name": "学习系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2392,
+        "mark": "Q02392",
+        "name": "GM/T 0036《采用非接触卡的门禁系统密码应用技术指南》中的应用系统，一般由（）构成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.1系统构成图1，应用系统由后台管理系统、门禁读卡器、门禁卡构成",
+        "options": "A: 门禁卡\nB: 门禁读卡器\nC: 前台管理系统\nD: 后台管理系统",
+        "answer": "ABD",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8201,
+            "name": "门禁卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 8202,
+            "name": "门禁读卡器",
+            "isAnswer": 1
+          },
+          {
+            "id": 8203,
+            "name": "前台管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 8204,
+            "name": "后台管理系统",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2393,
+        "mark": "Q02393",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，发卡子系统的功能是通过发卡设备对门禁卡进行发卡，这些工作包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.3发卡子系统的功能是通过发卡设备对门禁卡发卡(初始化、注入密钥和写入应用信息)。",
+        "options": "A: 卡片封装\nB: 初始化\nC: 注入密钥\nD: 写入应用信息",
+        "answer": "BCD",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8205,
+            "name": "卡片封装",
+            "isAnswer": 0
+          },
+          {
+            "id": 8206,
+            "name": "初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 8207,
+            "name": "注入密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 8208,
+            "name": "写入应用信息",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2394,
+        "mark": "Q02394",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，密钥管理及发卡系统包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密钥管理及发卡系统分为密钥管理子系统和发卡子系统",
+        "options": "A: 密钥管理子系统\nB: 密钥管理母系统\nC: 发卡子系统\nD: 发卡母系统",
+        "answer": "AC",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8209,
+            "name": "密钥管理子系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 8210,
+            "name": "密钥管理母系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 8211,
+            "name": "发卡子系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 8212,
+            "name": "发卡母系统",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2395,
+        "mark": "Q02395",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，非接触卡门禁系统的要求在密钥（）等的整个使用过程中，应保证密钥不被泄漏。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "6.5.3在密钥生成、注入、更新及存储等的整个使用过程中,应保证密钥不被泄漏。",
+        "options": "A: 生成\nB: 注入\nC: 更新\nD: 存储",
+        "answer": "ABCD",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8213,
+            "name": "生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 8214,
+            "name": "注入",
+            "isAnswer": 1
+          },
+          {
+            "id": 8215,
+            "name": "更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 8216,
+            "name": "存储",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2396,
+        "mark": "Q02396",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，非接触卡门禁系统中，下列组成部分包括射频接口的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.1图1，门禁读卡器、门禁卡中包含射频接口",
+        "options": "A: 门禁卡\nB: 后台管理系统\nC: 门禁读卡器\nD: 数据库",
+        "answer": "AC",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8217,
+            "name": "门禁卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 8218,
+            "name": "后台管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 8219,
+            "name": "门禁读卡器",
+            "isAnswer": 1
+          },
+          {
+            "id": 8220,
+            "name": "数据库",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2397,
+        "mark": "Q02397",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，非接触卡门禁系统的密钥管理及发卡系统中的密码设备提供（）等密码服务。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.3密钥管理及发卡系统中的密码设备提供密钥生成、密钥分散以及对门禁卡发卡时的身份鉴别等密码服务",
+        "options": "A: 密钥生成\nB: 密钥分散\nC: 对门禁卡发卡时的身份鉴别\nD: 初始化",
+        "answer": "ABC",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8221,
+            "name": "密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 8222,
+            "name": "密钥分散",
+            "isAnswer": 1
+          },
+          {
+            "id": 8223,
+            "name": "对门禁卡发卡时的身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 8224,
+            "name": "初始化",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2398,
+        "mark": "Q02398",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，非接触卡门禁系统中应用系统的后台管理系统包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.1图1，后台管理系统包括后台管理数据库、密码模块",
+        "options": "A: 后台管理数据库\nB: 密码模块\nC: 前台管理数据库\nD: 射频接口",
+        "answer": "AB",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8225,
+            "name": "后台管理数据库",
+            "isAnswer": 1
+          },
+          {
+            "id": 8226,
+            "name": "密码模块",
+            "isAnswer": 1
+          },
+          {
+            "id": 8227,
+            "name": "前台管理数据库",
+            "isAnswer": 0
+          },
+          {
+            "id": 8228,
+            "name": "射频接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2399,
+        "mark": "Q02399",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，门禁卡内的密码模块主要用于门禁读卡器或后台管理系统对门禁卡进行身份鉴别时提供密码服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8229,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8230,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2400,
+        "mark": "Q02400",
+        "name": "根据GM/T 0036 《采用非接触卡的门禁系统密码应用技术指南》，在门禁系统的具体方案设计时，必须在门禁读卡器和后台管理系统内都配用密码模块。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "门禁读卡器/后台管理系统内的密码模块：在门禁系统的具体方案涉及时，可选择在门禁读卡器或后台管理系统内分配密码模块",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 67,
+        "category": "GM-T 0036-2014 采用非接触卡的门禁系统密码应用技术指南",
+        "optionsList": [
+          {
+            "id": 8231,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8232,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

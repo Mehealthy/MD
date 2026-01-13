@@ -1,0 +1,6379 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 3001,
+        "mark": "Q03001",
+        "name": "在GM/T 0082 《可信密码模块保护轮廓》中， ACM_SCP.1（TOE CM范围）要求中，下列不属于CM文档应说明的CM系统应能跟踪的内容是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: TOE实现表示\nB: 设计文档\nC: 维护记录文档\nD: 管理员文档",
+        "answer": "C",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10277,
+            "name": "TOE实现表示",
+            "isAnswer": 0
+          },
+          {
+            "id": 10278,
+            "name": "设计文档",
+            "isAnswer": 0
+          },
+          {
+            "id": 10279,
+            "name": "维护记录文档",
+            "isAnswer": 1
+          },
+          {
+            "id": 10280,
+            "name": "管理员文档",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3002,
+        "mark": "Q03002",
+        "name": "在GM/T 0082 《可信密码模块保护轮廓》中，ADV_FSP.1（非形式化功能规范）中不包含（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 验证者行为元素\nB: 开发者行为元素\nC: 评估者行为元素\nD: 证据的内容和形式元素",
+        "answer": "A",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10281,
+            "name": "验证者行为元素",
+            "isAnswer": 1
+          },
+          {
+            "id": 10282,
+            "name": "开发者行为元素",
+            "isAnswer": 0
+          },
+          {
+            "id": 10283,
+            "name": "评估者行为元素",
+            "isAnswer": 0
+          },
+          {
+            "id": 10284,
+            "name": "证据的内容和形式元素",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3003,
+        "mark": "Q03003",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，评估对象TOE面临的威胁包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 攻击\nB: 旁路\nC: 冒名\nD: 无安全属性",
+        "answer": "ABCD",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10285,
+            "name": "攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10286,
+            "name": "旁路",
+            "isAnswer": 1
+          },
+          {
+            "id": 10287,
+            "name": "冒名",
+            "isAnswer": 1
+          },
+          {
+            "id": 10288,
+            "name": "无安全属性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3004,
+        "mark": "Q03004",
+        "name": "在GM/T 0082 《可信密码模块保护轮廓》中，FCS类包含的安全要求有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥产生\nB: 密钥销毁\nC: 密码运算\nD: 密钥运算",
+        "answer": "ABC",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10289,
+            "name": "密钥产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 10290,
+            "name": "密钥销毁",
+            "isAnswer": 1
+          },
+          {
+            "id": 10291,
+            "name": "密码运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 10292,
+            "name": "密钥运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3005,
+        "mark": "Q03005",
+        "name": "在GM/T 0082 《可信密码模块保护轮廓》中， FPT_FLS.1（带保存安全状态的失败）要求TOE安全功能TSF在（）的情况下应保存一个安全状态",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 任何密码运算的失败\nB: 任何命令或内部操作的失败\nC: 密钥泄露\nD: TCM被物理破坏",
+        "answer": "AB",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10293,
+            "name": "任何密码运算的失败",
+            "isAnswer": 1
+          },
+          {
+            "id": 10294,
+            "name": "任何命令或内部操作的失败",
+            "isAnswer": 1
+          },
+          {
+            "id": 10295,
+            "name": "密钥泄露",
+            "isAnswer": 0
+          },
+          {
+            "id": 10296,
+            "name": "TCM被物理破坏",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3006,
+        "mark": "Q03006",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，安全威胁冒名的目的包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 身份标识\nB: 安全角色\nC: 受保护的功能\nD: 安全导入",
+        "answer": "ABD",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10297,
+            "name": "身份标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 10298,
+            "name": "安全角色",
+            "isAnswer": 1
+          },
+          {
+            "id": 10299,
+            "name": "受保护的功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 10300,
+            "name": "安全导入",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3007,
+        "mark": "Q03007",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，评估对象TOE面临的导出威胁是指一个用户或攻击者可能会将数据导出而不附带安全属性或附带的安全属性不够安全，导致导出的数据是错误的并且无效。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10301,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10302,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3008,
+        "mark": "Q03008",
+        "name": "在GM/T 0082《可信密码模块保护轮廓》中，安全目的的基本原理是通过安全目的与威胁之间的关系证明安全目标的合理性和完整性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 90,
+        "category": "GM-T 0082《可信密码模块保护轮廓》",
+        "optionsList": [
+          {
+            "id": 10303,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10304,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3009,
+        "mark": "Q03009",
+        "name": "GM/T 0111 《区块链密码应用技术要求》重点对（）类型链的密码安全要素做出规定。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 公有链\nB: 联盟链\nC: 私有链\nD: 行业链",
+        "answer": "B",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10305,
+            "name": "公有链",
+            "isAnswer": 0
+          },
+          {
+            "id": 10306,
+            "name": "联盟链",
+            "isAnswer": 1
+          },
+          {
+            "id": 10307,
+            "name": "私有链",
+            "isAnswer": 0
+          },
+          {
+            "id": 10308,
+            "name": "行业链",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3010,
+        "mark": "Q03010",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中规定，在调用智能合约之前，应首先通过密码算法检查链上代码的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 真实性\nB: 机密性\nC: 完整性\nD: 抗抵赖性",
+        "answer": "C",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10309,
+            "name": "真实性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10310,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10311,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10312,
+            "name": "抗抵赖性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3011,
+        "mark": "Q03011",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中介绍的区块链的技术架构不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数据层\nB: 链路层\nC: 网络层\nD: 应用层",
+        "answer": "B",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10313,
+            "name": "数据层",
+            "isAnswer": 0
+          },
+          {
+            "id": 10314,
+            "name": "链路层",
+            "isAnswer": 1
+          },
+          {
+            "id": 10315,
+            "name": "网络层",
+            "isAnswer": 0
+          },
+          {
+            "id": 10316,
+            "name": "应用层",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3012,
+        "mark": "Q03012",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，在区块链账本中，通常通过区块头的（）识别区块，用于链接相邻区块。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 签名值\nB: 权限值\nC: 杂凑值\nD: 时间戳",
+        "answer": "C",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10317,
+            "name": "签名值",
+            "isAnswer": 0
+          },
+          {
+            "id": 10318,
+            "name": "权限值",
+            "isAnswer": 0
+          },
+          {
+            "id": 10319,
+            "name": "杂凑值",
+            "isAnswer": 1
+          },
+          {
+            "id": 10320,
+            "name": "时间戳",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3013,
+        "mark": "Q03013",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中规定账本存储安全管理满足的要求不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 区块体不需要进行签名\nB: 通过区块头的杂凑值标识区块\nC: 采用加密措施保证帐本重要内容机密性\nD: 采用身份鉴别和访问控制措施保证账本数据的授权访问",
+        "answer": "A",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10321,
+            "name": "区块体不需要进行签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 10322,
+            "name": "通过区块头的杂凑值标识区块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10323,
+            "name": "采用加密措施保证帐本重要内容机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10324,
+            "name": "采用身份鉴别和访问控制措施保证账本数据的授权访问",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3014,
+        "mark": "Q03014",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，区块链是一种物联网、供应链管理、数字资产交易领域的创新应用模式，主要用到了以下选项中的（）技术。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 点对点传输\nB: 分布式数据存储\nC: 密码算法\nD: 共识机制",
+        "answer": "ABCD",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10325,
+            "name": "点对点传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 10326,
+            "name": "分布式数据存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 10327,
+            "name": "密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10328,
+            "name": "共识机制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3015,
+        "mark": "Q03015",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，在区块链共识层中常见的共识协议包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: PoW\nB: PoS\nC: DPoS\nD: P2P",
+        "answer": "ABC",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10329,
+            "name": "PoW",
+            "isAnswer": 1
+          },
+          {
+            "id": 10330,
+            "name": "PoS",
+            "isAnswer": 1
+          },
+          {
+            "id": 10331,
+            "name": "DPoS",
+            "isAnswer": 1
+          },
+          {
+            "id": 10332,
+            "name": "P2P",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3016,
+        "mark": "Q03016",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中规定区块链中的数字证书包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码设备证书\nB: 最终用户数字证书\nC: 区块链节点数字证书\nD: OV证书",
+        "answer": "BC",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10333,
+            "name": "密码设备证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 10334,
+            "name": "最终用户数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10335,
+            "name": "区块链节点数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10336,
+            "name": "OV证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3017,
+        "mark": "Q03017",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中规定为了满足交易监管要求，通常需要做到（）环节。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户匿名身份与实体身份的映射关系授权可查看\nB: 交易金额或交易信息授权可解密\nC: 交易金额授权可修改\nD: 交易授权可撤销",
+        "answer": "ABD",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10337,
+            "name": "用户匿名身份与实体身份的映射关系授权可查看",
+            "isAnswer": 1
+          },
+          {
+            "id": 10338,
+            "name": "交易金额或交易信息授权可解密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10339,
+            "name": "交易金额授权可修改",
+            "isAnswer": 0
+          },
+          {
+            "id": 10340,
+            "name": "交易授权可撤销",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3018,
+        "mark": "Q03018",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中规定区块链的用户注册业务阶段， 应生成SM2公私钥，并生成可标识用户的交易地址。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10341,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10342,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3019,
+        "mark": "Q03019",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，区块链中用户之间的交易数据，通常以集中账本的形式存储在节点中。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10343,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10344,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3020,
+        "mark": "Q03020",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，为提升区块链的时效性，联盟链中支持链外交易模式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10345,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10346,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3021,
+        "mark": "Q03021",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，联盟链中，节点的准入或退出宜采用数字证书技术验证节点身份，并生成审计日志。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10347,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10348,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3022,
+        "mark": "Q03022",
+        "name": "GM/T 0111 《区块链密码应用技术要求》中规定区块链的技术架构从上到下分为应用层、智能合约层、激励层、共识层、网络层和数据层。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10349,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10350,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3023,
+        "mark": "Q03023",
+        "name": "根据GM/T 0111 《区块链密码应用技术要求》，区块链交易中实体鉴别是用户、设备或系统等在区块链网络中交易时，确认实体的身份是否真实。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 91,
+        "category": "GM-T 0111 《区块链密码应用技术要求》",
+        "optionsList": [
+          {
+            "id": 10351,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10352,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3024,
+        "mark": "Q03024",
+        "name": "GM/T 0122《区块链密码检测规范》中，区块链在账户创建阶段，应生成可以标识用户的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 注册地址\nB: 交易地址\nC: 身份密码\nD: 账本密码",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10353,
+            "name": "注册地址",
+            "isAnswer": 0
+          },
+          {
+            "id": 10354,
+            "name": "交易地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 10355,
+            "name": "身份密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 10356,
+            "name": "账本密码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3025,
+        "mark": "Q03025",
+        "name": "GM/T 0122《区块链密码检测规范》中，区块链交易创建时若在区块中包含第三方（），则应符合GM/T 0033《时间戳接口规范》",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 可信VPN\nB: 可信时间戳\nC: 可信密码机\nD: 可信节点",
+        "answer": "B",
+        "categoryId": 65,
+        "category": "GM-T 0033《时间戳接口规范》",
+        "optionsList": [
+          {
+            "id": 10357,
+            "name": "可信VPN",
+            "isAnswer": 0
+          },
+          {
+            "id": 10358,
+            "name": "可信时间戳",
+            "isAnswer": 1
+          },
+          {
+            "id": 10359,
+            "name": "可信密码机",
+            "isAnswer": 0
+          },
+          {
+            "id": 10360,
+            "name": "可信节点",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3026,
+        "mark": "Q03026",
+        "name": "GM/T 0122《区块链密码检测规范》中，区块链交易创建后需要（）给区块链网络中的节点，然后由节点对交易进行验证，并打包成区块，运行共识协议，保证网路中的节点对所有合法交易达成共识。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 广播\nB: 多播\nC: 单播\nD: 以上都是",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10361,
+            "name": "广播",
+            "isAnswer": 1
+          },
+          {
+            "id": 10362,
+            "name": "多播",
+            "isAnswer": 0
+          },
+          {
+            "id": 10363,
+            "name": "单播",
+            "isAnswer": 0
+          },
+          {
+            "id": 10364,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3027,
+        "mark": "Q03027",
+        "name": "GM/T 0122《区块链密码检测规范》中，（）是存储在分布式账本中的计算机程序，由区块链用户部署，其任何执行结果都记录在分布式账本中。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在GM/T 0122《区块链密码检测规范》中，这个计算机程序是智能合约。智能合约是一种存储在分布式账本中的计算机程序，由区块链用户部署，并且其执行结果会被记录在分布式账本中。智能合约可以自动执行编码的逻辑和规则，并且可以实现各种不同的功能，如转移数字资产、验证交易等。",
+        "options": "A: 共识机制\nB: 共识协议\nC: 智能合约\nD: 交易记录",
+        "answer": "C",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10365,
+            "name": "共识机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 10366,
+            "name": "共识协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 10367,
+            "name": "智能合约",
+            "isAnswer": 1
+          },
+          {
+            "id": 10368,
+            "name": "交易记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3028,
+        "mark": "Q03028",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链在部署智能合约时，应检查用户是否获得相应的权限，同时应采用密码技术来保证智能合约（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 防篡改\nB: 防泄漏\nC: 防窃取\nD: 防病毒",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10369,
+            "name": "防篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 10370,
+            "name": "防泄漏",
+            "isAnswer": 0
+          },
+          {
+            "id": 10371,
+            "name": "防窃取",
+            "isAnswer": 0
+          },
+          {
+            "id": 10372,
+            "name": "防病毒",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3029,
+        "mark": "Q03029",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链交易创建时应验证有效交易是否能被打包进区块中，通过（）在节点间达成共识。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 信任机制\nB: 共识机制\nC: 互信机制\nD: 识别机制",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10373,
+            "name": "信任机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 10374,
+            "name": "共识机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 10375,
+            "name": "互信机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 10376,
+            "name": "识别机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3030,
+        "mark": "Q03030",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中创建的交易应具有（），应添加nonce值计数等防重放攻击的措施。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 独特性\nB: 有效性\nC: 客观性\nD: 唯一性",
+        "answer": "D",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10377,
+            "name": "独特性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10378,
+            "name": "有效性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10379,
+            "name": "客观性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10380,
+            "name": "唯一性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3031,
+        "mark": "Q03031",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中链下交易宜采用（）来确认交易各方的真实身份，保存所有交易的审计记录，并采用密码技术保证审计记录的完整性、链外数据的完整性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对称算法\nB: 数字签名\nC: 杂凑算法\nD: 共识算法",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10381,
+            "name": "对称算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10382,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 10383,
+            "name": "杂凑算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10384,
+            "name": "共识算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3032,
+        "mark": "Q03032",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中的随机数应采用经（）的密码部件或模块生成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 商用密码认证\nB: 商用密码体系认证\nC: 商用密码服务认证\nD: 商用密码产品认证",
+        "answer": "D",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10385,
+            "name": "商用密码认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 10386,
+            "name": "商用密码体系认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 10387,
+            "name": "商用密码服务认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 10388,
+            "name": "商用密码产品认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3033,
+        "mark": "Q03033",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链账本存储时应通过（）的杂凑值标识区块，用于链接相邻区块，保障区块数据的完整性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 区块\nB: 账本\nC: 区块头\nD: 账本头",
+        "answer": "C",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10389,
+            "name": "区块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10390,
+            "name": "账本",
+            "isAnswer": 0
+          },
+          {
+            "id": 10391,
+            "name": "区块头",
+            "isAnswer": 1
+          },
+          {
+            "id": 10392,
+            "name": "账本头",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3034,
+        "mark": "Q03034",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链密码模块对交易达成共识过程中区块的有效性验证应确保区块中记录的（）杂凑值的有效性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 上一个区块\nB: 下一个区块\nC: 当前区块\nD: 以上都是",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10393,
+            "name": "上一个区块",
+            "isAnswer": 1
+          },
+          {
+            "id": 10394,
+            "name": "下一个区块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10395,
+            "name": "当前区块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10396,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3035,
+        "mark": "Q03035",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链技术架构可分为数据层、网络层、（）和应用层。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 传输层\nB: 共识层\nC: 激励层\nD: 智能合约层",
+        "answer": "BCD",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10397,
+            "name": "传输层",
+            "isAnswer": 0
+          },
+          {
+            "id": 10398,
+            "name": "共识层",
+            "isAnswer": 1
+          },
+          {
+            "id": 10399,
+            "name": "激励层",
+            "isAnswer": 1
+          },
+          {
+            "id": 10400,
+            "name": "智能合约层",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3036,
+        "mark": "Q03036",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中的交易记录包含（）等信息。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 交易发起者\nB: 交易内容\nC: 交易接收者\nD: 交易发起者的用户签名",
+        "answer": "ABCD",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10401,
+            "name": "交易发起者",
+            "isAnswer": 1
+          },
+          {
+            "id": 10402,
+            "name": "交易内容",
+            "isAnswer": 1
+          },
+          {
+            "id": 10403,
+            "name": "交易接收者",
+            "isAnswer": 1
+          },
+          {
+            "id": 10404,
+            "name": "交易发起者的用户签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3037,
+        "mark": "Q03037",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链密码模块是以区块链技术为核心，用于（）、对等网络安全、计算和存储安全、隐私保护、身份认证和管理等的软硬件密码模块。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户安全\nB: 共识安全\nC: 物理隔离\nD: 账本保护",
+        "answer": "ABD",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10405,
+            "name": "用户安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 10406,
+            "name": "共识安全",
+            "isAnswer": 1
+          },
+          {
+            "id": 10407,
+            "name": "物理隔离",
+            "isAnswer": 0
+          },
+          {
+            "id": 10408,
+            "name": "账本保护",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3038,
+        "mark": "Q03038",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链交易验证时应验证交易记录中的数字签名，确保交易发起者身份的（）和交易记录的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机密性\nB: 真实性\nC: 完整性\nD: 可用性",
+        "answer": "BC",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10409,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10410,
+            "name": "真实性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10411,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10412,
+            "name": "可用性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3039,
+        "mark": "Q03039",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链通信可在（）配置安全通道，以保证数据通信的安全。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 各个节点之间\nB: 各个区块之间\nC: 应用端与区块之间\nD: 应用端与节点之间",
+        "answer": "AD",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10413,
+            "name": "各个节点之间",
+            "isAnswer": 1
+          },
+          {
+            "id": 10414,
+            "name": "各个区块之间",
+            "isAnswer": 0
+          },
+          {
+            "id": 10415,
+            "name": "应用端与区块之间",
+            "isAnswer": 0
+          },
+          {
+            "id": 10416,
+            "name": "应用端与节点之间",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3040,
+        "mark": "Q03040",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链相关密钥应采取（）或（）等安全方式进行导入导出。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密\nB: 签名\nC: 杂凑\nD: 知识拆分",
+        "answer": "AD",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10417,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10418,
+            "name": "签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 10419,
+            "name": "杂凑",
+            "isAnswer": 0
+          },
+          {
+            "id": 10420,
+            "name": "知识拆分",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3041,
+        "mark": "Q03041",
+        "name": "根据GM/T 0122《区块链密码检测规范》，应确保（）在区块链密码模块间的可识别性与合法性。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 部分节点\nB: 所有节点\nC: 用户身份\nD: 交易信息",
+        "answer": "BC",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10421,
+            "name": "部分节点",
+            "isAnswer": 0
+          },
+          {
+            "id": 10422,
+            "name": "所有节点",
+            "isAnswer": 1
+          },
+          {
+            "id": 10423,
+            "name": "用户身份",
+            "isAnswer": 1
+          },
+          {
+            "id": 10424,
+            "name": "交易信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3042,
+        "mark": "Q03042",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中节点和用户身份的鉴别机制应符合（）中的一种要求。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: GB/T 15843.2《信息技术 安全技术 实体鉴别 第2部分：采用对称加密算法的机制》\nB: GB/T 15843.3《信息技术 安全技术 实体鉴别 第3部分：采用数字签名技术的机制》\nC: GB/T 15843.4《信息技术 安全技术 实体鉴别 第4部分: 采用密码校验函数的机制》\nD: GB/T 15843.5《信息技术 安全技术 实体鉴别 第5部分：使用零知识技术的机制》",
+        "answer": "ABCD",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10425,
+            "name": "GB/T 15843.2《信息技术 安全技术 实体鉴别 第2部分：采用对称加密算法的机制》",
+            "isAnswer": 1
+          },
+          {
+            "id": 10426,
+            "name": "GB/T 15843.3《信息技术 安全技术 实体鉴别 第3部分：采用数字签名技术的机制》",
+            "isAnswer": 1
+          },
+          {
+            "id": 10427,
+            "name": "GB/T 15843.4《信息技术 安全技术 实体鉴别 第4部分: 采用密码校验函数的机制》",
+            "isAnswer": 1
+          },
+          {
+            "id": 10428,
+            "name": "GB/T 15843.5《信息技术 安全技术 实体鉴别 第5部分：使用零知识技术的机制》",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3043,
+        "mark": "Q03043",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链若涉及到密钥分发过程，应具备身份鉴别等保证密钥真实性的安全措施。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10429,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10430,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3044,
+        "mark": "Q03044",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链相关密钥应采取加密或知识拆分等安全方式进行导入导出。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10431,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10432,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3045,
+        "mark": "Q03045",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中区块的有效性验证应确保区块中记录的下一个区块杂凑值的有效性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10433,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10434,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3046,
+        "mark": "Q03046",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链在链下交易系统执行周期性的上链操作时，区块链密码模块应检查所有已登记交易的有效性，并根据预先定义的业务规则检查交易清算的正确性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10435,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10436,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3047,
+        "mark": "Q03047",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链对节点之间的通信数据加密的密钥应有明确的更换周期。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10437,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10438,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3048,
+        "mark": "Q03048",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中在需要进行实名交易时，应使用数字签名技术鉴别用户身份的合法性及有效性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10439,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10440,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3049,
+        "mark": "Q03049",
+        "name": "根据GM/T 0122《区块链密码检测规范》，在区块链中，应确保部分节点和用户身份在区块链密码模块间的可识别性与合法性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10441,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10442,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3050,
+        "mark": "Q03050",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链中交易创建后需要广播给区块链网络中的节点，然后由节点对交易进行验证。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10443,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10444,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3051,
+        "mark": "Q03051",
+        "name": "根据GM/T 0122《区块链密码检测规范》，区块链账本存储时应通过区块头的签名值标识区块，用于链接相邻区块，保障区块数据的完整性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 92,
+        "category": "GM-T 0122《区块链密码检测规范》",
+        "optionsList": [
+          {
+            "id": 10445,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10446,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3052,
+        "mark": "Q03052",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》中的密码接口不包含（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密方法\nB: 解密方法\nC: 随机数生成方法\nD: 派生密钥方法",
+        "answer": "C",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10447,
+            "name": "加密方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10448,
+            "name": "解密方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10449,
+            "name": "随机数生成方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10450,
+            "name": "派生密钥方法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3053,
+        "mark": "Q03053",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》定义的方法不能完成浏览器中的（）密码功能",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 用户的认证\nB: 文档的签名\nC: 文档的加密\nD: 通信SSL信道的建立",
+        "answer": "C",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10451,
+            "name": "用户的认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 10452,
+            "name": "文档的签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 10453,
+            "name": "文档的加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10454,
+            "name": "通信SSL信道的建立",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3054,
+        "mark": "Q03054",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》定义了浏览器执行网页中的密码操作的（）API。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 插件\nB: 扩展\nC: JavaScript\nD: 渲染引擎",
+        "answer": "C",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10455,
+            "name": "插件",
+            "isAnswer": 0
+          },
+          {
+            "id": 10456,
+            "name": "扩展",
+            "isAnswer": 0
+          },
+          {
+            "id": 10457,
+            "name": "JavaScript",
+            "isAnswer": 1
+          },
+          {
+            "id": 10458,
+            "name": "渲染引擎",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3055,
+        "mark": "Q03055",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》中SM4算法不包括（）应用接口。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 加密\nB: 解密\nC: 签名\nD: 验签",
+        "answer": "CD",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10459,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 10460,
+            "name": "解密",
+            "isAnswer": 0
+          },
+          {
+            "id": 10461,
+            "name": "签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 10462,
+            "name": "验签",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3056,
+        "mark": "Q03056",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》SM4算法的密钥接口有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 生成密钥\nB: 导入密钥\nC: 导出密钥\nD: 派生密钥",
+        "answer": "ABC",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10463,
+            "name": "生成密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10464,
+            "name": "导入密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10465,
+            "name": "导出密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10466,
+            "name": "派生密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3057,
+        "mark": "Q03057",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》SM2签名算法的密钥接口有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 生成密钥\nB: 导入密钥\nC: 导出密钥\nD: 派生密钥",
+        "answer": "ABC",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10467,
+            "name": "生成密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10468,
+            "name": "导入密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10469,
+            "name": "导出密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10470,
+            "name": "派生密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3058,
+        "mark": "Q03058",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》定义了浏览器执行网页中的密码操作的JavaScript API，包括加密、解密、杂凑、签名、签名验证和随机数生成等操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10471,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10472,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3059,
+        "mark": "Q03059",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》中的密码接口提供了通用密码功能的接口，其中不包含使用真随机值作为种子的密码学强伪随机数生成器。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "根据GM/T 0087《浏览器密码应用接口规范》，密码接口提供了通用密码功能的接口，但是该规范并没有具体指定是否包含使用真随机值作为种子的密码学强伪随机数生成器。密码接口主要用于提供与浏览器相关的密码管理功能，如密码存储、密码生成、密码验证等。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10473,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10474,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3060,
+        "mark": "Q03060",
+        "name": "GM/T 0087《浏览器密码应用接口规范 》用于为网络应用中浏览器JavaScript脚本提供密码操作能力。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 93,
+        "category": "GM-T 0087《浏览器密码应用接口规范 》",
+        "optionsList": [
+          {
+            "id": 10475,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10476,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3061,
+        "mark": "Q03061",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定了握手协议族，不包含在握手协议族内的协议是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "握手协议族由密码规格变更协议、握手协议和报警协议三个子协议组成，用于双方协商出供记录层 使用的安全参数，进行身份验证以及向对方报告错误等。",
+        "options": "A: 密码规格变更协议\nB: 报警协议\nC: 握手协议\nD: 认证协议",
+        "answer": "D",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10477,
+            "name": "密码规格变更协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 10478,
+            "name": "报警协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 10479,
+            "name": "握手协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 10480,
+            "name": "认证协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3062,
+        "mark": "Q03062",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定了主密钥长度为（）个字节。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主密钥：客户端和服务端共享的 48个字节的密钥。",
+        "options": "A: 16\nB: 32\nC: 48\nD: 64",
+        "answer": "C",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10481,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 10482,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 10483,
+            "name": "48",
+            "isAnswer": 1
+          },
+          {
+            "id": 10484,
+            "name": "64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3063,
+        "mark": "Q03063",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定在校验算法数据处理时，计算校验码使用的算法是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "校验码的计算是在加密之前进行,运算方法如下:HMAC＿haSh(MAC＿Write＿SeCret,Seq＿num+TLsCOmPreSSed·tyPe+TLsCOmPreSSed·VerSiOn+ TLsCOmPreSSed·length+TLsCOmPreSSed·fragment)",
+        "options": "A: 非对称密码算法\nB: 分组密码算法\nC: 密码杂凑算法\nD: 序列加密算法",
+        "answer": "C",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10485,
+            "name": "非对称密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10486,
+            "name": "分组密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10487,
+            "name": "密码杂凑算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10488,
+            "name": "序列加密算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3064,
+        "mark": "Q03064",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定记录层接收从高层来的任意大小的非空连续数据，在进行压缩后的数据长度最多只能增加（）个字节。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "压缩算法将一个 TLSPlaintext结构的数据转换成一个 TLSCOmPreSSed结构的数据。压缩后的数据长度最多只能增加 1024个字节。 如果解压缩后的数据长度超过了 214个字节 ,则报 告一个 deCOmPreSSiOnfailure致命错误 。",
+        "options": "A: 512\nB: 1024\nC: 2048\nD: 4096",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10489,
+            "name": "512",
+            "isAnswer": 0
+          },
+          {
+            "id": 10490,
+            "name": "1024",
+            "isAnswer": 1
+          },
+          {
+            "id": 10491,
+            "name": "2048",
+            "isAnswer": 0
+          },
+          {
+            "id": 10492,
+            "name": "4096",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3065,
+        "mark": "Q03065",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定记录层接收从高层来的任意大小的非空连续数据，将数据分段、压缩、（）、加密，然后传输。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "记录层接收从高层来的任意大小的非空连续数据，将数据分段、压缩、计算校验码、加密，然后传输。 接收到的数据经过解密、验证、解压缩、重新封装然后传送给高层应用。",
+        "options": "A: 签名\nB: 计算校验码\nC: 验签\nD: 解密",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10493,
+            "name": "签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 10494,
+            "name": "计算校验码",
+            "isAnswer": 1
+          },
+          {
+            "id": 10495,
+            "name": "验签",
+            "isAnswer": 0
+          },
+          {
+            "id": 10496,
+            "name": "解密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3066,
+        "mark": "Q03066",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中服务端如果找不到与客户端匹配的密码套件，服务端将回应（）报警消息。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "如果能从客户端 hell0消息中找到匹配的密码套件,服务端发送这个消息作为对客户端 hell0消息 的回复。 如果找不到匹配的密码套件,服务端将回应 handShakefailure报警消息。",
+        "options": "A: serverhello error\nB: serverhello failure\nC: handshake error\nD: handshake failure",
+        "answer": "D",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10497,
+            "name": "serverhello error",
+            "isAnswer": 0
+          },
+          {
+            "id": 10498,
+            "name": "serverhello failure",
+            "isAnswer": 0
+          },
+          {
+            "id": 10499,
+            "name": "handshake error",
+            "isAnswer": 0
+          },
+          {
+            "id": 10500,
+            "name": "handshake failure",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3067,
+        "mark": "Q03067",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定Certificate Verify消息用于鉴别客户端是否为证书的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "certificateverify消息本消息为证书校验消息。                                                               该消息用于鉴别客户端是否为证书的合法持有者,只有 ClientCertifiCate消息发送时才发送此消 息 ,紧跟于客户端密钥交换消息之后。",
+        "options": "A: 颁发者\nB: 合法持有者\nC: 保管者\nD: 信任者",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10501,
+            "name": "颁发者",
+            "isAnswer": 0
+          },
+          {
+            "id": 10502,
+            "name": "合法持有者",
+            "isAnswer": 1
+          },
+          {
+            "id": 10503,
+            "name": "保管者",
+            "isAnswer": 0
+          },
+          {
+            "id": 10504,
+            "name": "信任者",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3068,
+        "mark": "Q03068",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，除非出现致命报警，（）在结束连接之前发送关闭通知消息。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "除非出现致命报警，客户端和服务端任何一方在结束连接之前都应发送关闭通知消息。",
+        "options": "A: 客户端\nB: 服务端\nC: 任何一方都不需要\nD: 客户端和服务端任何一方",
+        "answer": "D",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10505,
+            "name": "客户端",
+            "isAnswer": 0
+          },
+          {
+            "id": 10506,
+            "name": "服务端",
+            "isAnswer": 0
+          },
+          {
+            "id": 10507,
+            "name": "任何一方都不需要",
+            "isAnswer": 0
+          },
+          {
+            "id": 10508,
+            "name": "客户端和服务端任何一方",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3069,
+        "mark": "Q03069",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，TLCP协议用到的密码算法包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "TLCP是利用密码技术，为两个应用程序之间提供保密性和数据的完整性。 协议用到的密码算法 包含非对称密码算法、分组密码算法、密码杂凑算法、数据扩展函数和伪随机函数，协议用到的密钥种类 包含服务端密钥、客户端密钥、预主密钥、主密钥和工作密钥。",
+        "options": "A: 非对称密码算法\nB: 分组密码算法\nC: 数据扩展函数和伪随机函数\nD: 密码杂凑算法",
+        "answer": "ABCD",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10509,
+            "name": "非对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10510,
+            "name": "分组密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10511,
+            "name": "数据扩展函数和伪随机函数",
+            "isAnswer": 1
+          },
+          {
+            "id": 10512,
+            "name": "密码杂凑算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3070,
+        "mark": "Q03070",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，TLCP协议用到的密钥种类包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 服务端密钥\nB: 客户端密钥\nC: 预主密钥和主密钥\nD: 工作密钥",
+        "answer": "ABCD",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10513,
+            "name": "服务端密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10514,
+            "name": "客户端密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10515,
+            "name": "预主密钥和主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10516,
+            "name": "工作密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3071,
+        "mark": "Q03071",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，非对称密码算法的用途有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 身份鉴别\nB: 数字签名\nC: 密钥交换\nD: 报文加密",
+        "answer": "ABC",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10517,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 10518,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 10519,
+            "name": "密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 10520,
+            "name": "报文加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3072,
+        "mark": "Q03072",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，分组密码算法用于密钥交换数据的加密保护和报文数据的加密保护。可采用的工作模式为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: GCM\nB: OFB\nC: ECB\nD: CBC",
+        "answer": "AD",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10521,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 10522,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 10523,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 10524,
+            "name": "CBC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3073,
+        "mark": "Q03073",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，密码杂凑算法的用途为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对称密钥生成\nB: 机密性\nC: 完整性校验\nD: 计算安全参数",
+        "answer": "AC",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10525,
+            "name": "对称密钥生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 10526,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10527,
+            "name": "完整性校验",
+            "isAnswer": 1
+          },
+          {
+            "id": 10528,
+            "name": "计算安全参数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3074,
+        "mark": "Q03074",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，服务端密钥为非对称密码算法的密钥对，包括的密钥类型有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 签名密钥对\nB: 加密密钥对\nC: HMAC密钥\nD: 身份密钥",
+        "answer": "AB",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10529,
+            "name": "签名密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 10530,
+            "name": "加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 10531,
+            "name": "HMAC密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 10532,
+            "name": "身份密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3075,
+        "mark": "Q03075",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，主密钥（master_secret）由（）参数组成，并计算生成的48字节密钥素材，用于生成工作密钥。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 预主密钥\nB: 客户端随机数\nC: 服务端随机数\nD: 常量字符串",
+        "answer": "ABCD",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10533,
+            "name": "预主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10534,
+            "name": "客户端随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 10535,
+            "name": "服务端随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 10536,
+            "name": "常量字符串",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3076,
+        "mark": "Q03076",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，TLCP包括记录层协议和握手协议族，记录层协议族包括（）类型。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码规格变更协议\nB: 报警协议\nC: 握手协议\nD: 通信协议",
+        "answer": "ABC",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10537,
+            "name": "密码规格变更协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 10538,
+            "name": "报警协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 10539,
+            "name": "握手协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 10540,
+            "name": "通信协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3077,
+        "mark": "Q03077",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，记录层协议接收将要被传输的消息，将数据进行（）处理。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 分块\nB: 计算HMAC\nC: 加密\nD: 传输",
+        "answer": "ABCD",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10541,
+            "name": "分块",
+            "isAnswer": 1
+          },
+          {
+            "id": 10542,
+            "name": "计算HMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 10543,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 10544,
+            "name": "传输",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3078,
+        "mark": "Q03078",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，连接状态是记录层协议的操作环境。典型的连接状态有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 当前读状态\nB: 当前写状态\nC: 未决的读状态\nD: 未决的写状态",
+        "answer": "ABCD",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10545,
+            "name": "当前读状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 10546,
+            "name": "当前写状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 10547,
+            "name": "未决的读状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 10548,
+            "name": "未决的写状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3079,
+        "mark": "Q03079",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，如果客户端和服务端决定重用之前的会话，也是需要重新协商安全参数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准6.4.4。如果客户端和服务端决定重用之前的会话，可不必重新协商安全参数。 客户端发送客户端 hellO 消息，并且带上要重用的会话标识。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10549,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10550,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3080,
+        "mark": "Q03080",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》标准只适用于传输层密码协议相关服务器产品，如SSL VPN网关，不适用客户端类产品，如浏览器等的研制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "本标准适用于传输层密码协议相关产品(如 SSL VPN网关、浏览器等)的研制,也可用于指导传输 层密码协议相关产品的检测、管理和使用。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10551,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10552,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3081,
+        "mark": "Q03081",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，TLCP包括记录层协议和握手协议族，握手协议族包含密码规格变更协议、报警协议及握手协议。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10553,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10554,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3082,
+        "mark": "Q03082",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，报警消息的长度为两个字节，分别为报警级别和报警内容。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10555,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10556,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3083,
+        "mark": "Q03083",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，握手协议不支持IBC的密码算法协商套件。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标准6.4.5.2.1，列表中包含IBC",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10557,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10558,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3084,
+        "mark": "Q03084",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（ TLCP   ） 》 中 规 定 ， 预 主 密 钥（pre_master_secret） 是双方协商生成的密钥素材，用于生成主密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10559,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10560,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3085,
+        "mark": "Q03085",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，记录层接收从高层来的任意大小的非空连续数据，将数据分段、压缩、计算校验码、加密，然后传输。接收到的数据经过解密、验证、解压缩、重新封装然后传送给高层应用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10561,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10562,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3086,
+        "mark": "Q03086",
+        "name": "GB/T  38636 《信息安全技术 传输层密码协议（TLCP）》中规定，握手协议是在记录层协议之下的协议，用于协商安全参数。握手协议的消息通过记录层协议传输。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 94,
+        "category": "GB-T 38636-2020 信息安全技术 传输层密码协议",
+        "optionsList": [
+          {
+            "id": 10563,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10564,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3087,
+        "mark": "Q03087",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，通过如下（）接口规范调用智能密码钥匙。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CSP\nB: PKCS#11\nC: GM/T 0016《智能密码钥匙密码应用接口规范》（SKF）\nD: GM/T 0020《证书应用综合服务接口规范》（SOF）",
+        "answer": "C",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10565,
+            "name": "CSP",
+            "isAnswer": 0
+          },
+          {
+            "id": 10566,
+            "name": "PKCS#11",
+            "isAnswer": 0
+          },
+          {
+            "id": 10567,
+            "name": "GM/T 0016《智能密码钥匙密码应用接口规范》（SKF）",
+            "isAnswer": 1
+          },
+          {
+            "id": 10568,
+            "name": "GM/T 0020《证书应用综合服务接口规范》（SOF）",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3088,
+        "mark": "Q03088",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，关于访问证书存储区的权限，下面的描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 需要对浏览器进行认证授权\nB: 需要对USBKey进行认证授权\nC: 需要操作系统级别的认证\nD: 不需要任何权限",
+        "answer": "D",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10569,
+            "name": "需要对浏览器进行认证授权",
+            "isAnswer": 0
+          },
+          {
+            "id": 10570,
+            "name": "需要对USBKey进行认证授权",
+            "isAnswer": 0
+          },
+          {
+            "id": 10571,
+            "name": "需要操作系统级别的认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 10572,
+            "name": "不需要任何权限",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3089,
+        "mark": "Q03089",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，关于证书关联智能密码钥匙的方式，下面的描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 智能密码钥匙的PID/VID\nB: 智能密码钥匙中的相关信息，如设备名称、应用名、容器名等\nC: 由各个智能密码钥匙厂商自定义实现\nD: 由各个浏览器厂商自定义实现",
+        "answer": "B",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10573,
+            "name": "智能密码钥匙的PID/VID",
+            "isAnswer": 0
+          },
+          {
+            "id": 10574,
+            "name": "智能密码钥匙中的相关信息，如设备名称、应用名、容器名等",
+            "isAnswer": 1
+          },
+          {
+            "id": 10575,
+            "name": "由各个智能密码钥匙厂商自定义实现",
+            "isAnswer": 0
+          },
+          {
+            "id": 10576,
+            "name": "由各个浏览器厂商自定义实现",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3090,
+        "mark": "Q03090",
+        "name": "依照GM/T 0118《浏览器数字证书应用接口规范》的定义，在证书存储区中删除证书时，下面的描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 需要对浏览器进行认证授权后，才能在证书存储区删除证书\nB: 需要对USBKey进行认证授权后，才能在证书存储区删除证书\nC: 证书一旦写入，不允许删除\nD: 不需要任何权限",
+        "answer": "D",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10577,
+            "name": "需要对浏览器进行认证授权后，才能在证书存储区删除证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 10578,
+            "name": "需要对USBKey进行认证授权后，才能在证书存储区删除证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 10579,
+            "name": "证书一旦写入，不允许删除",
+            "isAnswer": 0
+          },
+          {
+            "id": 10580,
+            "name": "不需要任何权限",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3091,
+        "mark": "Q03091",
+        "name": "依照GM/T 0118 《浏览器数字证书应用接口规范》的定义，在调用SSF_AddCert将用户证书添加到证书存储区的SSF_CERT_USER_STORE区（证书存储区为用户存储区）时，如果该证书已经被吊销，则下列哪个说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SSF_AddCert应报错，不能添加已被吊销的用户证书\nB: SSF_AddCert执行成功\nC: SSF_AddCert弹出警告框，在手动确认后，仍然能被吊销的用户证书添加到证书存储区\nD: 各个接口实现厂商自定义该行为",
+        "answer": "A",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10581,
+            "name": "SSF_AddCert应报错，不能添加已被吊销的用户证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10582,
+            "name": "SSF_AddCert执行成功",
+            "isAnswer": 0
+          },
+          {
+            "id": 10583,
+            "name": "SSF_AddCert弹出警告框，在手动确认后，仍然能被吊销的用户证书添加到证书存储区",
+            "isAnswer": 0
+          },
+          {
+            "id": 10584,
+            "name": "各个接口实现厂商自定义该行为",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3092,
+        "mark": "Q03092",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，对于支持的终端硬件的产品形态，以下描述更准确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: USBKey\nB: IC卡\nC: TF型智能密码钥匙\nD: 不关心具体的产品形态，只要终端安全硬件的调用接口符合GM/T 0016-2012《智能密码钥匙密码应用接口规范》即可",
+        "answer": "D",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10585,
+            "name": "USBKey",
+            "isAnswer": 0
+          },
+          {
+            "id": 10586,
+            "name": "IC卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 10587,
+            "name": "TF型智能密码钥匙",
+            "isAnswer": 0
+          },
+          {
+            "id": 10588,
+            "name": "不关心具体的产品形态，只要终端安全硬件的调用接口符合GM/T 0016-2012《智能密码钥匙密码应用接口规范》即可",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3093,
+        "mark": "Q03093",
+        "name": "根据GM/T 0118 《浏览器数字证书应用接口规范》，对于CRL，如果同一个第三方CA颁发了多个 CRL，那么，在证书存储区里，下列描述正确的的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 只能存储第三发CA颁发的最新的CRL\nB: 不管CRL的颁发日 期，只管按调用 SSF_AddCRL的顺 序，后添加的CRL覆盖已有的CRL\nC: 可存储多个CRL，具体使用哪一个由上层应用决定\nD: 对同一个第三方 CA，不允许存储多个CRL，在调用 SSF_AddCRL报错",
+        "answer": "C",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10589,
+            "name": "只能存储第三发CA颁发的最新的CRL",
+            "isAnswer": 0
+          },
+          {
+            "id": 10590,
+            "name": "不管CRL的颁发日 期，只管按调用 SSF_AddCRL的顺 序，后添加的CRL覆盖已有的CRL",
+            "isAnswer": 0
+          },
+          {
+            "id": 10591,
+            "name": "可存储多个CRL，具体使用哪一个由上层应用决定",
+            "isAnswer": 1
+          },
+          {
+            "id": 10592,
+            "name": "对同一个第三方 CA，不允许存储多个CRL，在调用 SSF_AddCRL报错",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3094,
+        "mark": "Q03094",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》定义的证书存储区中，可以存储以下选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户证书\nB: 根证书\nC: CA中间证书\nD: CRL",
+        "answer": "ABCD",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10593,
+            "name": "用户证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10594,
+            "name": "根证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10595,
+            "name": "CA中间证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10596,
+            "name": "CRL",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3095,
+        "mark": "Q03095",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，关于证书存储区的描述，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 定义了证书的存储、枚举、查找、删除等功能\nB: 根证书一旦写入，不能删除\nC: 定义了CRL的存储、枚举、查找、删除等功能\nD: 支持存储RSA证书",
+        "answer": "AC",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10597,
+            "name": "定义了证书的存储、枚举、查找、删除等功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 10598,
+            "name": "根证书一旦写入，不能删除",
+            "isAnswer": 0
+          },
+          {
+            "id": 10599,
+            "name": "定义了CRL的存储、枚举、查找、删除等功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 10600,
+            "name": "支持存储RSA证书",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3096,
+        "mark": "Q03096",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，检查证书状态的方式有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: LDAP\nB: CRL\nC: OCSP\nD: 未定义获取证书状态的接口",
+        "answer": "ABC",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10601,
+            "name": "LDAP",
+            "isAnswer": 1
+          },
+          {
+            "id": 10602,
+            "name": "CRL",
+            "isAnswer": 1
+          },
+          {
+            "id": 10603,
+            "name": "OCSP",
+            "isAnswer": 1
+          },
+          {
+            "id": 10604,
+            "name": "未定义获取证书状态的接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3097,
+        "mark": "Q03097",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中， 关于智能密码钥匙的SKF 库（ GM/T  0016- 2012《智能密码钥匙密码应用接口规范》定义的接口库）管理，下列说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 对于浏览器，只有在智能密码钥匙插入终端设备时，才能将该智能密码钥匙对应的SKF库注册到该浏览器定义的系统环境中\nB: 对于浏览器，任何时候都可以将任意一个SKF库注册到该浏览器定义的系统环境中\nC: 对于浏览器，最多只能有一个SKF库被注册到该浏览器定义的系统环境中\nD: 对于浏览器，可以有任意多个SKF库被注册到该浏览器定义的系统环境中",
+        "answer": "BD",
+        "categoryId": 96,
+        "category": "GM-T 0016《智能密码钥匙密码应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10605,
+            "name": "对于浏览器，只有在智能密码钥匙插入终端设备时，才能将该智能密码钥匙对应的SKF库注册到该浏览器定义的系统环境中",
+            "isAnswer": 0
+          },
+          {
+            "id": 10606,
+            "name": "对于浏览器，任何时候都可以将任意一个SKF库注册到该浏览器定义的系统环境中",
+            "isAnswer": 1
+          },
+          {
+            "id": 10607,
+            "name": "对于浏览器，最多只能有一个SKF库被注册到该浏览器定义的系统环境中",
+            "isAnswer": 0
+          },
+          {
+            "id": 10608,
+            "name": "对于浏览器，可以有任意多个SKF库被注册到该浏览器定义的系统环境中",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3098,
+        "mark": "Q03098",
+        "name": "依照GM/T 0118 《浏览器数字证书应用接口规范》的定义，在证书存储区中查找证书时，支持的方式有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 按证书序列号查找证书\nB: 按用户自定义数据查找证书\nC: 可按证书算法类型查找RSA算法证书\nD: 可按证书存储区类型、证书用途、颁发者等标志组合查找",
+        "answer": "ABCD",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10609,
+            "name": "按证书序列号查找证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10610,
+            "name": "按用户自定义数据查找证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10611,
+            "name": "可按证书算法类型查找RSA算法证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 10612,
+            "name": "可按证书存储区类型、证书用途、颁发者等标志组合查找",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3099,
+        "mark": "Q03099",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，定义了浏览器使用SM2证书进行加解密、签名验签的接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10613,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10614,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3100,
+        "mark": "Q03100",
+        "name": "浏览器以外的其他应用也可以调用GM/T 0118 《浏览器数字证书应用接口规范》定义的接口规范。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10615,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10616,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3101,
+        "mark": "Q03101",
+        "name": "在GM/T 0118 《浏览器数字证书应用接口规范》中，在将用户证书添加到证书存储区时，将自动校验用户证书的有效性，如用户证书的有效性未通过验证，则直接报错，禁止将用户证书添加到证书存储区。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 95,
+        "category": "GM-T 0118 《浏览器数字证书应用接口规范》",
+        "optionsList": [
+          {
+            "id": 10617,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10618,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3102,
+        "mark": "Q03102",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，关于密码模块逻辑接口描述不正确的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P11 密码模块逻辑接口应当是相互分离的,这些逻辑接口可以共享一个物理端口(例如:输入数据和输出数据可以使用同一个端口),或者逻辑接口也可以分布在一个或多个物理端口上(例如:输入数据可以通过串口也可以通过并口)。所需的送检文档",
+        "options": "A: 密码模块逻辑接口应当是相互分离的\nB: 输入数据和输出数据可以共享同一个物理端口\nC: 逻辑接口可以分布在一个或多个物理端口上\nD: 输入数据和输出数据不可以使用同一个物理端口",
+        "answer": "D",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10619,
+            "name": "密码模块逻辑接口应当是相互分离的",
+            "isAnswer": 0
+          },
+          {
+            "id": 10620,
+            "name": "输入数据和输出数据可以共享同一个物理端口",
+            "isAnswer": 0
+          },
+          {
+            "id": 10621,
+            "name": "逻辑接口可以分布在一个或多个物理端口上",
+            "isAnswer": 0
+          },
+          {
+            "id": 10622,
+            "name": "输入数据和输出数据不可以使用同一个物理端口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3103,
+        "mark": "Q03103",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，送检单位的密码模块应包括（）密码主管角色。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P20 CYO4.04.01:送检单位的密码模块产品应包括至少一个密码主管角色。",
+        "options": "A: 一个\nB: 两个\nC: 至少一个\nD: 至少两个",
+        "answer": "C",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10623,
+            "name": "一个",
+            "isAnswer": 0
+          },
+          {
+            "id": 10624,
+            "name": "两个",
+            "isAnswer": 0
+          },
+          {
+            "id": 10625,
+            "name": "至少一个",
+            "isAnswer": 1
+          },
+          {
+            "id": 10626,
+            "name": "至少两个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3104,
+        "mark": "Q03104",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，如果密码模块支持基于角色的鉴别机制，那么模块应当要求操作员隐式或显式地选择一个或多个角色。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P26如果密码模块支持基于角色的鉴别机制,那么模块应当要求操作员隐式地或显式地选择 一 个或多 个角色。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10627,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10628,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3105,
+        "mark": "Q03105",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，每一个密码模块的实例应当能够（）自己的SSP。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P35 每一个密码模块的实例应当能够控制和支配自己的SSP",
+        "options": "A: 分享和修改\nB: 分享和支配\nC: 控制和修改\nD: 控制和支配",
+        "answer": "D",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10629,
+            "name": "分享和修改",
+            "isAnswer": 0
+          },
+          {
+            "id": 10630,
+            "name": "分享和支配",
+            "isAnswer": 0
+          },
+          {
+            "id": 10631,
+            "name": "控制和修改",
+            "isAnswer": 0
+          },
+          {
+            "id": 10632,
+            "name": "控制和支配",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3106,
+        "mark": "Q03106",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，针对多芯片嵌入式密码模块，以下属于安全二、三级密码模块要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P49 应当使用拆卸存迹的涂层或灌封材料（例如：耐腐蚀涂层或防渗透涂料）把模块部件覆盖起来，以阻止直接观察，并提供企图拆卸或移动模块部件的证据。",
+        "options": "A: 拆卸响应\nB: 置零电路\nC: 拆卸存迹\nD: 拆卸检测封套",
+        "answer": "C",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10633,
+            "name": "拆卸响应",
+            "isAnswer": 0
+          },
+          {
+            "id": 10634,
+            "name": "置零电路",
+            "isAnswer": 0
+          },
+          {
+            "id": 10635,
+            "name": "拆卸存迹",
+            "isAnswer": 1
+          },
+          {
+            "id": 10636,
+            "name": "拆卸检测封套",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3107,
+        "mark": "Q03107",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，如果熵是从模块密码边界外部收集的，那么使用该熵作为输入所生成的数据流应当被视为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P60 如果熵是从模块密码边界外部收集的,那么使用该熵作为输入所生成的数据流应当被视为CSP。",
+        "options": "A: CSP\nB: SSP\nC: PSP\nD: ESP",
+        "answer": "A",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10637,
+            "name": "CSP",
+            "isAnswer": 1
+          },
+          {
+            "id": 10638,
+            "name": "SSP",
+            "isAnswer": 0
+          },
+          {
+            "id": 10639,
+            "name": "PSP",
+            "isAnswer": 0
+          },
+          {
+            "id": 10640,
+            "name": "ESP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3108,
+        "mark": "Q03108",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，以下关于可信信道，说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P18 可信信道使用的物理端口应当与其他物理端口实现物理隔离。可信信道使用的逻辑接口应当与其他逻辑接口实现逻辑隔离。基于身份的鉴别应当用于所有使用可信信道的服务。",
+        "options": "A: 可信信道使用的物理端口应当与其他物理端口实现物理隔离\nB: 可信信道应当采用 SSL协议，用于在密码模块与发送者或接受者终端之间传输数据\nC: 可信信道使用的逻辑接口应当与其他逻辑接口实现逻辑隔离\nD: 基于身份的鉴别应当用于所有使用可信信道的服务",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10641,
+            "name": "可信信道使用的物理端口应当与其他物理端口实现物理隔离",
+            "isAnswer": 0
+          },
+          {
+            "id": 10642,
+            "name": "可信信道应当采用 SSL协议，用于在密码模块与发送者或接受者终端之间传输数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 10643,
+            "name": "可信信道使用的逻辑接口应当与其他逻辑接口实现逻辑隔离",
+            "isAnswer": 0
+          },
+          {
+            "id": 10644,
+            "name": "基于身份的鉴别应当用于所有使用可信信道的服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3109,
+        "mark": "Q03109",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，以下关于敏感安全参数（ SSP） ， 说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P65 ssp被置零之后应当无法从模块中恢复和重用。密码模块应当对未受保护的 ssp执行置零（例如，使用全 0或全 1或随机数据覆盖）。模块应当在置零完成时提供输出状态指示。",
+        "options": "A: SSP被置零后可以从模块中恢复和重用\nB: 密码模块应当对受保护的SSP执行置零\nC: 模块应当在SSP置零完成时提供输出状态指示\nD: 应当禁止授权操作员修改SSP",
+        "answer": "C",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10645,
+            "name": "SSP被置零后可以从模块中恢复和重用",
+            "isAnswer": 0
+          },
+          {
+            "id": 10646,
+            "name": "密码模块应当对受保护的SSP执行置零",
+            "isAnswer": 0
+          },
+          {
+            "id": 10647,
+            "name": "模块应当在SSP置零完成时提供输出状态指示",
+            "isAnswer": 1
+          },
+          {
+            "id": 10648,
+            "name": "应当禁止授权操作员修改SSP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3110,
+        "mark": "Q03110",
+        "name": "根据GM/T 0039 《密码模块安全检测要求》，检测机构可以以下面一个或多个方式对密码模块的安全性进行测试（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 检测人员使用检测机构的设备进行测试\nB: 检测人员使用送检单位的设备进行测试\nC: 送检单位的检测人员使用检测机构的设备进行测试\nD: 检测人员监督送检单位使用送检单位的设备进行测试",
+        "answer": "ABD",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10649,
+            "name": "检测人员使用检测机构的设备进行测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10650,
+            "name": "检测人员使用送检单位的设备进行测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10651,
+            "name": "送检单位的检测人员使用检测机构的设备进行测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 10652,
+            "name": "检测人员监督送检单位使用送检单位的设备进行测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3111,
+        "mark": "Q03111",
+        "name": "根据GM/T 0039 《密码模块安全检测要求》，密码模块除数据输入、输出接口外，还应当具备下列接口（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P12 密码模块应当具备下列 5种接口(\"输入\"和 \"输出\"是相对于模块而言的）:— 数据输入接口;— 数据输出接口;— 控制输入接口;— 控制输出接口;— 状态输出接口。",
+        "options": "A: 控制输入接口\nB: 状态输出接口\nC: 状态输入接口\nD: 控制输出接口",
+        "answer": "ABD",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10653,
+            "name": "控制输入接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 10654,
+            "name": "状态输出接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 10655,
+            "name": "状态输入接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 10656,
+            "name": "控制输出接口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3112,
+        "mark": "Q03112",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，密码模块应当采用物理安全机制以限制对模块内容的非授权物理访问，并阻止对已安装模块的非授权使用或修改，检测人员应核实模块（）的物理安全保护机制。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P42 CY07 . 01 . 01 :送检文档中应描述模块使用的、适用的物理安全机制,模块中所有的硬件、软件、固件 及数据(包括未经加密的加密密钥和未经加密的 CSP)均应受到保护。",
+        "options": "A: 硬件\nB: 软件\nC: 固件\nD: 数据",
+        "answer": "ABCD",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10657,
+            "name": "硬件",
+            "isAnswer": 1
+          },
+          {
+            "id": 10658,
+            "name": "软件",
+            "isAnswer": 1
+          },
+          {
+            "id": 10659,
+            "name": "固件",
+            "isAnswer": 1
+          },
+          {
+            "id": 10660,
+            "name": "数据",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3113,
+        "mark": "Q03113",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，对于二级及以上的多芯片独立式密码模块，如果其外壳含有任何门或封盖，则下列保护机制中可行的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P53 如果密码模块的外壳含有任何门或封盖,那么门或封盖应当安装带有物理或逻辑钥匙的防撬机械锁。 {或满足 AY07·63的要求}。{如果不满足AY07·62的要求,则门或封盖}应当使用拆卸存迹的封条(例如,存迹胶带或全息封条)进行保护。",
+        "options": "A: 带有物理或逻辑钥匙的防撬机械锁\nB: 存迹胶带\nC: 全息封条\nD: 防尘网",
+        "answer": "ABC",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10661,
+            "name": "带有物理或逻辑钥匙的防撬机械锁",
+            "isAnswer": 1
+          },
+          {
+            "id": 10662,
+            "name": "存迹胶带",
+            "isAnswer": 1
+          },
+          {
+            "id": 10663,
+            "name": "全息封条",
+            "isAnswer": 1
+          },
+          {
+            "id": 10664,
+            "name": "防尘网",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3114,
+        "mark": "Q03114",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，所有进出密码模块的逻辑信息流，都应当仅通过已定义的物理端口和逻辑接口。送检文档中应通过（ ）说明密码模块的信息流和物理接入点。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P11 CY03 . 01 . 02 :送检单位文档中应通过 GM/T0028 ___2014  附录 A. 2 . 2和附录 B. 2 . 2要求提供的框图、设计规格、源代码以及原理图,说明密码模块的信息流和物理接人点",
+        "options": "A: 框图\nB: 设计规格\nC: 源代码\nD: 原理图",
+        "answer": "ABCD",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10665,
+            "name": "框图",
+            "isAnswer": 1
+          },
+          {
+            "id": 10666,
+            "name": "设计规格",
+            "isAnswer": 1
+          },
+          {
+            "id": 10667,
+            "name": "源代码",
+            "isAnswer": 1
+          },
+          {
+            "id": 10668,
+            "name": "原理图",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3115,
+        "mark": "Q03115",
+        "name": "根据GM/T 0039 《密码模块安全检测要求》，关于密码模块的工作模式说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P3 操作员应当能够在核准的工作模式下操作模块。P9 核准的工作模式应当定义为 一组服务的集合,其中至少有 一个服务使用了核准的密码算法、安全功 能或过程。P10 核准的和非核准的服务和工作模式的 CSP应当相互分离。P9 除非非核准的密码算法或安全功能是核准的过程的 一 部分,而且与核准的过程的安全无关,否则非 核准的密码算法、安全功能和过程或其他未在{GM/T0028—2014}7·4·3中规定的服务不应当被操作员 用于核准的工作模式中(例如,非核准的密码算法或非核准的密钥生成方式可能被用来混浴数据或 CSP,但是结果被视为未受保护的明文,且只能提供非安全相关功能)。",
+        "options": "A: 操作员应当能够在核准的工作模式下操作模块\nB: 核准的工作模式应当定义为一组服务的集合，其中至少有一个服务使用了核准的密码算法、安全功能或过程\nC: 核准的和非核准的服务和工作模式的 CSP应当相互分离\nD: 非核准的密码算法或非核准的密钥生成方式可能被用来混淆数据或CSP，但是结果被视为未受保护的明文，且只能提供非安全相关功能",
+        "answer": "ABCD",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10669,
+            "name": "操作员应当能够在核准的工作模式下操作模块",
+            "isAnswer": 1
+          },
+          {
+            "id": 10670,
+            "name": "核准的工作模式应当定义为一组服务的集合，其中至少有一个服务使用了核准的密码算法、安全功能或过程",
+            "isAnswer": 1
+          },
+          {
+            "id": 10671,
+            "name": "核准的和非核准的服务和工作模式的 CSP应当相互分离",
+            "isAnswer": 1
+          },
+          {
+            "id": 10672,
+            "name": "非核准的密码算法或非核准的密钥生成方式可能被用来混淆数据或CSP，但是结果被视为未受保护的明文，且只能提供非安全相关功能",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3116,
+        "mark": "Q03116",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，关于非入侵式安全，以下属于安全三级密码模块要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P58 如果有相应措施,文档应当包括可以证明每个缓解技术有效性的证据。文档中应当阐明用于保护模块 CSP免受{GM/T0028—2014}附录 F中的所有非入侵式攻击的缓 解技术。密码模块应当接受测试以满足核准的非入侵式攻击缓解测试指标的要求。文档应当包括可以证明每个缓解技术有效性的证据,并提供测试方法。",
+        "options": "A: 如果有相应措施，文档应当包括可以证明每个缓解技术有效性的证据\nB: 密码模块应当实现用于保护CSP免受 GM/T 0028附录F中的所有非入侵式攻击的缓解技术\nC: 密码模块应当接受测试以满足核准的非入侵式攻击缓解测试指标的要求\nD: 文档应当包括可以证明每个环节技术有效性的证据，并提供测试方法",
+        "answer": "ABCD",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10673,
+            "name": "如果有相应措施，文档应当包括可以证明每个缓解技术有效性的证据",
+            "isAnswer": 1
+          },
+          {
+            "id": 10674,
+            "name": "密码模块应当实现用于保护CSP免受 GM/T 0028附录F中的所有非入侵式攻击的缓解技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10675,
+            "name": "密码模块应当接受测试以满足核准的非入侵式攻击缓解测试指标的要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 10676,
+            "name": "文档应当包括可以证明每个环节技术有效性的证据，并提供测试方法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3117,
+        "mark": "Q03117",
+        "name": "根据密码模块相关标准，在密码模块中，用户角色应当负责执行密码初始化或管理功能，以及常用的安全服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P２０如果密码模块支持用户角色，那么用户角色应当负责执行 一般的安全服务，包括密码操作和其他核准的安全功能。P20 密码主管角色应当负责执行密码初始化或管理功能，以及常用的安全服务，例如，模块初始化、CSP 和 PSP的管理以及审计功能。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10677,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10678,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3118,
+        "mark": "Q03118",
+        "name": "根据密码模块相关标准，密码模块鉴别操作员仅可采用对称加密算法或数字签名技术的鉴别机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10679,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10680,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3119,
+        "mark": "Q03119",
+        "name": "根据密码模块相关标准，用于核准的工作模式的非安全相关的算法、安全功能、过程和部件的实现应当不干扰或破坏密码模块核准的工作模式的运行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P５用于核准的工作模式的非安全相关的算法、安全功能、过程和部件的实现应当不干扰或破坏密码模块核准的工作模式的运行。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10681,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10682,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3120,
+        "mark": "Q03120",
+        "name": "根据密码模块相关标准，检测人员应核实当密码模块处于错误状态时，应当禁止通过“状态输出”接口输出当前状态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P14在执行手动输入、运行前自测试、软件/固件加载和置零的过程中,或者当密码模块处在错误状态 时 ,应当禁止通过\"数据输出\"接口输出数据。P１５　CY03 . 10 . 01 :送检单位的文档中应说明密码模块处于错误状态时,采用什么策略来禁止密码模块 通过\"控制输出\"接口来输出。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10683,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10684,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3121,
+        "mark": "Q03121",
+        "name": "根据密码模块相关标准，置零可以使用一个未受保护的SSP来覆盖另一个未受保护的SSP。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P65　置零不应当使用一个未受保护的ssp来覆盖另一个未受保护的ssp。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10685,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10686,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3122,
+        "mark": "Q03122",
+        "name": "根据密码模块相关标准，手动输入条件测试可以采用两种方式之一：错误检测码或两次重复密钥录入。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P76 JY10 . 45 . 01 :送检单位应提供手动密钥输入测试文档。 基于使用错误检测码或两次输入密钥的录入方式,手动密钥输入测试应包括:",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10687,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10688,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3123,
+        "mark": "Q03123",
+        "name": "根据密码模块相关标准，对于密码模块的每一个物理或逻辑的输入，以及物理或逻辑的输出，材料中应明确逻辑接口所对应的物理输入或输出。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P11JY03 . 01 . 03 :检测人员应核实对于每个密码模块的物理或逻辑输入,以及物理或逻辑输出,送检单位的文档明确逻辑接口所对应的物理输入或输出。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10689,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10690,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3124,
+        "mark": "Q03124",
+        "name": "根据密码模块相关标准，如果密码模块支持核准和非核准的工作模式，密码模块的安全策略文档中应为模块所包括的核准的工作模式定义完整的服务集合，不需要为非核准的工作模式定义服务集合。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P10 CY02 . 23 . 01 :送检单位的安全策略文档中应为模块所包括的每个工作模式(核准的和非核准的)定义完整的服务集合。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10691,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10692,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3125,
+        "mark": "Q03125",
+        "name": "根据密码模块相关标准，当进入或退出维护员角色时，所有SSP应当被置零。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "当进入或退出维护员角色时，所有不受保护的 SSP应当被置零。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10693,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10694,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3126,
+        "mark": "Q03126",
+        "name": "根据密码模块相关标准，对于安全一、二级的软件模块或混合软件模块的软件部件，CSP、密钥分量和鉴别数据可以以加密或明文的形式输入或输出运行环境。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P63　对于软件模块或混合软件模块的软件部件,CSР、密钥分量和鉴别数据可以以加密或明文的形式输   入或输出,前提是 CSР、密钥分量和鉴别数据应当只保留在该运行环境中,并满足{GM/T0028—2014} 7●6●3中规定的要求。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10695,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10696,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3127,
+        "mark": "Q03127",
+        "name": "根据密码模块相关标准，密码模块应当按照各个域的要求进行测试。密码模块的整体安全级别为各个域中评估安全级别的最高等级。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "P３密码模块应当按照各个域的要求进行测试。密码模块应当在每个域中独立地进行评级。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10697,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10698,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3128,
+        "mark": "Q03128",
+        "name": "根据GM/T 0039 《密码模块安全检测要求》，关于密码模块物理安全描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 安全二级增加了拆卸存迹机制的要 求，以及确保无法对模块关键区域的内部操作收集信息的要求\nB: 安全三级增加了使用坚固或硬质的保形或不保形外壳的要求，要求外壳的封盖和门具有拆卸检测和响应机制，并且要求抵抗通过开口或入口的直接探测\nC: 安全四级要求具备环境失效保护（EFP），以防止错误注入攻击\nD: 当密码模块被设计成允许物理访问 时，需要为维护访问接口规定安全要求。拆卸检测和拆卸响应可以代替显式的拆卸证据",
+        "answer": "ABC",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10699,
+            "name": "安全二级增加了拆卸存迹机制的要 求，以及确保无法对模块关键区域的内部操作收集信息的要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 10700,
+            "name": "安全三级增加了使用坚固或硬质的保形或不保形外壳的要求，要求外壳的封盖和门具有拆卸检测和响应机制，并且要求抵抗通过开口或入口的直接探测",
+            "isAnswer": 1
+          },
+          {
+            "id": 10701,
+            "name": "安全四级要求具备环境失效保护（EFP），以防止错误注入攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10702,
+            "name": "当密码模块被设计成允许物理访问 时，需要为维护访问接口规定安全要求。拆卸检测和拆卸响应可以代替显式的拆卸证据",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3129,
+        "mark": "Q03129",
+        "name": "根据GM/T 0039《密码模块安全检测要求》，以下不属于常见的错误注入技术的为（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 电压\nB: 辐射\nC: 拆除外壳\nD: 时钟",
+        "answer": "C",
+        "categoryId": 97,
+        "category": "GM-T 0039-2015 密码模块安全检测要求",
+        "optionsList": [
+          {
+            "id": 10703,
+            "name": "电压",
+            "isAnswer": 0
+          },
+          {
+            "id": 10704,
+            "name": "辐射",
+            "isAnswer": 0
+          },
+          {
+            "id": 10705,
+            "name": "拆除外壳",
+            "isAnswer": 1
+          },
+          {
+            "id": 10706,
+            "name": "时钟",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3130,
+        "mark": "Q03130",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，对于信道泄露的高级利用主要依赖于以下的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P５对于信道泄露的高级利用。这些泄露主要依赖于密码设备处理的数据以及检索秘密参数时执行的操作。",
+        "options": "A: 加密算法的明文信息\nB: 加密算法产生的密文信息\nC: 加密算法本身\nD: 密码设备处理的数据以及检索秘密参数时执行的操作",
+        "answer": "D",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10707,
+            "name": "加密算法的明文信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 10708,
+            "name": "加密算法产生的密文信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 10709,
+            "name": "加密算法本身",
+            "isAnswer": 0
+          },
+          {
+            "id": 10710,
+            "name": "密码设备处理的数据以及检索秘密参数时执行的操作",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3131,
+        "mark": "Q03131",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，关键安全参数不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P５　关键安全参数类 ＣＳＰ的分类，如密钥、鉴别数据（如口令、ＰＩＮｓ码、生物鉴别数据）。",
+        "options": "A: 私有密码密钥\nB: 口令等鉴别信息\nC: 密码算法密文信息\nD: 个人身份证号",
+        "answer": "C",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10711,
+            "name": "私有密码密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 10712,
+            "name": "口令等鉴别信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 10713,
+            "name": "密码算法密文信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 10714,
+            "name": "个人身份证号",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3132,
+        "mark": "Q03132",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，下列不属于计时分析缓解技术的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１１６．２ 计时分析攻击缓解技术",
+        "options": "A: 平衡指令分支技术\nB: 低功耗技术\nC: 随机延时插入技术\nD: 盲化技术",
+        "answer": "B",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10715,
+            "name": "平衡指令分支技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10716,
+            "name": "低功耗技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10717,
+            "name": "随机延时插入技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10718,
+            "name": "盲化技术",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3133,
+        "mark": "Q03133",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，下列不属于时间维度的隐藏技术的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１１６.３.１　时间维度隐藏技术：１） 随机插入伪指令技术２） 伪轮运算技术３） 时钟随机化技术４） 乱序操作技术　",
+        "options": "A: 随机插入伪指令技术\nB: 伪轮运算技术\nC: 时钟随机化技术\nD: 双轨预充电逻辑",
+        "answer": "D",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10719,
+            "name": "随机插入伪指令技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10720,
+            "name": "伪轮运算技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10721,
+            "name": "时钟随机化技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10722,
+            "name": "双轨预充电逻辑",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3134,
+        "mark": "Q03134",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，下列不属于振幅维度的隐藏技术的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１２　振幅维度隐藏技术１） 双轨预充电逻辑技术２） 信号滤波与噪声叠加技术３） 低功耗设计技术４） 复合寄存器技术",
+        "options": "A: 低功耗设计技术\nB: 复合寄存器技术\nC: 平衡指令分支技术\nD: 双轨预充电逻辑",
+        "answer": "C",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10723,
+            "name": "低功耗设计技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10724,
+            "name": "复合寄存器技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10725,
+            "name": "平衡指令分支技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10726,
+            "name": "双轨预充电逻辑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3135,
+        "mark": "Q03135",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，电磁分析攻击缓解技术不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１４　电磁分析攻击缓解技术包括低功耗技术、屏蔽套件技术、扩展频谱时钟技术、交错的双轨逻辑技术、分布式电路架构技术、",
+        "options": "A: 低功耗技术\nB: 平衡指令分支技术\nC: 扩展频谱时钟技术\nD: 交错的双轨逻辑技术",
+        "answer": "B",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10727,
+            "name": "低功耗技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10728,
+            "name": "平衡指令分支技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10729,
+            "name": "扩展频谱时钟技术",
+            "isAnswer": 0
+          },
+          {
+            "id": 10730,
+            "name": "交错的双轨逻辑技术",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3136,
+        "mark": "Q03136",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，下列关于非入侵式攻击测试的说法哪个不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１５　测试程序不能保证密码模块可完全抵抗攻击，但有效的测试可表明密码模块中充分考虑了非入侵式攻击缓解技术的设计和实现。",
+        "options": "A: 非入侵式攻击测试需要从密码模块中或者周围提取物理量\nB: 非入侵式攻击测试主要利用隐藏在物理量中的有偏性展开攻击\nC: 非入侵式攻击测试能够保证密码模块可完全抵抗攻击\nD: 非入侵式攻击测试限制条件包括测试时间和数据收集的最大上限",
+        "answer": "C",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10731,
+            "name": "非入侵式攻击测试需要从密码模块中或者周围提取物理量",
+            "isAnswer": 0
+          },
+          {
+            "id": 10732,
+            "name": "非入侵式攻击测试主要利用隐藏在物理量中的有偏性展开攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10733,
+            "name": "非入侵式攻击测试能够保证密码模块可完全抵抗攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10734,
+            "name": "非入侵式攻击测试限制条件包括测试时间和数据收集的最大上限",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3137,
+        "mark": "Q03137",
+        "name": "下列不属于GM/T 0083《密码模块非入侵式攻击缓解技术指南》中的测试内容的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１５　测试人员应检查密码模块的安全性，包括抵抗计时分析攻击，简单能量／电磁分析攻击，差分能量／电磁分析攻击的能力",
+        "options": "A: 计时分析攻击\nB: 简单能量分析\nC: 差分电磁分析\nD: 缓存攻击分析",
+        "answer": "D",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10735,
+            "name": "计时分析攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10736,
+            "name": "简单能量分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 10737,
+            "name": "差分电磁分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 10738,
+            "name": "缓存攻击分析",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3138,
+        "mark": "Q03138",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击测试中，下列关于核心测试流程的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１７　若一个核心测试由于密码模块设定的重复操作次数上限而无法继续进行（如密码模块保护机制被触发，关键安全参数自动更新或者密码模块强制停止工作），则认为通过测试，且测试流程转向下一个关键安全参数类。",
+        "options": "A: 无需核对指定关键安全参数的厂商文档\nB: 只需要测试一个关键安全参数类即可\nC: 测试流程中只要有一部分关键安全参数通过了测试则认为通过测试\nD: 若一个核心测试由于设定的重复操作次数上限而无法继续进行，则认为通过测试",
+        "answer": "D",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10739,
+            "name": "无需核对指定关键安全参数的厂商文档",
+            "isAnswer": 0
+          },
+          {
+            "id": 10740,
+            "name": "只需要测试一个关键安全参数类即可",
+            "isAnswer": 0
+          },
+          {
+            "id": 10741,
+            "name": "测试流程中只要有一部分关键安全参数通过了测试则认为通过测试",
+            "isAnswer": 0
+          },
+          {
+            "id": 10742,
+            "name": "若一个核心测试由于设定的重复操作次数上限而无法继续进行，则认为通过测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3139,
+        "mark": "Q03139",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，下列关于简单能量/电磁泄露测试流程的说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１８　７．４．３ 简单能量／电磁泄露测试流程图８展示了简单能量／简单电磁泄露分析的两阶段流程： ａ） 测试实验室应根据期望达到的安全能力获取对应数量的侧信道测量信息；ｂ） 测试实验室进行密码算法指令序列识别分析。 步骤ｂ）中，对每个侧信道测量值，使用交叉关联的方法来检索指令序列。交叉关联方法是一种识别重复操作的有效方法。该方法有助于消除测试实验室的主观评估结果。当使用这种方法测量出的相关性过低以至于无法得出准确的结论时，测试实验室可使用聚类分析方法来协助评估。对于所有侧信道测量，若交叉关联方法识别出与关键安全参数相关的指令操作序列，则测试失败",
+        "options": "A: 测试实验室应根据期望达到的安全能力获取对应数量的侧信道测量信息\nB: 测试实验室进行密码算法指令序列识别分析\nC: 指令序列相关性的识别方法包括交叉关联方法以及聚类分析方法\nD: 可以根据测试人员的主观判断来确认指令序列的相关性",
+        "answer": "D",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10743,
+            "name": "测试实验室应根据期望达到的安全能力获取对应数量的侧信道测量信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 10744,
+            "name": "测试实验室进行密码算法指令序列识别分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 10745,
+            "name": "指令序列相关性的识别方法包括交叉关联方法以及聚类分析方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10746,
+            "name": "可以根据测试人员的主观判断来确认指令序列的相关性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3140,
+        "mark": "Q03140",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，下列关于差分能量/电磁泄露测试流程的说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１９　图９给出了差分能量分析／差分电磁分析的泄露分析流程： ａ） 测试实验室应根据期望达到的安全能力来获取对应数量的侧信道测量信息。 ｂ） 使用校准函数进行静态或动态的曲线对齐操作，并计算信噪比ＳＮＲ。 ｃ） 对对齐的或者预处理的曲线进行统计测试。测试实验室应在多个预先指定的数据集上进行统计分析（即 Ｗｅｌｃｈ测试），以此来检测侧信道中是否存在敏感信息泄露。 ｄ） 计算安全功能中的中间值。由于测试实验室使用了预先指定的测试向量集合来采集对应的侧信道测量值，因此计算安全功能中间值是可行的。测试实验室应精心选择测试向量以暴露和隔离潜在的泄露。",
+        "options": "A: 测试实验室应根据期望达到的安全能力来获取对应数量的侧信道测量信息\nB: 可以使用校准函数进行静态或动态的曲线对齐操作分析方法\nC: 检测侧信道中是否存在敏感信息泄露需要使用统计分析方法\nD: 测试实验室无需预先指定测试向量集合，可直接使用随机测试向量开始测试",
+        "answer": "D",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10747,
+            "name": "测试实验室应根据期望达到的安全能力来获取对应数量的侧信道测量信息",
+            "isAnswer": 0
+          },
+          {
+            "id": 10748,
+            "name": "可以使用校准函数进行静态或动态的曲线对齐操作分析方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10749,
+            "name": "检测侧信道中是否存在敏感信息泄露需要使用统计分析方法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10750,
+            "name": "测试实验室无需预先指定测试向量集合，可直接使用随机测试向量开始测试",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3141,
+        "mark": "Q03141",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，技术人员应当（）选择缓解技术来抵抗非入侵式攻击。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P５　根据具体的密码算法特点、密码模块特性、具体部署的实际场景，选择缓解技术来抵抗非入侵式攻击威胁",
+        "options": "A: 根据具体的密码算法特点\nB: 根据密码模块的特性\nC: 根据具体部署的实际场景\nD: 任选一种缓解技术即可实现完全的保护",
+        "answer": "ABC",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10751,
+            "name": "根据具体的密码算法特点",
+            "isAnswer": 1
+          },
+          {
+            "id": 10752,
+            "name": "根据密码模块的特性",
+            "isAnswer": 1
+          },
+          {
+            "id": 10753,
+            "name": "根据具体部署的实际场景",
+            "isAnswer": 1
+          },
+          {
+            "id": 10754,
+            "name": "任选一种缓解技术即可实现完全的保护",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3142,
+        "mark": "Q03142",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，以下选项属于简单侧信道分析的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P５　简单侧信道分析流程通常为：通过直接（主要是可视化的）或是肉眼识别的分析方法对密码模块的运行时间、能量消耗或是电磁泄露进行检测分析，从而揭示密码算法的秘密参数。（拿不准）",
+        "options": "A: 差分能量分析\nB: 互信息能量分析\nC: 简单能量分析\nD: 简单电磁分析",
+        "answer": "CD",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10755,
+            "name": "差分能量分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 10756,
+            "name": "互信息能量分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 10757,
+            "name": "简单能量分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 10758,
+            "name": "简单电磁分析",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3143,
+        "mark": "Q03143",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，以下选项属于基于统计学的侧信道分析的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P８　使用的统计学方法，如〈Ｓ〉代表Ｓｉｍｐｌｅ，即简单分析，〈Ｃ〉代表Ｃｏｒｒｅｌａｔｉｏｎ，即相关性统计，〈ＭＩ〉代表 ＭｕｔｕａｌＩｎｆｏｒｍａｔｉｏｎ，即极大似然统计，〈ＭＬ〉代表 Ｍａｘｉｍｕｍ Ｌｉｋｅｌｉｈｏｏｄ，即 互 信 息 统 计，〈Ｄ〉代 表 Ｄｉｆｆｅｒｅｎｃｅｏｆ Ｍｅａｎｓ，即 均 值 差 分 统 计，〈ＬＲ〉代 表 Ｌｉｎｅａｒ Ｒｅｇｒｅｓｓｉｏｎ，即线性回归方法等。",
+        "options": "A: 互信息分析\nB: 极大似然分析\nC: 相关性分析\nD: 简单能量分析",
+        "answer": "ABC",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10759,
+            "name": "互信息分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 10760,
+            "name": "极大似然分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 10761,
+            "name": "相关性分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 10762,
+            "name": "简单能量分析",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3144,
+        "mark": "Q03144",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，以下选项属于高级侧信道分析的通用步骤的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P９　高级侧信道分析通常包括如下步骤： ａ） 对观测量（ｏ＿ｉ）进行 Ｎ 次测量，每次测量对应一次以已知输入 Ｘ和密钥 Ｋ 为参数的密码运算 Ａ；ｂ） 为设备选择泄露模型 Ｍ； ｃ） 选择观测量处理函数Ｃ（默认情况下，Ｃ被设置为恒等变换）；ｄ） 对密钥 Ｋ或者其子密钥的可能值进行假设，记为ｈ； ｅ） 从 Ａ，ｈ，（ｏ＿ｉ）＿ｉ以及可能的 Ｍ 中推测出 Ｎ个预测值ｐｒｅｄ＿ｉ（每个预测值对应一个明文，且该明文对应的观测量已被获取）；ｆ） 选择统计测试函数Ｄ，并计算Ｄ［ｐｒｅｄ＿ｉ，Ｃ（ｏ＿ｉ）］；ｇ） 如果Ｄ［ｐｒｅｄ＿ｉ，Ｃ（ｏ＿ｉ）］大于某一阈值，则认为假设值ｈ正确。否则，认为假设值错误，回到步骤ｄ）并重新选择假设值ｈ。",
+        "options": "A: 对观测量进行多次观测\nB: 直接通过肉眼识别的方式对密码模块的能量泄露进行检测\nC: 为设备选择泄露模型\nD: 对密钥或者子密钥的可能值进行假设",
+        "answer": "ACD",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10763,
+            "name": "对观测量进行多次观测",
+            "isAnswer": 1
+          },
+          {
+            "id": 10764,
+            "name": "直接通过肉眼识别的方式对密码模块的能量泄露进行检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 10765,
+            "name": "为设备选择泄露模型",
+            "isAnswer": 1
+          },
+          {
+            "id": 10766,
+            "name": "对密钥或者子密钥的可能值进行假设",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3145,
+        "mark": "Q03145",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，非入侵式攻击的工作方式包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P８在整体攻击名称前可附加一个形容词用以指明攻击的工作方式。该工作方式可为“垂直的”（默认模式），“水平的”或者“矩形的”。",
+        "options": "A: 水平攻击\nB: 垂直攻击\nC: 矩形攻击\nD: 计时攻击",
+        "answer": "ABC",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10767,
+            "name": "水平攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10768,
+            "name": "垂直攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10769,
+            "name": "矩形攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10770,
+            "name": "计时攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3146,
+        "mark": "Q03146",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，简单侧信道分析和高级侧信道分析的区别是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "（拿不准）　P９简单侧信道分析流程通常为：通过直接（主要是可视化的）或是肉眼识别的分析方法对密码模块的运行时间、能量消耗或是电磁泄露进行检测分析，从而揭示密码算法的秘密参数。",
+        "options": "A: 是否使用了统计分析方法\nB: 是否采集了侧信道物理量\nC: 分析对象是否是分组密码算法\nD: 分析对象是否是非对称密码算法",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10771,
+            "name": "是否使用了统计分析方法",
+            "isAnswer": 1
+          },
+          {
+            "id": 10772,
+            "name": "是否采集了侧信道物理量",
+            "isAnswer": 0
+          },
+          {
+            "id": 10773,
+            "name": "分析对象是否是分组密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 10774,
+            "name": "分析对象是否是非对称密码算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3147,
+        "mark": "Q03147",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，时间维度的隐藏技术包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P１１　６.３.１　时间维度隐藏技术　１） 随机插入伪指令技术２） 伪轮运算技术３） 时钟随机化技术４） 乱序操作技术　",
+        "options": "A: 随机插入伪指令技术\nB: 伪轮运算技术\nC: 时钟随机化技术\nD: 乱序操作技术",
+        "answer": "ABCD",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10775,
+            "name": "随机插入伪指令技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10776,
+            "name": "伪轮运算技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10777,
+            "name": "时钟随机化技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10778,
+            "name": "乱序操作技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3148,
+        "mark": "Q03148",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，振幅维度的隐藏技术包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P１２　振幅维度隐藏技术１） 双轨预充电逻辑技术２） 信号滤波与噪声叠加技术３） 低功耗设计技术４） 复合寄存器技术",
+        "options": "A: 双轨预充电逻辑\nB: 信号滤波与噪声叠加\nC: 低功耗技术\nD: 复合寄存器技术",
+        "answer": "ABCD",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10779,
+            "name": "双轨预充电逻辑",
+            "isAnswer": 1
+          },
+          {
+            "id": 10780,
+            "name": "信号滤波与噪声叠加",
+            "isAnswer": 1
+          },
+          {
+            "id": 10781,
+            "name": "低功耗技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10782,
+            "name": "复合寄存器技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3149,
+        "mark": "Q03149",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，掩码缓解技术说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可对密码算法计算过程中产生的中间值进行随机化处理\nB: 可分为1阶，2阶，n阶掩码方案\nC: 掩码方案阶数越高开销越小\nD: 通常情况下，掩码方案阶数越高安全性越高",
+        "answer": "ABD",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10783,
+            "name": "可对密码算法计算过程中产生的中间值进行随机化处理",
+            "isAnswer": 1
+          },
+          {
+            "id": 10784,
+            "name": "可分为1阶，2阶，n阶掩码方案",
+            "isAnswer": 1
+          },
+          {
+            "id": 10785,
+            "name": "掩码方案阶数越高开销越小",
+            "isAnswer": 0
+          },
+          {
+            "id": 10786,
+            "name": "通常情况下，掩码方案阶数越高安全性越高",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3150,
+        "mark": "Q03150",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，下列关于混合缓解技术的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "P１４　混合防御缓解技术采用低阶掩码方案加上指令乱序的混合缓解技术，可有效提高能量分析攻击的门槛，为密码模块提供高安全性保护。以一阶掩码为例，尽管一阶掩码方案可抵抗常见的统计分析技术，但容易遭受二阶攻击的威胁。例如，由于一阶掩码将敏感中间值划分为两个随机变量 Ｍ０＝Ｘ Ｍ１和 Ｍ１，若攻击者可在能量迹中的特定时刻提取出与这两个随机变量相对应的能量消耗，则这两部分能量消耗的联合能量消耗将再次与敏感中间值Ｘ之间存在相关性。为避免此类能量分析攻击的威胁，可进一步采用指令乱序技术，将由敏感中间值划分出的两个随机变量的出现位置进行随机化处理。这种乱序处理使得攻击者不能轻易在能量曲线上定位出被划分中间值中各个子部分的计算位置，提高了将相关位置的能量消耗进行联合处理的难度，进而为密码模块提供更高安全性的保护。",
+        "options": "A: 采用混合缓解技术可以保证密码算法绝对安全\nB: 采用混合缓解技术比单种缓解技术的开销更小\nC: 采用混合缓解技术通常是为了兼顾安全性以及资源开销\nD: 混合缓解技术相比单一缓解技术为密码算法带来了更高的安全性",
+        "answer": "CD",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10787,
+            "name": "采用混合缓解技术可以保证密码算法绝对安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 10788,
+            "name": "采用混合缓解技术比单种缓解技术的开销更小",
+            "isAnswer": 0
+          },
+          {
+            "id": 10789,
+            "name": "采用混合缓解技术通常是为了兼顾安全性以及资源开销",
+            "isAnswer": 1
+          },
+          {
+            "id": 10790,
+            "name": "混合缓解技术相比单一缓解技术为密码算法带来了更高的安全性",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3151,
+        "mark": "Q03151",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，高级侧信道分析主要依赖于密码设备处理的数据以及检索秘密参数时执行的操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对于信道泄露的应用。这些泄露主要依赖于密码设备处理的数据以及检索秘密参数时执行的操作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10791,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10792,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3152,
+        "mark": "Q03152",
+        "name": "关键安全参数的泄露或修改不会危及密码模块的安全。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "泄露或修改会危机密码模块的安全",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 10793,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10794,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3153,
+        "mark": "Q03153",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，垂直攻击指的是从单次算法执行过程中提取敏感信息的方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "从多次不同的算法执行过程中提取敏感信息的方式",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10795,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10796,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3154,
+        "mark": "Q03154",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，关键安全参数的分类，包括密钥、鉴别数据（如口令、 PINs码、生物鉴别数据）等。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10797,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10798,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3155,
+        "mark": "Q03155",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，水平攻击指的是从多条能量迹中的相同部分提取敏感信息的方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "从单条能量中的不同部分提取敏感信息的方法",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10799,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10800,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3156,
+        "mark": "Q03156",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，垂直攻击指的是从单条能量迹中的不相同部分提取敏感信息的方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "从多次不同的算法执行过程中提取敏感信息的方式",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10801,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10802,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3157,
+        "mark": "Q03157",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，电磁分析是对密码模块中由于逻辑电路转化所造成的电磁辐射的分析。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10803,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10804,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3158,
+        "mark": "Q03158",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，简单能量分析是对指令执行（或单个指令的执行）模式的直接（主要是可视化的）分析，它与密码模块的能耗有关，并用以获取密码操作相关的信息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10805,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10806,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3159,
+        "mark": "Q03159",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，在非入侵式攻击缓解技术中，计时分析是对安全功能中某个操作的响应或执行时间变化进行分析，这种时间变化可能揭露出与诸如密钥或PIN等安全参数有关的信息。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10807,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10808,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3160,
+        "mark": "Q03160",
+        "name": "根据GM/T 0083《密码模块非入侵式攻击缓解技术指南》，简单电磁分析是通过测量电磁辐射对指令执行模式和逻辑电路活动模式的直接（主要是可视化的）分析。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 98,
+        "category": "GM-T 0083《密码模块非入侵式攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10809,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10810,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3161,
+        "mark": "Q03161",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定的物理安全因素不包括以下哪个因素（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "物理安全因素包括：体积和重量、混合和分层的机制。",
+        "options": "A: 体积\nB: 混合和分层的机制\nC: 空间和环境\nD: 重量",
+        "answer": "C",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10811,
+            "name": "体积",
+            "isAnswer": 0
+          },
+          {
+            "id": 10812,
+            "name": "混合和分层的机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 10813,
+            "name": "空间和环境",
+            "isAnswer": 1
+          },
+          {
+            "id": 10814,
+            "name": "重量",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3162,
+        "mark": "Q03162",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中通过将VCC变更为异常的高值或低值，在电路中诱发异常行为的攻击指的的哪种攻击（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 高电压数据印痕攻击\nB: 手工材料移除\nC: 高低压异常攻击\nD: 聚能切割",
+        "answer": "C",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10815,
+            "name": "高电压数据印痕攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10816,
+            "name": "手工材料移除",
+            "isAnswer": 0
+          },
+          {
+            "id": 10817,
+            "name": "高低压异常攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10818,
+            "name": "聚能切割",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3163,
+        "mark": "Q03163",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中通过RFID轮询技术，能够对哪种攻击进行检测（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "RFID轮询是指通过内嵌在设备或外壳中的RFID标签进行轮询的方式，对密码模块的物理位置是否改变或替换进行检测",
+        "options": "A: 辐射数据印痕攻击\nB: 物理位置改变或替换\nC: 高电压数据印痕攻击\nD: 时钟毛刺",
+        "answer": "B",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10819,
+            "name": "辐射数据印痕攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10820,
+            "name": "物理位置改变或替换",
+            "isAnswer": 1
+          },
+          {
+            "id": 10821,
+            "name": "高电压数据印痕攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10822,
+            "name": "时钟毛刺",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3164,
+        "mark": "Q03164",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定的内部探针不包括以下哪种探针（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 能量探针\nB: 震动探针\nC: 被动式探针\nD: 主动式探针",
+        "answer": "B",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10823,
+            "name": "能量探针",
+            "isAnswer": 0
+          },
+          {
+            "id": 10824,
+            "name": "震动探针",
+            "isAnswer": 1
+          },
+          {
+            "id": 10825,
+            "name": "被动式探针",
+            "isAnswer": 0
+          },
+          {
+            "id": 10826,
+            "name": "主动式探针",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3165,
+        "mark": "Q03165",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，通过调整运行电压或温度，或扰乱时钟以改变频率，使设备电路超出正常运行范围的上界或下界，迫使设备进入不可预知的状态的攻击指的是哪种攻击（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 设备电路失效攻击\nB: 设备电压失效攻击\nC: 设备温度失效攻击\nD: 设备时钟失效攻击",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10827,
+            "name": "设备电路失效攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 10828,
+            "name": "设备电压失效攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10829,
+            "name": "设备温度失效攻击",
+            "isAnswer": 0
+          },
+          {
+            "id": 10830,
+            "name": "设备时钟失效攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3166,
+        "mark": "Q03166",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定物理安全所涉及的攻击缓解技术包含以下哪种技术（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 篡改抵抗类技术\nB: 篡改响应类技术\nC: 篡改检测类技术\nD: 篡改存迹类技术",
+        "answer": "ABCD",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10831,
+            "name": "篡改抵抗类技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10832,
+            "name": "篡改响应类技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10833,
+            "name": "篡改检测类技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 10834,
+            "name": "篡改存迹类技术",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3167,
+        "mark": "Q03167",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定的篡改检测技术不包含哪种传感器（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "篡改检测技术包括：电压传感器、探针传感器、带有压电传感器的钢化玻璃、压电片、动作传感器、超声波传感器、微波传感器、红外线/可见光传感器、加速度传感器、形变传感器、微偏移动作传感器、磁通传感器、温度传感器。",
+        "options": "A: 电压传感器\nB: 探针传感器\nC: 剂量传感器\nD: 动作传感器",
+        "answer": "C",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10835,
+            "name": "电压传感器",
+            "isAnswer": 0
+          },
+          {
+            "id": 10836,
+            "name": "探针传感器",
+            "isAnswer": 0
+          },
+          {
+            "id": 10837,
+            "name": "剂量传感器",
+            "isAnswer": 1
+          },
+          {
+            "id": 10838,
+            "name": "动作传感器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3168,
+        "mark": "Q03168",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定在密码模块发布之前，应被移除、禁用或不提供给攻击者使用的不包括以下哪一项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "P１０　在密码模块开发、测试和生产期间，密码模块中可能会包含测试探针接入点、逻辑或阵列中内置自测试管脚以及固件断点或其他诊断辅助工具。在密码模块发布之前，这些测试调试机制应被移除、禁用或不提供给攻击者使用",
+        "options": "A: 测试探针接入口\nB: 出厂安装密钥\nC: 阵列中内置自测试管脚\nD: 固件断点",
+        "answer": "B",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10839,
+            "name": "测试探针接入口",
+            "isAnswer": 0
+          },
+          {
+            "id": 10840,
+            "name": "出厂安装密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10841,
+            "name": "阵列中内置自测试管脚",
+            "isAnswer": 0
+          },
+          {
+            "id": 10842,
+            "name": "固件断点",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3169,
+        "mark": "Q03169",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定配送环节中的物理攻击缓解方法不包括以下哪种方法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 为用户提供包含设计规格、图表、图纸、插图及物理安全机制信息的文档\nB: 提供适当的模块化打包方式以确保密码模块的安全性\nC: 采取一些流程以证明配送中密码模块未受到破坏\nD: 对用户进行培训以保证密码模块的正确使用",
+        "answer": "D",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10843,
+            "name": "为用户提供包含设计规格、图表、图纸、插图及物理安全机制信息的文档",
+            "isAnswer": 0
+          },
+          {
+            "id": 10844,
+            "name": "提供适当的模块化打包方式以确保密码模块的安全性",
+            "isAnswer": 0
+          },
+          {
+            "id": 10845,
+            "name": "采取一些流程以证明配送中密码模块未受到破坏",
+            "isAnswer": 0
+          },
+          {
+            "id": 10846,
+            "name": "对用户进行培训以保证密码模块的正确使用",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3170,
+        "mark": "Q03170",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中数据印痕攻击指的是通过采取措施（例如辐射、高温等）将内存电路或包含敏感信息的设备中的数据进行固化，使得在一段时间内，不能对数据进行写入、修改等操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10847,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10848,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3171,
+        "mark": "Q03171",
+        "name": "密码模块仅在使用时存在物理安全威胁。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码模块不仅在使用时存在物理安全威胁，在开发、配送、运行等生命周期的不同阶段也可能遭受物理攻击，应在开发、配送等阶段具有缓解物理攻击的能力。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 10849,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10850,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3172,
+        "mark": "Q03172",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》定义的防篡改是指抵抗所有已知攻击和可能的突发攻击的物理安全机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10851,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10852,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3173,
+        "mark": "Q03173",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中定义的内部探针攻击是指通过探针直接接触电路中导体的方式，获得密码模块信息和/或对密码模块进行修改。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10853,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10854,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3174,
+        "mark": "Q03174",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中规定的机械加工是指一种利用机械设备、可在短时间内完成的材料移除方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10855,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10856,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3175,
+        "mark": "Q03175",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》定义的时钟毛刺是指通过对时钟电路注入一个短时间高电压脉冲信号，在电路中诱发异常行为。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "时钟毛刺是指通过拉长或缩短诸如微处理器时钟电路的时钟脉冲，在电路中诱发异常行为。异常行为包括指令被跳过，或者其他不稳定的操作等。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10857,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10858,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3176,
+        "mark": "Q03176",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中的能量攻击技术定义的激光／放射线读／写是指通过使用激光／放射线直接穿透芯片的硅外壳部分，对计算设备的存储单元进行读写操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "能量攻击技术是指通过对密码模块施加强能量场等方式，破坏密码模块内部电路的正常工作状态， 获得密码模块中的敏感信息。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10859,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10860,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3177,
+        "mark": "Q03177",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中的缓解技术是否能够成功抵抗特定的物理攻击，与密码模块的物理特性、特定物理攻击强度、缓解技术参数指标的选取等因素相关。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10861,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10862,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3178,
+        "mark": "Q03178",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中定义的抛光包装是属于篡改存迹类的缓解攻击技术。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10863,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 10864,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3179,
+        "mark": "Q03179",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中微偏移动作传感器是指通过检测微偏移动作传感器变化的方式，对密码模块是否发生形变进行检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "微偏移动作传感器是指通过检测微偏移动作传感器变化的方式，对密码模块的移动进行检测。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10865,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 10866,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3180,
+        "mark": "Q03180",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，下列哪些选项属于能量攻击（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "喷砂处理属于内部探针攻击技术。",
+        "options": "A: 喷砂处理\nB: 时钟毛刺\nC: 电磁干扰\nD: 成像方法",
+        "answer": "BCD",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10867,
+            "name": "喷砂处理",
+            "isAnswer": 0
+          },
+          {
+            "id": 10868,
+            "name": "时钟毛刺",
+            "isAnswer": 1
+          },
+          {
+            "id": 10869,
+            "name": "电磁干扰",
+            "isAnswer": 1
+          },
+          {
+            "id": 10870,
+            "name": "成像方法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3181,
+        "mark": "Q03181",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，以下哪些属于篡改抵抗类技术（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 坚硬的外壳\nB: 绝缘基板\nC: 不透明\nD: 特殊半导体拓扑",
+        "answer": "ABCD",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10871,
+            "name": "坚硬的外壳",
+            "isAnswer": 1
+          },
+          {
+            "id": 10872,
+            "name": "绝缘基板",
+            "isAnswer": 1
+          },
+          {
+            "id": 10873,
+            "name": "不透明",
+            "isAnswer": 1
+          },
+          {
+            "id": 10874,
+            "name": "特殊半导体拓扑",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3182,
+        "mark": "Q03182",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，以下哪些属于篡改检测类技术（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "气体分析属于篡改存迹技术。",
+        "options": "A: 气体分析\nB: 电压传感器\nC: 超声波传感器\nD: 压电片",
+        "answer": "BCD",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10875,
+            "name": "气体分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 10876,
+            "name": "电压传感器",
+            "isAnswer": 1
+          },
+          {
+            "id": 10877,
+            "name": "超声波传感器",
+            "isAnswer": 1
+          },
+          {
+            "id": 10878,
+            "name": "压电片",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3183,
+        "mark": "Q03183",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，以下哪些属于篡改响应类技术（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RAM掉电\nB: 使用铝热剂\nC: 消磁\nD: PUF响应",
+        "answer": "ABCD",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10879,
+            "name": "RAM掉电",
+            "isAnswer": 1
+          },
+          {
+            "id": 10880,
+            "name": "使用铝热剂",
+            "isAnswer": 1
+          },
+          {
+            "id": 10881,
+            "name": "消磁",
+            "isAnswer": 1
+          },
+          {
+            "id": 10882,
+            "name": "PUF响应",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3184,
+        "mark": "Q03184",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》规定的在开发过程中可以阻止或缓解物理攻击的方法有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 进行安全测试\nB: 移除、禁用测试调试机制\nC: 预装密钥\nD: 提供攻击反馈",
+        "answer": "ABC",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10883,
+            "name": "进行安全测试",
+            "isAnswer": 1
+          },
+          {
+            "id": 10884,
+            "name": "移除、禁用测试调试机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 10885,
+            "name": "预装密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 10886,
+            "name": "提供攻击反馈",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3185,
+        "mark": "Q03185",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，以下哪些不属于篡改存迹类技术（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "压电片属于篡改检测类、消磁是篡改响应类。",
+        "options": "A: 压电片\nB: 易碎包装\nC: 消磁\nD: 一次性应力形变测试仪",
+        "answer": "AC",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10887,
+            "name": "压电片",
+            "isAnswer": 1
+          },
+          {
+            "id": 10888,
+            "name": "易碎包装",
+            "isAnswer": 0
+          },
+          {
+            "id": 10889,
+            "name": "消磁",
+            "isAnswer": 1
+          },
+          {
+            "id": 10890,
+            "name": "一次性应力形变测试仪",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3186,
+        "mark": "Q03186",
+        "name": "GM/T 0084《密码模块物理攻击缓解技术指南》中，以下哪些属于加工技术（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 手工材料移除\nB: 聚能切割\nC: 水刀加工\nD: 喷砂处理",
+        "answer": "ACD",
+        "categoryId": 99,
+        "category": "GM-T 0084《密码模块物理攻击缓解技术指南》",
+        "optionsList": [
+          {
+            "id": 10891,
+            "name": "手工材料移除",
+            "isAnswer": 1
+          },
+          {
+            "id": 10892,
+            "name": "聚能切割",
+            "isAnswer": 0
+          },
+          {
+            "id": 10893,
+            "name": "水刀加工",
+            "isAnswer": 1
+          },
+          {
+            "id": 10894,
+            "name": "喷砂处理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3187,
+        "mark": "Q03187",
+        "name": "GM/T 0028《密码模块安全技术要求》中规定的密码模块不包括以下哪种类型（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 硬件模块\nB: 软件模块\nC: 混合固件模块\nD: 混合硬件模块",
+        "answer": "D",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10895,
+            "name": "硬件模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10896,
+            "name": "软件模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10897,
+            "name": "混合固件模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 10898,
+            "name": "混合硬件模块",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3188,
+        "mark": "Q03188",
+        "name": "GM/T 0028《密码模块安全技术要求》中的“核准的安全功能”不包括以下哪项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 入侵检测\nB: 数字签名\nC: 密钥协商\nD: 实体鉴别",
+        "answer": "A",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10899,
+            "name": "入侵检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 10900,
+            "name": "数字签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 10901,
+            "name": "密钥协商",
+            "isAnswer": 0
+          },
+          {
+            "id": 10902,
+            "name": "实体鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3189,
+        "mark": "Q03189",
+        "name": "GM/T 0028 《密码模块安全技术要求》中对于（）不提供三级和四级安全要求。因此，在该条件下，软件密码模块最高仅为安全二级。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "本标准对可修改运行环境的操作系统不提供安全三级和四级的要求。",
+        "options": "A: 可修改运行环境\nB: 软件/固件安全\nC: 物理安全\nD: 敏感安全参数管理",
+        "answer": "A",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10903,
+            "name": "可修改运行环境",
+            "isAnswer": 1
+          },
+          {
+            "id": 10904,
+            "name": "软件/固件安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 10905,
+            "name": "物理安全",
+            "isAnswer": 0
+          },
+          {
+            "id": 10906,
+            "name": "敏感安全参数管理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3190,
+        "mark": "Q03190",
+        "name": "根据GM/T 0028《密码模块安全技术要求》的要求，对于安全四级，密码模块应当采用（ ）以控制对模块的访问。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于身份的多因素鉴别机制\nB: 基于角色的鉴别机制\nC: 不要求采用鉴别机制\nD: 基于身份的多因素鉴别机制或者基于角色的鉴别机制",
+        "answer": "A",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10907,
+            "name": "基于身份的多因素鉴别机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 10908,
+            "name": "基于角色的鉴别机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 10909,
+            "name": "不要求采用鉴别机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 10910,
+            "name": "基于身份的多因素鉴别机制或者基于角色的鉴别机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3191,
+        "mark": "Q03191",
+        "name": "根据GM/T 0028《密码模块安全技术要求》的要求，（）级及以上密码模块手动建立的敏感安全参数需要以加密的形式、通过可信信道或使用知识拆分过程输入或输出。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10911,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 10912,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 10913,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 10914,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3192,
+        "mark": "Q03192",
+        "name": "根据GM/T 0028《密码模块安全技术要求》的要求，（）级及以上等级的密码模块要求基于身份的鉴别机制。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10915,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 10916,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 10917,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 10918,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3193,
+        "mark": "Q03193",
+        "name": "根据GM/T 0028《密码模块安全技术要求》的要求，（）级的密码模块密码边界内的所有软件和固件应当使用核准的数字签名进行保护。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 2和3\nD: 3和4",
+        "answer": "D",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10919,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 10920,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 10921,
+            "name": "2和3",
+            "isAnswer": 0
+          },
+          {
+            "id": 10922,
+            "name": "3和4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3194,
+        "mark": "Q03194",
+        "name": "根据GM/T 0028《密码模块安全技术要求》的要求，以下哪个不属于安全三级的“物理安全”通用要求（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 产品级部件\nB: 拆卸检测和响应封套\nC: 防止通过孔和缝进行探测\nD: 针对温度和电压的EFP或EFT",
+        "answer": "B",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10923,
+            "name": "产品级部件",
+            "isAnswer": 0
+          },
+          {
+            "id": 10924,
+            "name": "拆卸检测和响应封套",
+            "isAnswer": 1
+          },
+          {
+            "id": 10925,
+            "name": "防止通过孔和缝进行探测",
+            "isAnswer": 0
+          },
+          {
+            "id": 10926,
+            "name": "针对温度和电压的EFP或EFT",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3195,
+        "mark": "Q03195",
+        "name": "GM/T 0028《密码模块安全技术要求》要求，无论熵从密码边界内部还是外部收集，对任何一个关键安全参数，其最小熵值应当不小于（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "如果熵是从模块密码边界外部收集的,那么使用该熵作为输入所生成的数据流应当被视为关键安全参数。无论熵从密码边界内部还是外部收集,对任何一个关键安全参数,其最小熵值应当不小于256比特。",
+        "options": "A: 128\nB: 192\nC: 224\nD: 256",
+        "answer": "D",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10927,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 10928,
+            "name": "192",
+            "isAnswer": 0
+          },
+          {
+            "id": 10929,
+            "name": "224",
+            "isAnswer": 0
+          },
+          {
+            "id": 10930,
+            "name": "256",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 3196,
+        "mark": "Q03196",
+        "name": "GM/T 0028《密码模块安全技术要求》规定，运行在通用计算机上的软件密码模块所处的运行环境是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码边界为执行在可修改的运行环境中的纯软件部件(可以是一个或多个软件部件)划定界线。软件密码模块的运行环境所包含的计算平台和操作系统,在定义的密码边界之外。",
+        "options": "A: 可修改的运行环境\nB: 受限的运行环境\nC: 不可修改的运行环境\nD: 不受限的运行环境",
+        "answer": "A",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10931,
+            "name": "可修改的运行环境",
+            "isAnswer": 1
+          },
+          {
+            "id": 10932,
+            "name": "受限的运行环境",
+            "isAnswer": 0
+          },
+          {
+            "id": 10933,
+            "name": "不可修改的运行环境",
+            "isAnswer": 0
+          },
+          {
+            "id": 10934,
+            "name": "不受限的运行环境",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3197,
+        "mark": "Q03197",
+        "name": "根据GM/T 0028《密码模块安全技术要求》，如果密码模块使用了知识拆分过程，模块应当使用（）的操作员鉴别，分别鉴别每个密钥分量的输入或输出，而且应至少需要（）密钥分量来重建原来的密钥",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 基于身份，2个\nB: 基于角色，2个\nC: 基于身份，3个\nD: 基于角色，3个",
+        "answer": "A",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10935,
+            "name": "基于身份，2个",
+            "isAnswer": 1
+          },
+          {
+            "id": 10936,
+            "name": "基于角色，2个",
+            "isAnswer": 0
+          },
+          {
+            "id": 10937,
+            "name": "基于身份，3个",
+            "isAnswer": 0
+          },
+          {
+            "id": 10938,
+            "name": "基于角色，3个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3198,
+        "mark": "Q03198",
+        "name": "GM/T 0028 《密码模块安全技术要求》要求，（）不应视为软件密码模块的密码边界内的组件。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码模块的可执行文件\nB: 密码模块的源代码\nC: 在内存中的密码模块实例\nD: 密码模块的可执行文件集合",
+        "answer": "B",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10939,
+            "name": "密码模块的可执行文件",
+            "isAnswer": 0
+          },
+          {
+            "id": 10940,
+            "name": "密码模块的源代码",
+            "isAnswer": 1
+          },
+          {
+            "id": 10941,
+            "name": "在内存中的密码模块实例",
+            "isAnswer": 0
+          },
+          {
+            "id": 10942,
+            "name": "密码模块的可执行文件集合",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3199,
+        "mark": "Q03199",
+        "name": "根据GM/T 0028《密码模块安全技术要求》，哪项不是密码模块三级要求（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "多因素鉴别是四级",
+        "options": "A: 基于身份的鉴别\nB: 多因素鉴别\nC: 拆卸响应\nD: EFP或EFT",
+        "answer": "B",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10943,
+            "name": "基于身份的鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 10944,
+            "name": "多因素鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 10945,
+            "name": "拆卸响应",
+            "isAnswer": 0
+          },
+          {
+            "id": 10946,
+            "name": "EFP或EFT",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 3200,
+        "mark": "Q03200",
+        "name": "GM/T 0028《密码模块安全技术要求》中规定的密码模块硬件封装形式不包括以下哪种类型（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "单芯片密码模块、多芯片嵌入式、多芯片独立式",
+        "options": "A: 单芯片\nB: 单芯片独立式\nC: 多芯片嵌入式\nD: 多芯片独立式",
+        "answer": "B",
+        "categoryId": 100,
+        "category": "GM-T 0028-2014 密码模块安全技术要求",
+        "optionsList": [
+          {
+            "id": 10947,
+            "name": "单芯片",
+            "isAnswer": 0
+          },
+          {
+            "id": 10948,
+            "name": "单芯片独立式",
+            "isAnswer": 1
+          },
+          {
+            "id": 10949,
+            "name": "多芯片嵌入式",
+            "isAnswer": 0
+          },
+          {
+            "id": 10950,
+            "name": "多芯片独立式",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

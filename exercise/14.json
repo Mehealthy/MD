@@ -1,0 +1,6419 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 2601,
+        "mark": "Q02601",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM设备驱动库位于（）和TCM设备驱动层之间。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: TCM应用服务\nB: TCM核心服务\nC: 可执行程序\nD: TSB软件基",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8917,
+            "name": "TCM应用服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 8918,
+            "name": "TCM核心服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 8919,
+            "name": "可执行程序",
+            "isAnswer": 0
+          },
+          {
+            "id": 8920,
+            "name": "TSB软件基",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2602,
+        "mark": "Q02602",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，（）为应用程序提供接口。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "TCM应用服务(TCMServiceProvider：TSP)TSP向应用程序提供TCM的服务1)它们负责对应用程序间信息和数据的传输提供保护；2)提供C语言接口或者能被各个平台调用的通用接口，和对应用程序的动态链接或静态连接；3)运行在Windows操作系统的TSM也可以提供COM接口。",
+        "options": "A: TCM应用服务\nB: TCM核心服务\nC: TCM设备驱动库\nD: TSB软件基",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8921,
+            "name": "TCM应用服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 8922,
+            "name": "TCM核心服务",
+            "isAnswer": 0
+          },
+          {
+            "id": 8923,
+            "name": "TCM设备驱动库",
+            "isAnswer": 0
+          },
+          {
+            "id": 8924,
+            "name": "TSB软件基",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2603,
+        "mark": "Q02603",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM应用服务属于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 用户进程\nB: 系统进程\nC: 内核软件\nD: 硬件",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8925,
+            "name": "用户进程",
+            "isAnswer": 1
+          },
+          {
+            "id": 8926,
+            "name": "系统进程",
+            "isAnswer": 0
+          },
+          {
+            "id": 8927,
+            "name": "内核软件",
+            "isAnswer": 0
+          },
+          {
+            "id": 8928,
+            "name": "硬件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2604,
+        "mark": "Q02604",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM核心服务服务属于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "TCM核心服务(TCMCoreServices：TCS)TCS位于TSM服务提供者(TSP)层和TCM设备驱动库（TDDL）层之间，以系统服务的形式存在，为TSP等上层应用提供TCM使用和密钥管理等功能接口",
+        "options": "A: 用户进程\nB: 系统进程\nC: 内核软件\nD: 硬件",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8929,
+            "name": "用户进程",
+            "isAnswer": 0
+          },
+          {
+            "id": 8930,
+            "name": "系统进程",
+            "isAnswer": 1
+          },
+          {
+            "id": 8931,
+            "name": "内核软件",
+            "isAnswer": 0
+          },
+          {
+            "id": 8932,
+            "name": "硬件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2605,
+        "mark": "Q02605",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM设备驱动库属于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "0058的图1，TCM设备驱动库(TDDL)TDDL位于TCM核心服务(TCS)层和TCM设备驱动(TDD)层之间,主要目的是在TDD之上提供个标准的接口,屏蔽各设备I/0控制信息的差异,完成信息在用户软件和内核软件的传递。属于用户软件中的系统进程。",
+        "options": "A: 用户进程\nB: 系统进程\nC: 内核软件\nD: 硬件",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8933,
+            "name": "用户进程",
+            "isAnswer": 0
+          },
+          {
+            "id": 8934,
+            "name": "系统进程",
+            "isAnswer": 1
+          },
+          {
+            "id": 8935,
+            "name": "内核软件",
+            "isAnswer": 0
+          },
+          {
+            "id": 8936,
+            "name": "硬件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2606,
+        "mark": "Q02606",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，以下（）不是该规范中支持的算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "D",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8937,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 8938,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 8939,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 8940,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2607,
+        "mark": "Q02607",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，（）获得由TCM产生的随机数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Tspi_GetCapability\nB: Tspi_GetRandom\nC: Tspi_GetEvent\nD: Tspi_GetTestResult",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8941,
+            "name": "Tspi_GetCapability",
+            "isAnswer": 0
+          },
+          {
+            "id": 8942,
+            "name": "Tspi_GetRandom",
+            "isAnswer": 1
+          },
+          {
+            "id": 8943,
+            "name": "Tspi_GetEvent",
+            "isAnswer": 0
+          },
+          {
+            "id": 8944,
+            "name": "Tspi_GetTestResult",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2608,
+        "mark": "Q02608",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM服务模块由（）组成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: TCM应用服务\nB: TCM核心服务\nC: TCM设备驱动库\nD: TSB软件基",
+        "answer": "ABC",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8945,
+            "name": "TCM应用服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 8946,
+            "name": "TCM核心服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 8947,
+            "name": "TCM设备驱动库",
+            "isAnswer": 1
+          },
+          {
+            "id": 8948,
+            "name": "TSB软件基",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2609,
+        "mark": "Q02609",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，NV存储管理类接口可用于NV区域的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 定义\nB: 读\nC: 写\nD: 释放",
+        "answer": "ABCD",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8949,
+            "name": "定义",
+            "isAnswer": 1
+          },
+          {
+            "id": 8950,
+            "name": "读",
+            "isAnswer": 1
+          },
+          {
+            "id": 8951,
+            "name": "写",
+            "isAnswer": 1
+          },
+          {
+            "id": 8952,
+            "name": "释放",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2610,
+        "mark": "Q02610",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，类与对象的关系中，授权对象包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: TCM对象\nB: 密钥对象\nC: NV存储对象\nD: 迁移数据对象",
+        "answer": "ABCD",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8953,
+            "name": "TCM对象",
+            "isAnswer": 1
+          },
+          {
+            "id": 8954,
+            "name": "密钥对象",
+            "isAnswer": 1
+          },
+          {
+            "id": 8955,
+            "name": "NV存储对象",
+            "isAnswer": 1
+          },
+          {
+            "id": 8956,
+            "name": "迁移数据对象",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2611,
+        "mark": "Q02611",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，以下（）是该规范中支持的算法。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "ABC",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8957,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 8958,
+            "name": "SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 8959,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 8960,
+            "name": "SM9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2612,
+        "mark": "Q02612",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，类与对象的关系中， 工作对象可以分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 授权工作对象\nB: 非授权工作对象\nC: NV存储对象\nD: 迁移数据对象",
+        "answer": "AB",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8961,
+            "name": "授权工作对象",
+            "isAnswer": 1
+          },
+          {
+            "id": 8962,
+            "name": "非授权工作对象",
+            "isAnswer": 1
+          },
+          {
+            "id": 8963,
+            "name": "NV存储对象",
+            "isAnswer": 0
+          },
+          {
+            "id": 8964,
+            "name": "迁移数据对象",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2613,
+        "mark": "Q02613",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM应用服务属于TCM服务模块软件架构，向应用程序提供TCM的服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "TCM服务模块软件架构如图1所示，包括TCM应用服务、TCM核心服务和TCM设备驱动库三个组成部分。TCM应用服务(TCMServiceProvider：TSP)TSP向应用程序提供TCM的服务",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8965,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8966,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2614,
+        "mark": "Q02614",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TCM核心服务按照功能可以分为11个模块。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "基本信息管理、密钥管理、密钥缓存管理、事件管理、授权操作、完整性操作、迁移操作、密码操作、身份证书操作、设备操作、密钥协商类11个模块",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8967,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8968,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2615,
+        "mark": "Q02615",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，提供授权操作和非授权操作的接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "5b)具有为授权工作对象和非授权工作对象，TCS提供授权操作接口",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8969,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8970,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2616,
+        "mark": "Q02616",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，NV存储管理类接口只能对NV区域进行定义及读写操作，不能进行NV区域的释放操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8971,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8972,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2617,
+        "mark": "Q02617",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，工作对象分为授权工作对象和非授权工作对象。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8973,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8974,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2618,
+        "mark": "Q02618",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，TDDL设备驱动库提供了获得TCM硬件、固件或者设备驱动的特征参数的接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "该函数获得TCM硬件、固件或者设备驱动的特征参数",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8975,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8976,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2619,
+        "mark": "Q02619",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，策略管理类只能为一个用户应用程序配置相应的安全策略与行为。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8977,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8978,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2620,
+        "mark": "Q02620",
+        "name": "在GM/T 0058 《可信计算 TCM服务模块接口规范》中，每个上下文只能有一个TCM管理类的实例。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8979,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8980,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2621,
+        "mark": "Q02621",
+        "name": "在GM/T 0058《可信计算 TCM服务模块接口规范》中，可信计算体系包含以下哪些标准（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 可信计算密码支撑平台功能与接口规范\nB: 可信计算 TCM服务模块规范\nC: 可信计算 可信密码模块接口规范\nD: 可信计算 可信密码模块符合性检测规范",
+        "answer": "ABCD",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8981,
+            "name": "可信计算密码支撑平台功能与接口规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 8982,
+            "name": "可信计算 TCM服务模块规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 8983,
+            "name": "可信计算 可信密码模块接口规范",
+            "isAnswer": 1
+          },
+          {
+            "id": 8984,
+            "name": "可信计算 可信密码模块符合性检测规范",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2622,
+        "mark": "Q02622",
+        "name": "在GM/T 0058《可信计算 TCM服务模块接口规范》中，TDDL是存在于（）之间的模块。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: TDD(TCM设备驱动程序)和TSP(TCM应用服务)\nB: TCS(TCM核心服务)和TDD(TCM设备驱动程序)\nC: TSPTSP(TCM应用服务) 和TCS(TCM核心服务)\nD: TSM(TCM服务模块)和TDD(TCM设备驱动程序)",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8985,
+            "name": "TDD(TCM设备驱动程序)和TSP(TCM应用服务)",
+            "isAnswer": 0
+          },
+          {
+            "id": 8986,
+            "name": "TCS(TCM核心服务)和TDD(TCM设备驱动程序)",
+            "isAnswer": 1
+          },
+          {
+            "id": 8987,
+            "name": "TSPTSP(TCM应用服务) 和TCS(TCM核心服务)",
+            "isAnswer": 0
+          },
+          {
+            "id": 8988,
+            "name": "TSM(TCM服务模块)和TDD(TCM设备驱动程序)",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2623,
+        "mark": "Q02623",
+        "name": "在GM/T 0058《可信计算 TCM服务模块接口规范》中，本标准适用于基于TCM的应用开发、使用及检测提供依据和指导。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8989,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 8990,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2624,
+        "mark": "Q02624",
+        "name": "在GM/T 0058《可信计算 TCM服务模块接口规范》中，TCS位于TSM服务提供者(TSP)层和TCM设备驱动库（TDDL）层之间，以系统服务的形式存在，为TSP等上层应用提供TCM使用和密钥管理等功能接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 74,
+        "category": "GM-T 0058 《可信计算 TCM服务模块接口规范》",
+        "optionsList": [
+          {
+            "id": 8991,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 8992,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2625,
+        "mark": "Q02625",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，密钥管理中心中，密钥的保存期应大于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 3年\nB: 5年\nC: 8年\nD: 10年",
+        "answer": "D",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 8993,
+            "name": "3年",
+            "isAnswer": 0
+          },
+          {
+            "id": 8994,
+            "name": "5年",
+            "isAnswer": 0
+          },
+          {
+            "id": 8995,
+            "name": "8年",
+            "isAnswer": 0
+          },
+          {
+            "id": 8996,
+            "name": "10年",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2626,
+        "mark": "Q02626",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，根CA的数字证书由（）签发。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 上级CA\nB: 下级CA\nC: 地方CA\nD: 根CA自己",
+        "answer": "D",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 8997,
+            "name": "上级CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 8998,
+            "name": "下级CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 8999,
+            "name": "地方CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 9000,
+            "name": "根CA自己",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2627,
+        "mark": "Q02627",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，非根CA的数字证书由（）签发。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 根CA\nB: 上级CA\nC: 地方CA\nD: 下级CA自己",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9001,
+            "name": "根CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 9002,
+            "name": "上级CA",
+            "isAnswer": 1
+          },
+          {
+            "id": 9003,
+            "name": "地方CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 9004,
+            "name": "下级CA自己",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2628,
+        "mark": "Q02628",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，以下哪项不是密钥管理系统的备份措施（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 热备份\nB: 异地备份\nC: 冷备份\nD: 密钥分发",
+        "answer": "D",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9005,
+            "name": "热备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 9006,
+            "name": "异地备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 9007,
+            "name": "冷备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 9008,
+            "name": "密钥分发",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2629,
+        "mark": "Q02629",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，以下哪种类型不是密钥库管理模块按照储存的密钥状态去划分的类型（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 备用库\nB: 在用库\nC: 证书库\nD: 历史库",
+        "answer": "C",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9009,
+            "name": "备用库",
+            "isAnswer": 0
+          },
+          {
+            "id": 9010,
+            "name": "在用库",
+            "isAnswer": 0
+          },
+          {
+            "id": 9011,
+            "name": "证书库",
+            "isAnswer": 1
+          },
+          {
+            "id": 9012,
+            "name": "历史库",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2630,
+        "mark": "Q02630",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，KMC与CA之间采用怎样的身份鉴别机制（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 账户名密码鉴别机制\nB: 双向身份鉴别机制\nC: 生物学鉴别机制\nD: 单向身份鉴别机制",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9013,
+            "name": "账户名密码鉴别机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 9014,
+            "name": "双向身份鉴别机制",
+            "isAnswer": 1
+          },
+          {
+            "id": 9015,
+            "name": "生物学鉴别机制",
+            "isAnswer": 0
+          },
+          {
+            "id": 9016,
+            "name": "单向身份鉴别机制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2631,
+        "mark": "Q02631",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，CA提供的服务中，RA的建设方式可以是哪一种（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 部分托管在CA，部分在远端\nB: 全部建设在远端\nC: 全部托管在签名验签服务器内\nD: 全部托管在安全认证网关内",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9017,
+            "name": "部分托管在CA，部分在远端",
+            "isAnswer": 1
+          },
+          {
+            "id": 9018,
+            "name": "全部建设在远端",
+            "isAnswer": 0
+          },
+          {
+            "id": 9019,
+            "name": "全部托管在签名验签服务器内",
+            "isAnswer": 0
+          },
+          {
+            "id": 9020,
+            "name": "全部托管在安全认证网关内",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2632,
+        "mark": "Q02632",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，以下哪种协议不是CA系统对用户接口要求的协议标准（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: HTTP\nB: LDAP\nC: OAuth2.0\nD: OCSP",
+        "answer": "C",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9021,
+            "name": "HTTP",
+            "isAnswer": 0
+          },
+          {
+            "id": 9022,
+            "name": "LDAP",
+            "isAnswer": 0
+          },
+          {
+            "id": 9023,
+            "name": "OAuth2.0",
+            "isAnswer": 1
+          },
+          {
+            "id": 9024,
+            "name": "OCSP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2633,
+        "mark": "Q02633",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，安全管理系统的日志记录主要包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "5.3.8日志记录的主要内容包括:操作员姓名;操作项目;操作起始时间;操作终止时间;证书序列号;操作结果。",
+        "options": "A: 操作项目\nB: 操作起始时间\nC: 操作终止时间\nD: 操作结果",
+        "answer": "ABCD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9025,
+            "name": "操作项目",
+            "isAnswer": 1
+          },
+          {
+            "id": 9026,
+            "name": "操作起始时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 9027,
+            "name": "操作终止时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 9028,
+            "name": "操作结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2634,
+        "mark": "Q02634",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，证书状态查询有几种提供服务的方式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: OCSP查询\nB: CRL查询\nC: EMAIL查询\nD: 官网查询",
+        "answer": "AB",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9029,
+            "name": "OCSP查询",
+            "isAnswer": 1
+          },
+          {
+            "id": 9030,
+            "name": "CRL查询",
+            "isAnswer": 1
+          },
+          {
+            "id": 9031,
+            "name": "EMAIL查询",
+            "isAnswer": 0
+          },
+          {
+            "id": 9032,
+            "name": "官网查询",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2635,
+        "mark": "Q02635",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，按证书的功能分类，证书分为哪几类（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "按功能，证书分为加密证书和签名证书两种类型按主体对象，证书分为人员证书、设备证书和机构证书三种类型",
+        "options": "A: 设备证书\nB: 人员证书\nC: 加密证书\nD: 签名证书",
+        "answer": "CD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9033,
+            "name": "设备证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 9034,
+            "name": "人员证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 9035,
+            "name": "加密证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 9036,
+            "name": "签名证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2636,
+        "mark": "Q02636",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，证书认证系统的总体设计原则如下（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 证书认证系统遵循标准化、模块化设计原则\nB: 证书认证系统设置相对独立的功能模块，通过各模块之间的安全连接，实现各项功能\nC: 各模块之间的通信采用基于身份鉴别机制的安全通信协议\nD: 各模块使用的密码运算都必须在密码设备中完成",
+        "answer": "ABCD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9037,
+            "name": "证书认证系统遵循标准化、模块化设计原则",
+            "isAnswer": 1
+          },
+          {
+            "id": 9038,
+            "name": "证书认证系统设置相对独立的功能模块，通过各模块之间的安全连接，实现各项功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 9039,
+            "name": "各模块之间的通信采用基于身份鉴别机制的安全通信协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 9040,
+            "name": "各模块使用的密码运算都必须在密码设备中完成",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2637,
+        "mark": "Q02637",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，证书认证系统对数字证书的哪些步骤全生命周期进行管理的系统（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 签发\nB: 发布\nC: 更新\nD: 撤销",
+        "answer": "ABCD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9041,
+            "name": "签发",
+            "isAnswer": 1
+          },
+          {
+            "id": 9042,
+            "name": "发布",
+            "isAnswer": 1
+          },
+          {
+            "id": 9043,
+            "name": "更新",
+            "isAnswer": 1
+          },
+          {
+            "id": 9044,
+            "name": "撤销",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2638,
+        "mark": "Q02638",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，CA系统的计算机网络需要合理分段，原则上要求整个网络划分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 公共部分\nB: 服务部分\nC: 管理部分\nD: 核心部分",
+        "answer": "ABCD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9045,
+            "name": "公共部分",
+            "isAnswer": 1
+          },
+          {
+            "id": 9046,
+            "name": "服务部分",
+            "isAnswer": 1
+          },
+          {
+            "id": 9047,
+            "name": "管理部分",
+            "isAnswer": 1
+          },
+          {
+            "id": 9048,
+            "name": "核心部分",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2639,
+        "mark": "Q02639",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，SM2算法中，数字签名证书和数据加密证书使用的密钥是同一对。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9049,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9050,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2640,
+        "mark": "Q02640",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，证书申请可采用在线或离线两种方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9051,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9052,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2641,
+        "mark": "Q02641",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，证书签发系统负责证书/证书撤销列表的生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "证书认证系统提供了对生命周期内的数字证书进行全过程管理的功能，包括用户注册管理、证书／证书撤销列表的生成与签发、证书／证书撤销列表的存储与发布、证书状态的查询和密钥的生成与管理以及安全管理等",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9053,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9054,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2642,
+        "mark": "Q02642",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，在证书的使用过程中，应用系统只能通过检查CRL/ARL，获取有关证书的状态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "根据GM/T0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，在证书的使用过程中，应用系统不仅可以通过检查CRL（证书撤销列表）或ARL（证书可用性列表）来获取有关证书的状态，还可以通过在线证书验证机制来验证证书的有效性。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9055,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9056,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2643,
+        "mark": "Q02643",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》， 数字证书中，证书颁发者用私钥对证书内容进行签名，再将证书和签名一起发布。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9057,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9058,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2644,
+        "mark": "Q02644",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，安全管理系统主要包括监控运维系统和安全防护系统。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9059,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9060,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2645,
+        "mark": "Q02645",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，安全审计与评估规范，规定了CA运行系统的审核范围和评价标准。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9061,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9062,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2646,
+        "mark": "Q02646",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，根据CA的请求为用户生成对称密钥, 该密钥由密钥管理系统的硬件密码设备生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9063,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9064,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2647,
+        "mark": "Q02647",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，证书验证是指按照验证策略确认证书有效性和真实性的过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9065,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9066,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2648,
+        "mark": "Q02648",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于CA管理和操作人员的叙述不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 超级管理员负责CA系统的策略设置\nB: 业务管理员负责CA系统的某个子系统的业务管理\nC: 审计管理员负责对涉及系统安全的事件和各类管理和操作人员的行为进行审计和监督\nD: 业务操作员按其权限进行具体的业务操作",
+        "answer": "C",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9067,
+            "name": "超级管理员负责CA系统的策略设置",
+            "isAnswer": 0
+          },
+          {
+            "id": 9068,
+            "name": "业务管理员负责CA系统的某个子系统的业务管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 9069,
+            "name": "审计管理员负责对涉及系统安全的事件和各类管理和操作人员的行为进行审计和监督",
+            "isAnswer": 1
+          },
+          {
+            "id": 9070,
+            "name": "业务操作员按其权限进行具体的业务操作",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2649,
+        "mark": "Q02649",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，CA和KMC的根密钥需要用密钥分割或秘密共享机制分割，（）不能成为分管者。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 业务操作员\nB: 业务管理员\nC: 系统维护人员\nD: 以上都是",
+        "answer": "D",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9071,
+            "name": "业务操作员",
+            "isAnswer": 0
+          },
+          {
+            "id": 9072,
+            "name": "业务管理员",
+            "isAnswer": 0
+          },
+          {
+            "id": 9073,
+            "name": "系统维护人员",
+            "isAnswer": 0
+          },
+          {
+            "id": 9074,
+            "name": "以上都是",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2650,
+        "mark": "Q02650",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于密钥库以下说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥库中的密钥数据应加密存放\nB: 分为备用库、在用库和历史库\nC: CA申请的密钥从在用库中取出\nD: 历史库存放过期或已被注销的密钥对",
+        "answer": "C",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9075,
+            "name": "密钥库中的密钥数据应加密存放",
+            "isAnswer": 0
+          },
+          {
+            "id": 9076,
+            "name": "分为备用库、在用库和历史库",
+            "isAnswer": 0
+          },
+          {
+            "id": 9077,
+            "name": "CA申请的密钥从在用库中取出",
+            "isAnswer": 1
+          },
+          {
+            "id": 9078,
+            "name": "历史库存放过期或已被注销的密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2651,
+        "mark": "Q02651",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于安全操作与维护，以下说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 改变系统的配置如无上级主管批准，操作时应有双人在场\nB: 系统出现故障时，应由系统管理人员检查处理，其它人员未经批准不得处理\nC: 对CA系统的每次操作都应记录\nD: 未经批准不得在服务器上安装任何软件",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9079,
+            "name": "改变系统的配置如无上级主管批准，操作时应有双人在场",
+            "isAnswer": 1
+          },
+          {
+            "id": 9080,
+            "name": "系统出现故障时，应由系统管理人员检查处理，其它人员未经批准不得处理",
+            "isAnswer": 0
+          },
+          {
+            "id": 9081,
+            "name": "对CA系统的每次操作都应记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 9082,
+            "name": "未经批准不得在服务器上安装任何软件",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2652,
+        "mark": "Q02652",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，密钥管理系统的密钥生成模块应具有（）功能。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非对称密钥对的生成\nB: 对称密钥的生成\nC: 随机数的生成\nD: 备用库密钥不足时自动补充",
+        "answer": "ABCD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9083,
+            "name": "非对称密钥对的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 9084,
+            "name": "对称密钥的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 9085,
+            "name": "随机数的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 9086,
+            "name": "备用库密钥不足时自动补充",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2653,
+        "mark": "Q02653",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，证书的管理安全应满足（）要求。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ａ）验证证书申请者的身份；ｂ）防止非法签发和越权签发证书，通过审批的证书申请必须提交给ＣＡ，由ＣＡ签发与申请者身份相符的证书；ｃ）保证证书管理的可审计性，对于证书的任何处理都应作日志记录。通过对日志文件的分析，可以对证书事件进行审计和跟踪。",
+        "options": "A: 证书申请者的身份应通过验证\nB: 由RA签发与申请者身份相符的证书\nC: 可以通过审计日志对证书事件进行跟踪\nD: 对于证书的任何处理都应作日志记录",
+        "answer": "ACD",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9087,
+            "name": "证书申请者的身份应通过验证",
+            "isAnswer": 1
+          },
+          {
+            "id": 9088,
+            "name": "由RA签发与申请者身份相符的证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 9089,
+            "name": "可以通过审计日志对证书事件进行跟踪",
+            "isAnswer": 1
+          },
+          {
+            "id": 9090,
+            "name": "对于证书的任何处理都应作日志记录",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2654,
+        "mark": "Q02654",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，关于证书认证中心的管理区的说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "所有进入此区人员需要同时使用身份识别卡和人体特征鉴别才可以进入,人员进出管理区要有日志记录。所有的房间不应安装窗户,所有的墙体应采用高强度防户墙",
+        "options": "A: 进入管理区的人员只需使用身份识别卡\nB: 所有的墙体应采用高强度防护墙\nC: 管理区所有的房间不应安装窗户\nD: 人员进出管理区要有日志记录",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9091,
+            "name": "进入管理区的人员只需使用身份识别卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 9092,
+            "name": "所有的墙体应采用高强度防护墙",
+            "isAnswer": 0
+          },
+          {
+            "id": 9093,
+            "name": "管理区所有的房间不应安装窗户",
+            "isAnswer": 0
+          },
+          {
+            "id": 9094,
+            "name": "人员进出管理区要有日志记录",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2655,
+        "mark": "Q02655",
+        "name": "根据GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》，RA的业务管理员应由CA业务管理员管理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9095,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9096,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2656,
+        "mark": "Q02656",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，所有密钥恢复操作都应由密钥管理中心业务操作员和司法取证人员同时在场。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9097,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9098,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2657,
+        "mark": "Q02657",
+        "name": "在GM/T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》中，证书认证中心对数据变化量少的服务器，可每周做一次备份。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 33,
+        "category": "GM-T 0034《基于SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+        "optionsList": [
+          {
+            "id": 9099,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9100,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2658,
+        "mark": "Q02658",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，LDAP允许证书订户的（）行为。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 插入\nB: 查询\nC: 修改\nD: 删除",
+        "answer": "B",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9101,
+            "name": "插入",
+            "isAnswer": 0
+          },
+          {
+            "id": 9102,
+            "name": "查询",
+            "isAnswer": 1
+          },
+          {
+            "id": 9103,
+            "name": "修改",
+            "isAnswer": 0
+          },
+          {
+            "id": 9104,
+            "name": "删除",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2659,
+        "mark": "Q02659",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，在数字证书认证系统协议流程中，下列关于RA的说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 受理用户证书申请\nB: 对用户证书申请进行形式审查\nC: 证书数据验证\nD: 签发证书",
+        "answer": "D",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9105,
+            "name": "受理用户证书申请",
+            "isAnswer": 0
+          },
+          {
+            "id": 9106,
+            "name": "对用户证书申请进行形式审查",
+            "isAnswer": 0
+          },
+          {
+            "id": 9107,
+            "name": "证书数据验证",
+            "isAnswer": 0
+          },
+          {
+            "id": 9108,
+            "name": "签发证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2660,
+        "mark": "Q02660",
+        "name": "在数字证书认证系统中，KM指的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥生成中心\nB: 密钥备份系统\nC: 密钥托管系统\nD: 密钥管理系统",
+        "answer": "D",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9109,
+            "name": "密钥生成中心",
+            "isAnswer": 0
+          },
+          {
+            "id": 9110,
+            "name": "密钥备份系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9111,
+            "name": "密钥托管系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9112,
+            "name": "密钥管理系统",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2661,
+        "mark": "Q02661",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，下列选项不属于KM接收CA系统的密钥服务请求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 申请密钥对\nB: 恢复密钥对\nC: 删除密钥对\nD: 撤销密钥对",
+        "answer": "C",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9113,
+            "name": "申请密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 9114,
+            "name": "恢复密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 9115,
+            "name": "删除密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 9116,
+            "name": "撤销密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2662,
+        "mark": "Q02662",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，如果OCSP接收到一个没有遵循OCSP语法的请求，应做如下响应（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 忽略该请求\nB: 回复“未正确格式化的请求”\nC: 回复“内部错误”\nD: 回复“稍后再试”",
+        "answer": "B",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9117,
+            "name": "忽略该请求",
+            "isAnswer": 0
+          },
+          {
+            "id": 9118,
+            "name": "回复“未正确格式化的请求”",
+            "isAnswer": 1
+          },
+          {
+            "id": 9119,
+            "name": "回复“内部错误”",
+            "isAnswer": 0
+          },
+          {
+            "id": 9120,
+            "name": "回复“稍后再试”",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2663,
+        "mark": "Q02663",
+        "name": "在数字证书认证系统中，终端用户签名私钥在（）生成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "双证书体系中，用户签名公钥用于提交申请，而签名私钥则自行保存，公私钥对是一起生成的，0014只明确到公钥在终端用户证书载体中生成，但从逻辑上也是A，",
+        "options": "A: 终端用户证书载体\nB: 密钥管理系统\nC: CA\nD: RA",
+        "answer": "A",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9121,
+            "name": "终端用户证书载体",
+            "isAnswer": 1
+          },
+          {
+            "id": 9122,
+            "name": "密钥管理系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9123,
+            "name": "CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 9124,
+            "name": "RA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2664,
+        "mark": "Q02664",
+        "name": "在数字证书认证系统中，终端用户加密私钥在（）生成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 终端用户证书载体\nB: 密钥管理系统\nC: CA\nD: RA",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9125,
+            "name": "终端用户证书载体",
+            "isAnswer": 0
+          },
+          {
+            "id": 9126,
+            "name": "密钥管理系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9127,
+            "name": "CA",
+            "isAnswer": 0
+          },
+          {
+            "id": 9128,
+            "name": "RA",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2665,
+        "mark": "Q02665",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，向OCSP查询一张被冻结的证书，OCSP返回的证书状态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 未知\nB: 已冻结\nC: 已撤销\nD: 良好",
+        "answer": "C",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9129,
+            "name": "未知",
+            "isAnswer": 0
+          },
+          {
+            "id": 9130,
+            "name": "已冻结",
+            "isAnswer": 0
+          },
+          {
+            "id": 9131,
+            "name": "已撤销",
+            "isAnswer": 1
+          },
+          {
+            "id": 9132,
+            "name": "良好",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2666,
+        "mark": "Q02666",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，向OCSP查询一张被挂起的证书，OCSP返回的证书状态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 未知\nB: 已挂起\nC: 已撤销\nD: 良好",
+        "answer": "C",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9133,
+            "name": "未知",
+            "isAnswer": 0
+          },
+          {
+            "id": 9134,
+            "name": "已挂起",
+            "isAnswer": 0
+          },
+          {
+            "id": 9135,
+            "name": "已撤销",
+            "isAnswer": 1
+          },
+          {
+            "id": 9136,
+            "name": "良好",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2667,
+        "mark": "Q02667",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，OCSP查询返回的证书状态不包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 已冻结\nB: 已撤销\nC: 未知\nD: 良好",
+        "answer": "A",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9137,
+            "name": "已冻结",
+            "isAnswer": 1
+          },
+          {
+            "id": 9138,
+            "name": "已撤销",
+            "isAnswer": 0
+          },
+          {
+            "id": 9139,
+            "name": "未知",
+            "isAnswer": 0
+          },
+          {
+            "id": 9140,
+            "name": "良好",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2668,
+        "mark": "Q02668",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，KM接收CA系统的密钥服务请求包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 申请密钥对\nB: 恢复密钥对\nC: 查询密钥对\nD: 撤销密钥对",
+        "answer": "ABD",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9141,
+            "name": "申请密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 9142,
+            "name": "恢复密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 9143,
+            "name": "查询密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 9144,
+            "name": "撤销密钥对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2669,
+        "mark": "Q02669",
+        "name": "LDAP在PKI中主要用来存放下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ＬＤＡＰ目录可以用来存储多种信息，作为ＰＫＩ的核心组件其作用主要用来存放证书与证书撤销列表，供用户查询。",
+        "options": "A: 证书\nB: 签名\nC: 证书撤销列表\nD: 公钥",
+        "answer": "AC",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9145,
+            "name": "证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 9146,
+            "name": "签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 9147,
+            "name": "证书撤销列表",
+            "isAnswer": 1
+          },
+          {
+            "id": 9148,
+            "name": "公钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2670,
+        "mark": "Q02670",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，在数字证书认证系统协议流程中，下列关于KM的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 接收CA的申请密钥对请求\nB: 接收CA的恢复密钥对请求\nC: 接收CA的撤销密钥对请求\nD: 向LDAP发布证书和证书撤销链",
+        "answer": "ABC",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9149,
+            "name": "接收CA的申请密钥对请求",
+            "isAnswer": 1
+          },
+          {
+            "id": 9150,
+            "name": "接收CA的恢复密钥对请求",
+            "isAnswer": 1
+          },
+          {
+            "id": 9151,
+            "name": "接收CA的撤销密钥对请求",
+            "isAnswer": 1
+          },
+          {
+            "id": 9152,
+            "name": "向LDAP发布证书和证书撤销链",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2671,
+        "mark": "Q02671",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，CA向KM发送的密钥服务请求数据包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议版本\nB: CA标识符\nC: 扩展的请求信息\nD: 请求信息的签名",
+        "answer": "ABCD",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9153,
+            "name": "协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 9154,
+            "name": "CA标识符",
+            "isAnswer": 1
+          },
+          {
+            "id": 9155,
+            "name": "扩展的请求信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 9156,
+            "name": "请求信息的签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2672,
+        "mark": "Q02672",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，KM对来自CA请求的处理响应包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议版本\nB: KM标识符\nC: 响应信息\nD: 响应信息的签名",
+        "answer": "ABCD",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9157,
+            "name": "协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 9158,
+            "name": "KM标识符",
+            "isAnswer": 1
+          },
+          {
+            "id": 9159,
+            "name": "响应信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 9160,
+            "name": "响应信息的签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2673,
+        "mark": "Q02673",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，一个OCSP请求包含下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 协议版本\nB: 服务请求\nC: 目标证书标识\nD: 可选扩展",
+        "answer": "ABCD",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9161,
+            "name": "协议版本",
+            "isAnswer": 1
+          },
+          {
+            "id": 9162,
+            "name": "服务请求",
+            "isAnswer": 1
+          },
+          {
+            "id": 9163,
+            "name": "目标证书标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 9164,
+            "name": "可选扩展",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2674,
+        "mark": "Q02674",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，用户申请证书需要向RA/CA提供下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 用户信息\nB: 用户签名公钥\nC: 用户加密公钥\nD: 用户加密私钥",
+        "answer": "AB",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9165,
+            "name": "用户信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 9166,
+            "name": "用户签名公钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9167,
+            "name": "用户加密公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9168,
+            "name": "用户加密私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2675,
+        "mark": "Q02675",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，OCSP查询返回的证书状态包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 已冻结\nB: 已撤销\nC: 未知\nD: 良好",
+        "answer": "BCD",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9169,
+            "name": "已冻结",
+            "isAnswer": 0
+          },
+          {
+            "id": 9170,
+            "name": "已撤销",
+            "isAnswer": 1
+          },
+          {
+            "id": 9171,
+            "name": "未知",
+            "isAnswer": 1
+          },
+          {
+            "id": 9172,
+            "name": "良好",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2676,
+        "mark": "Q02676",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，在数字证书认证系统协议流程中，下列关于CA的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 向KM申请加密密钥对\nB: 签发签名证书\nC: 签发加密证书\nD: 生成加密密钥对",
+        "answer": "ABC",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9173,
+            "name": "向KM申请加密密钥对",
+            "isAnswer": 1
+          },
+          {
+            "id": 9174,
+            "name": "签发签名证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 9175,
+            "name": "签发加密证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 9176,
+            "name": "生成加密密钥对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2677,
+        "mark": "Q02677",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，在数字证书认证系统协议流程中，下列关于CA的说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 向KM申请加密密钥对\nB: 签发签名证书\nC: 签发加密证书\nD: 生成加密密钥对",
+        "answer": "D",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9177,
+            "name": "向KM申请加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 9178,
+            "name": "签发签名证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 9179,
+            "name": "签发加密证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 9180,
+            "name": "生成加密密钥对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2678,
+        "mark": "Q02678",
+        "name": "GM/T 0014《数字证书认证系统密码协议规范》适用于对于组织或机构内部使用的数字证书认证系统密码协议的建设、运行及管理。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9181,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9182,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2679,
+        "mark": "Q02679",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，证书与证书撤销链发布是指CA把新签发的证书与证书撤销链送到LDAP目录服务器，以供用户查询、下载和上传。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "证书与证书撤销链发布是指CA把新签发的证书与证书撤销链送到L.DAP目录服务器,以供用户查询、下载。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9183,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9184,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2680,
+        "mark": "Q02680",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，OCSP使得应用程序可获得所需要检验证书的状态。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9185,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9186,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2681,
+        "mark": "Q02681",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，根CA证书中的主题域（subject）和签发者域（issuer）在特殊环境下可以不同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9187,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9188,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2682,
+        "mark": "Q02682",
+        "name": "根据GM/T 0014《数字证书认证系统密码协议规范》，不同的CA向KM申请密钥对时，可以提交相同的用户加密证书序列号。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9189,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9190,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2683,
+        "mark": "Q02683",
+        "name": "GM/T 0014《数字证书认证系统密码协议规范》规范的方面不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "本标准是为我国信息安全基础设施建设中关于数字证书认证系统密码协议提供的规范。本标准描述了证书认证和数字签名中通用的安全协议流程,数据格式和密码函数接口等标准。安全协议以密码技术为基础，为网络内的数字证书认证系统察码协议提供统一、通用的通联协议服务,以满足网络内的实体对数字证书认证系统的真实性、保密性、完整性、可认证性和不可否认性等安全需求。",
+        "options": "A: 协议流程\nB: 密钥结构\nC: 数据格式\nD: 报文语法",
+        "answer": "B",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9191,
+            "name": "协议流程",
+            "isAnswer": 0
+          },
+          {
+            "id": 9192,
+            "name": "密钥结构",
+            "isAnswer": 1
+          },
+          {
+            "id": 9193,
+            "name": "数据格式",
+            "isAnswer": 0
+          },
+          {
+            "id": 9194,
+            "name": "报文语法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2684,
+        "mark": "Q02684",
+        "name": "GM/T 0014《数字证书认证系统密码协议规范》的内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "这些协议包括用户终端同RA之间的安全协议;RA同CA之间的安全协议;CA同KM之间的安全协议;CA同LDAP服务之间的安全协议;CA同OCSP服务之间的安全协议:用户同LDAP服务之间的安全协议:用户同OCSP服务之间的安全协议等。",
+        "options": "A: 用户同CA之间的安全协议\nB: CA同KM之间的安全协议\nC: 用户同LDAP之间的安全协议\nD: CA与RA之间的安全协议",
+        "answer": "BCD",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9195,
+            "name": "用户同CA之间的安全协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 9196,
+            "name": "CA同KM之间的安全协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 9197,
+            "name": "用户同LDAP之间的安全协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 9198,
+            "name": "CA与RA之间的安全协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2685,
+        "mark": "Q02685",
+        "name": "在GM/T 0014《数字证书认证系统密码协议规范》中，封装结构应遵循GM/T 0009《SM2密码算法使用规范》。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 75,
+        "category": "GM-T 0014《数字证书认证系统密码协议规范》",
+        "optionsList": [
+          {
+            "id": 9199,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9200,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2686,
+        "mark": "Q02686",
+        "name": "GM/T 0037《证书认证系统检测规范》检测的证书认证服务运营系统应按照（）标准的要求进行建设。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0034《基于 SM2密码算法的证书认证系统密码及其相关安全技术规范》\nB: GM/T 0014《数字证书认证系统密码协议规范》\nC: GM/T 0015《基于 SM2密码算法的数字证书格式规范》\nD: GM/T 0031《安全电子签章密码技术规范》",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9201,
+            "name": "GM/T 0034《基于 SM2密码算法的证书认证系统密码及其相关安全技术规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 9202,
+            "name": "GM/T 0014《数字证书认证系统密码协议规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9203,
+            "name": "GM/T 0015《基于 SM2密码算法的数字证书格式规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9204,
+            "name": "GM/T 0031《安全电子签章密码技术规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2687,
+        "mark": "Q02687",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，证书认证系统的（）应为屏蔽机房。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 公共区\nB: 服务区\nC: 管理区\nD: 核心区",
+        "answer": "D",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9205,
+            "name": "公共区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9206,
+            "name": "服务区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9207,
+            "name": "管理区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9208,
+            "name": "核心区",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2688,
+        "mark": "Q02688",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，对于证书认证系统的审计功能的检测，下列选项不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 应能够对事件发生的时间、事件操作者、操作类型、操作结果等信息进行审计\nB: 审计应能验证记录的签名\nC: 审计数据只能被审计员修改\nD: 审计过的记录应有明显标记",
+        "answer": "C",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9209,
+            "name": "应能够对事件发生的时间、事件操作者、操作类型、操作结果等信息进行审计",
+            "isAnswer": 0
+          },
+          {
+            "id": 9210,
+            "name": "审计应能验证记录的签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 9211,
+            "name": "审计数据只能被审计员修改",
+            "isAnswer": 1
+          },
+          {
+            "id": 9212,
+            "name": "审计过的记录应有明显标记",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2689,
+        "mark": "Q02689",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，对于产品检测，该项检测结果不符合要求即判定为不符合的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 物理区域\nB: 系统初始化\nC: CRL签发\nD: 系统性能",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9213,
+            "name": "物理区域",
+            "isAnswer": 0
+          },
+          {
+            "id": 9214,
+            "name": "系统初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 9215,
+            "name": "CRL签发",
+            "isAnswer": 0
+          },
+          {
+            "id": 9216,
+            "name": "系统性能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2690,
+        "mark": "Q02690",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，对于项目检测，该项检测结果不符合要求即判定为不符合的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 物理区域\nB: 系统初始化\nC: CRL签发\nD: 系统性能",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9217,
+            "name": "物理区域",
+            "isAnswer": 1
+          },
+          {
+            "id": 9218,
+            "name": "系统初始化",
+            "isAnswer": 0
+          },
+          {
+            "id": 9219,
+            "name": "CRL签发",
+            "isAnswer": 0
+          },
+          {
+            "id": 9220,
+            "name": "系统性能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2691,
+        "mark": "Q02691",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，证书认证系统采用的协议应符合（）标准的要求。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0003.3《SM2椭圆曲线公钥密码算法 第3部分：密钥交换协议》\nB: GM/T 0014《数字证书认证系统密码协议规范》\nC: GB/T 38636《信息安全技术 传输层密码协议》\nD: GM/T 0089《简单证书注册协议规范》",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9221,
+            "name": "GM/T 0003.3《SM2椭圆曲线公钥密码算法 第3部分：密钥交换协议》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9222,
+            "name": "GM/T 0014《数字证书认证系统密码协议规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 9223,
+            "name": "GB/T 38636《信息安全技术 传输层密码协议》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9224,
+            "name": "GM/T 0089《简单证书注册协议规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2692,
+        "mark": "Q02692",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，证书认证服务运营系统中，对于设备的摆放以下错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 注册审计终端放在管理区\nB: 注册管理服务器及连接的密码机放在服务区\nC: LDAP查询服务器放在服务区\nD: 入侵检测控制台放在核心区",
+        "answer": "D",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9225,
+            "name": "注册审计终端放在管理区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9226,
+            "name": "注册管理服务器及连接的密码机放在服务区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9227,
+            "name": "LDAP查询服务器放在服务区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9228,
+            "name": "入侵检测控制台放在核心区",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2693,
+        "mark": "Q02693",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，证书认证系统采用的证书格式应符合（）的要求。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0043《数字证书互操作检测规范》\nB: GM/T 0014《数字证书认证系统密码协议规范》\nC: GM/T 0015《基于 SM2密码算法的数字证书格式规范》\nD: GM/T 0092《基于 SM2算法的证书申请语法规范》",
+        "answer": "C",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9229,
+            "name": "GM/T 0043《数字证书互操作检测规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9230,
+            "name": "GM/T 0014《数字证书认证系统密码协议规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9231,
+            "name": "GM/T 0015《基于 SM2密码算法的数字证书格式规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 9232,
+            "name": "GM/T 0092《基于 SM2算法的证书申请语法规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2694,
+        "mark": "Q02694",
+        "name": "在GM/T 0037《证书认证系统检测规范》中，以下各项仅用于产品检测的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 系统初始化\nB: 岗位及权限管理\nC: 多层结构支持\nD: 网络结构",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9233,
+            "name": "系统初始化",
+            "isAnswer": 1
+          },
+          {
+            "id": 9234,
+            "name": "岗位及权限管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 9235,
+            "name": "多层结构支持",
+            "isAnswer": 0
+          },
+          {
+            "id": 9236,
+            "name": "网络结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2695,
+        "mark": "Q02695",
+        "name": "GM/T 0037《证书认证系统检测规范》中，对RA的定义是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对数字证书的签发、发布、更新、撤销等数字证书全生命周期进行管理的系统\nB: 对数字证书注册流程进行全过程管理的系统\nC: 实现密钥管理功能的系统\nD: 以上皆不是",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9237,
+            "name": "对数字证书的签发、发布、更新、撤销等数字证书全生命周期进行管理的系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9238,
+            "name": "对数字证书注册流程进行全过程管理的系统",
+            "isAnswer": 1
+          },
+          {
+            "id": 9239,
+            "name": "实现密钥管理功能的系统",
+            "isAnswer": 0
+          },
+          {
+            "id": 9240,
+            "name": "以上皆不是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2696,
+        "mark": "Q02696",
+        "name": "GM/T 0037《证书认证系统检测规范》中RA对申请信息的审核，以下各项不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 应能提供对申请信息审核的界面\nB: 应能自动批量对申请信息进行审核\nC: 应能将审核不通过的信息返回到录入界面\nD: 应能自动使操作员对其操作行为进行签名",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9241,
+            "name": "应能提供对申请信息审核的界面",
+            "isAnswer": 0
+          },
+          {
+            "id": 9242,
+            "name": "应能自动批量对申请信息进行审核",
+            "isAnswer": 1
+          },
+          {
+            "id": 9243,
+            "name": "应能将审核不通过的信息返回到录入界面",
+            "isAnswer": 0
+          },
+          {
+            "id": 9244,
+            "name": "应能自动使操作员对其操作行为进行签名",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2697,
+        "mark": "Q02697",
+        "name": "GM/T 0037《证书认证系统检测规范》中，以下描述不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: RA应能提供证书下载\nB: 日志应能按操作者进行查询\nC: 审计数据仅能由审计员更改\nD: 证书认证系统应能通过密钥管理中心为已经注册的用户提供密钥恢复服务",
+        "answer": "C",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9245,
+            "name": "RA应能提供证书下载",
+            "isAnswer": 0
+          },
+          {
+            "id": 9246,
+            "name": "日志应能按操作者进行查询",
+            "isAnswer": 0
+          },
+          {
+            "id": 9247,
+            "name": "审计数据仅能由审计员更改",
+            "isAnswer": 1
+          },
+          {
+            "id": 9248,
+            "name": "证书认证系统应能通过密钥管理中心为已经注册的用户提供密钥恢复服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2698,
+        "mark": "Q02698",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证系统的物理区域应划分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 公共区\nB: 服务区\nC: 管理区\nD: 核心区",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9249,
+            "name": "公共区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9250,
+            "name": "服务区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9251,
+            "name": "管理区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9252,
+            "name": "核心区",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2699,
+        "mark": "Q02699",
+        "name": "GM/T 0037《证书认证系统检测规范》对网络配置安全策略的检测内容应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 防火墙\nB: 入侵检测\nC: 漏洞扫描\nD: 病毒防治",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9253,
+            "name": "防火墙",
+            "isAnswer": 1
+          },
+          {
+            "id": 9254,
+            "name": "入侵检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9255,
+            "name": "漏洞扫描",
+            "isAnswer": 1
+          },
+          {
+            "id": 9256,
+            "name": "病毒防治",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2700,
+        "mark": "Q02700",
+        "name": "证书签发系统应设置的岗位和权限包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 业务管理员\nB: 业务操作员\nC: 审计管理员\nD: 审计员",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9257,
+            "name": "业务管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 9258,
+            "name": "业务操作员",
+            "isAnswer": 1
+          },
+          {
+            "id": 9259,
+            "name": "审计管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 9260,
+            "name": "审计员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2701,
+        "mark": "Q02701",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书注册系统对申请信息的录入需要检测的内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 应能提供录入和修改证书申请信息的界面\nB: 应能选择所申请数字证书的密钥类型及长度\nC: 应支持批量证书申请信息的导入\nD: 应能自动使操作员对其操作行为进行签名",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9261,
+            "name": "应能提供录入和修改证书申请信息的界面",
+            "isAnswer": 1
+          },
+          {
+            "id": 9262,
+            "name": "应能选择所申请数字证书的密钥类型及长度",
+            "isAnswer": 1
+          },
+          {
+            "id": 9263,
+            "name": "应支持批量证书申请信息的导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 9264,
+            "name": "应能自动使操作员对其操作行为进行签名",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2702,
+        "mark": "Q02702",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证系统中日志应记录的内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "日志应记录事件发生的时间、事件的操作者、操作类型及操作结果等信息。应能按时间、操作者、操作类型等对日志进行分类或综合查询。",
+        "options": "A: 事件发生的时间\nB: 事件的操作者\nC: 操作类型\nD: 操作结果",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9265,
+            "name": "事件发生的时间",
+            "isAnswer": 1
+          },
+          {
+            "id": 9266,
+            "name": "事件的操作者",
+            "isAnswer": 1
+          },
+          {
+            "id": 9267,
+            "name": "操作类型",
+            "isAnswer": 1
+          },
+          {
+            "id": 9268,
+            "name": "操作结果",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2703,
+        "mark": "Q02703",
+        "name": "GM/T 0037《证书认证系统检测规范》中对场地的检测方法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "分别使用授权的门卡和未授权的门卡通过门禁,授权的通过,未授权的无法通过从监控屏可以看到机房的各个区域,无死角。查看屏蔽机房、消防等的相关部门出具的验收报告。查看物理区域得划分",
+        "options": "A: 尝试使用授权和未授权的门卡通过门禁\nB: 查看系统物理区域的划分\nC: 从监控屏查看机房的各个区域\nD: 查看屏蔽机房的验收报告",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9269,
+            "name": "尝试使用授权和未授权的门卡通过门禁",
+            "isAnswer": 1
+          },
+          {
+            "id": 9270,
+            "name": "查看系统物理区域的划分",
+            "isAnswer": 1
+          },
+          {
+            "id": 9271,
+            "name": "从监控屏查看机房的各个区域",
+            "isAnswer": 1
+          },
+          {
+            "id": 9272,
+            "name": "查看屏蔽机房的验收报告",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2704,
+        "mark": "Q02704",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证服务运营系统中，对于设备的摆放以下正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CRL的存储与发布服务器放在服务区\nB: LDAP查询服务器放在管理区\nC: CRL的生成与签发服务器放在核心区\nD: 在各区域间放置防火墙",
+        "answer": "ACD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9273,
+            "name": "CRL的存储与发布服务器放在服务区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9274,
+            "name": "LDAP查询服务器放在管理区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9275,
+            "name": "CRL的生成与签发服务器放在核心区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9276,
+            "name": "在各区域间放置防火墙",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2705,
+        "mark": "Q02705",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证服务运营系统中，对于设备的摆放以下错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "证书认证系统的物理区域,应划分为公共区、服务区、管理区、核心区在服务区应放置证书/证书注销列表的存储与发布服务器、LDAP/OCSP查询服务器(如果存在OCSP查询服务器)及连接的密码机、注册管理服务器及连接的密码机、入侵检测或入侵防御探测设备漏洞扫描设备:在管理区应放置注册管理终端、注册审计终端、证书/证书注销列表的生成与签发管理终端、入侵检测或人侵防御管理控制台;在核心区应放置证书/证书注销列表的生成与签发服务器及连接的密码机、数据库服务器、保管密钥备份材料及介质的保险箱等;在各区域间应放置防火墙",
+        "options": "A: 在各区域间放置防火墙\nB: 注册管理服务器及连接的密码机放在服务区\nC: 入侵检测控制台放在核心区\nD: LDAP查询服务器放在管理区",
+        "answer": "CD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9277,
+            "name": "在各区域间放置防火墙",
+            "isAnswer": 0
+          },
+          {
+            "id": 9278,
+            "name": "注册管理服务器及连接的密码机放在服务区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9279,
+            "name": "入侵检测控制台放在核心区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9280,
+            "name": "LDAP查询服务器放在管理区",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2706,
+        "mark": "Q02706",
+        "name": "GM/T 0037《证书认证系统检测规范》中，RA的功能包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在GM/T0037《证书认证系统检测规范》中，RA（RegistrationAuthority）的功能包括以下选项：应能进行申请信息的录入和修改、应能进行申请信息的审核、应能提供证书下载。因此，正确选项是A、B、C。选项D，即应能对证书类型及内容进行定义，不属于RA的功能。",
+        "options": "A: 应能进行申请信息的录入和修改\nB: 应能进行申请信息的审核\nC: 应能提供证书下载\nD: 应能对证书类型及内容进行定义",
+        "answer": "ABC",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9281,
+            "name": "应能进行申请信息的录入和修改",
+            "isAnswer": 1
+          },
+          {
+            "id": 9282,
+            "name": "应能进行申请信息的审核",
+            "isAnswer": 1
+          },
+          {
+            "id": 9283,
+            "name": "应能提供证书下载",
+            "isAnswer": 1
+          },
+          {
+            "id": 9284,
+            "name": "应能对证书类型及内容进行定义",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2707,
+        "mark": "Q02707",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证系统产品包括下列选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "产品指证书认证系统,主要由签发系统服务器、注册系统服务器、OCSP服务器、LDAP服务器、密码机、证书与私钥存储介质，以及相关软件等组成。",
+        "options": "A: 签发系统服务器\nB: 注册系统服务器\nC: LDAP服务器\nD: OCSP服务器",
+        "answer": "ABCD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9285,
+            "name": "签发系统服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 9286,
+            "name": "注册系统服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 9287,
+            "name": "LDAP服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 9288,
+            "name": "OCSP服务器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2708,
+        "mark": "Q02708",
+        "name": "GM/T 0037《证书认证系统检测规范》不仅适用于产品检测，也适用于项目检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "产品检测环境为按产品设计要求搭建的模拟环境，项目检测环境为证书认证服务运营系统的实际环境。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9289,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9290,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2709,
+        "mark": "Q02709",
+        "name": "GM/T 0037《证书认证系统检测规范》中，CA证书可以由CA给自己签发，也可以由另一个CA签发。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "CA证书CAcertificate给CA签发的证书,可以由CA给自已签发，也可以由另一个CA签发。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9291,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9292,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2710,
+        "mark": "Q02710",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证系统可以采用B/S结构或C/S结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "采用C/S模式的系统，网络结构应从外至内依次划分为公共区、服务区、管理区及核心区四个网段,各相邻网段之间采用不同的防火墙进行隔离，可参照B.1。采用B/S模式的系统,网络结构应从外至内依次划分为公共区、服务区/管理区及核心区三个网段，各相邻网段之间采用不同的防火墙进行隔离，可参照B.2。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9293,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9294,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2711,
+        "mark": "Q02711",
+        "name": "证书认证系统中密码机应通过独立的物理端口与服务器连接。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码机应通过独立的物理端口与服务器连接密码机应是经国家密码管理主管部门审批的产品。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9295,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9296,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2712,
+        "mark": "Q02712",
+        "name": "GM/T 0037《证书认证系统检测规范》中，当CA给RA授权的证书模板发生变化时，RA应能与CA进行模板同步更新。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "当CA给RA授权的证书模板发生变化时,RA应能与CA进行模板同步更新。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9297,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9298,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2713,
+        "mark": "Q02713",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书状态查询服务可以采用CRL查询或在线证书状态查询。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "应能通过OCSP服务器或者SOCSP服务器提供实时证书状态查询服务。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9299,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9300,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2714,
+        "mark": "Q02714",
+        "name": "GM/T 0037《证书认证系统检测规范》中，对证书认证系统的产品检测，无需检测其是否能通过新CA证书与旧CA证书的证书链，实现新旧证书更替。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "应能正确完成CA证书的更新，通过新CA证书与旧CA证书的证书链,实现新旧证书更替本条仅用于产品检测。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9301,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9302,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2715,
+        "mark": "Q02715",
+        "name": "GM/T 0037《证书认证系统检测规范》中，对证书认证系统的产品检测，入根检测不合格即判定为不合格。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "在GM/T0037《证书认证系统检测规范》中，对证书认证系统的产品检测，入根检测不合格并不一定即判定为不合格。入根检测是对CA根证书的验证，如果入根检测不合格，可以进行排查和修复。只有在经过排查和修复后，经复检合格才能判定为合格。因此，入根检测不合格并不直接导致产品被判定为不合格。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9303,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9304,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2716,
+        "mark": "Q02716",
+        "name": "GM/T 0037《证书认证系统检测规范》，关于物理区域的检测以下说法不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在服务区应放置证书/证书注销列表的存储与发布服务器、LDAP/OCSP查询服务器(如果存在SP查询服务器)及连接的密码机、注册管理服务器及连接的密码机、入侵检测或入侵防御探测设备、漏洞扫描设备;在管理区应放置注册管理终端、注册审计终端、证书/证书注销列表的生成与签发管理终端、入侵检测或入侵防御管理控制台;在核心区应放置证书/证书注销列表的生成与签发服务器及连接的密码机、数据库服务器、保管密钥备份材料及介质的保险箱等:在各区域间应放置防火墙。",
+        "options": "A: 注册管理服务器及连接的密码机应放置在服务区\nB: 注册审计终端应放置在管理区\nC: 注册管理服务器及连接的密码机应放置在核心区\nD: 在各区域间应放置防火墙",
+        "answer": "C",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9305,
+            "name": "注册管理服务器及连接的密码机应放置在服务区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9306,
+            "name": "注册审计终端应放置在管理区",
+            "isAnswer": 0
+          },
+          {
+            "id": 9307,
+            "name": "注册管理服务器及连接的密码机应放置在核心区",
+            "isAnswer": 1
+          },
+          {
+            "id": 9308,
+            "name": "在各区域间应放置防火墙",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2717,
+        "mark": "Q02717",
+        "name": "GM/T 0037《证书认证系统检测规范》，关于审计的检测以下说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "应设置单独的审计管理终端,提供审计管理的界面,能够对事件发生的时间、事件的操作者、操作类型及操作结果等信息进行审计,审计应能验证记录的签名。审计数据应能归档且不能被篡改。审计过的记录应有明显标记。",
+        "options": "A: 应设置单独的审计管理终端\nB: 审计应能验证记录的签名\nC: 审计过的记录应有明显标记\nD: 以上都对",
+        "answer": "D",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9309,
+            "name": "应设置单独的审计管理终端",
+            "isAnswer": 0
+          },
+          {
+            "id": 9310,
+            "name": "审计应能验证记录的签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 9311,
+            "name": "审计过的记录应有明显标记",
+            "isAnswer": 0
+          },
+          {
+            "id": 9312,
+            "name": "以上都对",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2718,
+        "mark": "Q02718",
+        "name": "GM/T 0037《证书认证系统检测规范》中，证书认证系统产品由（）组成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "产品指证书认证系统,主要由签发系统服务器、注册系统服务器、OCSP服务器、LDAP服务器、密码机、证书与私钥存储介质，以及相关软件等组成。",
+        "options": "A: RA服务器\nB: 密码机\nC: KM服务器\nD: OCSP服务器",
+        "answer": "ABD",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9313,
+            "name": "RA服务器",
+            "isAnswer": 1
+          },
+          {
+            "id": 9314,
+            "name": "密码机",
+            "isAnswer": 1
+          },
+          {
+            "id": 9315,
+            "name": "KM服务器",
+            "isAnswer": 0
+          },
+          {
+            "id": 9316,
+            "name": "OCSP服务器",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2719,
+        "mark": "Q02719",
+        "name": "GM/T 0037《证书认证系统检测规范》中对网络结构进行检测时，采用B/S模式的网络应分为公共区、服务区/管理区、核心区三个网段。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "采用B/S模式的系统，网络结构应从外至内依次划分为公共区、服务区/管理区及核心区三个网段，各相邻网段之间采用不同的防火墙进行隔离",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 76,
+        "category": "GM-T 0037-2014 证书认证系统检测规范",
+        "optionsList": [
+          {
+            "id": 9317,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9318,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2720,
+        "mark": "Q02720",
+        "name": "GM/T 0051《密码设备管理 对称密钥管理技术规范》是密码设备管理系列规范之一，其建立密钥管理安全通道所依据的规范是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0051《密码设备管理对称密钥管理技术规范》是密码设备管理系列规范之一，其建立密钥管理安全通道所依据的规范是GM/T0050《密码设备管理设备管理技术规范》。因此，正确选项是GM/T0050《密码设备管理设备管理技术规范》。",
+        "options": "A: GM/T 0050 《密码设备管理 设备管理技术规范》\nB: GM/T 0052 《密码设备管理 VPN设备监察管理规范》\nC: GM/T 0053 《密码设备管理 远监控与合规检验接口数据规范》\nD: GM/T 0015 《基于SM2算法的数字证书格式规范》",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9319,
+            "name": "GM/T 0050 《密码设备管理 设备管理技术规范》",
+            "isAnswer": 1
+          },
+          {
+            "id": 9320,
+            "name": "GM/T 0052 《密码设备管理 VPN设备监察管理规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9321,
+            "name": "GM/T 0053 《密码设备管理 远监控与合规检验接口数据规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 9322,
+            "name": "GM/T 0015 《基于SM2算法的数字证书格式规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2721,
+        "mark": "Q02721",
+        "name": "GM/T 0051《密码设备管理 对称密钥管理技术规范》中，被管密钥的范围是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 业务密钥\nB: 密码设备密钥\nC: 临时交互密钥\nD: 密钥管理密钥",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9323,
+            "name": "业务密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9324,
+            "name": "密码设备密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9325,
+            "name": "临时交互密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9326,
+            "name": "密钥管理密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2722,
+        "mark": "Q02722",
+        "name": "被管设备的对称密钥在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，是以（）方式被传输。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 原子密钥\nB: 自定义\nC: 文本格式\nD: 其它格式",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9327,
+            "name": "原子密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9328,
+            "name": "自定义",
+            "isAnswer": 0
+          },
+          {
+            "id": 9329,
+            "name": "文本格式",
+            "isAnswer": 0
+          },
+          {
+            "id": 9330,
+            "name": "其它格式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2723,
+        "mark": "Q02723",
+        "name": "GM/T 0051《密码设备管理 对称密钥管理技术规范》中密钥管理应用的标识为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "一应用标志密钥管理指令的标志:0xCO。指设备管理指令载荷为密钥管理指令。版本号",
+        "options": "A: 0xC0\nB: 0xC1\nC: 0xC2\nD: 0xC3",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9331,
+            "name": "0xC0",
+            "isAnswer": 1
+          },
+          {
+            "id": 9332,
+            "name": "0xC1",
+            "isAnswer": 0
+          },
+          {
+            "id": 9333,
+            "name": "0xC2",
+            "isAnswer": 0
+          },
+          {
+            "id": 9334,
+            "name": "0xC3",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2724,
+        "mark": "Q02724",
+        "name": "以下选项不属于GM/T 0051《密码设备管理 对称密钥管理技术规范》中密钥管理中心的功能的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "6.6.2主控管理模块密钥生成模块密钥封装模块密钥分发模块密钥库存储管理模块密码服务模块密钥恢复模块审计模块",
+        "options": "A: 主控模块\nB: 密钥生成及管理模块\nC: 密钥封装及分发模块\nD: 密钥管理代理模块",
+        "answer": "D",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9335,
+            "name": "主控模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 9336,
+            "name": "密钥生成及管理模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 9337,
+            "name": "密钥封装及分发模块",
+            "isAnswer": 0
+          },
+          {
+            "id": 9338,
+            "name": "密钥管理代理模块",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2725,
+        "mark": "Q02725",
+        "name": "关于原子密钥的描述，以下选项不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "原子密钥经过密管密码设备与密钥生成装置协商的临时会话密钥加密后导入密管密码机",
+        "options": "A: 原子密钥可以是通用密钥产生装置生成的随机密钥\nB: 原子密钥可以是专用密钥产生装饰生成的专用格式密钥\nC: 原子密钥可以是临时密钥\nD: 原子密钥需经过标准封装后进行分发",
+        "answer": "C",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9339,
+            "name": "原子密钥可以是通用密钥产生装置生成的随机密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9340,
+            "name": "原子密钥可以是专用密钥产生装饰生成的专用格式密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9341,
+            "name": "原子密钥可以是临时密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9342,
+            "name": "原子密钥需经过标准封装后进行分发",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2726,
+        "mark": "Q02726",
+        "name": "GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥管理主机不包括以下功能中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在GM/T0051《密码设备管理对称密钥管理技术规范》中，密钥管理主机不包括对业务提供密码服务的功能。",
+        "options": "A: 密钥管理应用\nB: 密码设备管理平台\nC: 密钥设备管理接口\nD: 对业务提供密码服务",
+        "answer": "D",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9343,
+            "name": "密钥管理应用",
+            "isAnswer": 0
+          },
+          {
+            "id": 9344,
+            "name": "密码设备管理平台",
+            "isAnswer": 0
+          },
+          {
+            "id": 9345,
+            "name": "密钥设备管理接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 9346,
+            "name": "对业务提供密码服务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2727,
+        "mark": "Q02727",
+        "name": "以下描述不符合密钥库功能的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密钥在密钥库中经过本地主密钥加密存储\nB: 密钥需随用随生成\nC: 由密钥生成策略触发生成\nD: 存储的密钥已完成标准化封装",
+        "answer": "B",
+        "categoryId": 1,
+        "category": "其他",
+        "optionsList": [
+          {
+            "id": 9347,
+            "name": "密钥在密钥库中经过本地主密钥加密存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 9348,
+            "name": "密钥需随用随生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 9349,
+            "name": "由密钥生成策略触发生成",
+            "isAnswer": 0
+          },
+          {
+            "id": 9350,
+            "name": "存储的密钥已完成标准化封装",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2728,
+        "mark": "Q02728",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥管理系统初始化，不包含以下功能中的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在一般情况下，密钥管理系统的初始化过程通常不包含密码设备管理平台功能。\"用户激活功能\"并不是密钥管理系统初始化的一部分。它通常涉及用户在使用密钥管理系统时的身份验证和权限管理等操作，与系统初始化阶段无直接关联。",
+        "options": "A: 密码设备管理平台功能\nB: 用户激活功能\nC: 密钥管理中心证书注册\nD: 被管设备证书注册",
+        "answer": "B",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9351,
+            "name": "密码设备管理平台功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 9352,
+            "name": "用户激活功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 9353,
+            "name": "密钥管理中心证书注册",
+            "isAnswer": 0
+          },
+          {
+            "id": 9354,
+            "name": "被管设备证书注册",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2729,
+        "mark": "Q02729",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，从密钥库中取出密钥并下发的流程，以下描述不正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在从密钥库中取出密钥并下发的流程中，通常不会直接使用密码设备将待分发密钥转换为本次会话的分发保护密钥进行加密。密码设备一般用于提供安全的密钥存储和加密操作，但并不直接参与密钥下发的过程。(不确定)密钥转加密是在密码设备中完成的，而不是在数据库中。",
+        "options": "A: 待分发密钥被主密钥加密\nB: 由密码设备将待分发密钥转换为本次会话的分发保护密钥加密\nC: 密钥转加密可以在数据库中完成\nD: 对密钥进行标准封装后下发",
+        "answer": "C",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9355,
+            "name": "待分发密钥被主密钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9356,
+            "name": "由密码设备将待分发密钥转换为本次会话的分发保护密钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9357,
+            "name": "密钥转加密可以在数据库中完成",
+            "isAnswer": 1
+          },
+          {
+            "id": 9358,
+            "name": "对密钥进行标准封装后下发",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2730,
+        "mark": "Q02730",
+        "name": "以下密码设备可被GM/T 0051《密码设备管理 对称密钥管理技术规范》管理的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密码机\nB: 密码卡\nC: 智能IC卡\nD: 智能密码钥匙",
+        "answer": "AB",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9359,
+            "name": "密码机",
+            "isAnswer": 1
+          },
+          {
+            "id": 9360,
+            "name": "密码卡",
+            "isAnswer": 1
+          },
+          {
+            "id": 9361,
+            "name": "智能IC卡",
+            "isAnswer": 0
+          },
+          {
+            "id": 9362,
+            "name": "智能密码钥匙",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2731,
+        "mark": "Q02731",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥生成装置包含的种类有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 满足规范要求的通用密钥生成装置\nB: 满足规范要求的专用密钥生成装置\nC: 自定义密钥生成装置\nD: 以上都是",
+        "answer": "AB",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9363,
+            "name": "满足规范要求的通用密钥生成装置",
+            "isAnswer": 1
+          },
+          {
+            "id": 9364,
+            "name": "满足规范要求的专用密钥生成装置",
+            "isAnswer": 1
+          },
+          {
+            "id": 9365,
+            "name": "自定义密钥生成装置",
+            "isAnswer": 0
+          },
+          {
+            "id": 9366,
+            "name": "以上都是",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2732,
+        "mark": "Q02732",
+        "name": "GM/T 0051《密码设备管理 对称密钥管理技术规范》中的密钥管理系统制定的管理策略包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 密钥生成策略，包括生成装置种类、密钥数量、密钥长度等\nB: 密钥分发策略，包括在线密钥分发、离线密钥分发等\nC: 密钥封装格式、导入处理方式\nD: 设备属性信息",
+        "answer": "ABC",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9367,
+            "name": "密钥生成策略，包括生成装置种类、密钥数量、密钥长度等",
+            "isAnswer": 1
+          },
+          {
+            "id": 9368,
+            "name": "密钥分发策略，包括在线密钥分发、离线密钥分发等",
+            "isAnswer": 1
+          },
+          {
+            "id": 9369,
+            "name": "密钥封装格式、导入处理方式",
+            "isAnswer": 1
+          },
+          {
+            "id": 9370,
+            "name": "设备属性信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2733,
+        "mark": "Q02733",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥生成模块的设计要求包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 为多个系统提供业务密钥\nB: 密钥生成装置为硬件设备，随机数质量满足国家标准 GB/T 32915《信息安全技术 二元序列随机性检测方法》\nC: 支持外部密钥的导入\nD: 支持密钥以密文方式导出，明文密钥不可出硬件设备",
+        "answer": "ABCD",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9371,
+            "name": "为多个系统提供业务密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9372,
+            "name": "密钥生成装置为硬件设备，随机数质量满足国家标准 GB/T 32915《信息安全技术 二元序列随机性检测方法》",
+            "isAnswer": 1
+          },
+          {
+            "id": 9373,
+            "name": "支持外部密钥的导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 9374,
+            "name": "支持密钥以密文方式导出，明文密钥不可出硬件设备",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2734,
+        "mark": "Q02734",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，被管密码设备的技术要求包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 由设备管理代理接收密钥管理指令，由密钥管理代理处理密钥管理操作\nB: 与设备管理结合，根据密钥状态支持密钥申请主动上报\nC: 支持标准密钥管理协议，将标准密钥封装解析为密码设备可识别的原子密钥\nD: 对于存量密码设 备，支持将标准密钥管理协议适配转换为存量设备专用密钥管理指令",
+        "answer": "ABCD",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9375,
+            "name": "由设备管理代理接收密钥管理指令，由密钥管理代理处理密钥管理操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 9376,
+            "name": "与设备管理结合，根据密钥状态支持密钥申请主动上报",
+            "isAnswer": 1
+          },
+          {
+            "id": 9377,
+            "name": "支持标准密钥管理协议，将标准密钥封装解析为密码设备可识别的原子密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9378,
+            "name": "对于存量密码设 备，支持将标准密钥管理协议适配转换为存量设备专用密钥管理指令",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2735,
+        "mark": "Q02735",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥管理指令PDU的类型包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在GM/T0051《密码设备管理对称密钥管理技术规范》中，密钥管理指令PDU的类型包括分发保护密钥协商指令、密钥分发指令、密钥销毁指令、密钥启用指令和密钥申请指令。",
+        "options": "A: 分发保护密钥协商指令和密钥分发指令\nB: 密钥销毁指令\nC: 密钥启用指令\nD: 密钥申请指令",
+        "answer": "ABCD",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9379,
+            "name": "分发保护密钥协商指令和密钥分发指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 9380,
+            "name": "密钥销毁指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 9381,
+            "name": "密钥启用指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 9382,
+            "name": "密钥申请指令",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2736,
+        "mark": "Q02736",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，完整的密钥产生和下发操作，需要的接口包含以下选项中的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "本标准定义密钥生成装置、被管设备密钥管理代理、密钥管理应用的标准接口,被管对象与管理代理之间的接口由其他标准规定。",
+        "options": "A: 密钥生成装置接口\nB: 密钥管理应用的指令发送接口\nC: 被管设备密钥管理接口\nD: 密码设备自定义接口",
+        "answer": "ABC",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9383,
+            "name": "密钥生成装置接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 9384,
+            "name": "密钥管理应用的指令发送接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 9385,
+            "name": "被管设备密钥管理接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 9386,
+            "name": "密码设备自定义接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2737,
+        "mark": "Q02737",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，在线密钥管理的总体思路是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在GM/T0051《密码设备管理对称密钥管理技术规范》中，关于在线密钥管理的总体思路是由密钥生成装置产生被管设备所需的原子密钥，密管密码设备与密码生成装置协商会话密钥加密并传输至密钥管理中心;密钥分发调用密钥管理平台安全通道API，根据分发策略以标准格式封装原子密钥发送至被管设备;被管设备的设备管理代理获取密钥管理指令，由密钥管理代理处理密钥管理指令。因此，正确选项是A、B、C。",
+        "options": "A: 由密钥生成装置产生被管设备所需原子密钥，由密管密码设备与密码生成装置协商会话密钥加密并传输至密钥管理中心\nB: 密钥分发调用密钥管理平台安全通道 API，根据分发策略，以标准格式封装原子密钥发送至被管设备\nC: 被管设备的设备管理代理获取密钥管理指令，由密钥管理代理处理密钥管理指令\nD: 本标准不支持离线设备的密钥管理",
+        "answer": "ABC",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9387,
+            "name": "由密钥生成装置产生被管设备所需原子密钥，由密管密码设备与密码生成装置协商会话密钥加密并传输至密钥管理中心",
+            "isAnswer": 1
+          },
+          {
+            "id": 9388,
+            "name": "密钥分发调用密钥管理平台安全通道 API，根据分发策略，以标准格式封装原子密钥发送至被管设备",
+            "isAnswer": 1
+          },
+          {
+            "id": 9389,
+            "name": "被管设备的设备管理代理获取密钥管理指令，由密钥管理代理处理密钥管理指令",
+            "isAnswer": 1
+          },
+          {
+            "id": 9390,
+            "name": "本标准不支持离线设备的密钥管理",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2738,
+        "mark": "Q02738",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，以下选项属于密钥管理审计内容的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "_对密钥生成、密钥存储、密钥分发、主控管理模块、身份认证、密码服务等模块进行事件审计、统计和分析;___记录用户主动运行事件,包括用户名称、内容、时间、结果等;___记录模块中间运行事件,包括触发事件名称、内容、时间、结果等;___记录服务器状态;___记录系统策略设置;__审计记录不能进行修改;__审计记录支持导出备份;___必须保障审计记录的完整性。",
+        "options": "A: 对密钥生成、存储、分发等密钥管理事件，以及策略管理、身份认证等系统管理事件进行审计\nB: 对用户主动操作的管理事件进行审计\nC: 记录服务器状态\nD: 对服务器状态进行审计",
+        "answer": "ABC",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9391,
+            "name": "对密钥生成、存储、分发等密钥管理事件，以及策略管理、身份认证等系统管理事件进行审计",
+            "isAnswer": 1
+          },
+          {
+            "id": 9392,
+            "name": "对用户主动操作的管理事件进行审计",
+            "isAnswer": 1
+          },
+          {
+            "id": 9393,
+            "name": "记录服务器状态",
+            "isAnswer": 1
+          },
+          {
+            "id": 9394,
+            "name": "对服务器状态进行审计",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2739,
+        "mark": "Q02739",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥恢复包括用户恢复与司法恢复两种。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "一接收与审查用户的恢复密钥申请，依据安全策略进行处理:接收与审查司法取证部门的恢复密钥申请,依据安全策略进行处理可选安全策略:",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9395,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9396,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2740,
+        "mark": "Q02740",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥数据封装格式与分发方式无关。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9397,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9398,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2741,
+        "mark": "Q02741",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥在任何时候不能以明文方式导出密码设备。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9399,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9400,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2742,
+        "mark": "Q02742",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，分发保护密钥是由密钥管理中心采用被管设备公钥加密保护下发。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "算法标识:为分发保护密钥加密待分发密钥的算法。符合GM/T0006中的算法标识要求。E(PubKey,RandKey):为被管设备加密公钥加密的分发保护密钥",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9401,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9402,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2743,
+        "mark": "Q02743",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥分发指令中只能一次分发一个密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "每次可为一个被管设备分发多个秘钥",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9403,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9404,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2744,
+        "mark": "Q02744",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，密钥生成装置接口中DataSign参数用于与密钥管理中心传输密钥的完整性保护。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9405,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9406,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2745,
+        "mark": "Q02745",
+        "name": "在GM/T 0051《密码设备管理 对称密钥管理技术规范》中，被管设备的密钥管理接口用于具体型号设备的密钥处理，由密码设备厂商自定义。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "错误。在GM/T0051《密码设备管理对称密钥管理技术规范》中，并没有提到被管设备的密钥管理接口由密码设备厂商自定义。密钥管理接口是标准规范定义的接口，用于实现对具体型号设备的密钥管理操作。所以，被管设备的密钥管理接口不是由密码设备厂商自定义的。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9407,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9408,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2746,
+        "mark": "Q02746",
+        "name": "GM/T 0051 《密码设备管理 对称密钥管理技术规范》主要功能是管理（ ）密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "6.2管理范围\n本标准仅管理被管系统的业务密钥,由被管系统临时产生的对称密钥(如应用的会话密钥)不在本标准停理范围之内。",
+        "options": "A: 密钥加密\nB: 主\nC: 设备\nD: 业务",
+        "answer": "D",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9409,
+            "name": "密钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9410,
+            "name": "主",
+            "isAnswer": 0
+          },
+          {
+            "id": 9411,
+            "name": "设备",
+            "isAnswer": 0
+          },
+          {
+            "id": 9412,
+            "name": "业务",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2747,
+        "mark": "Q02747",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》的密钥生成装置所生成密钥为（ ）密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 原子\nB: 密钥加密\nC: 主\nD: 业务",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9413,
+            "name": "原子",
+            "isAnswer": 1
+          },
+          {
+            "id": 9414,
+            "name": "密钥加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9415,
+            "name": "主",
+            "isAnswer": 0
+          },
+          {
+            "id": 9416,
+            "name": "业务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2748,
+        "mark": "Q02748",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》中，下列选项中不属于密钥标准封装的内容的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥唯一标识\n密钥类型\n密钥长度\n原子密钥\n校验算法标识\n校验值长度\n校验值\n适配系统标识\n适配设备标识",
+        "options": "A: 管理节点标识\nB: 密钥长度\nC: 校验算法标识\nD: 封装时间",
+        "answer": "D",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9417,
+            "name": "管理节点标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 9418,
+            "name": "密钥长度",
+            "isAnswer": 0
+          },
+          {
+            "id": 9419,
+            "name": "校验算法标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 9420,
+            "name": "封装时间",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2749,
+        "mark": "Q02749",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》中的原子密钥生成过程，可以由（   ）生成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "通用密钥生成装置生成随机密钥,主控管理模块根据被管设备密钥格式配置文件的要求将所产生的随机密钥封装为原子密钥。专用密钥生成装置生成有变换要求或格式复杂的专用原子密钥。基于随机数复杂变换的密钥，只能通过专用密钥生成装置生成。",
+        "options": "A: 专用密钥生成装置\nB: 装置间协商产生\nC: 通用密钥生成装置\nD: 随机数发生器",
+        "answer": "AC",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9421,
+            "name": "专用密钥生成装置",
+            "isAnswer": 1
+          },
+          {
+            "id": 9422,
+            "name": "装置间协商产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 9423,
+            "name": "通用密钥生成装置",
+            "isAnswer": 1
+          },
+          {
+            "id": 9424,
+            "name": "随机数发生器",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2750,
+        "mark": "Q02750",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》中，下列模块属于密钥管理系统的组成部分的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "密钥管理系统主要由主控管理、密钥生成／存储管理、密钥分发管理、备份／恢复／归档管理、身份认证、审计管理、密管代理、密码处理等模块组成。",
+        "options": "A: 主控管理\nB: 密钥生成/封装/存储/分发管理\nC: 备份／恢复/归档管理\nD: 密管代理",
+        "answer": "ABCD",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9425,
+            "name": "主控管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 9426,
+            "name": "密钥生成/封装/存储/分发管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 9427,
+            "name": "备份／恢复/归档管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 9428,
+            "name": "密管代理",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2751,
+        "mark": "Q02751",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》中，下列属于密钥管理系统的设计原则的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "1、密钥管理系统遵循标准化、模块化、松耦合设计原则;2、应保障系统模块之间连接的安全性,包括完整性、机密性、防重放、不可否认性;3、系统在实现密钥管理功能的同时,必须充分考虑系统本身的安全性,必须具备安全登录、访问控制、加签传输的功能;4、各子系统之间的通信采用基于身份验证机制的安全通信协议;5、明文密钥不得导出硬件密钥设备,加密转换必须在硬件密码设各中完成;6、密码运算必须在硬件密码设备中完成:7、市计文件采用统一的格式传递和存储:8、系统可为多个被管系统提供业务密钥服务",
+        "options": "A: 密钥管理系统遵循标准化、模块化、松耦合设计原则\nB: 应保障系统模块之间连接的安全性，包括完整性、机密性、防重放、不可否认性\nC: 系统可为多个被管系统提供业务密钥服务\nD: 各子系统之间的通信采用基于身份验证机制的安全通信协议",
+        "answer": "ABCD",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9429,
+            "name": "密钥管理系统遵循标准化、模块化、松耦合设计原则",
+            "isAnswer": 1
+          },
+          {
+            "id": 9430,
+            "name": "应保障系统模块之间连接的安全性，包括完整性、机密性、防重放、不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9431,
+            "name": "系统可为多个被管系统提供业务密钥服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 9432,
+            "name": "各子系统之间的通信采用基于身份验证机制的安全通信协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2752,
+        "mark": "Q02752",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》中密钥加密转换只能在密码设备内进行，要求明文密钥不可导出密码设备",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对于GM/T0051《密码设备管理对称密钥管理技术规范》，确实要求密钥加密转换只能在密码设备内部进行，且要求明文密钥不可导出密码设备。这个规范的目的是确保对称密钥的安全性，防止密钥泄露或被非授权的实体获取。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9433,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9434,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2753,
+        "mark": "Q02753",
+        "name": "GM/T 0051《 密码设备管理 对称密钥管理技术规范》中的密钥库中的密钥必须加密存放或者采用分割明文存储方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对于GM/T0051《密码设备管理对称密钥管理技术规范》，确实规定了密钥库中的密钥必须加密存放或采用分割明文存储方式。密钥库是用于存储和管理密钥的安全设备或软件模块。为了增强密钥的机密性和防护能力，规范要求密钥库中的密钥应当进行加密存放或采用分割明文存储方式，以确保密钥在存储和传输过程中不易被窃取或篡改。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 77,
+        "category": "GM-T 0051《密码设备管理 对称密钥管理技术规范》",
+        "optionsList": [
+          {
+            "id": 9435,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9436,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2754,
+        "mark": "Q02754",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全等级1的安全芯片要求至少（）个相互独立的物理噪声源。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2个\nB: 4个\nC: 8个\nD: 1个",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9437,
+            "name": "2个",
+            "isAnswer": 1
+          },
+          {
+            "id": 9438,
+            "name": "4个",
+            "isAnswer": 0
+          },
+          {
+            "id": 9439,
+            "name": "8个",
+            "isAnswer": 0
+          },
+          {
+            "id": 9440,
+            "name": "1个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2755,
+        "mark": "Q02755",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列哪项不属于安全等级1的安全芯片自检要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全芯片上电和复位时能够对支持的各种密码算法进行主动自检并生成自检状态。",
+        "options": "A: 上电自检\nB: 复位自检\nC: 指令自检\nD: 主动自检",
+        "answer": "C",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9441,
+            "name": "上电自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 9442,
+            "name": "复位自检",
+            "isAnswer": 0
+          },
+          {
+            "id": 9443,
+            "name": "指令自检",
+            "isAnswer": 1
+          },
+          {
+            "id": 9444,
+            "name": "主动自检",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2756,
+        "mark": "Q02756",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列选项属于安全等级1的安全芯片关于“审计”的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 安全芯片须具有相应的文档跟踪记录安全芯片所处的生命周期阶段\nB: 安全芯片须具有逻辑或物理的安全机制保证标识不被更改\nC: 安全芯片须具有唯一标识\nD: 安全芯片须定义芯片的生命周期，并对生命周期各阶段进行标识",
+        "answer": "C",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9445,
+            "name": "安全芯片须具有相应的文档跟踪记录安全芯片所处的生命周期阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 9446,
+            "name": "安全芯片须具有逻辑或物理的安全机制保证标识不被更改",
+            "isAnswer": 0
+          },
+          {
+            "id": 9447,
+            "name": "安全芯片须具有唯一标识",
+            "isAnswer": 1
+          },
+          {
+            "id": 9448,
+            "name": "安全芯片须定义芯片的生命周期，并对生命周期各阶段进行标识",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2757,
+        "mark": "Q02757",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容不属于安全等级2的安全芯片对公钥密码算法的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 在各种应用模式下实现正确\nB: 若公钥密码算法需要由安全芯片生成素数，则生成素数须通过素性检测\nC: 对于任何输入均能给出明确结果或响应\nD: 公钥密码算法的所有细节都采用专用硬件实现",
+        "answer": "D",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9449,
+            "name": "在各种应用模式下实现正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9450,
+            "name": "若公钥密码算法需要由安全芯片生成素数，则生成素数须通过素性检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 9451,
+            "name": "对于任何输入均能给出明确结果或响应",
+            "isAnswer": 0
+          },
+          {
+            "id": 9452,
+            "name": "公钥密码算法的所有细节都采用专用硬件实现",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2758,
+        "mark": "Q02758",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容不属于安全等级2的安全芯片对固件存储的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 固件不得通过接口读出\nB: 除固件本身外，其他代码不得读写固件代码\nC: 安全芯片中的固件以密文形式存数\nD: 除固件本身外，其他代码读写固件中的数据需要相应的权限",
+        "answer": "C",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9453,
+            "name": "固件不得通过接口读出",
+            "isAnswer": 0
+          },
+          {
+            "id": 9454,
+            "name": "除固件本身外，其他代码不得读写固件代码",
+            "isAnswer": 0
+          },
+          {
+            "id": 9455,
+            "name": "安全芯片中的固件以密文形式存数",
+            "isAnswer": 1
+          },
+          {
+            "id": 9456,
+            "name": "除固件本身外，其他代码读写固件中的数据需要相应的权限",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2759,
+        "mark": "Q02759",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容不属于安全等级1的安全芯片对密钥生成的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "C项为二级要求",
+        "options": "A: 能够正确有效的生成密钥\nB: 生成密钥不可预测不可逆推\nC: 密钥生成后立即清除密钥生成过程中使用过且不再需要使用的相关数据和临时信息\nD: 若安全芯片能够生成随机数，须使用安全芯片自身生成的随机数",
+        "answer": "C",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9457,
+            "name": "能够正确有效的生成密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9458,
+            "name": "生成密钥不可预测不可逆推",
+            "isAnswer": 0
+          },
+          {
+            "id": 9459,
+            "name": "密钥生成后立即清除密钥生成过程中使用过且不再需要使用的相关数据和临时信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 9460,
+            "name": "若安全芯片能够生成随机数，须使用安全芯片自身生成的随机数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2760,
+        "mark": "Q02760",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全等级1的安全芯片要求安全芯片对密钥和（）提供基本的保护措施",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全等级１要求安全芯片对密钥和敏感信息提供基本的保护措施。",
+        "options": "A: 固件\nB: 敏感信息\nC: 标识\nD: 随机数",
+        "answer": "B",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9461,
+            "name": "固件",
+            "isAnswer": 0
+          },
+          {
+            "id": 9462,
+            "name": "敏感信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 9463,
+            "name": "标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 9464,
+            "name": "随机数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2761,
+        "mark": "Q02761",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列选项属于安全等级1的安全芯片故障攻击防护的要求的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "无要求",
+        "options": "A: 无要求\nB: 防护措施有效性须通过检测\nC: 需通过文档或其他方式对响应的防护措施及其有效性进行描述和说明\nD: 安全芯片应能够发现电压、频率、温度等工作参数的改变",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9465,
+            "name": "无要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 9466,
+            "name": "防护措施有效性须通过检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 9467,
+            "name": "需通过文档或其他方式对响应的防护措施及其有效性进行描述和说明",
+            "isAnswer": 0
+          },
+          {
+            "id": 9468,
+            "name": "安全芯片应能够发现电压、频率、温度等工作参数的改变",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2762,
+        "mark": "Q02762",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，关于安全芯片固件，以下说法错误的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全芯片固件不得实现未声明的功能。",
+        "options": "A: 安全芯片固件可以实现未声明的功能\nB: 安全芯片需要能够正确、有效地实现声明的功能\nC: 安全一级的安全芯片固件可以再次导入\nD: 安全芯片固件导入时应支持导入源的身份鉴别",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9469,
+            "name": "安全芯片固件可以实现未声明的功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 9470,
+            "name": "安全芯片需要能够正确、有效地实现声明的功能",
+            "isAnswer": 0
+          },
+          {
+            "id": 9471,
+            "name": "安全一级的安全芯片固件可以再次导入",
+            "isAnswer": 0
+          },
+          {
+            "id": 9472,
+            "name": "安全芯片固件导入时应支持导入源的身份鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2763,
+        "mark": "Q02763",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全芯片接口分为（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 逻辑接口\nB: 软件接口\nC: 物理接口\nD: 隐式接口",
+        "answer": "AC",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9473,
+            "name": "逻辑接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 9474,
+            "name": "软件接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 9475,
+            "name": "物理接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 9476,
+            "name": "隐式接口",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2764,
+        "mark": "Q02764",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全芯片生成的密钥必须保证（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "1、安全芯片生成的密钥不可预测、不可逆推。2、若安全芯片在密钥生成过程中需使用非确定性数据，则须使用随机数；若安全芯片能够生成随机数，则须使用安全芯片自身生成的随机数。",
+        "options": "A: 不可预测\nB: 使用非确定性数据\nC: 不可逆推\nD: 使用外部生成的随机数",
+        "answer": "AC",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9477,
+            "name": "不可预测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9478,
+            "name": "使用非确定性数据",
+            "isAnswer": 0
+          },
+          {
+            "id": 9479,
+            "name": "不可逆推",
+            "isAnswer": 1
+          },
+          {
+            "id": 9480,
+            "name": "使用外部生成的随机数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2765,
+        "mark": "Q02765",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列选项属于安全芯片敏感信息保护部分的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 敏感信息的存储\nB: 敏感信息的清除\nC: 敏感信息的运算\nD: 敏感信息的传输",
+        "answer": "ABCD",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9481,
+            "name": "敏感信息的存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 9482,
+            "name": "敏感信息的清除",
+            "isAnswer": 1
+          },
+          {
+            "id": 9483,
+            "name": "敏感信息的运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 9484,
+            "name": "敏感信息的传输",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2766,
+        "mark": "Q02766",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列选项属于安全芯片固件安全部分的要求的是（ ）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 固件的存储\nB: 固件的执行\nC: 固件的导入\nD: 固件的备份",
+        "answer": "ABC",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9485,
+            "name": "固件的存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 9486,
+            "name": "固件的执行",
+            "isAnswer": 1
+          },
+          {
+            "id": 9487,
+            "name": "固件的导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 9488,
+            "name": "固件的备份",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2767,
+        "mark": "Q02767",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容属于安全等级2的安全芯片对审计的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "1、安全芯片须具有可校验的唯一标识。2、安全芯片须具有逻辑或物理的安全机制保证标识不被更改。",
+        "options": "A: 安全芯片必须具有唯一标识\nB: 唯一标识是可校验的\nC: 安全芯片具有逻辑或物理的安全机制保证标识不被更改\nD: 安全芯片可以具有重复的标识",
+        "answer": "BC",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9489,
+            "name": "安全芯片必须具有唯一标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 9490,
+            "name": "唯一标识是可校验的",
+            "isAnswer": 1
+          },
+          {
+            "id": 9491,
+            "name": "安全芯片具有逻辑或物理的安全机制保证标识不被更改",
+            "isAnswer": 1
+          },
+          {
+            "id": 9492,
+            "name": "安全芯片可以具有重复的标识",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2768,
+        "mark": "Q02768",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容不属于安全芯片对生命周期的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 安全芯片可以没有生命周期模型\nB: 须定义安全芯片的生命周期，并对生命周期各阶段进行标识\nC: 须具有相应的文档跟踪记录安全芯片所处的生命周期阶段\nD: 须具有相应的管理机制维护安全芯片的生命周期，并根据生命周期阶段的变化进行相应的处理。",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9493,
+            "name": "安全芯片可以没有生命周期模型",
+            "isAnswer": 1
+          },
+          {
+            "id": 9494,
+            "name": "须定义安全芯片的生命周期，并对生命周期各阶段进行标识",
+            "isAnswer": 0
+          },
+          {
+            "id": 9495,
+            "name": "须具有相应的文档跟踪记录安全芯片所处的生命周期阶段",
+            "isAnswer": 0
+          },
+          {
+            "id": 9496,
+            "name": "须具有相应的管理机制维护安全芯片的生命周期，并根据生命周期阶段的变化进行相应的处理。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2769,
+        "mark": "Q02769",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容属于安全等级2的安全芯片对能量分析攻击的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "D项属于三级",
+        "options": "A: 安全芯片须具有相应措施保证算法运算时能量消耗特征与密钥和敏感信息之间没有明显的相关性\nB: 送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明\nC: 防护措施的有效性必须通过检测\nD: 送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行证明",
+        "answer": "ABC",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9497,
+            "name": "安全芯片须具有相应措施保证算法运算时能量消耗特征与密钥和敏感信息之间没有明显的相关性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9498,
+            "name": "送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 9499,
+            "name": "防护措施的有效性必须通过检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9500,
+            "name": "送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行证明",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2770,
+        "mark": "Q02770",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，下列内容属于安全等级3的安全芯片对电磁分析攻击的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 安全芯片须具有相应措施保证算法运算时电磁辐射特征与密钥和敏感信息之间没有明显的相关性\nB: 送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明\nC: 防护措施的有效性必须通过检测\nD: 送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行证明",
+        "answer": "ABCD",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9501,
+            "name": "安全芯片须具有相应措施保证算法运算时电磁辐射特征与密钥和敏感信息之间没有明显的相关性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9502,
+            "name": "送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 9503,
+            "name": "防护措施的有效性必须通过检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9504,
+            "name": "送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行证明",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2771,
+        "mark": "Q02771",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，无论哪一级别的安全芯片，其源文件都必须安全存放。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "其源文件都必须安全存放属于安全等级一级要求，故必须满足。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9505,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9506,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2772,
+        "mark": "Q02772",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全芯片中的固件可以允许通过接口读出 。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "安全芯片中的固件不得通过接口读出",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9507,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9508,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2773,
+        "mark": "Q02773",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，达到安全等级1的安全芯片要求须支持敏感信息以密文形式存储。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9509,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9510,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2774,
+        "mark": "Q02774",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，达到安全等级1的安全芯片要求须具有以硬件实现的对敏感信息的访问控制机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9511,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9512,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2775,
+        "mark": "Q02775",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，达到安全等级1的安全芯片对计时攻击无要求。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9513,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9514,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2776,
+        "mark": "Q02776",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全芯片支持的物理接口中可以含有隐式通道。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "安全芯片支持的物理接口中不得含有隐式通道",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9515,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 9516,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2777,
+        "mark": "Q02777",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，安全芯片支持的各种不同物理接口输入输出的密码算法的运算数据须一致。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "安全芯片支持的各种不同物理接口输入输出的密码算法的运算数据须一致。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9517,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9518,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2778,
+        "mark": "Q02778",
+        "name": "GM/T 0008《安全芯片密码检测准则》中，达到安全等级1级的安全芯片可应用于安全芯片所部署的外部运行环境能够保障安全芯片自身物理安全和输入输出信息安全的应用场合。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "达到安全等级１的安全芯片可应用于安全芯片所部署的外部运行环境能够保障安全芯片自身物理安全和输入输出信息安全的应用场合。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9519,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9520,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2779,
+        "mark": "Q02779",
+        "name": "GM/T 0008 《安全芯片密码检测准则》中，规定的芯片安全能力共有（）个级别。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "级别一、二、三",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9521,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 9522,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 9523,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 9524,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2780,
+        "mark": "Q02780",
+        "name": "GM/T 0008 《安全芯片密码检测准则》中，下列内容不属于安全等级2 对密钥存储的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "D项为三级要求",
+        "options": "A: 能够正确有效的存储密钥\nB: 支持带校验的密钥存储\nC: 存储的密钥以及密钥相关信息存放在可控且专用的存储区域\nD: 安全芯片须支持以密文形式存储密钥",
+        "answer": "D",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9525,
+            "name": "能够正确有效的存储密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9526,
+            "name": "支持带校验的密钥存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 9527,
+            "name": "存储的密钥以及密钥相关信息存放在可控且专用的存储区域",
+            "isAnswer": 0
+          },
+          {
+            "id": 9528,
+            "name": "安全芯片须支持以密文形式存储密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2781,
+        "mark": "Q02781",
+        "name": "GM/T 0008 《安全芯片密码检测准则》中，下列内容属于安全等级2对故障攻击的要求的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "安全等级２ \nａ） 当安全芯片工作条件中的电压、频率、温度等可导致故障的工作参数的改变使安全芯片处于易 受攻击状态时，安全芯片应能够发现这些工作条件的改变，并采取相应的防护措施保护密钥和 敏感信息不泄露。 \nｂ） 送检单位须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明。 \nｃ） 防护措施的有效性须通过检测。 ",
+        "options": "A: 当安全芯片工作条件中的电压、频率、温度等可导致故障的工作参数的改变使安全芯片处于易受攻击状态时，安全芯片应能够发现这些工作条件的改变，并采取相应的防护措施保护密钥和敏感信息不泄露\nB: 送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明\nC: 防护措施的有效性必须通过检测\nD: 安全芯片须具有对光攻击的抵抗能 力，并能够采取相应的防护措施保护密钥和敏感信息不泄露。",
+        "answer": "ABC",
+        "categoryId": 78,
+        "category": "GM-T 0008《安全芯片密码检测准则》",
+        "optionsList": [
+          {
+            "id": 9529,
+            "name": "当安全芯片工作条件中的电压、频率、温度等可导致故障的工作参数的改变使安全芯片处于易受攻击状态时，安全芯片应能够发现这些工作条件的改变，并采取相应的防护措施保护密钥和敏感信息不泄露",
+            "isAnswer": 1
+          },
+          {
+            "id": 9530,
+            "name": "送检单位必须通过文档或其他方式对相应的防护措施及其有效性进行描述和说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 9531,
+            "name": "防护措施的有效性必须通过检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 9532,
+            "name": "安全芯片须具有对光攻击的抵抗能 力，并能够采取相应的防护措施保护密钥和敏感信息不泄露。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2782,
+        "mark": "Q02782",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，完整性是电子标签的密码安全要素之一，其中存储信息完整性保护应采用密码算法，通过对存储的数据加（）的方式进行。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "存储信息完整性保护应采用密码算法,通过对存储的数据加校验码的方式进行。具体方式是在存储数据的同时存储该数据相关的校验码。",
+        "options": "A: 条形码\nB: 校验码\nC: 循环码\nD: 二维码",
+        "answer": "B",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9533,
+            "name": "条形码",
+            "isAnswer": 0
+          },
+          {
+            "id": 9534,
+            "name": "校验码",
+            "isAnswer": 1
+          },
+          {
+            "id": 9535,
+            "name": "循环码",
+            "isAnswer": 0
+          },
+          {
+            "id": 9536,
+            "name": "二维码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2783,
+        "mark": "Q02783",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，唯一标识符鉴别需要在电子标签中存储（）以及验证码（MAC）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "唯一标识符鉴别需要在电子标签中存储UID以及验证码(MAC),该MAC是由UID与相关应用信息关联后采用密码算法计算产生，并在发行电子标签时写入。",
+        "options": "A: UID\nB: PID\nC: CID\nD: VID",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9537,
+            "name": "UID",
+            "isAnswer": 1
+          },
+          {
+            "id": 9538,
+            "name": "PID",
+            "isAnswer": 0
+          },
+          {
+            "id": 9539,
+            "name": "CID",
+            "isAnswer": 0
+          },
+          {
+            "id": 9540,
+            "name": "VID",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2784,
+        "mark": "Q02784",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，下列选项中不属于电子标签的身份鉴别方法的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "前三项是，没有最后一项",
+        "options": "A: 唯一性标识符鉴别\nB: 电子标签对读写器的挑战响应鉴别\nC: 读写器对电子标签的挑战响应鉴别\nD: 读写器对读写器的挑战响应鉴别",
+        "answer": "D",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9541,
+            "name": "唯一性标识符鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 9542,
+            "name": "电子标签对读写器的挑战响应鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 9543,
+            "name": "读写器对电子标签的挑战响应鉴别",
+            "isAnswer": 0
+          },
+          {
+            "id": 9544,
+            "name": "读写器对读写器的挑战响应鉴别",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2785,
+        "mark": "Q02785",
+        "name": "GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》附录A中示例的电子标签芯片所使用的SM7算法是一种（）算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SM1、4、7对称",
+        "options": "A: 消息鉴别码\nB: 非对称\nC: 密码杂凑\nD: 对称",
+        "answer": "D",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9545,
+            "name": "消息鉴别码",
+            "isAnswer": 0
+          },
+          {
+            "id": 9546,
+            "name": "非对称",
+            "isAnswer": 0
+          },
+          {
+            "id": 9547,
+            "name": "密码杂凑",
+            "isAnswer": 0
+          },
+          {
+            "id": 9548,
+            "name": "对称",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2786,
+        "mark": "Q02786",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，支持抗电子标签抵赖时，电子标签应具有（）功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "支持抗电子标签抵赖时,电子标签应具有产生数字签名功能",
+        "options": "A: 产生数字签名\nB: 对读写器产生的数字签名进行验证的\nC: 加密\nD: 解密",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9549,
+            "name": "产生数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 9550,
+            "name": "对读写器产生的数字签名进行验证的",
+            "isAnswer": 0
+          },
+          {
+            "id": 9551,
+            "name": "加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9552,
+            "name": "解密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2787,
+        "mark": "Q02787",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签存储信息的机密性保护应采用密码算法（）完成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "存储信息的机密性保护应采用密码算法加密完成",
+        "options": "A: 加密\nB: 解密\nC: 签名\nD: 验签",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9553,
+            "name": "加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 9554,
+            "name": "解密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9555,
+            "name": "签名",
+            "isAnswer": 0
+          },
+          {
+            "id": 9556,
+            "name": "验签",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2788,
+        "mark": "Q02788",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，抗抵赖是电子标签密码安全要素之一，它包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "抗抵赖是电子标签密码安全要素之一，包括抗电子标签抵赖、抗读写器抵赖、抗电子标签原发抵赖",
+        "options": "A: 抗通信系统抵赖\nB: 抗电子标签抵赖\nC: 抗读写器抵赖\nD: 抗电子标签原发抵赖",
+        "answer": "BCD",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9557,
+            "name": "抗通信系统抵赖",
+            "isAnswer": 0
+          },
+          {
+            "id": 9558,
+            "name": "抗电子标签抵赖",
+            "isAnswer": 1
+          },
+          {
+            "id": 9559,
+            "name": "抗读写器抵赖",
+            "isAnswer": 1
+          },
+          {
+            "id": 9560,
+            "name": "抗电子标签原发抵赖",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2789,
+        "mark": "Q02789",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签的密码安全要素包括（）、身份鉴别、访问控制、审计记录、密码配置和其它安全措施。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "电子标签的密码安全要素包括机密性、完整性、抗抵赖、身份鉴别、访问控制、审计记录、密码配置和其它安全措施。",
+        "options": "A: 机密性\nB: 完整性\nC: 防冲突\nD: 抗抵赖",
+        "answer": "ABD",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9561,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9562,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 9563,
+            "name": "防冲突",
+            "isAnswer": 0
+          },
+          {
+            "id": 9564,
+            "name": "抗抵赖",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2790,
+        "mark": "Q02790",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签采用密码算法对存储在电子标签内的敏感信息进行校验计算，以发现数据（）等情况，确保存储数据的完整性。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "电子标签采用密码算法对存储在电子标签内的敏感信息进行校验计算,以发现数据被篡改、删除和插入等情况，确保存储数据的完整性。",
+        "options": "A: 篡改\nB: 删除\nC: 插入\nD: 复制",
+        "answer": "ABC",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9565,
+            "name": "篡改",
+            "isAnswer": 1
+          },
+          {
+            "id": 9566,
+            "name": "删除",
+            "isAnswer": 1
+          },
+          {
+            "id": 9567,
+            "name": "插入",
+            "isAnswer": 1
+          },
+          {
+            "id": 9568,
+            "name": "复制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2791,
+        "mark": "Q02791",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签的机密性保护须通过对传输的明文数据进行加密完成，可采用下列方式方式中的（）进行。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "传输信息机密性保护须通过对传输的明文数据进行加密完成,采用流加签或分组加签的方式进行",
+        "options": "A: 流加密\nB: 非对称加密\nC: 分组加密\nD: 杂凑",
+        "answer": "AC",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9569,
+            "name": "流加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 9570,
+            "name": "非对称加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 9571,
+            "name": "分组加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 9572,
+            "name": "杂凑",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2792,
+        "mark": "Q02792",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签在设计时除了要考虑机密性，完整性，审计记录等安全密码要素外，还要考虑其他安全措施，如（）等。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "电子标签应设计有抗功耗分析、抗电磁分析、抗故障分析、抗物理攻击等安全防护措施,以保护敏感信息的安全。",
+        "options": "A: 抗功耗分析\nB: 抗电磁分析\nC: 抗故障分析\nD: 抗物理攻击",
+        "answer": "ABCD",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9573,
+            "name": "抗功耗分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 9574,
+            "name": "抗电磁分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 9575,
+            "name": "抗故障分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 9576,
+            "name": "抗物理攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2793,
+        "mark": "Q02793",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，下列选项中属于电子标签的密钥管理的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "电子标签密钥管理涉及密钥注入、密钥存储和密钥使用",
+        "options": "A: 密钥注入\nB: 密钥存储\nC: 密钥使用\nD: 密钥导出",
+        "answer": "ABC",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9577,
+            "name": "密钥注入",
+            "isAnswer": 1
+          },
+          {
+            "id": 9578,
+            "name": "密钥存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 9579,
+            "name": "密钥使用",
+            "isAnswer": 1
+          },
+          {
+            "id": 9580,
+            "name": "密钥导出",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2794,
+        "mark": "Q02794",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签对存储在电子标签内的敏感信息采用密码算法进行加密保护， 确保除合法读写器外，其余任何读写器不能获得该数据。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "确保只有合法的读写器可以获得敏感信息是电子标签的一个重要安全考虑",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9581,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9582,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2795,
+        "mark": "Q02795",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子标签采用非对称密码算法产生的数字签名可用于数据完整性校验。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "采用非对称密码算法产生的数字签名可用于数据完整性校验",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9583,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9584,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2796,
+        "mark": "Q02796",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，验证码(MAC)是由UID与相关应用信息关联后采用密码算法计算产生，并在发行电子标签时写入。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "验证码（MessageAuthenticationCode，MAC）通常是通过将标签的唯一标识符（UID）与相关的应用信息结合，并采用密码算法对其进行计算生成的",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9585,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9586,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2797,
+        "mark": "Q02797",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，标识类电子标签不具备密码技术保护功能，可用于物流跟踪和物品识别等应用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "标识类电子标签通常用于物流跟踪和物品识别等应用，并且不具备密码技术保护功能。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9587,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9588,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2798,
+        "mark": "Q02798",
+        "name": "根据GM/T 0035.2《射频识别系统密码应用技术要求第2部分：电子标签芯片密码应用技术要求》，电子门票中所用电子标签属于防伪类电子标签。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "电子门票中使用的电子标签通常属于防伪类电子标签。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9589,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 9590,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2799,
+        "mark": "Q02799",
+        "name": "根据GM/T  0035.3《射频识别系统密码应用技术要求第3部分：读写器密码应用技术要求》，电子标签对读写器的身份鉴别出现在安全级别（）以上。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "C",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9591,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 9592,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 9593,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 9594,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2800,
+        "mark": "Q02800",
+        "name": "根据GM/T  0035.4《射频识别系统密码应用技术要求第4部分：电子标签与读写器通信密码应用技术要求》，双向鉴别前，读写器系统通过UID获得电子标签芯片的（ ）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "双向鉴别前,读写器读取电子标签的UID,使用该UID(或其他具有唯一性的参数)对根密钥分散得到与该电子标签存储的个性化密钥一致的分散密钥K1。分散密钥的产生过程见GM/T0035.5-2014。",
+        "options": "A: 根密钥\nB: 分散密钥\nC: 分散因子\nD: 标签数据",
+        "answer": "B",
+        "categoryId": 79,
+        "category": "GM-T 0035.2-2014 射频识别系统密码应用技术要求",
+        "optionsList": [
+          {
+            "id": 9595,
+            "name": "根密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 9596,
+            "name": "分散密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 9597,
+            "name": "分散因子",
+            "isAnswer": 0
+          },
+          {
+            "id": 9598,
+            "name": "标签数据",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

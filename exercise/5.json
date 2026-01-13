@@ -1,0 +1,6319 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 801,
+        "mark": "Q00801",
+        "name": "古典密码体制重合指数分析法利用随机文本和有意义文本的统计概率差别来分析密码体制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2825,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2826,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 802,
+        "mark": "Q00802",
+        "name": "我国商用密码算法SM4迭代结构是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 平衡Fesitel网络结构\nB: 非平衡Fesitel网络结\n构\nC: SP结构\nD: MD结构",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2827,
+            "name": "平衡Fesitel网络结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2828,
+            "name": "非平衡Fesitel网络结\n构",
+            "isAnswer": 1
+          },
+          {
+            "id": 2829,
+            "name": "SP结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 2830,
+            "name": "MD结构",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 803,
+        "mark": "Q00803",
+        "name": "代换（substitution）密码分为单表代换密码和多表代换密码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2831,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2832,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 804,
+        "mark": "Q00804",
+        "name": "SM4分组密码算法轮函数中的T置换，包括的运算有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 非线性变换\nB: S盒运算\nC: 线性变换\nD: 列混合变换",
+        "answer": "ABC",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2833,
+            "name": "非线性变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2834,
+            "name": "S盒运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 2835,
+            "name": "线性变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2836,
+            "name": "列混合变换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 805,
+        "mark": "Q00805",
+        "name": "在商用密码算法应用中，加密算法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 可以公开\nB: 不能公开知道\nC: 算法只用发送方知\n道\nD: 算法只用接收方",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2837,
+            "name": "可以公开",
+            "isAnswer": 1
+          },
+          {
+            "id": 2838,
+            "name": "不能公开知道",
+            "isAnswer": 0
+          },
+          {
+            "id": 2839,
+            "name": "算法只用发送方知\n道",
+            "isAnswer": 0
+          },
+          {
+            "id": 2840,
+            "name": "算法只用接收方",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 806,
+        "mark": "Q00806",
+        "name": "在对称分组密码AES中，共进行10轮迭代变换，第10轮进行了的处理变换有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 字节代换\nB: 行移位\nC: 列混合\nD: 轮密钥加",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2841,
+            "name": "字节代换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2842,
+            "name": "行移位",
+            "isAnswer": 1
+          },
+          {
+            "id": 2843,
+            "name": "列混合",
+            "isAnswer": 0
+          },
+          {
+            "id": 2844,
+            "name": "轮密钥加",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 807,
+        "mark": "Q00807",
+        "name": "混淆和扩散是密码设计的一般原则，所以在很多密码设计中，都采用了代换和置换等变化来达到混淆和扩散的效果。下列哪些密码体制中，采用了置换的处理思想（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA\nB: CAESAR密码\nC: AES\nD: DES",
+        "answer": "CD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2845,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 2846,
+            "name": "CAESAR密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 2847,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 2848,
+            "name": "DES",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 808,
+        "mark": "Q00808",
+        "name": "为了提高DES的安全性，并充分利用现有的软硬件资源，人们已设计开发了DES的多种变异版本，下面（）属于DES变异版本。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 2DES\nB: 3DES\nC: 4DES\nD: 5DES",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2849,
+            "name": "2DES",
+            "isAnswer": 1
+          },
+          {
+            "id": 2850,
+            "name": "3DES",
+            "isAnswer": 1
+          },
+          {
+            "id": 2851,
+            "name": "4DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 2852,
+            "name": "5DES",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 809,
+        "mark": "Q00809",
+        "name": "Nonce是Numberonce的缩写，在加密技术中的初始向量发挥着重要作用，在各类验证协议的通信应用中确保验证信息不被重复使用以对抗重放攻击。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2853,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2854,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 810,
+        "mark": "Q00810",
+        "name": "分组密码的CTR模式的加密和解密使用了相同的结构，因此易于实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2855,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2856,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 811,
+        "mark": "Q00811",
+        "name": "分组密码CTR模式下的消息长度需要是分组长度的整数倍，在加密前需要进行填充操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2857,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2858,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 812,
+        "mark": "Q00812",
+        "name": "在PKCS7Padding的分组密码算法填充方式，每次填充的数量是固定的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2859,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2860,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 813,
+        "mark": "Q00813",
+        "name": "SM4算法的轮函数包括的运算有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 异或\nB: 非线性变换\nC: 线性变换\nD: 相乘",
+        "answer": "ABC",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2861,
+            "name": "异或",
+            "isAnswer": 1
+          },
+          {
+            "id": 2862,
+            "name": "非线性变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2863,
+            "name": "线性变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 2864,
+            "name": "相乘",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 814,
+        "mark": "Q00814",
+        "name": "AES算法中，当密钥长度是256位时，分组长度是128位，需要进行加密轮数为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 6\nB: 10\nC: 12\nD: 14",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2865,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 2866,
+            "name": "10",
+            "isAnswer": 0
+          },
+          {
+            "id": 2867,
+            "name": "12",
+            "isAnswer": 0
+          },
+          {
+            "id": 2868,
+            "name": "14",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 815,
+        "mark": "Q00815",
+        "name": "DES算法，有效密钥长度是()位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 44\nB: 56\nC: 64\nD: 128",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2869,
+            "name": "44",
+            "isAnswer": 0
+          },
+          {
+            "id": 2870,
+            "name": "56",
+            "isAnswer": 1
+          },
+          {
+            "id": 2871,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 2872,
+            "name": "128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 816,
+        "mark": "Q00816",
+        "name": "加密算法的工作模式中，ECB指的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密文链接模式\nB: 密文反馈模式\nC: 输出反馈模式\nD: 电码本模式",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2873,
+            "name": "密文链接模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 2874,
+            "name": "密文反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 2875,
+            "name": "输出反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 2876,
+            "name": "电码本模式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 817,
+        "mark": "Q00817",
+        "name": "SHANNON于1949年提出了设计对称密码的基本原则，他指出密码设计必须遵循的原则有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 混淆\nB: 扩散\nC: 隐藏\nD: 拆分",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2877,
+            "name": "混淆",
+            "isAnswer": 1
+          },
+          {
+            "id": 2878,
+            "name": "扩散",
+            "isAnswer": 1
+          },
+          {
+            "id": 2879,
+            "name": "隐藏",
+            "isAnswer": 0
+          },
+          {
+            "id": 2880,
+            "name": "拆分",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 818,
+        "mark": "Q00818",
+        "name": "SM4加密算法是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 分组密码体制\nB: 序列密码体制\nC: 置换密码体制\nD: 替代密码体制",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2881,
+            "name": "分组密码体制",
+            "isAnswer": 1
+          },
+          {
+            "id": 2882,
+            "name": "序列密码体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 2883,
+            "name": "置换密码体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 2884,
+            "name": "替代密码体制",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 819,
+        "mark": "Q00819",
+        "name": "DES中密钥从输入的64位到输入F函数中，轮密钥长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 64比特\nB: 48比特\nC: 128比特\nD: 36比特",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2885,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2886,
+            "name": "48比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 2887,
+            "name": "128比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2888,
+            "name": "36比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 820,
+        "mark": "Q00820",
+        "name": "IDEA加密算法的的密钥长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 64比特\nB: 32比特\nC: 不固定\nD: 128比特",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2889,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2890,
+            "name": "32比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2891,
+            "name": "不固定",
+            "isAnswer": 0
+          },
+          {
+            "id": 2892,
+            "name": "128比特",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 821,
+        "mark": "Q00821",
+        "name": "DES加密算法共经过()次迭代运算的处理。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 9\nC: 16\nD: 18",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2893,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 2894,
+            "name": "9",
+            "isAnswer": 0
+          },
+          {
+            "id": 2895,
+            "name": "16",
+            "isAnswer": 1
+          },
+          {
+            "id": 2896,
+            "name": "18",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 822,
+        "mark": "Q00822",
+        "name": "DES加密算法中共用（）S盒。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 6\nB: 7\nC: 8\nD: 9",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2897,
+            "name": "6",
+            "isAnswer": 0
+          },
+          {
+            "id": 2898,
+            "name": "7",
+            "isAnswer": 0
+          },
+          {
+            "id": 2899,
+            "name": "8",
+            "isAnswer": 1
+          },
+          {
+            "id": 2900,
+            "name": "9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 823,
+        "mark": "Q00823",
+        "name": "如果M，C，K分别表示明文、密文和密钥，而M'，C'，K'分别表示的非，E表示加密运算，则DES算法的互补对称性可以表示为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: C＝E（M，K），则C'＝E（M'，K'）\nB: C＝E（M，K），则C'＝E（M，K）\nC: C＝E（M，K），则C'＝E（M，K'）\nD: C＝E（M，K），则C'＝E（M'，K）",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2901,
+            "name": "C＝E（M，K），则C'＝E（M'，K'）",
+            "isAnswer": 0
+          },
+          {
+            "id": 2902,
+            "name": "C＝E（M，K），则C'＝E（M，K）",
+            "isAnswer": 0
+          },
+          {
+            "id": 2903,
+            "name": "C＝E（M，K），则C'＝E（M，K'）",
+            "isAnswer": 0
+          },
+          {
+            "id": 2904,
+            "name": "C＝E（M，K），则C'＝E（M'，K）",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 824,
+        "mark": "Q00824",
+        "name": "AES分组密码算法密钥长度可以是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 56比特\nB: 128比特\nC: 192比特\nD: 256比特",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2905,
+            "name": "56比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2906,
+            "name": "128比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 2907,
+            "name": "192比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 2908,
+            "name": "256比特",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 825,
+        "mark": "Q00825",
+        "name": "AES分组密码算法加密过程的轮数可以是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 10轮\nB: 12轮\nC: 14轮\nD: 16轮",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2909,
+            "name": "10轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 2910,
+            "name": "12轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 2911,
+            "name": "14轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 2912,
+            "name": "16轮",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 826,
+        "mark": "Q00826",
+        "name": "我国商用分组密码算法SM4中使用的S盒的输入是（）位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4位\nB: 6位\nC: 8位\nD: 16位",
+        "answer": "C",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2913,
+            "name": "4位",
+            "isAnswer": 0
+          },
+          {
+            "id": 2914,
+            "name": "6位",
+            "isAnswer": 0
+          },
+          {
+            "id": 2915,
+            "name": "8位",
+            "isAnswer": 1
+          },
+          {
+            "id": 2916,
+            "name": "16位",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 827,
+        "mark": "Q00827",
+        "name": "我国商用分组密码算法SM4中使用的S盒的输出是（）位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4位\nB: 6位\nC: 8位\nD: 16位",
+        "answer": "C",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2917,
+            "name": "4位",
+            "isAnswer": 0
+          },
+          {
+            "id": 2918,
+            "name": "6位",
+            "isAnswer": 0
+          },
+          {
+            "id": 2919,
+            "name": "8位",
+            "isAnswer": 1
+          },
+          {
+            "id": 2920,
+            "name": "16位",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 828,
+        "mark": "Q00828",
+        "name": "分组密码算法AES-192加密的轮数为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 10轮\nB: 12轮\nC: 14轮\nD: 16轮",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2921,
+            "name": "10轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2922,
+            "name": "12轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 2923,
+            "name": "14轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2924,
+            "name": "16轮",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 829,
+        "mark": "Q00829",
+        "name": "分组密码算法AES-128加密的轮数为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 10轮\nB: 12轮\nC: 14轮\nD: 16轮",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2925,
+            "name": "10轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 2926,
+            "name": "12轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2927,
+            "name": "14轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2928,
+            "name": "16轮",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 830,
+        "mark": "Q00830",
+        "name": "分组密码算法AES-256加密的轮数为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 10轮\nB: 12轮\nC: 14轮\nD: 16轮",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2929,
+            "name": "10轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2930,
+            "name": "12轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2931,
+            "name": "14轮",
+            "isAnswer": 1
+          },
+          {
+            "id": 2932,
+            "name": "16轮",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 831,
+        "mark": "Q00831",
+        "name": "我国商用分组密码算法SM4加密的轮数为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 12轮\nB: 14轮\nC: 16轮\nD: 32轮",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2933,
+            "name": "12轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2934,
+            "name": "14轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2935,
+            "name": "16轮",
+            "isAnswer": 0
+          },
+          {
+            "id": 2936,
+            "name": "32轮",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 832,
+        "mark": "Q00832",
+        "name": "AES加密算法中字节代换ByteSub（）是由（）运算组合而成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 列混淆\nB: 轮密钥加\nC: 有限域GF(2^8)上元素的乘法逆元\nD: 对字节仿射变换",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2937,
+            "name": "列混淆",
+            "isAnswer": 0
+          },
+          {
+            "id": 2938,
+            "name": "轮密钥加",
+            "isAnswer": 0
+          },
+          {
+            "id": 2939,
+            "name": "有限域GF(2^8)上元素的乘法逆元",
+            "isAnswer": 1
+          },
+          {
+            "id": 2940,
+            "name": "对字节仿射变换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 833,
+        "mark": "Q00833",
+        "name": "下面哪种方法不是分组密码体制的分析方法()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 大整数分解\nB: 穷尽密钥搜索\nC: 差分密码分析\nD: 线性密码分析",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2941,
+            "name": "大整数分解",
+            "isAnswer": 1
+          },
+          {
+            "id": 2942,
+            "name": "穷尽密钥搜索",
+            "isAnswer": 0
+          },
+          {
+            "id": 2943,
+            "name": "差分密码分析",
+            "isAnswer": 0
+          },
+          {
+            "id": 2944,
+            "name": "线性密码分析",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 834,
+        "mark": "Q00834",
+        "name": "SM4分组密码算法，该算法的分组长度为128比特，密钥长度为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 64比特\nB: 128比特\nC: 192比特\nD: 256比特",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2945,
+            "name": "64比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2946,
+            "name": "128比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 2947,
+            "name": "192比特",
+            "isAnswer": 0
+          },
+          {
+            "id": 2948,
+            "name": "256比特",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 835,
+        "mark": "Q00835",
+        "name": "DES算法中扩展运算E的功能是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 对16位的数据组的各位进行选择和排列，产生一个32位的结果\nB: 对32位的数据组的各位进行选择和排列，产生一个48位的结果\nC: 对48位的数据组的各位进行选择和排列，产生一个64位的结果\nD: 对56位的数据组的各位进行选择和排列，产生一个64位的结果",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2949,
+            "name": "对16位的数据组的各位进行选择和排列，产生一个32位的结果",
+            "isAnswer": 0
+          },
+          {
+            "id": 2950,
+            "name": "对32位的数据组的各位进行选择和排列，产生一个48位的结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 2951,
+            "name": "对48位的数据组的各位进行选择和排列，产生一个64位的结果",
+            "isAnswer": 0
+          },
+          {
+            "id": 2952,
+            "name": "对56位的数据组的各位进行选择和排列，产生一个64位的结果",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 836,
+        "mark": "Q00836",
+        "name": "Skipjack是一个密钥长度为（）位分组加密算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 56\nB: 64\nC: 80\nD: 128",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2953,
+            "name": "56",
+            "isAnswer": 0
+          },
+          {
+            "id": 2954,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 2955,
+            "name": "80",
+            "isAnswer": 1
+          },
+          {
+            "id": 2956,
+            "name": "128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 837,
+        "mark": "Q00837",
+        "name": "一个消息明文长度为740比特，使用SM4算法进行加密时，以下哪种模式不需要对该明文填充至6个分组长度。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CBC\nB: CTR\nC: ECB\nD: ",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2957,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 2958,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 2959,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 2960,
+            "name": "",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 838,
+        "mark": "Q00838",
+        "name": "SM4算法的密钥和明文分组长度分别是多少比特（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 128、256\nB: 128、128\nC: 256、128\nD: 256、256",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2961,
+            "name": "128、256",
+            "isAnswer": 0
+          },
+          {
+            "id": 2962,
+            "name": "128、128",
+            "isAnswer": 1
+          },
+          {
+            "id": 2963,
+            "name": "256、128",
+            "isAnswer": 0
+          },
+          {
+            "id": 2964,
+            "name": "256、256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 839,
+        "mark": "Q00839",
+        "name": "AES由四个不同的模块组成，其中不是非线性模块的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 字节代换\nB: 行位移\nC: 列混淆\nD: 轮密钥加",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2965,
+            "name": "字节代换",
+            "isAnswer": 0
+          },
+          {
+            "id": 2966,
+            "name": "行位移",
+            "isAnswer": 1
+          },
+          {
+            "id": 2967,
+            "name": "列混淆",
+            "isAnswer": 1
+          },
+          {
+            "id": 2968,
+            "name": "轮密钥加",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 840,
+        "mark": "Q00840",
+        "name": "Shannon建议密码设计的基本方法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 布尔运算\nB: 扩散\nC: 混淆\nD: 迭代",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2969,
+            "name": "布尔运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 2970,
+            "name": "扩散",
+            "isAnswer": 1
+          },
+          {
+            "id": 2971,
+            "name": "混淆",
+            "isAnswer": 1
+          },
+          {
+            "id": 2972,
+            "name": "迭代",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 841,
+        "mark": "Q00841",
+        "name": "分组密码算法有（）工作模式。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: CFB\nD: OFB",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2973,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 2974,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 2975,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 2976,
+            "name": "OFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 842,
+        "mark": "Q00842",
+        "name": "为保证安全性，在设计分组密码时应该考虑（）等问题。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在设计分组密码时，加密/解密变换必须足够复杂\nB: 加密时间要足够长\nC: 密钥空间足够大\nD: 解密时间要足够长",
+        "answer": "AC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2977,
+            "name": "在设计分组密码时，加密/解密变换必须足够复杂",
+            "isAnswer": 1
+          },
+          {
+            "id": 2978,
+            "name": "加密时间要足够长",
+            "isAnswer": 0
+          },
+          {
+            "id": 2979,
+            "name": "密钥空间足够大",
+            "isAnswer": 1
+          },
+          {
+            "id": 2980,
+            "name": "解密时间要足够长",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 843,
+        "mark": "Q00843",
+        "name": "下列（）不属于分组密码体制。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECC\nB: IDEA\nC: RC5\nD: ElGamal",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2981,
+            "name": "ECC",
+            "isAnswer": 1
+          },
+          {
+            "id": 2982,
+            "name": "IDEA",
+            "isAnswer": 0
+          },
+          {
+            "id": 2983,
+            "name": "RC5",
+            "isAnswer": 0
+          },
+          {
+            "id": 2984,
+            "name": "ElGamal",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 844,
+        "mark": "Q00844",
+        "name": "AES算法的步骤有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 字节代替\nB: 行移位\nC: 列混淆\nD: 轮密钥加",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2985,
+            "name": "字节代替",
+            "isAnswer": 1
+          },
+          {
+            "id": 2986,
+            "name": "行移位",
+            "isAnswer": 1
+          },
+          {
+            "id": 2987,
+            "name": "列混淆",
+            "isAnswer": 1
+          },
+          {
+            "id": 2988,
+            "name": "轮密钥加",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 845,
+        "mark": "Q00845",
+        "name": "为保证安全性，在设计分组密码时，密码变换必须足够复杂，尽量使用（）原则。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 混淆\nB: 可重复性\nC: 保密性\nD: 扩散",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2989,
+            "name": "混淆",
+            "isAnswer": 1
+          },
+          {
+            "id": 2990,
+            "name": "可重复性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2991,
+            "name": "保密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 2992,
+            "name": "扩散",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 846,
+        "mark": "Q00846",
+        "name": "密码术语上，计数器值一定是随机数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2993,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 2994,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 847,
+        "mark": "Q00847",
+        "name": "CTR加密模式具备并行计算的特点。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2995,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2996,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 848,
+        "mark": "Q00848",
+        "name": "SM4算法中解密轮密钥是加密轮密钥的逆序。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 2997,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 2998,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 849,
+        "mark": "Q00849",
+        "name": "3DES也称为TDEA，该算法是将明文进行三次DES运算，其中包含一次DES解密计算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 2999,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3000,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 850,
+        "mark": "Q00850",
+        "name": "如果DES加密使用的轮密钥为k1,k2……k16，则DES解密时第一轮使用的密钥为()。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: k1\nB: k8\nC: k12\nD: k16",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3001,
+            "name": "k1",
+            "isAnswer": 0
+          },
+          {
+            "id": 3002,
+            "name": "k8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3003,
+            "name": "k12",
+            "isAnswer": 0
+          },
+          {
+            "id": 3004,
+            "name": "k16",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 851,
+        "mark": "Q00851",
+        "name": "在IDEA中，有()个加密轮次。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 16\nB: 12\nC: 8\nD: 10",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3005,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3006,
+            "name": "12",
+            "isAnswer": 0
+          },
+          {
+            "id": 3007,
+            "name": "8",
+            "isAnswer": 1
+          },
+          {
+            "id": 3008,
+            "name": "10",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 852,
+        "mark": "Q00852",
+        "name": "AES算法中的状态可表示为一个二维数组，如果明文长度为128比特，则明文状态为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4行4列\nB: 4行6列\nC: 4行8列\nD: 4行10列",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3009,
+            "name": "4行4列",
+            "isAnswer": 1
+          },
+          {
+            "id": 3010,
+            "name": "4行6列",
+            "isAnswer": 0
+          },
+          {
+            "id": 3011,
+            "name": "4行8列",
+            "isAnswer": 0
+          },
+          {
+            "id": 3012,
+            "name": "4行10列",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 853,
+        "mark": "Q00853",
+        "name": "下面关于AES算法的叙述，哪一个是正确的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: AES算法是用56比特的密钥加密64比\n特的明文得到64比特的密文\nB: AES算法属于非对称密码算法\nC: AES是一个数据块长度和密钥长度可分别为128比特、\n192比特或256比特的分组密码算法\nD: AES是一个数据块长度和密钥长度可分别为64比特或\n128比特的分组密码算法",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3013,
+            "name": "AES算法是用56比特的密钥加密64比\n特的明文得到64比特的密文",
+            "isAnswer": 0
+          },
+          {
+            "id": 3014,
+            "name": "AES算法属于非对称密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3015,
+            "name": "AES是一个数据块长度和密钥长度可分别为128比特、\n192比特或256比特的分组密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3016,
+            "name": "AES是一个数据块长度和密钥长度可分别为64比特或\n128比特的分组密码算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 854,
+        "mark": "Q00854",
+        "name": "在下面分组密码加密工作模式中，有密文传输错误扩散的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ECB\nB: OFB\nC: CBC\nD: CTR",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3017,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3018,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3019,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3020,
+            "name": "CTR",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 855,
+        "mark": "Q00855",
+        "name": "DES的三种主要的攻击方法是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 穷举攻击\nB: 差分密码分析\nC: 线性密码分析\nD: 查表攻击",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3021,
+            "name": "穷举攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3022,
+            "name": "差分密码分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 3023,
+            "name": "线性密码分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 3024,
+            "name": "查表攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 856,
+        "mark": "Q00856",
+        "name": "类似于AES算法的S盒，SM4算法的S盒也是基于有限域逆运算构造。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3025,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3026,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 857,
+        "mark": "Q00857",
+        "name": "SM4算法采用的8比特S盒与AES算法的S盒满足仿射等价关系。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3027,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3028,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 858,
+        "mark": "Q00858",
+        "name": "SM4在整体结构上采用的是Source-Heavy型广义Feistel结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3029,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3030,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 859,
+        "mark": "Q00859",
+        "name": "SM4在整体结构上采用的是Target-Heavy型广义Feistel结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3031,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3032,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 860,
+        "mark": "Q00860",
+        "name": "在SM4密钥扩展算法中，首先需要将主密钥与128位系统参数异或。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3033,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3034,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 861,
+        "mark": "Q00861",
+        "name": "SM4加密算法的轮密钥由加密密钥通过密钥扩展算法生成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3035,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3036,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 862,
+        "mark": "Q00862",
+        "name": "SM4解密算法的轮密钥也由主密钥通过密钥扩展算法生成，只是按逆序使用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3037,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3038,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 863,
+        "mark": "Q00863",
+        "name": "SM4算法采用的8比特S盒与AES算法的S盒满足线性等价关系。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3039,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3040,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 864,
+        "mark": "Q00864",
+        "name": "SM4算法采用32轮非线性迭代结构，以32比特字为单位进行加密运算，一次迭代为一轮变换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3041,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3042,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 865,
+        "mark": "Q00865",
+        "name": "对于SM4算法的S盒，每一个非零的输入差分，对应127个可能的输出差分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3043,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3044,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 866,
+        "mark": "Q00866",
+        "name": "SM4算法中，其反序变换与算法的安全强度相关。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3045,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3046,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 867,
+        "mark": "Q00867",
+        "name": "SM4分组密码的解密算法与加密算法结构相同，只是解密轮密钥是加密轮密钥的逆序。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3047,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3048,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 868,
+        "mark": "Q00868",
+        "name": "SM4算法的S盒为固定的8比特输入8比特输出的置换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3049,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3050,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 869,
+        "mark": "Q00869",
+        "name": "SM4加密算法采用32轮非线性迭代结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3051,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3052,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 870,
+        "mark": "Q00870",
+        "name": "SM4密钥扩展算法采用32轮非线性迭代结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3053,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3054,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 871,
+        "mark": "Q00871",
+        "name": "SM4加密算法与密钥扩展算法中的轮函数完全相同。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3055,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3056,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 872,
+        "mark": "Q00872",
+        "name": "SM4加密算法与密钥扩展算法中的轮函数基本相同，只将线性变换进行了修改。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3057,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3058,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 873,
+        "mark": "Q00873",
+        "name": "为了抵抗滑动攻击等，密钥扩展算法通常需要使用轮常数，SM4中的轮常数为轮数的二进制表示。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3059,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3060,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 874,
+        "mark": "Q00874",
+        "name": "SM4加密算法的轮函数是可逆的。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3061,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3062,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 875,
+        "mark": "Q00875",
+        "name": "不同于DES算法，SM4算法的密钥是128位，其中密钥有效位也是128位。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3063,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3064,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 876,
+        "mark": "Q00876",
+        "name": "SM4算法的分组长度是128位。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3065,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3066,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 877,
+        "mark": "Q00877",
+        "name": "类似于AES算法，SM4算法的密钥长度也可以是128、192、256位。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3067,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3068,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 878,
+        "mark": "Q00878",
+        "name": "SM4加密算法中，除32轮迭代外，最后还需要经过一个反序变换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3069,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3070,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 879,
+        "mark": "Q00879",
+        "name": "类似于加密算法，SM4密钥扩展算法的最后也需要经过一个反序变换。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3071,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3072,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 880,
+        "mark": "Q00880",
+        "name": "SM4密钥扩展算法采用了32个固定参数作为轮常数。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3073,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3074,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 881,
+        "mark": "Q00881",
+        "name": "SM4算法是一个分组长度和密钥长度均为128位的分组加密算法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3075,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3076,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 882,
+        "mark": "Q00882",
+        "name": "我国自主研制的SM4分组密码算法广泛应用于数据保密传输、信息加密存储等应用领域。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3077,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3078,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 883,
+        "mark": "Q00883",
+        "name": "SM4算法的分组长度和密钥长度可以不一样。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3079,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3080,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 884,
+        "mark": "Q00884",
+        "name": "SM4算法的线性变换L不存在固定点。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3081,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3082,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 885,
+        "mark": "Q00885",
+        "name": "SM4算法的线性变换L不可逆。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3083,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3084,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 886,
+        "mark": "Q00886",
+        "name": "IDEA的分组长度是（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 56\nB: 64\nC: 96\nD: 128",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3085,
+            "name": "56",
+            "isAnswer": 0
+          },
+          {
+            "id": 3086,
+            "name": "64",
+            "isAnswer": 1
+          },
+          {
+            "id": 3087,
+            "name": "96",
+            "isAnswer": 0
+          },
+          {
+            "id": 3088,
+            "name": "128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 887,
+        "mark": "Q00887",
+        "name": "对称密码算法ECB模式指的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密文链接模式\nB: 密文反馈模式\nC: 输出反馈模式\nD: 电码本模式",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3089,
+            "name": "密文链接模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3090,
+            "name": "密文反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3091,
+            "name": "输出反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3092,
+            "name": "电码本模式",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 888,
+        "mark": "Q00888",
+        "name": "对称密码算法CFB模式指的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 计数器模式\nB: 密文反馈模式\nC: 输出反馈模式\nD: 密文链接模式",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3093,
+            "name": "计数器模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3094,
+            "name": "密文反馈模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 3095,
+            "name": "输出反馈模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 3096,
+            "name": "密文链接模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 889,
+        "mark": "Q00889",
+        "name": "以下分组密码算法工作模式不需要填充的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CTR\nB: CFB\nC: CBC\nD: OFB",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3097,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3098,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3099,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3100,
+            "name": "OFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 890,
+        "mark": "Q00890",
+        "name": "磁盘加密要求密文和初始向量等的总长度不会超过原有的明文长度，以下分组工作模式适合用于磁盘加密的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: XTS\nB: HCTR\nC: CTR\nD: ECB",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3101,
+            "name": "XTS",
+            "isAnswer": 1
+          },
+          {
+            "id": 3102,
+            "name": "HCTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3103,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3104,
+            "name": "ECB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 891,
+        "mark": "Q00891",
+        "name": "以下操作方式，可能出现安全问题的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 使用ECB对于RGB图片进行加密\nB: 使用固定IV的CBC模式进行性别的加\n密\nC: 明文传递CTR模式的计数器值\nD: 未采用可靠方式传\n递根CA的自签名证书",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3105,
+            "name": "使用ECB对于RGB图片进行加密",
+            "isAnswer": 1
+          },
+          {
+            "id": 3106,
+            "name": "使用固定IV的CBC模式进行性别的加\n密",
+            "isAnswer": 1
+          },
+          {
+            "id": 3107,
+            "name": "明文传递CTR模式的计数器值",
+            "isAnswer": 0
+          },
+          {
+            "id": 3108,
+            "name": "未采用可靠方式传\n递根CA的自签名证书",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 892,
+        "mark": "Q00892",
+        "name": "以下（）算法可以安全地为变长的数据生成MAC。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC-MAC\nB: HMAC\nC: GCM\nD: CMAC",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3109,
+            "name": "CBC-MAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3110,
+            "name": "HMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3111,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3112,
+            "name": "CMAC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 893,
+        "mark": "Q00893",
+        "name": "关于分组密码算法工作模式描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB和CTR模式的加密和解密过程均支持并行计算\nB: CFB、OFB和CTR模\n式在加密时不需要填充操作\nC: 在ECB模式下，若某些密文分组比特错误，则解密后对应的明文分组也会出错\nD: 在CBC模式解密\n中，如果密文分组1损坏，但是密文2、3没有损坏，则密文分组3是无法正确解密的",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3113,
+            "name": "ECB和CTR模式的加密和解密过程均支持并行计算",
+            "isAnswer": 1
+          },
+          {
+            "id": 3114,
+            "name": "CFB、OFB和CTR模\n式在加密时不需要填充操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 3115,
+            "name": "在ECB模式下，若某些密文分组比特错误，则解密后对应的明文分组也会出错",
+            "isAnswer": 1
+          },
+          {
+            "id": 3116,
+            "name": "在CBC模式解密\n中，如果密文分组1损坏，但是密文2、3没有损坏，则密文分组3是无法正确解密的",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 894,
+        "mark": "Q00894",
+        "name": "以下分组密码算法工作模式，说法是正确的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 在CTR模式中，主动攻击者可以通过反转密文分组中的某些比特，引起解密后明文中的相应比特也发生反转。\nB: 在OFB模式中，可以在加密消息之前预计算密钥流\nC: CFB模式与OFB模式的区别仅仅在于密码算法的输入。\nD: 假设CBC模式加密的密文分组中有一个分组损坏了（如由于硬盘故障导致密文分组的值发生了改变），在这种情况下，只要密文分组的长度没有发生变化，则解密时最多只会有2个分组受到数据损坏的影响。",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3117,
+            "name": "在CTR模式中，主动攻击者可以通过反转密文分组中的某些比特，引起解密后明文中的相应比特也发生反转。",
+            "isAnswer": 1
+          },
+          {
+            "id": 3118,
+            "name": "在OFB模式中，可以在加密消息之前预计算密钥流",
+            "isAnswer": 1
+          },
+          {
+            "id": 3119,
+            "name": "CFB模式与OFB模式的区别仅仅在于密码算法的输入。",
+            "isAnswer": 1
+          },
+          {
+            "id": 3120,
+            "name": "假设CBC模式加密的密文分组中有一个分组损坏了（如由于硬盘故障导致密文分组的值发生了改变），在这种情况下，只要密文分组的长度没有发生变化，则解密时最多只会有2个分组受到数据损坏的影响。",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 895,
+        "mark": "Q00895",
+        "name": "以下分组密码算法的工作模式IV要求每个消息必须唯一，不能重用，且不可预测的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: OFB\nB: CFB\nC: CBC\nD: GCM",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3121,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3122,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3123,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3124,
+            "name": "GCM",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 896,
+        "mark": "Q00896",
+        "name": "CCM不仅能加密数据，还能够保护数据的完整性。（）",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3125,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3126,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 897,
+        "mark": "Q00897",
+        "name": "OCB可鉴别加密模式不能够保护数据的完整性。（）",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3127,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3128,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 898,
+        "mark": "Q00898",
+        "name": "OFB能够保护数据的真实性。（）",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3129,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3130,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 899,
+        "mark": "Q00899",
+        "name": "在AES算法中每一轮的轮密钥的长度为（）位。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 64\nB: 128\nC: 256\nD: 512",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3131,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 3132,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 3133,
+            "name": "256",
+            "isAnswer": 0
+          },
+          {
+            "id": 3134,
+            "name": "512",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 900,
+        "mark": "Q00900",
+        "name": "DES加密算法对输入的明文首先进行（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 左右分离\nB: 初始置换\nC: 迭代运算\nD: 乘法运算",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3135,
+            "name": "左右分离",
+            "isAnswer": 0
+          },
+          {
+            "id": 3136,
+            "name": "初始置换",
+            "isAnswer": 1
+          },
+          {
+            "id": 3137,
+            "name": "迭代运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 3138,
+            "name": "乘法运算",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 901,
+        "mark": "Q00901",
+        "name": "在2012年，国家密码管理局发布了一系列国产密码算法作为密码行业标准，其中（）是分组密码。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 祖冲之算法\nB: SM4算法\nC: SM2算法\nD: SM3算法",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3139,
+            "name": "祖冲之算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3140,
+            "name": "SM4算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3141,
+            "name": "SM2算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3142,
+            "name": "SM3算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 902,
+        "mark": "Q00902",
+        "name": "广泛应用于商用数据保密的我国自主研制的分组密码算法是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 3DES\nB: IDEA\nC: AES\nD: SM4",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3143,
+            "name": "3DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3144,
+            "name": "IDEA",
+            "isAnswer": 0
+          },
+          {
+            "id": 3145,
+            "name": "AES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3146,
+            "name": "SM4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 903,
+        "mark": "Q00903",
+        "name": "以下4个不同的变换，其中（）不是SM4算法轮函数的组成模块。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: S盒变换\nB: 行位移\nC: 线性变换L\nD: 轮密钥异或",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3147,
+            "name": "S盒变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3148,
+            "name": "行位移",
+            "isAnswer": 1
+          },
+          {
+            "id": 3149,
+            "name": "线性变换L",
+            "isAnswer": 0
+          },
+          {
+            "id": 3150,
+            "name": "轮密钥异或",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 904,
+        "mark": "Q00904",
+        "name": "当SM4算法采用（）工作模式时，可以并行处理多组消息分组。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: CFB\nD: OFB",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3151,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3152,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3153,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3154,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 905,
+        "mark": "Q00905",
+        "name": "下述（）密码算法是分组密码算法。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: SM2\nB: SM3\nC: SM4\nD: SM9",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3155,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 3156,
+            "name": "SM3",
+            "isAnswer": 0
+          },
+          {
+            "id": 3157,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3158,
+            "name": "SM9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 906,
+        "mark": "Q00906",
+        "name": "SM4算法的轮密钥由加密密钥生成，共有（）个轮密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4\nB: 31\nC: 32\nD: 128",
+        "answer": "C",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3159,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3160,
+            "name": "31",
+            "isAnswer": 0
+          },
+          {
+            "id": 3161,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 3162,
+            "name": "128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 907,
+        "mark": "Q00907",
+        "name": "SM4是我国提出的商用密码算法，SM4算法进行密钥扩展时的迭代次数是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 16\nC: 31\nD: 32",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3163,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3164,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3165,
+            "name": "31",
+            "isAnswer": 0
+          },
+          {
+            "id": 3166,
+            "name": "32",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 908,
+        "mark": "Q00908",
+        "name": "SM4是我国提出的商用密码算法，SM4算法进行加解密时的迭代次数是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 10\nB: 16\nC: 31\nD: 32",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3167,
+            "name": "10",
+            "isAnswer": 0
+          },
+          {
+            "id": 3168,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3169,
+            "name": "31",
+            "isAnswer": 0
+          },
+          {
+            "id": 3170,
+            "name": "32",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 909,
+        "mark": "Q00909",
+        "name": "SM4算法的轮密钥由加密密钥生成，每个轮密钥为（）比特字。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 32\nC: 64\nD: 128",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3171,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3172,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 3173,
+            "name": "64",
+            "isAnswer": 0
+          },
+          {
+            "id": 3174,
+            "name": "128",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 910,
+        "mark": "Q00910",
+        "name": "SM4密钥扩展算法中首先将加密密钥与（）异或。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 系统参数\nB: 固定参数\nC: 轮常数\nD: 明文",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3175,
+            "name": "系统参数",
+            "isAnswer": 1
+          },
+          {
+            "id": 3176,
+            "name": "固定参数",
+            "isAnswer": 0
+          },
+          {
+            "id": 3177,
+            "name": "轮常数",
+            "isAnswer": 0
+          },
+          {
+            "id": 3178,
+            "name": "明文",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 911,
+        "mark": "Q00911",
+        "name": "SM4算法的非线性变换由（）个并行的S盒构成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4\nB: 8\nC: 16\nD: 32",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3179,
+            "name": "4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3180,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3181,
+            "name": "16",
+            "isAnswer": 0
+          },
+          {
+            "id": 3182,
+            "name": "32",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 912,
+        "mark": "Q00912",
+        "name": "SM4加密轮函数中的线性变换L的输入为（）比特。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 8\nB: 32\nC: 128\nD: 160",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3183,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3184,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 3185,
+            "name": "128",
+            "isAnswer": 0
+          },
+          {
+            "id": 3186,
+            "name": "160",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 913,
+        "mark": "Q00913",
+        "name": "分组密码将明文消息编码表示后的数字序列进行分组划分并进行加密，下列不属于分组密码体制的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM2密码体制\nB: IDEA密码体制\nC: RC5密码体制\nD: ElGamal密码体制",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3187,
+            "name": "SM2密码体制",
+            "isAnswer": 1
+          },
+          {
+            "id": 3188,
+            "name": "IDEA密码体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 3189,
+            "name": "RC5密码体制",
+            "isAnswer": 0
+          },
+          {
+            "id": 3190,
+            "name": "ElGamal密码体制",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 914,
+        "mark": "Q00914",
+        "name": "下列关于分组密码算法的设计的说法正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 分组长度应足够大，以防止明文被穷举攻击\nB: 密钥空间应足够大，尽可能消除弱密钥\nC: 密钥越长，安全性越强，因此，设计的密钥长度应该很长\nD: 由密钥确定的算法要足够复杂，要能抵抗各种已知的攻击",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3191,
+            "name": "分组长度应足够大，以防止明文被穷举攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3192,
+            "name": "密钥空间应足够大，尽可能消除弱密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3193,
+            "name": "密钥越长，安全性越强，因此，设计的密钥长度应该很长",
+            "isAnswer": 0
+          },
+          {
+            "id": 3194,
+            "name": "由密钥确定的算法要足够复杂，要能抵抗各种已知的攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 915,
+        "mark": "Q00915",
+        "name": "对称密码的优点是非常快速，受到广泛的应用，选项中哪些是对称密码算法（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RSA算法\nB: 3DES算法\nC: SM4算法\nD: IDEA算法",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3195,
+            "name": "RSA算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 3196,
+            "name": "3DES算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3197,
+            "name": "SM4算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3198,
+            "name": "IDEA算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 916,
+        "mark": "Q00916",
+        "name": "以下属于分组密码算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: RC4\nB: SM4\nC: RSA\nD: IDEA",
+        "answer": "BD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3199,
+            "name": "RC4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3200,
+            "name": "SM4",
+            "isAnswer": 1
+          },
+          {
+            "id": 3201,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 3202,
+            "name": "IDEA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 917,
+        "mark": "Q00917",
+        "name": "下列属于分组密码的主要模式是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: CFB\nD: OFB",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3203,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3204,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3205,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3206,
+            "name": "OFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 918,
+        "mark": "Q00918",
+        "name": "分组密码工作模式的安全性与底层分组密码的分组长度无关。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3207,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3208,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 919,
+        "mark": "Q00919",
+        "name": "不具备可证明安全理论保障的分组密码工作模式一定不安全。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3209,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3210,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 920,
+        "mark": "Q00920",
+        "name": "具备可证明安全理论保障的分组密码工作模式可在现实中抵抗所有攻击方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3211,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3212,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 921,
+        "mark": "Q00921",
+        "name": "MAC算法确保消息的MAC由只有通信双方知道的秘密密钥K来控制，将MAC算法的输出截断后再发送，不降低实用安全强度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3213,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3214,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 922,
+        "mark": "Q00922",
+        "name": "消息鉴别码生成的标签必须随同消息一起加密发送给对方。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3215,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3216,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 923,
+        "mark": "Q00923",
+        "name": "分组密码的可鉴别的加密模式可同时保护数据的机密性和完整性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3217,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3218,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 924,
+        "mark": "Q00924",
+        "name": "CTR加密模式在解密过程中需要执行分组密码的解密操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3219,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3220,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 925,
+        "mark": "Q00925",
+        "name": "CBC加密模式在解密过程中需要执行分组密码的解密操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3221,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3222,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 926,
+        "mark": "Q00926",
+        "name": "OFB加密模式在解密过程中需要执行分组密码的解密操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3223,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3224,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 927,
+        "mark": "Q00927",
+        "name": "CFB加密模式在解密过程中需要执行分组密码的解密操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3225,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3226,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 928,
+        "mark": "Q00928",
+        "name": "CTR加密模式是分组密码的一种常见的工作模式，该模式下不具备错误扩散性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3227,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3228,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 929,
+        "mark": "Q00929",
+        "name": "使用各自独立密钥的分组密码加密模式和MAC模式，可以构造一个认证加密模式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3229,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3230,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 930,
+        "mark": "Q00930",
+        "name": "分组密码工作模式在使用前，需要消息（或密文）收发双方共享对称密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3231,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3232,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 931,
+        "mark": "Q00931",
+        "name": "分组密码的分组长度是衡量分组密码工作模式设计质量的参数之一。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3233,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3234,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 932,
+        "mark": "Q00932",
+        "name": "分组密码认证模式的构造可以抽象为使用PRP构造PRF。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3235,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3236,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 933,
+        "mark": "Q00933",
+        "name": "分组密码的确定性可鉴别加密模式仍然需要随机IV或Nonce保障安全性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3237,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3238,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 934,
+        "mark": "Q00934",
+        "name": "分组密码的确定性可鉴别加密模式模式可通过MAC-then-Enc的方式构造。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3239,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3240,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 935,
+        "mark": "Q00935",
+        "name": "在收到消息和MAC后，收方使用同一密钥产生MAC值，通过对比新产生的MAC和收到的MAC是否相同，确认消息是否合法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3241,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3242,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 936,
+        "mark": "Q00936",
+        "name": "在收到分组密码CBC产生的密文后，收方即便使用密钥也无法百分百确认密文的完整性。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3243,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3244,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 937,
+        "mark": "Q00937",
+        "name": "保序加密使得有顺序的明文加密之后依然保持顺序，分组密码的保序加密总是使得密文和明文相同长度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3245,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3246,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 938,
+        "mark": "Q00938",
+        "name": "CBC（Cipher-Block-Chaining）是经典的密码工作模式，每个明文块先与前一个密文块进行异或后，再进行加密，是一类典型的并行结构。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3247,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 3248,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 939,
+        "mark": "Q00939",
+        "name": "黑盒模型下具备生日界的CBC-MAC，在量子攻击下不再安全。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3249,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3250,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 940,
+        "mark": "Q00940",
+        "name": "为确保加解密结构一致，SM4算法最后还需经过一次（）运算。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 反序变换\nB: 交叉变换\nC: 非线性变换\nD: 正形置换",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3251,
+            "name": "反序变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 3252,
+            "name": "交叉变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3253,
+            "name": "非线性变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3254,
+            "name": "正形置换",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 941,
+        "mark": "Q00941",
+        "name": "SM4加密轮函数中的线性变换由输入及其循环左移若干比特共（）项异或而成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 4\nB: 5\nC: 8\nD: 32",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3255,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3256,
+            "name": "5",
+            "isAnswer": 1
+          },
+          {
+            "id": 3257,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3258,
+            "name": "32",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 942,
+        "mark": "Q00942",
+        "name": "SM4密钥扩展算法中的线性变换由输入及其循环左移若干比特共（）项异或而成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 3\nB: 4\nC: 5\nD: 32",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3259,
+            "name": "3",
+            "isAnswer": 1
+          },
+          {
+            "id": 3260,
+            "name": "4",
+            "isAnswer": 0
+          },
+          {
+            "id": 3261,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 3262,
+            "name": "32",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 943,
+        "mark": "Q00943",
+        "name": "下述哪些变换（）与SM4算法的安全强度无关。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: S盒变换\nB: 线性变换\nC: 轮密钥异或加变换\nD: 反序变换",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3263,
+            "name": "S盒变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3264,
+            "name": "线性变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3265,
+            "name": "轮密钥异或加变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3266,
+            "name": "反序变换",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 944,
+        "mark": "Q00944",
+        "name": "下列关于SM4分组密码算法叙述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 一般来说，分组密码迭代轮数越多，密码分析越困难\nB: 可以用于数据加密\nC: 是对称密码\nD: 是不可逆的",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3267,
+            "name": "一般来说，分组密码迭代轮数越多，密码分析越困难",
+            "isAnswer": 0
+          },
+          {
+            "id": 3268,
+            "name": "可以用于数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 3269,
+            "name": "是对称密码",
+            "isAnswer": 0
+          },
+          {
+            "id": 3270,
+            "name": "是不可逆的",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 945,
+        "mark": "Q00945",
+        "name": "下述关于SM4算法和AES算法采用的S盒之间的关系叙述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 都是8比特输入8比特输出的非线性置\n换\nB: 都是基于有限域逆运算构造\nC: 两者之间线性等价\nD: 两者之间仿射等价",
+        "answer": "C",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3271,
+            "name": "都是8比特输入8比特输出的非线性置\n换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3272,
+            "name": "都是基于有限域逆运算构造",
+            "isAnswer": 0
+          },
+          {
+            "id": 3273,
+            "name": "两者之间线性等价",
+            "isAnswer": 1
+          },
+          {
+            "id": 3274,
+            "name": "两者之间仿射等价",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 946,
+        "mark": "Q00946",
+        "name": "下述（）运算是SM4算法中线性变换L的基本运算。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 循环左移\nB: 循环右移\nC: 左移\nD: 右移",
+        "answer": "A",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3275,
+            "name": "循环左移",
+            "isAnswer": 1
+          },
+          {
+            "id": 3276,
+            "name": "循环右移",
+            "isAnswer": 0
+          },
+          {
+            "id": 3277,
+            "name": "左移",
+            "isAnswer": 0
+          },
+          {
+            "id": 3278,
+            "name": "右移",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 947,
+        "mark": "Q00947",
+        "name": "下列关于SM4分组密码算法叙述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 一次只对明文消息的单个字符进行加解密变换\nB: 是不可逆的\nC: 采用了正形置换设计思想\nD: 需要密钥同步",
+        "answer": "C",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3279,
+            "name": "一次只对明文消息的单个字符进行加解密变换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3280,
+            "name": "是不可逆的",
+            "isAnswer": 0
+          },
+          {
+            "id": 3281,
+            "name": "采用了正形置换设计思想",
+            "isAnswer": 1
+          },
+          {
+            "id": 3282,
+            "name": "需要密钥同步",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 948,
+        "mark": "Q00948",
+        "name": "下列关于SM4的解密算法叙述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 解密算法与加密算法结构相同\nB: 解密轮密钥与加密轮密钥相同\nC: 解密轮密钥是加密轮密钥的逆序\nD: 解密算法与加密算法都采用32轮迭代",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3283,
+            "name": "解密算法与加密算法结构相同",
+            "isAnswer": 0
+          },
+          {
+            "id": 3284,
+            "name": "解密轮密钥与加密轮密钥相同",
+            "isAnswer": 1
+          },
+          {
+            "id": 3285,
+            "name": "解密轮密钥是加密轮密钥的逆序",
+            "isAnswer": 0
+          },
+          {
+            "id": 3286,
+            "name": "解密算法与加密算法都采用32轮迭代",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 949,
+        "mark": "Q00949",
+        "name": "下列关于SM4的密钥扩展算法叙述错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 采用32轮非线性迭代结构\nB: 每次迭代生成32比特轮密钥\nC: 采用与加密算法相同的S盒\nD: 采用与加密算法相同的线性变换",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3287,
+            "name": "采用32轮非线性迭代结构",
+            "isAnswer": 0
+          },
+          {
+            "id": 3288,
+            "name": "每次迭代生成32比特轮密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 3289,
+            "name": "采用与加密算法相同的S盒",
+            "isAnswer": 0
+          },
+          {
+            "id": 3290,
+            "name": "采用与加密算法相同的线性变换",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 950,
+        "mark": "Q00950",
+        "name": "SM4加密算法的线性变换L存在（）个固定点。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 0\nB: 1\nC: 2\nD: 4",
+        "answer": "D",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3291,
+            "name": "0",
+            "isAnswer": 0
+          },
+          {
+            "id": 3292,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 3293,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 3294,
+            "name": "4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 951,
+        "mark": "Q00951",
+        "name": "下列分组密码加密模式，加密过程中可并行生成伪随机流的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CBC\nB: OFB\nC: CFB\nD: CTR",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3295,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3296,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3297,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3298,
+            "name": "CTR",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 952,
+        "mark": "Q00952",
+        "name": "下列基于分组密码的MAC模式，使用并行结构的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: OMAC\nB: TMAC\nC: EMAC\nD: PMAC",
+        "answer": "D",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3299,
+            "name": "OMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3300,
+            "name": "TMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3301,
+            "name": "EMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3302,
+            "name": "PMAC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 953,
+        "mark": "Q00953",
+        "name": "下列分组密码工作模式，（）是可鉴别的加密模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CBC-MAC\nB: PMAC\nC: EtM\nD: ECB",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3303,
+            "name": "CBC-MAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3304,
+            "name": "PMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3305,
+            "name": "EtM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3306,
+            "name": "ECB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 954,
+        "mark": "Q00954",
+        "name": "消息鉴别码比杂凑函数增加了（）功能。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 机密性保护\nB: 完整性保护\nC: 消息源鉴别\nD: 不可否认性",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3307,
+            "name": "机密性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 3308,
+            "name": "完整性保护",
+            "isAnswer": 0
+          },
+          {
+            "id": 3309,
+            "name": "消息源鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 3310,
+            "name": "不可否认性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 955,
+        "mark": "Q00955",
+        "name": "标准的Enc-then-MAC需要使用（）个独立随机密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 一个\nB: 两个\nC: 三个\nD: 四个",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3311,
+            "name": "一个",
+            "isAnswer": 0
+          },
+          {
+            "id": 3312,
+            "name": "两个",
+            "isAnswer": 1
+          },
+          {
+            "id": 3313,
+            "name": "三个",
+            "isAnswer": 0
+          },
+          {
+            "id": 3314,
+            "name": "四个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 956,
+        "mark": "Q00956",
+        "name": "消息鉴别码需要具备的最低安全性是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: PRF\nB: 不可预测\nC: PRP\nD: SPRP",
+        "answer": "B",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3315,
+            "name": "PRF",
+            "isAnswer": 0
+          },
+          {
+            "id": 3316,
+            "name": "不可预测",
+            "isAnswer": 1
+          },
+          {
+            "id": 3317,
+            "name": "PRP",
+            "isAnswer": 0
+          },
+          {
+            "id": 3318,
+            "name": "SPRP",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 957,
+        "mark": "Q00957",
+        "name": "底层采用SM4算法的生日界安全分组密码工作模式，抵抗区分攻击的强度接近于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 2^32\nB: 2^64\nC: 2^128\nD: 2^256",
+        "answer": "B",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3319,
+            "name": "2^32",
+            "isAnswer": 0
+          },
+          {
+            "id": 3320,
+            "name": "2^64",
+            "isAnswer": 1
+          },
+          {
+            "id": 3321,
+            "name": "2^128",
+            "isAnswer": 0
+          },
+          {
+            "id": 3322,
+            "name": "2^256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 958,
+        "mark": "Q00958",
+        "name": "下列分组密码加密模式，解密过程中具备错误扩散的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CBC\nB: OFB\nC: CFB\nD: CTR",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3323,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3324,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3325,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3326,
+            "name": "CTR",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 959,
+        "mark": "Q00959",
+        "name": "分组密码工作模式在使用过程中，（）等参数必须严格保密。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Nonce\nB: 计数器\nC: 密钥\nD: 随机IV",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3327,
+            "name": "Nonce",
+            "isAnswer": 0
+          },
+          {
+            "id": 3328,
+            "name": "计数器",
+            "isAnswer": 0
+          },
+          {
+            "id": 3329,
+            "name": "密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3330,
+            "name": "随机IV",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 960,
+        "mark": "Q00960",
+        "name": "在SM4算法的线性变换中，循环左移运算的移位数包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 2\nB: 10\nC: 18\nD: 24",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3331,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 3332,
+            "name": "10",
+            "isAnswer": 1
+          },
+          {
+            "id": 3333,
+            "name": "18",
+            "isAnswer": 1
+          },
+          {
+            "id": 3334,
+            "name": "24",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 961,
+        "mark": "Q00961",
+        "name": "对于SM4分组密码，当采用CTR工作模式时，下述描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 具有良好的硬件和软件效率\nB: 能进行随机访问\nC: 可以在明文到来之前计算密钥流\nD: 不能用于高速实现需求",
+        "answer": "ABC",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3335,
+            "name": "具有良好的硬件和软件效率",
+            "isAnswer": 1
+          },
+          {
+            "id": 3336,
+            "name": "能进行随机访问",
+            "isAnswer": 1
+          },
+          {
+            "id": 3337,
+            "name": "可以在明文到来之前计算密钥流",
+            "isAnswer": 1
+          },
+          {
+            "id": 3338,
+            "name": "不能用于高速实现需求",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 962,
+        "mark": "Q00962",
+        "name": "SM4算法中采用了下述（）基本运算。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 异或运算\nB: 模幂运算\nC: 移位运算\nD: 循环移位运算",
+        "answer": "AD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3339,
+            "name": "异或运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 3340,
+            "name": "模幂运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 3341,
+            "name": "移位运算",
+            "isAnswer": 0
+          },
+          {
+            "id": 3342,
+            "name": "循环移位运算",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 963,
+        "mark": "Q00963",
+        "name": "SM4算法轮函数中的合成置换T由下述选项中哪几个（）复合而成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 扩展置换\nB: 初始置换\nC: 非线性变换\nD: 线性变换",
+        "answer": "CD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3343,
+            "name": "扩展置换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3344,
+            "name": "初始置换",
+            "isAnswer": 0
+          },
+          {
+            "id": 3345,
+            "name": "非线性变换",
+            "isAnswer": 1
+          },
+          {
+            "id": 3346,
+            "name": "线性变换",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 964,
+        "mark": "Q00964",
+        "name": "SM4分组密码主要采用（）原则来抵抗攻击者的统计分析。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 混淆\nB: 自逆\nC: 对称\nD: 扩散",
+        "answer": "AD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3347,
+            "name": "混淆",
+            "isAnswer": 1
+          },
+          {
+            "id": 3348,
+            "name": "自逆",
+            "isAnswer": 0
+          },
+          {
+            "id": 3349,
+            "name": "对称",
+            "isAnswer": 0
+          },
+          {
+            "id": 3350,
+            "name": "扩散",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 965,
+        "mark": "Q00965",
+        "name": "下列关于SM4算法的描述中，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4算法的加密过程由连续的32轮迭代和一个反序变换组成\nB: SM4算法的每轮迭代中更新32比特数据\nC: SM4算法的32轮迭代中，每一轮都需要1个32比特的轮密钥\nD: SM4算法的明文、密文和密钥的长度都为128比特",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3351,
+            "name": "SM4算法的加密过程由连续的32轮迭代和一个反序变换组成",
+            "isAnswer": 1
+          },
+          {
+            "id": 3352,
+            "name": "SM4算法的每轮迭代中更新32比特数据",
+            "isAnswer": 1
+          },
+          {
+            "id": 3353,
+            "name": "SM4算法的32轮迭代中，每一轮都需要1个32比特的轮密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3354,
+            "name": "SM4算法的明文、密文和密钥的长度都为128比特",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 966,
+        "mark": "Q00966",
+        "name": "SM4算法在电子密码本(ECB，ElectronicCodeBook)模式下容易受到下述哪些攻击（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 统计分析攻击\nB: 分组重放攻击\nC: 代换攻击\nD: 差分攻击",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3355,
+            "name": "统计分析攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3356,
+            "name": "分组重放攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3357,
+            "name": "代换攻击",
+            "isAnswer": 1
+          },
+          {
+            "id": 3358,
+            "name": "差分攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 967,
+        "mark": "Q00967",
+        "name": "下述（）算法的S盒与SM4算法的S盒是仿射等价。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: DES\nB: AES\nC: Camellia\nD: MISTY",
+        "answer": "BC",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3359,
+            "name": "DES",
+            "isAnswer": 0
+          },
+          {
+            "id": 3360,
+            "name": "AES",
+            "isAnswer": 1
+          },
+          {
+            "id": 3361,
+            "name": "Camellia",
+            "isAnswer": 1
+          },
+          {
+            "id": 3362,
+            "name": "MISTY",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 968,
+        "mark": "Q00968",
+        "name": "SM4分组密码算法可以用于下列哪些用途（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 数据保密传输\nB: 信息加密存储\nC: 签名认证\nD: 消息鉴别码",
+        "answer": "ABD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3363,
+            "name": "数据保密传输",
+            "isAnswer": 1
+          },
+          {
+            "id": 3364,
+            "name": "信息加密存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 3365,
+            "name": "签名认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 3366,
+            "name": "消息鉴别码",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 969,
+        "mark": "Q00969",
+        "name": "下述正确描述SM4和AES有什么不同之处的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4密钥长度固定，而AES密钥长度可变\nB: SM4的线性变换是面向比特的运算，而AES的所有运算是面向字节的\nC: SM4的加密过程和解密过程一致，而AES的加密过程和解密过程不一致\nD: SM4是非平衡广义Fesitel结构，而AES是SP结构",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3367,
+            "name": "SM4密钥长度固定，而AES密钥长度可变",
+            "isAnswer": 1
+          },
+          {
+            "id": 3368,
+            "name": "SM4的线性变换是面向比特的运算，而AES的所有运算是面向字节的",
+            "isAnswer": 1
+          },
+          {
+            "id": 3369,
+            "name": "SM4的加密过程和解密过程一致，而AES的加密过程和解密过程不一致",
+            "isAnswer": 1
+          },
+          {
+            "id": 3370,
+            "name": "SM4是非平衡广义Fesitel结构，而AES是SP结构",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 970,
+        "mark": "Q00970",
+        "name": "SM4算法由国家密码管理局发布，下列是正确描述SM4算法是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4是一种分组密码算法\nB: SM4分组长度为128\n比特\nC: SM4密钥长度为128\n比特\nD: SM4加密算法的迭代次数为32",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3371,
+            "name": "SM4是一种分组密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 3372,
+            "name": "SM4分组长度为128\n比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 3373,
+            "name": "SM4密钥长度为128\n比特",
+            "isAnswer": 1
+          },
+          {
+            "id": 3374,
+            "name": "SM4加密算法的迭代次数为32",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 971,
+        "mark": "Q00971",
+        "name": "在SM4密钥扩展算法的线性变换中，循环左移运算的移位数包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 8\nB: 13\nC: 23\nD: 24",
+        "answer": "BC",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3375,
+            "name": "8",
+            "isAnswer": 0
+          },
+          {
+            "id": 3376,
+            "name": "13",
+            "isAnswer": 1
+          },
+          {
+            "id": 3377,
+            "name": "23",
+            "isAnswer": 1
+          },
+          {
+            "id": 3378,
+            "name": "24",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 972,
+        "mark": "Q00972",
+        "name": "下述正确描述SM4的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: SM4目前ISO/IEC标准化组织采纳\nB: SM4的分组长度为128位\nC: SM4的密钥长度为128位\nD: SM4原名SMS4",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3379,
+            "name": "SM4目前ISO/IEC标准化组织采纳",
+            "isAnswer": 1
+          },
+          {
+            "id": 3380,
+            "name": "SM4的分组长度为128位",
+            "isAnswer": 1
+          },
+          {
+            "id": 3381,
+            "name": "SM4的密钥长度为128位",
+            "isAnswer": 1
+          },
+          {
+            "id": 3382,
+            "name": "SM4原名SMS4",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 973,
+        "mark": "Q00973",
+        "name": "评估SM4算法的安全性，必须考虑下述对分组密码算法常用的分析方法（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 差分分析\nB: 线性分析\nC: 不可能差分分析\nD: 积分分析",
+        "answer": "ABCD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3383,
+            "name": "差分分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 3384,
+            "name": "线性分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 3385,
+            "name": "不可能差分分析",
+            "isAnswer": 1
+          },
+          {
+            "id": 3386,
+            "name": "积分分析",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 974,
+        "mark": "Q00974",
+        "name": "下述对SM4分组密码算法介绍中正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 将消息分为固定长度的数据块来逐块处理的\nB: 分组长度和密钥长度一样长\nC: 分组长度和密钥长度不一样\nD: 加密算法中的线性变换与密钥扩展算法中的线性变换完全一致",
+        "answer": "AB",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3387,
+            "name": "将消息分为固定长度的数据块来逐块处理的",
+            "isAnswer": 1
+          },
+          {
+            "id": 3388,
+            "name": "分组长度和密钥长度一样长",
+            "isAnswer": 1
+          },
+          {
+            "id": 3389,
+            "name": "分组长度和密钥长度不一样",
+            "isAnswer": 0
+          },
+          {
+            "id": 3390,
+            "name": "加密算法中的线性变换与密钥扩展算法中的线性变换完全一致",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 975,
+        "mark": "Q00975",
+        "name": "当SM4算法采用（）工作模式时，可以采用流水线技术优化实现。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: ECB\nB: CBC\nC: CFB\nD: CTR",
+        "answer": "AD",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3391,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3392,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3393,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3394,
+            "name": "CTR",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 976,
+        "mark": "Q00976",
+        "name": "下列分组密码工作模式中，解密过程支持并行计算的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: CTR\nC: ECB\nD: XTR",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3395,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3396,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3397,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3398,
+            "name": "XTR",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 977,
+        "mark": "Q00977",
+        "name": "下列分组密码工作模式中，解密之前可以进行伪随机流预计算的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: CTR\nC: OFB\nD: CFB",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3399,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3400,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3401,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3402,
+            "name": "CFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 978,
+        "mark": "Q00978",
+        "name": "分组密码的可鉴别的加密模式，可以保护数据的（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 机密性\nB: 不可否认性\nC: 完整性\nD: 数据起源认证",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3403,
+            "name": "机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3404,
+            "name": "不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3405,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3406,
+            "name": "数据起源认证",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 979,
+        "mark": "Q00979",
+        "name": "分组密码的认证加密模式与公钥体制下的数字签名相比，（）不是共有的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 保护数据机密性\nB: 保护数据完整性\nC: 不可否认性\nD: 运行速度快",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3407,
+            "name": "保护数据机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3408,
+            "name": "保护数据完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3409,
+            "name": "不可否认性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3410,
+            "name": "运行速度快",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 980,
+        "mark": "Q00980",
+        "name": "分组密码的认证模式与公钥体制下的数字签名相比，（）是共有的。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 保护数据机密性\nB: 保护数据完整性\nC: 数据起源认证\nD: 运行速度快",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3411,
+            "name": "保护数据机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 3412,
+            "name": "保护数据完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 3413,
+            "name": "数据起源认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 3414,
+            "name": "运行速度快",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 981,
+        "mark": "Q00981",
+        "name": "下列分组密码工作模式中，加密过程只能串行计算的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: CTR\nC: OFB\nD: CFB",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3415,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3416,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 3417,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3418,
+            "name": "CFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 982,
+        "mark": "Q00982",
+        "name": "下列分组密码工作模式，属于认证加密模式的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "A: OMAC - 输出消息认证码模式，是一种消息认证码（MAC）的生成方式，并不属于认证加密模式。\n\nB: CCM - 认证加密模式的一种，它结合了计数器模式（CTR）和Galois域的消息认证码（GMAC），提供了数据的机密性和完整性保护。\n\nC: EAX - 另一种认证加密模式，它是Two-Process AEAD方法的代表，同时提供加密和关联数据认证功能。\n\nD: ECB - 电子密码本模式，是最简单的分组密码操作模式之一，但它不提供任何形式的数据完整性保护，因此不属于认证加密模式。",
+        "options": "A: OMAC\nB: CCM\nC: EAX\nD: ECB",
+        "answer": "BC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3419,
+            "name": "OMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3420,
+            "name": "CCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3421,
+            "name": "EAX",
+            "isAnswer": 1
+          },
+          {
+            "id": 3422,
+            "name": "ECB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 983,
+        "mark": "Q00983",
+        "name": "底层采用SM4算法的EMAC，输出标签的比特长度支持（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 32\nB: 64\nC: 128\nD: 256",
+        "answer": "ABC",
+        "categoryId": 29,
+        "category": "算法相关-SM4",
+        "optionsList": [
+          {
+            "id": 3423,
+            "name": "32",
+            "isAnswer": 1
+          },
+          {
+            "id": 3424,
+            "name": "64",
+            "isAnswer": 1
+          },
+          {
+            "id": 3425,
+            "name": "128",
+            "isAnswer": 1
+          },
+          {
+            "id": 3426,
+            "name": "256",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 984,
+        "mark": "Q00984",
+        "name": "不借助其他密码机制，分组密码算法自身可实现（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GCM模式：GCM模式是另一种流行的认证加密模式，它采用计数器模式进行加密，并使用认证标签进行消息认证。GCM模式具有高效、灵活的特点，适用于多种应用场景。",
+        "options": "A: 加密功能\nB: 认证功能\nC: 数据摘要功能\nD: 数字签名功能",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3427,
+            "name": "加密功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 3428,
+            "name": "认证功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 3429,
+            "name": "数据摘要功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 3430,
+            "name": "数字签名功能",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 985,
+        "mark": "Q00985",
+        "name": "下列分组密码工作模式，解密过程中不需要调用分组密码解密算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: OFB\nC: CFB\nD: CTR",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3431,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3432,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3433,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3434,
+            "name": "CTR",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 986,
+        "mark": "Q00986",
+        "name": "下列分组密码可鉴别的加密模式，解密过程中一定不需要调用分组密码解密算法的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: GCM\nB: OCB\nC: CCM\nD: EAX",
+        "answer": "ACD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3435,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3436,
+            "name": "OCB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3437,
+            "name": "CCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3438,
+            "name": "EAX",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 987,
+        "mark": "Q00987",
+        "name": "为保障分组密码工作模式的实用安全性，通常采用的措施有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 控制明文长度上限\nB: 经常更新加密密钥\nC: 多次加密同一明文\nD: 规范使用Nonce、IV等参数",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3439,
+            "name": "控制明文长度上限",
+            "isAnswer": 1
+          },
+          {
+            "id": 3440,
+            "name": "经常更新加密密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 3441,
+            "name": "多次加密同一明文",
+            "isAnswer": 0
+          },
+          {
+            "id": 3442,
+            "name": "规范使用Nonce、IV等参数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 988,
+        "mark": "Q00988",
+        "name": "下列分组密码可鉴别的加密模式，使用串行结构的包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: OMAC\nB: XCBC\nC: PMAC\nD: EMAC",
+        "answer": "ABD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3443,
+            "name": "OMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3444,
+            "name": "XCBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3445,
+            "name": "PMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3446,
+            "name": "EMAC",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 989,
+        "mark": "Q00989",
+        "name": "下列分组密码工作模式中，加密不能并行但解密可并行的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: OFB\nC: CFB\nD: CTR",
+        "answer": "AC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3447,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3448,
+            "name": "OFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3449,
+            "name": "CFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3450,
+            "name": "CTR",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 990,
+        "mark": "Q00990",
+        "name": "下列分组密码工作模式中，在解密过程中不需要调用分组密码逆运算的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: CTR\nC: OFB\nD: CFB",
+        "answer": "BCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3451,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3452,
+            "name": "CTR",
+            "isAnswer": 1
+          },
+          {
+            "id": 3453,
+            "name": "OFB",
+            "isAnswer": 1
+          },
+          {
+            "id": 3454,
+            "name": "CFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 991,
+        "mark": "Q00991",
+        "name": "下列分组密码加密模式中，加密过程具备错误扩散的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: CBC\nB: ECB\nC: CTR\nD: CFB",
+        "answer": "AD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3455,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3456,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3457,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 3458,
+            "name": "CFB",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 992,
+        "mark": "Q00992",
+        "name": "分组密码的认证加密模式在应用过程中，可以输出的信息有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在分组密码的认证加密模式（AE）中，可以输出的信息通常包括Nonce、密文和标签。Nonce是一个随机数或伪随机数，用于确保每次加密操作的唯一性，防止重放攻击。密文是经过加密处理后的原始数据。标签则是用于验证密文完整性和真实性的数据，通常是通过消息认证码（MAC）生成的。",
+        "options": "A: Nonce\nB: 密文\nC: 标签\nD: 密钥",
+        "answer": "ABC",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3459,
+            "name": "Nonce",
+            "isAnswer": 1
+          },
+          {
+            "id": 3460,
+            "name": "密文",
+            "isAnswer": 1
+          },
+          {
+            "id": 3461,
+            "name": "标签",
+            "isAnswer": 1
+          },
+          {
+            "id": 3462,
+            "name": "密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 993,
+        "mark": "Q00993",
+        "name": "分组密码认证模式的特点包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "机密性保护：分组密码认证模式通过使用复杂的算法和密钥，将明文数据转换为密文，使得未经授权的人员无法解读原始信息。这种加密过程确保了数据在传输或存储过程中的机密性，防止敏感信息泄露。\n\n完整性保护：除了加密数据外，分组密码认证模式还通过生成消息认证码（MAC）来验证数据的完整性。MAC是基于输入的消息和密钥计算得出的一个简短的代码，附加在消息之后传输。接收方可以使用相同的密钥对接收到的消息进行MAC验证，以确认消息在传输过程中是否被篡改。\n\n数据起源认证：在某些高级的分组密码认证模式中，如GCM模式，还可以提供数据起源认证功能。这意味着只有拥有正确密钥的发送者和接收者才能生成和验证正确的密文及认证标签，从而进一步确认数据的来源和真实性。\n\n速度快：由于分组密码具有固定的块大小和标准化的处理流程，分组密码认证模式通常能够快速完成加解密和认证过程。这使得它们在处理大量数据时具有较高的效率，适用于实时通信和高速网络环境。",
+        "options": "A: 机密性保护\nB: 完整性保护\nC: 数据起源认证\nD: 速度快",
+        "answer": "ABCD",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3463,
+            "name": "机密性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 3464,
+            "name": "完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 3465,
+            "name": "数据起源认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 3466,
+            "name": "速度快",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 994,
+        "mark": "Q00994",
+        "name": "以下密码结构，具备逆变换的有（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: Feistel\nB: MISTY\nC: Sponge\nD: Benes",
+        "answer": "AB",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3467,
+            "name": "Feistel",
+            "isAnswer": 1
+          },
+          {
+            "id": 3468,
+            "name": "MISTY",
+            "isAnswer": 1
+          },
+          {
+            "id": 3469,
+            "name": "Sponge",
+            "isAnswer": 0
+          },
+          {
+            "id": 3470,
+            "name": "Benes",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 995,
+        "mark": "Q00995",
+        "name": "DES算法可以用软件实现，也可以用硬件实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3471,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3472,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 996,
+        "mark": "Q00996",
+        "name": "差分密码分析利用的是密码体制的高概率差分。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3473,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3474,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 997,
+        "mark": "Q00997",
+        "name": "线性密码分析方法本质上是一种已知明文攻击的攻击方法。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3475,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3476,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 998,
+        "mark": "Q00998",
+        "name": "非线性密码分析的目的是为了降低线性密码分析的复杂度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3477,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 3478,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 999,
+        "mark": "Q00999",
+        "name": "下列分组密码认证加密模式中，（）只需对明文处理一遍。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: Enc-then-MAC\nB: OCB\nC: GCM\nD: CCM",
+        "answer": "C",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3479,
+            "name": "Enc-then-MAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3480,
+            "name": "OCB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3481,
+            "name": "GCM",
+            "isAnswer": 1
+          },
+          {
+            "id": 3482,
+            "name": "CCM",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 1000,
+        "mark": "Q01000",
+        "name": "下列分组密码工作模式，未采用并行结构的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: CMAC\nB: OCB\nC: PMAC\nD: CTR",
+        "answer": "A",
+        "categoryId": 12,
+        "category": "算法相关-其他",
+        "optionsList": [
+          {
+            "id": 3483,
+            "name": "CMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 3484,
+            "name": "OCB",
+            "isAnswer": 0
+          },
+          {
+            "id": 3485,
+            "name": "PMAC",
+            "isAnswer": 0
+          },
+          {
+            "id": 3486,
+            "name": "CTR",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}

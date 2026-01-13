@@ -1,0 +1,6399 @@
+{
+  "code": "1",
+  "msg": "ok",
+  "data": {
+    "count": 8540,
+    "data": [
+      {
+        "id": 2001,
+        "mark": "Q02001",
+        "name": "在GM/T 0022《IPSec VPN技术规范》中定义了 OSI七层网络协议中传输层安全的协议。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 6887,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6888,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2002,
+        "mark": "Q02002",
+        "name": "在GM/T 0022《IPSec VPN技术规范》中定义的协议可用于建立VPN虚拟专用网。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "VPN是指使用密码技术在通信网络中构建安全通道的技术",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 6889,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6890,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2003,
+        "mark": "Q02003",
+        "name": "根据GM/T 0022《IPSec VPN技术规范》，IPSec VPN不能用于实现（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPsecVPN应用场景为站到站、站到端、端到端。",
+        "options": "A: 网关与网关的连接\nB: 网关与端点的连接\nC: 端点与端点的连接\nD: 网关与资源的连接",
+        "answer": "D",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 6891,
+            "name": "网关与网关的连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 6892,
+            "name": "网关与端点的连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 6893,
+            "name": "端点与端点的连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 6894,
+            "name": "网关与资源的连接",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2004,
+        "mark": "Q02004",
+        "name": "根据GM/T 0022《IPSec VPN技术规范》，IPSec VPN中的工作密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "工作密钥是对称密钥，在密钥交换第一阶段得到的密钥，用于会话密钥交换过程的保护。",
+        "options": "A: 非对称密码算法密钥，用于产生会话密钥\nB: 对称密码算法密钥，用于产生会话密钥\nC: 对称密码算法密钥，用于保护会话密钥\nD: 对称密码算法密钥，用于加密数据报文",
+        "answer": "C",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 6895,
+            "name": "非对称密码算法密钥，用于产生会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6896,
+            "name": "对称密码算法密钥，用于产生会话密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6897,
+            "name": "对称密码算法密钥，用于保护会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6898,
+            "name": "对称密码算法密钥，用于加密数据报文",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2005,
+        "mark": "Q02005",
+        "name": "根据GM/T 0022《IPSec VPN技术规范》，以下关于IPSec VPN会话密钥的描述，正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "工作密钥用于对会话密钥交换过程的保护，会话密钥是在IKE第二阶段经密钥协商派生得到，用于数据报文和保文MAC的加密和完整性保护。",
+        "options": "A: 会话密钥由工作密钥保护，用于加密数据报文和报文 MAC\nB: 会话密钥由设备密钥保护，用于加密数据报文\nC: 会话密钥由通信双方协商生成，用于保护工作密钥\nD: 会话密钥必须一次一密，每条报文均使用不同的会话密钥",
+        "answer": "A",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 6899,
+            "name": "会话密钥由工作密钥保护，用于加密数据报文和报文 MAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 6900,
+            "name": "会话密钥由设备密钥保护，用于加密数据报文",
+            "isAnswer": 0
+          },
+          {
+            "id": 6901,
+            "name": "会话密钥由通信双方协商生成，用于保护工作密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6902,
+            "name": "会话密钥必须一次一密，每条报文均使用不同的会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2006,
+        "mark": "Q02006",
+        "name": "根据GM/T 0022《IPSec VPN技术规范》，IPSec VPN的工作密钥，以下描述正确的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPsecVPN密钥生命周期提到工作密钥在连接断开或设备断电时应该销毁；存储在易失性存储介质中；达到其更新条件后应立即更换。",
+        "options": "A: 应定期更换\nB: 断电时应保存\nC: 网络连接意外断开后，可以重复使用恢复连接\nD: 应进行加密保存",
+        "answer": "A",
+        "categoryId": 54,
+        "category": "GM-T 0022-2014 IPSec VPN技术规范",
+        "optionsList": [
+          {
+            "id": 6903,
+            "name": "应定期更换",
+            "isAnswer": 1
+          },
+          {
+            "id": 6904,
+            "name": "断电时应保存",
+            "isAnswer": 0
+          },
+          {
+            "id": 6905,
+            "name": "网络连接意外断开后，可以重复使用恢复连接",
+            "isAnswer": 0
+          },
+          {
+            "id": 6906,
+            "name": "应进行加密保存",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2007,
+        "mark": "Q02007",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中规定的鉴别方式为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSecVPN网关产品应具有实体鉴别的功能，鉴别方式应采用数字证书。数字证书格式应满足GM/T0015的要求。",
+        "options": "A: 公钥\nB: 预共享密钥\nC: 数字证书\nD: 口令",
+        "answer": "C",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6907,
+            "name": "公钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6908,
+            "name": "预共享密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6909,
+            "name": "数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 6910,
+            "name": "口令",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2008,
+        "mark": "Q02008",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，封装安全载荷ESP能提供（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ESP用于提供IP数据包的机密性、数据完整性以及对数据源鉴别以及抗重放攻击的功能。",
+        "options": "A: 可用性与完整性\nB: 完整性与机密性\nC: 授权和完整性\nD: 授权和机密性",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6911,
+            "name": "可用性与完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 6912,
+            "name": "完整性与机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6913,
+            "name": "授权和完整性",
+            "isAnswer": 0
+          },
+          {
+            "id": 6914,
+            "name": "授权和机密性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2009,
+        "mark": "Q02009",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，密钥交换第一阶段主模式的的作用为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主模式用于第一阶段交换，实现通信双方的身份鉴别和密钥交换，得到工作密钥，该工作密钥用于保护第二阶段的协商过程。",
+        "options": "A: 实现通信双方身份的鉴别和密钥交 换，得到工作密钥\nB: 实现通信双方身份的鉴别和IPSec SA的协商\nC: 实现通信双方IPSecSA的协商\nD: 实现通信双方身份的鉴别、密钥的交换以及IPSec SA的协商",
+        "answer": "A",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6915,
+            "name": "实现通信双方身份的鉴别和密钥交 换，得到工作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6916,
+            "name": "实现通信双方身份的鉴别和IPSec SA的协商",
+            "isAnswer": 0
+          },
+          {
+            "id": 6917,
+            "name": "实现通信双方IPSecSA的协商",
+            "isAnswer": 0
+          },
+          {
+            "id": 6918,
+            "name": "实现通信双方身份的鉴别、密钥的交换以及IPSec SA的协商",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2010,
+        "mark": "Q02010",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，针对管理员管理以下说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "使用错误口令或非法身份登录的次数限制应小于或等于8。",
+        "options": "A: 只能通过被授权的终端登录\nB: 应使用表明用户身份信息的硬件装置和数字证书与口令结合的方式登录\nC: 登录口令长度不小于8个字符\nD: 登录失败次数限制应小于等于5",
+        "answer": "D",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6919,
+            "name": "只能通过被授权的终端登录",
+            "isAnswer": 0
+          },
+          {
+            "id": 6920,
+            "name": "应使用表明用户身份信息的硬件装置和数字证书与口令结合的方式登录",
+            "isAnswer": 0
+          },
+          {
+            "id": 6921,
+            "name": "登录口令长度不小于8个字符",
+            "isAnswer": 0
+          },
+          {
+            "id": 6922,
+            "name": "登录失败次数限制应小于等于5",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2011,
+        "mark": "Q02011",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，以下不属于安全管理员的权限是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全管理员负责设备参数配置、策略配置、设备密钥的生成、导入、备份和恢复等操作。系统管理员负责对软件环境日常运行的管理和维护，对管理员的管理和权限分配，以及对系统的备份和恢复。审计管理员负责对系统中的日志进行安全审计。",
+        "options": "A: 设备参数配置\nB: 策略配置\nC: 密钥备份\nD: 系统备份",
+        "answer": "D",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6923,
+            "name": "设备参数配置",
+            "isAnswer": 0
+          },
+          {
+            "id": 6924,
+            "name": "策略配置",
+            "isAnswer": 0
+          },
+          {
+            "id": 6925,
+            "name": "密钥备份",
+            "isAnswer": 0
+          },
+          {
+            "id": 6926,
+            "name": "系统备份",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2012,
+        "mark": "Q02012",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，IPSec VPN网关产品工作模式的必备功能是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSecVPN产品工作模式应支持隧道模式和传输模式，其中隧道模式是必备功能，用于主机和网关实现，传输模式是可选功能，仅用于主机实现",
+        "options": "A: 隧道模式\nB: 传输模式\nC: 审计模式\nD: 安全模式",
+        "answer": "A",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6927,
+            "name": "隧道模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 6928,
+            "name": "传输模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 6929,
+            "name": "审计模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 6930,
+            "name": "安全模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2013,
+        "mark": "Q02013",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中， IPSec VPN网关产品使用错误或非法身份登录的次数限制应小于或等于多少（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "使用错误口令或非法身份登录的次数限制应小于或等于8。",
+        "options": "A: 12\nB: 5\nC: 10\nD: 8",
+        "answer": "D",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6931,
+            "name": "12",
+            "isAnswer": 0
+          },
+          {
+            "id": 6932,
+            "name": "5",
+            "isAnswer": 0
+          },
+          {
+            "id": 6933,
+            "name": "10",
+            "isAnswer": 0
+          },
+          {
+            "id": 6934,
+            "name": "8",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2014,
+        "mark": "Q02014",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，IPSec VPN 网关产品应至少具备几个工作网口（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSecVPN网关产品应至少具备两个工作网口",
+        "options": "A: 1个\nB: 2个\nC: 3个\nD: 4个",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6935,
+            "name": "1个",
+            "isAnswer": 0
+          },
+          {
+            "id": 6936,
+            "name": "2个",
+            "isAnswer": 1
+          },
+          {
+            "id": 6937,
+            "name": "3个",
+            "isAnswer": 0
+          },
+          {
+            "id": 6938,
+            "name": "4个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2015,
+        "mark": "Q02015",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN网关产品的平均无故障工作时间应不低于多少时（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSecVPN网关产品的平均无故障工作时间应不低于10000h,平均可持续加密流量应不低于10000Gb,可采用双机热备和负载均衡等部署方式提高可靠性。",
+        "options": "A: 1000\nB: 5000\nC: 10000\nD: 50000",
+        "answer": "C",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6939,
+            "name": "1000",
+            "isAnswer": 0
+          },
+          {
+            "id": 6940,
+            "name": "5000",
+            "isAnswer": 0
+          },
+          {
+            "id": 6941,
+            "name": "10000",
+            "isAnswer": 1
+          },
+          {
+            "id": 6942,
+            "name": "50000",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2016,
+        "mark": "Q02016",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，以下对于IPSec VPN中的密钥说法错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "工作密钥存储在易失性存储介质中；设备密钥的私钥应具有安全保护措施；断电时触发异常机制，进行销毁。",
+        "options": "A: 设备密钥可以明文导出\nB: 工作密钥应存储于非易失性存储区\nC: 设备证书可以明文发送\nD: 设备密钥应在断电时销毁",
+        "answer": "ABD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6943,
+            "name": "设备密钥可以明文导出",
+            "isAnswer": 1
+          },
+          {
+            "id": 6944,
+            "name": "工作密钥应存储于非易失性存储区",
+            "isAnswer": 1
+          },
+          {
+            "id": 6945,
+            "name": "设备证书可以明文发送",
+            "isAnswer": 0
+          },
+          {
+            "id": 6946,
+            "name": "设备密钥应在断电时销毁",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2017,
+        "mark": "Q02017",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，设备自检应包含（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "应对密码运算部件等关键部件进行正确性检查;应对存储的密钥等敏感信息进行完整性检查;应对硬件随机数产生部件进行检查;应对身份鉴别介质及其接口进行检查.",
+        "options": "A: 检查密码运算部件正确性\nB: 检查存储密钥的完整性\nC: 检查硬件随机数产生部件正常工作\nD: 检查身份鉴别介质及其接口",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6947,
+            "name": "检查密码运算部件正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6948,
+            "name": "检查存储密钥的完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6949,
+            "name": "检查硬件随机数产生部件正常工作",
+            "isAnswer": 1
+          },
+          {
+            "id": 6950,
+            "name": "检查身份鉴别介质及其接口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2018,
+        "mark": "Q02018",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，设备密钥的用途包括以下哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "设备密钥包括签名密钥对和加密密钥对，其中签名密钥对用于鉴别和数字签名，加密密钥对用于数字信封。",
+        "options": "A: 数字签名\nB: 数字信封\nC: 业务数据加密\nD: 身份鉴别",
+        "answer": "ABD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6951,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 6952,
+            "name": "数字信封",
+            "isAnswer": 1
+          },
+          {
+            "id": 6953,
+            "name": "业务数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 6954,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2019,
+        "mark": "Q02019",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中， IPSec提供了哪些安全服务（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "IPSec可以提供数据完整性保护、数据源鉴别、载荷机密性和抗重放攻击等安全服务",
+        "options": "A: 数据源鉴别\nB: 完整性保护\nC: 载荷机密性\nD: 抗重放攻击",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6955,
+            "name": "数据源鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 6956,
+            "name": "完整性保护",
+            "isAnswer": 1
+          },
+          {
+            "id": 6957,
+            "name": "载荷机密性",
+            "isAnswer": 1
+          },
+          {
+            "id": 6958,
+            "name": "抗重放攻击",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2020,
+        "mark": "Q02020",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，以下哪些属于IPSec VPN产品性能参数（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "加解密吞吐率;加解密时延;每秒新建隧道数;加解密丢包率;最大并发隧道数。",
+        "options": "A: 加解密吞吐\nB: 加解密时延\nC: 每秒新建隧道数\nD: 最大并发隧道数",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6959,
+            "name": "加解密吞吐",
+            "isAnswer": 1
+          },
+          {
+            "id": 6960,
+            "name": "加解密时延",
+            "isAnswer": 1
+          },
+          {
+            "id": 6961,
+            "name": "每秒新建隧道数",
+            "isAnswer": 1
+          },
+          {
+            "id": 6962,
+            "name": "最大并发隧道数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2021,
+        "mark": "Q02021",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN使用的密钥种类包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "设备密钥：非对称算法使用的公私钥对，包括签名密钥对和加密密钥对，其中签名密钥对用于鉴别和数字签名，加密密钥对用于数字信封。—工作密钥：在密钥交换第一阶段得到的对称算法密钥，用于保护会话密钥交换的过程。—会话密钥：在密钥交换第二阶段得到的对称算法密钥，用于数据报文的加密和完整性保护。",
+        "options": "A: 设备密钥\nB: 工作密钥\nC: 会话密钥\nD: 根密钥",
+        "answer": "ABC",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6963,
+            "name": "设备密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6964,
+            "name": "工作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6965,
+            "name": "会话密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 6966,
+            "name": "根密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2022,
+        "mark": "Q02022",
+        "name": "下面（）属于IPSec VPN安全策略五元组的内容。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "五元组：源IP地址、目的IP地址、源传输层端口、目的传输层端口、传输层协议",
+        "options": "A: 源IP地址\nB: 目的IP地址\nC: 源传输层端口\nD: 目的传输层端口",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6967,
+            "name": "源IP地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 6968,
+            "name": "目的IP地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 6969,
+            "name": "源传输层端口",
+            "isAnswer": 1
+          },
+          {
+            "id": 6970,
+            "name": "目的传输层端口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2023,
+        "mark": "Q02023",
+        "name": "GM/T 0023《IPSec VPN网关产品规范》要求工作密钥的最大更新周期不大于48小时。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "工作密钥的最大更新周期不大于24h。如果采用流量条件，最大更新流量不大于2'°(按每报文1024字节计算)×2²(对应于32比特的抗重放序列号)字节。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6971,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6972,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2024,
+        "mark": "Q02024",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN中安全报文封装协议分为AH协议和 ESP协议，两者都可独立使用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "安全报文封装协议分为AH协议和ESP协议。AH协议应与ESP协议嵌套使用，这种情况下不启用ESP协议中的验证操作。ESP协议可单独使用，这种情况下应启用ESP协议中的验证操作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6973,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6974,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2025,
+        "mark": "Q02025",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec中对称密码算法应使用ECB模式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSecVPN使用国家密码管理主管部门批准的非对称密码算法、对称密码算法、密码杂凑算法和随机数生成算法。算法使用要求如下：—非对称密码算法用于鉴别、数字签名和数字信封等。—对称密码算法使用分组密码算法，用于密钥交换数据的加密保护和报文数据的加密保护。算法的工作模式使用CBC模式，应符合GB/T17964—2008的要求。—密码杂凑算法用于对称密钥生成和完整性校验。——生成的随机数应能通过GM/T0005的检测",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6975,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6976,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2026,
+        "mark": "Q02026",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN网关产品工作模式应支持隧道模式和传输模式，其中传输模式是可选功能，仅用于网关实现。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSecVPN产品工作模式应支持隧道模式和传输模式，其中隧道模式是必备功能，用于主机和网关实现，传输模式是可选功能，仅用于主机实现",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6977,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6978,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2027,
+        "mark": "Q02027",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN的工作密钥和会话密钥应在设备重启时存储到非易失性存储区以便快速恢复。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "工作密钥和会话密钥在连接断开、设备断电时应销毁。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6979,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6980,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2028,
+        "mark": "Q02028",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN网关产品每次启动均应该进行自检。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSecVPN网关产品每次启动时均应该进行自检。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6981,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6982,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2029,
+        "mark": "Q02029",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN网关产品应具备密钥交换功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSecVPN网关产品应具有密钥交换功能，通过协商产生工作密钥和会话密钥.",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6983,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6984,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2030,
+        "mark": "Q02030",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， AH协议用于加密和认证IP数据报。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "AH用于提供IP数据包的数据完整性、数据源鉴别以及抗重放攻击的功能，但不提供数据机密性的功能",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6985,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 6986,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2031,
+        "mark": "Q02031",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，IPSec VPN的所有密码运算应都在独立的密码部件中进行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSecVPN网关产品应提供安全措施，保证密码算法、密钥、关键数据的存储安全。所有密码运算应在独立的密码部件中进行。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6987,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 6988,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2032,
+        "mark": "Q02032",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，（）密钥用于保护会话密钥协商的过程。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "工作密钥：在密钥交换第一阶段得到的对称算法密钥，用于保护会话密钥交换的过程",
+        "options": "A: 签名密钥对\nB: 加密密钥对\nC: 设备密钥\nD: 工作密钥",
+        "answer": "D",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6989,
+            "name": "签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6990,
+            "name": "加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 6991,
+            "name": "设备密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 6992,
+            "name": "工作密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2033,
+        "mark": "Q02033",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，IPSec VPN网关产品的实体认证应采用（）方式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSecVPN网关产品应具有实体鉴别的功能，鉴别方式应采用数字证书。",
+        "options": "A: 口令\nB: MAC消息认证码\nC: 数字证书\nD: 对称加密",
+        "answer": "C",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6993,
+            "name": "口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 6994,
+            "name": "MAC消息认证码",
+            "isAnswer": 0
+          },
+          {
+            "id": 6995,
+            "name": "数字证书",
+            "isAnswer": 1
+          },
+          {
+            "id": 6996,
+            "name": "对称加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2034,
+        "mark": "Q02034",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，工作密钥的最大更新周期应不大于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "工作密钥的最大更新周期不大于24h。如果采用流量条件，最大更新流量不大于2'°(按每报文1024字节计算)×2²(对应于32比特的抗重放序列号)字节。",
+        "options": "A: 1小时\nB: 24小时\nC: 7天\nD: 一个月",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 6997,
+            "name": "1小时",
+            "isAnswer": 0
+          },
+          {
+            "id": 6998,
+            "name": "24小时",
+            "isAnswer": 1
+          },
+          {
+            "id": 6999,
+            "name": "7天",
+            "isAnswer": 0
+          },
+          {
+            "id": 7000,
+            "name": "一个月",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2035,
+        "mark": "Q02035",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》， IPSec VPN网关产品应能够在（）协议单独使用时支持NAT穿越。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "IPSccVPN产品应支持ESP单独使用时NAT穿越。",
+        "options": "A: AH\nB: ESP\nC: IKE\nD: Kebores",
+        "answer": "B",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 7001,
+            "name": "AH",
+            "isAnswer": 0
+          },
+          {
+            "id": 7002,
+            "name": "ESP",
+            "isAnswer": 1
+          },
+          {
+            "id": 7003,
+            "name": "IKE",
+            "isAnswer": 0
+          },
+          {
+            "id": 7004,
+            "name": "Kebores",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2036,
+        "mark": "Q02036",
+        "name": "GM/T 0023《IPSec VPN网关产品规范》规定了 IPSec VPN网关产品的（）等有关内容。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "本标准规定了IPSecVPN网关产品的功能要求、硬件要求、软件要求、密码算法和密钥要求、安全性要求和检测要求等有关内容。",
+        "options": "A: 功能要求\nB: 硬件要求\nC: 软件要求\nD: 安全性要求",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 7005,
+            "name": "功能要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 7006,
+            "name": "硬件要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 7007,
+            "name": "软件要求",
+            "isAnswer": 1
+          },
+          {
+            "id": 7008,
+            "name": "安全性要求",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2037,
+        "mark": "Q02037",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，IPSec VPN网关产品应提供日志功能，日志内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "日志内容包括：操作行为，包括登录鉴别、参数配置、策略配置、密钥管理等操作；——安全事件，密钥交换成功及失败、密钥过期、隧道建立及删除等事件；——异常事件，解密失败、完整性校验失败等异常事件的统计。",
+        "options": "A: 操作行为\nB: 安全事件\nC: 异常事件\nD: 会话密钥",
+        "answer": "ABC",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 7009,
+            "name": "操作行为",
+            "isAnswer": 1
+          },
+          {
+            "id": 7010,
+            "name": "安全事件",
+            "isAnswer": 1
+          },
+          {
+            "id": 7011,
+            "name": "异常事件",
+            "isAnswer": 1
+          },
+          {
+            "id": 7012,
+            "name": "会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2038,
+        "mark": "Q02038",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，设备密钥的管理包括（）等操作。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在被测设备的管理界面上进行设备密钥的产生或导入、备份和恢复以及更新操作。",
+        "options": "A: 生成\nB: 导入\nC: 备份\nD: 恢复",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 7013,
+            "name": "生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 7014,
+            "name": "导入",
+            "isAnswer": 1
+          },
+          {
+            "id": 7015,
+            "name": "备份",
+            "isAnswer": 1
+          },
+          {
+            "id": 7016,
+            "name": "恢复",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2039,
+        "mark": "Q02039",
+        "name": "在GM/T 0023《IPSec VPN网关产品规范》中，设备自检包括（）等操作。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "设备自检包括应对密码运算部件等关键部件进行正确性检查；应对存储的密钥等敏感信息进行完整性检查；应对硬件随机数产生部件进行检查；应对身份鉴别介质及其接口进行检查；可对CPU、内存、网络接口、非易失性存储介质等物理部件进行常规检查。",
+        "options": "A: 关键部件的正确性检查\nB: 密钥等敏感信息的完整性检查\nC: 随机数生成部件的检查\nD: CPU等物理部件的常规检查",
+        "answer": "ABCD",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 7017,
+            "name": "关键部件的正确性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7018,
+            "name": "密钥等敏感信息的完整性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7019,
+            "name": "随机数生成部件的检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7020,
+            "name": "CPU等物理部件的常规检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2040,
+        "mark": "Q02040",
+        "name": "根据GM/T 0023《IPSec VPN网关产品规范》，IPSec VPN网关产品开机后应重新发起密钥协商。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "IPSecVPN网关产品开机后应重新发起密钥交换。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 55,
+        "category": "GM-T 0023《IPSec VPN网关产品规范》",
+        "optionsList": [
+          {
+            "id": 7021,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7022,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2041,
+        "mark": "Q02041",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中密码规格变更协议用于通知。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 协议的变更\nB: 安全参数的变更\nC: 性能的变更\nD: 物理环境的变更",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7023,
+            "name": "协议的变更",
+            "isAnswer": 0
+          },
+          {
+            "id": 7024,
+            "name": "安全参数的变更",
+            "isAnswer": 1
+          },
+          {
+            "id": 7025,
+            "name": "性能的变更",
+            "isAnswer": 0
+          },
+          {
+            "id": 7026,
+            "name": "物理环境的变更",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2042,
+        "mark": "Q02042",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSLVPN协议中握手所需要的随机数长度为多少字节（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "整个交换过程由客户端送出一个client_hello消息来开启，其中Random(随机值)，即一个由客户端产生的随机结构，包含一个32位长的时间戳，以及一个由随机数产生器所产生的28字节长的数字。",
+        "options": "A: 14\nB: 32\nC: 28\nD: 64",
+        "answer": "C",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7027,
+            "name": "14",
+            "isAnswer": 0
+          },
+          {
+            "id": 7028,
+            "name": "32",
+            "isAnswer": 0
+          },
+          {
+            "id": 7029,
+            "name": "28",
+            "isAnswer": 1
+          },
+          {
+            "id": 7030,
+            "name": "64",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2043,
+        "mark": "Q02043",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中数据扩展函数（P_hash）采用了哪个方式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "数据扩展函数Phash的定义，secret是进行计算所需要的密钥；seed是进行计算所需要的数据；A(0)=seed;A(i)=HMAC(secret,A(i-1));Phash能够反复迭代直至产生要求长度的数据。",
+        "options": "A: SM4\nB: HMAC\nC: SHA256\nD: SHA1",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7031,
+            "name": "SM4",
+            "isAnswer": 0
+          },
+          {
+            "id": 7032,
+            "name": "HMAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 7033,
+            "name": "SHA256",
+            "isAnswer": 0
+          },
+          {
+            "id": 7034,
+            "name": "SHA1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2044,
+        "mark": "Q02044",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中ECC 和 ECDHE的算法为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在本标准中实现ECC和ECDHE的算法为SM2;实现IBC和IBSDH的算法为SM9;RSA算法的使用应符合国家密码管理主管部门的要求。",
+        "options": "A: RSA\nB: SM1\nC: SM2\nD: SM9",
+        "answer": "C",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7035,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 7036,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 7037,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 7038,
+            "name": "SM9",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2045,
+        "mark": "Q02045",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中IBC和IBSDH的算法为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在本标准中实现ECC和ECDHE的算法为SM2;实现IBC和IBSDH的算法为SM9;RSA算法的使用应符合国家密码管理主管部门的要求。",
+        "options": "A: RSA\nB: SM1\nC: SM2\nD: SM9",
+        "answer": "D",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7039,
+            "name": "RSA",
+            "isAnswer": 0
+          },
+          {
+            "id": 7040,
+            "name": "SM1",
+            "isAnswer": 0
+          },
+          {
+            "id": 7041,
+            "name": "SM2",
+            "isAnswer": 0
+          },
+          {
+            "id": 7042,
+            "name": "SM9",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2046,
+        "mark": "Q02046",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中用于数据加密和校验的密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "工作密钥包括数据加密密钥和校验密钥。",
+        "options": "A: 主密钥\nB: 工作密钥\nC: 服务端密钥\nD: 客户端密钥",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7043,
+            "name": "主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7044,
+            "name": "工作密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7045,
+            "name": "服务端密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7046,
+            "name": "客户端密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2047,
+        "mark": "Q02047",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中，用于生成主密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "预主密钥(premastcrsecret)是双方协商生成的密钥素材，用于生成主密钥。",
+        "options": "A: 主密钥\nB: 预主密钥\nC: 服务端密钥\nD: 客户端密钥",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7047,
+            "name": "主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7048,
+            "name": "预主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7049,
+            "name": "服务端密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7050,
+            "name": "客户端密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2048,
+        "mark": "Q02048",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN 中非对称密码算法包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "非对称密码算法包括ECC椭圆曲线密码算法SM2、IBC标识密码算法SM9和RSA算法，用于身份鉴别、数字签名、密钥交换等。",
+        "options": "A: SM2\nB: SM9\nC: ElGamal\nD: RSA",
+        "answer": "ABD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7051,
+            "name": "SM2",
+            "isAnswer": 1
+          },
+          {
+            "id": 7052,
+            "name": "SM9",
+            "isAnswer": 1
+          },
+          {
+            "id": 7053,
+            "name": "ElGamal",
+            "isAnswer": 0
+          },
+          {
+            "id": 7054,
+            "name": "RSA",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2049,
+        "mark": "Q02049",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN 中非对称密码算法用于（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "非对称密码算法包括ECC椭圆曲线密码算法SM2、IBC标识密码算法SM9和RSA算法，用于身份鉴别、数字签名、密钥交换等。",
+        "options": "A: 身份鉴别\nB: 数字签名\nC: 密钥交换\nD: 数据报文加密",
+        "answer": "ABC",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7055,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 7056,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 7057,
+            "name": "密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 7058,
+            "name": "数据报文加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2050,
+        "mark": "Q02050",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中分组密码算法用了哪些加密模式（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "GM/T0024—2014:5.1.2分组密码算法为SM1或SM4算法，用于密钥交换数据的加密保护和报文数据的加密保护。该算法的工作模式为CBC模式。",
+        "options": "A: ECB\nB: CBC\nC: CTR\nD: OFB",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7059,
+            "name": "ECB",
+            "isAnswer": 0
+          },
+          {
+            "id": 7060,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 7061,
+            "name": "CTR",
+            "isAnswer": 0
+          },
+          {
+            "id": 7062,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2051,
+        "mark": "Q02051",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议主要包括以下哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN协议包括握手协议、密码规格变更协议、报警协议、网关到网关协议和记录层协议。",
+        "options": "A: 记录层协议\nB: 握手协议\nC: 报警协议\nD: 密码规格变更协议",
+        "answer": "ABCD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7063,
+            "name": "记录层协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7064,
+            "name": "握手协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7065,
+            "name": "报警协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7066,
+            "name": "密码规格变更协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2052,
+        "mark": "Q02052",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN协议中记录层协议包括以下哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "记录层协议用于传输数据的分段、压缩及解压缩、加密及解密、完整性校验等.",
+        "options": "A: 传输数据的分段\nB: 压缩及解压缩\nC: 加密及解密\nD: 完整性校验",
+        "answer": "ABCD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7067,
+            "name": "传输数据的分段",
+            "isAnswer": 1
+          },
+          {
+            "id": 7068,
+            "name": "压缩及解压缩",
+            "isAnswer": 1
+          },
+          {
+            "id": 7069,
+            "name": "加密及解密",
+            "isAnswer": 1
+          },
+          {
+            "id": 7070,
+            "name": "完整性校验",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2053,
+        "mark": "Q02053",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSLVPN中报警消息的长度为两个字节，分别为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "报警消息的长度为两个字节，分别为报警级别和报警内容。",
+        "options": "A: 报警次数\nB: 报警级别\nC: 报警内容\nD: 报警时间",
+        "answer": "BC",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7071,
+            "name": "报警次数",
+            "isAnswer": 0
+          },
+          {
+            "id": 7072,
+            "name": "报警级别",
+            "isAnswer": 1
+          },
+          {
+            "id": 7073,
+            "name": "报警内容",
+            "isAnswer": 1
+          },
+          {
+            "id": 7074,
+            "name": "报警时间",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2054,
+        "mark": "Q02054",
+        "name": "根据GM/T 0024 《SSL VPN技术规范》，下列哪些是标准规定的密码套件（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "本标准支持的密码套件包括12种：ECDHE_SM1_SM3、ECC_SM1_SM3、IBSDH_SM1_SM3、IBC_SM1_SM3、RSA_SM1_SM3、RSA_SM1_SHA1、ECDHE_SM4SM3、ECC_SM4_SM3、IBSDH_SM4_SM3、IBC_SM4_SM3、RSA_SM4_SM3、RSA_SM4_SHA1。",
+        "options": "A: ECC_SM4_SM3\nB: IBC_SM4_SM3\nC: ECDHE_SM4_SM3\nD: RSA_SM4_SM3",
+        "answer": "ABCD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7075,
+            "name": "ECC_SM4_SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 7076,
+            "name": "IBC_SM4_SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 7077,
+            "name": "ECDHE_SM4_SM3",
+            "isAnswer": 1
+          },
+          {
+            "id": 7078,
+            "name": "RSA_SM4_SM3",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2055,
+        "mark": "Q02055",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中握手协议用于（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "握手协议用于身份鉴别和安全参数协商.",
+        "options": "A: 身份鉴别\nB: 访问控制\nC: 安全参数协商\nD: 加解密业务数据",
+        "answer": "AC",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7079,
+            "name": "身份鉴别",
+            "isAnswer": 1
+          },
+          {
+            "id": 7080,
+            "name": "访问控制",
+            "isAnswer": 0
+          },
+          {
+            "id": 7081,
+            "name": "安全参数协商",
+            "isAnswer": 1
+          },
+          {
+            "id": 7082,
+            "name": "加解密业务数据",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2056,
+        "mark": "Q02056",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中握手协议族包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "握手协议族由密码规格变更协议、握手协议和报警协议三个子协议组成，用于双方协商出供记录层使用的安全参数，进行身份验证以及向对方报告错误等。",
+        "options": "A: 密码规格变更协议\nB: 报警协议\nC: 握手协议\nD: 加密协议",
+        "answer": "ABC",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7083,
+            "name": "密码规格变更协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7084,
+            "name": "报警协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7085,
+            "name": "握手协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7086,
+            "name": "加密协议",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2057,
+        "mark": "Q02057",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN 中非对称密码算法用于业务数据加密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7087,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7088,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2058,
+        "mark": "Q02058",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中预主密钥的作用是用于生成主密钥。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "预主密钥(premastcrsecret)是双方协商生成的密钥素材，用于生成主密钥。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7089,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7090,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2059,
+        "mark": "Q02059",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSLVPN中报警协议用于关闭通知和对错误进行报警。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "报警协议用于关闭通知和对错误进行报警；",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7091,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7092,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2060,
+        "mark": "Q02060",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中记录层协议中压缩算法不能为空。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7093,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7094,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2061,
+        "mark": "Q02061",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中记录层可以将数据分成2^16字节长度。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "记录层将数据分成2~14字节或者更小的片段。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7095,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7096,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2062,
+        "mark": "Q02062",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSLVPN中，RSA_SM4_SM3是一个合规的密码套件。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "本标准支持的密码套件包括12种：ECDHE_SM1_SM3、ECC_SM1_SM3、IBSDH_SM1_SM3、IBC_SM1_SM3、RSA_SM1_SM3、RSA_SM1_SHA1、ECDHE_SM4SM3、ECC_SM4_SM3、IBSDH_SM4_SM3、IBC_SM4_SM3、RSA_SM4_SM3、RSA_SM4_SHA1。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7097,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7098,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2063,
+        "mark": "Q02063",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中签名密钥对是由自身密码模块产生。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7099,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7100,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2064,
+        "mark": "Q02064",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN中支持流密码加密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7101,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7102,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2065,
+        "mark": "Q02065",
+        "name": "在GM/T 0024《SSL VPN技术规范》中，（）协议用于传输数据的分段、压缩及解压缩、加密及解密、完整性校验等。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 握手协议\nB: 密码规格变更协议\nC: 网关到网关协议\nD: 记录层协议",
+        "answer": "D",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7103,
+            "name": "握手协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 7104,
+            "name": "密码规格变更协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 7105,
+            "name": "网关到网关协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 7106,
+            "name": "记录层协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2066,
+        "mark": "Q02066",
+        "name": "在GM/T 0024《SSL VPN技术规范》中，哪一方的实体鉴别是必备的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 客户端\nB: 服务端\nC: 客户端和服务端都是必备的\nD: 客户端和服务端都不是必备的",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7107,
+            "name": "客户端",
+            "isAnswer": 0
+          },
+          {
+            "id": 7108,
+            "name": "服务端",
+            "isAnswer": 1
+          },
+          {
+            "id": 7109,
+            "name": "客户端和服务端都是必备的",
+            "isAnswer": 0
+          },
+          {
+            "id": 7110,
+            "name": "客户端和服务端都不是必备的",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2067,
+        "mark": "Q02067",
+        "name": "在GM/T 0024《SSL VPN技术规范》中，主密钥的生成与（）等素材有关。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "主密钥由48字节组成，由预主密钥、客户端随机数、服务端随机数、常量字符串，经PRF计算生成。",
+        "options": "A: 预主密钥\nB: 客户端随机数\nC: 服务端随机数\nD: 常量字符串",
+        "answer": "ABCD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7111,
+            "name": "预主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7112,
+            "name": "客户端随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7113,
+            "name": "服务端随机数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7114,
+            "name": "常量字符串",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2068,
+        "mark": "Q02068",
+        "name": "在GM/T 0024《SSL VPN技术规范》中，工作密钥包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0024—2014：5.2.6工作密钥。工作密钥包括数据加密密钥和校验密钥。其中数据加密密钥用于数据的加密和解密，校验密钥用于数据的完整性计算和校验。工作密钥包括校验密钥和加密密钥，具体密钥长度由选用的密码算法决定。由主密钥、客户端随机数、服务端随机数、常量字符串，经PRF计算生成。",
+        "options": "A: 签名密钥对\nB: 加密密钥对\nC: 数据加密密钥\nD: 校验密钥",
+        "answer": "CD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7115,
+            "name": "签名密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 7116,
+            "name": "加密密钥对",
+            "isAnswer": 0
+          },
+          {
+            "id": 7117,
+            "name": "数据加密密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7118,
+            "name": "校验密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2069,
+        "mark": "Q02069",
+        "name": "在GM/T 0024《SSL VPN技术规范》中，SSL协议包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN协议包括握手协议、密码规格变更协议、报警协议、网关到网关协议和记录层协议。",
+        "options": "A: 握手协议\nB: 记录层协议\nC: IKE协议\nD: 报警协议",
+        "answer": "ABD",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7119,
+            "name": "握手协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7120,
+            "name": "记录层协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7121,
+            "name": "IKE协议",
+            "isAnswer": 0
+          },
+          {
+            "id": 7122,
+            "name": "报警协议",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2070,
+        "mark": "Q02070",
+        "name": "在GM/T 0024《SSL VPN技术规范》中，一个密码套件包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "每个密码套件包括一个密钥交换算法，一个加密算法，和一个校验算法。",
+        "options": "A: 密钥交换算法\nB: 加密算法\nC: 校验算法\nD: 压缩算法",
+        "answer": "ABC",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7123,
+            "name": "密钥交换算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7124,
+            "name": "加密算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7125,
+            "name": "校验算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7126,
+            "name": "压缩算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2071,
+        "mark": "Q02071",
+        "name": "在GM/T 0024《SSL VPN技术规范》中规定，一个SSL会话只能用于一个连接。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "会话指通过握手协议创建的客户端和服务端的关联。一个会话可供多个连接共享。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7127,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7128,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2072,
+        "mark": "Q02072",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN的会话与网络连接的关系为（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "会话指通过握手协议创建的客户端和服务端的关联。一个会话可供多个连接共享。",
+        "options": "A: 一个会话只能对应一个连接，一个连接只能对应一个会话\nB: 一个会话只能对应一个连接，一个连接可以对应多个会话\nC: 一个连接只能对应一个会话，一个会话可以对应多个连接\nD: 一个连接可以对应多个会话，一个会话可以对应多个连接",
+        "answer": "C",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7129,
+            "name": "一个会话只能对应一个连接，一个连接只能对应一个会话",
+            "isAnswer": 0
+          },
+          {
+            "id": 7130,
+            "name": "一个会话只能对应一个连接，一个连接可以对应多个会话",
+            "isAnswer": 0
+          },
+          {
+            "id": 7131,
+            "name": "一个连接只能对应一个会话，一个会话可以对应多个连接",
+            "isAnswer": 1
+          },
+          {
+            "id": 7132,
+            "name": "一个连接可以对应多个会话，一个会话可以对应多个连接",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2073,
+        "mark": "Q02073",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN握手协议的第一步是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "客户端Hello消息作为握手协议的第一条消息。客户端在发送客户端Hello消息之后，等待服务端回应服务端Hello消息。",
+        "options": "A: 客户端发起，第一个消息是ClientHello\nB: 客户端发起，第一个消息是 ClientRequest\nC: 服务端发起，第一个消息是ServerHello\nD: 服务端发起，第一个消息是 ServerChallenge",
+        "answer": "A",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7133,
+            "name": "客户端发起，第一个消息是ClientHello",
+            "isAnswer": 1
+          },
+          {
+            "id": 7134,
+            "name": "客户端发起，第一个消息是 ClientRequest",
+            "isAnswer": 0
+          },
+          {
+            "id": 7135,
+            "name": "服务端发起，第一个消息是ServerHello",
+            "isAnswer": 0
+          },
+          {
+            "id": 7136,
+            "name": "服务端发起，第一个消息是 ServerChallenge",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2074,
+        "mark": "Q02074",
+        "name": "根据GM/T  0024  《SSL  VPN 技术规范》， SSL VPN的工作密钥包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "工作密钥包括校验密钥和加密密钥，具体密钥长度由选用的密码算法决定。由主密钥、客户端随机数、服务端随机数、常量字符串，经PRF计算生成。",
+        "options": "A: 加密密钥和签名密钥\nB: 加密密钥和校验密钥\nC: 会话密钥和签名密钥\nD: 会话密钥和校验密钥",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7137,
+            "name": "加密密钥和签名密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7138,
+            "name": "加密密钥和校验密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7139,
+            "name": "会话密钥和签名密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7140,
+            "name": "会话密钥和校验密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2075,
+        "mark": "Q02075",
+        "name": "根据GM/T  0024 《SSL VPN技术规范》， 关于SSL VPN的工作密钥更新的规定是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSLVPN产品应具有根据时间周期或报文流量进行工作密钥更新的功能。其中，根据时间周期进行更新为必备功能，根据报文流量进行更新为可选功能。根据时间周期进行更新的情况下，客户端-服务端模式最长时间不超过8h,网关-网关模式最长时间不超过1h。",
+        "options": "A: 当会话持续进行 时，工作密钥一直有效\nB: 工作密钥根据时间周期进行更新为必备功能\nC: 无需根据报文流量更新工作密钥\nD: 必须同时设置会话持续时间限值和流量限值。当两个限值均被超过时，会话密钥必须更新",
+        "answer": "B",
+        "categoryId": 56,
+        "category": "GM-T 0024-2014 SSL VPN 技术规范",
+        "optionsList": [
+          {
+            "id": 7141,
+            "name": "当会话持续进行 时，工作密钥一直有效",
+            "isAnswer": 0
+          },
+          {
+            "id": 7142,
+            "name": "工作密钥根据时间周期进行更新为必备功能",
+            "isAnswer": 1
+          },
+          {
+            "id": 7143,
+            "name": "无需根据报文流量更新工作密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7144,
+            "name": "必须同时设置会话持续时间限值和流量限值。当两个限值均被超过时，会话密钥必须更新",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2076,
+        "mark": "Q02076",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，以下哪类信息不能被导入到SSL VPN网关产品中（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "签名证书、加密证书和加密密钥对的私钥应能被导入SSLVPN网关产品中。",
+        "options": "A: 签名证书\nB: 加密证书\nC: 签名密钥对的私钥\nD: 加密密钥对的私钥",
+        "answer": "C",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7145,
+            "name": "签名证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 7146,
+            "name": "加密证书",
+            "isAnswer": 0
+          },
+          {
+            "id": 7147,
+            "name": "签名密钥对的私钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7148,
+            "name": "加密密钥对的私钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2077,
+        "mark": "Q02077",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品硬件应符合（）对硬件模块物理安全的规定。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: GM/T 0028《密码模块安全技术要求》\nB: GM/T 0023《IPSecVPN 网关产品规范》\nC: GM/T 0005《随机性检测规范》\nD: GM/T 0026《安全认证网关产品规范》",
+        "answer": "A",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7149,
+            "name": "GM/T 0028《密码模块安全技术要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 7150,
+            "name": "GM/T 0023《IPSecVPN 网关产品规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7151,
+            "name": "GM/T 0005《随机性检测规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7152,
+            "name": "GM/T 0026《安全认证网关产品规范》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2078,
+        "mark": "Q02078",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN网关产品软件升级应具备修复安全漏洞的能力，在升级前应对升级包文件进行（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 机密性校验\nB: 病毒扫描\nC: 完整性校验\nD: 功能校验",
+        "answer": "C",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7153,
+            "name": "机密性校验",
+            "isAnswer": 0
+          },
+          {
+            "id": 7154,
+            "name": "病毒扫描",
+            "isAnswer": 0
+          },
+          {
+            "id": 7155,
+            "name": "完整性校验",
+            "isAnswer": 1
+          },
+          {
+            "id": 7156,
+            "name": "功能校验",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2079,
+        "mark": "Q02079",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品的平均无故障工作时间应不低于（）小时。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSLVPN网关产品的平均无故障工作时间应不低于10000h。",
+        "options": "A: 7*24\nB: 100\nC: 1024\nD: 10000",
+        "answer": "D",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7157,
+            "name": "7*24",
+            "isAnswer": 0
+          },
+          {
+            "id": 7158,
+            "name": "100",
+            "isAnswer": 0
+          },
+          {
+            "id": 7159,
+            "name": "1024",
+            "isAnswer": 0
+          },
+          {
+            "id": 7160,
+            "name": "10000",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2080,
+        "mark": "Q02080",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN服务端产品管理员应持有表征用户身份信息的硬件装置与登录口令相结合登录系统，使用错误口令或非法身份登录的次数限制应小于或等于（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "使用错误口令或非法身份登录的次数限制应小于或等于8。",
+        "options": "A: 3次\nB: 5次\nC: 8次\nD: 10次",
+        "answer": "C",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7161,
+            "name": "3次",
+            "isAnswer": 0
+          },
+          {
+            "id": 7162,
+            "name": "5次",
+            "isAnswer": 0
+          },
+          {
+            "id": 7163,
+            "name": "8次",
+            "isAnswer": 1
+          },
+          {
+            "id": 7164,
+            "name": "10次",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2081,
+        "mark": "Q02081",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品工作密钥产生后应保存在（）中，达到其更新条件后应立即更换，在连接断开、设备断电时应销毁。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSLVPN生命周期,保存在易失性存储器中。",
+        "options": "A: 易失性存储器\nB: 非易失性存储器\nC: USBKEY\nD: 光盘",
+        "answer": "A",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7165,
+            "name": "易失性存储器",
+            "isAnswer": 1
+          },
+          {
+            "id": 7166,
+            "name": "非易失性存储器",
+            "isAnswer": 0
+          },
+          {
+            "id": 7167,
+            "name": "USBKEY",
+            "isAnswer": 0
+          },
+          {
+            "id": 7168,
+            "name": "光盘",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2082,
+        "mark": "Q02082",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品工作模式有哪几种模式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN网关产品工作模式分为客户端-服务端模式和网关-网关模式两种。其中客户端-服务端模式是必备模式，网关-网关模式是可选模式。",
+        "options": "A: 客户端-服务端模式\nB: 网关-网关模式\nC: 客户端-客户端模式\nD: 独立服务端模式",
+        "answer": "AB",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7169,
+            "name": "客户端-服务端模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 7170,
+            "name": "网关-网关模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 7171,
+            "name": "客户端-客户端模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 7172,
+            "name": "独立服务端模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2083,
+        "mark": "Q02083",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品应具有细粒度的访问控制功能,对于网络访问至少应控制到（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN网关产品应具有细粒度的访问控制功能，基于用户或用户组对资源进行有效控制。其中对网络访问至少应控制到IP地址、端口和协议，对Web资源的访问至少应控制到URL,并能根据访问时间进行控制。",
+        "options": "A: IP 地址\nB: MAC地址\nC: 协议\nD: 端口",
+        "answer": "ACD",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7173,
+            "name": "IP 地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 7174,
+            "name": "MAC地址",
+            "isAnswer": 0
+          },
+          {
+            "id": 7175,
+            "name": "协议",
+            "isAnswer": 1
+          },
+          {
+            "id": 7176,
+            "name": "端口",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2084,
+        "mark": "Q02084",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN产品应采用分权管理的机制，涉及的管理员角色包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "管理员包括系统管理员、安全管理员、审计管理员三类，这三类管理员对系统进行分权管理。",
+        "options": "A: 超级管理员\nB: 系统管理员\nC: 安全管理员\nD: 系统审计员",
+        "answer": "BCD",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7177,
+            "name": "超级管理员",
+            "isAnswer": 0
+          },
+          {
+            "id": 7178,
+            "name": "系统管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7179,
+            "name": "安全管理员",
+            "isAnswer": 1
+          },
+          {
+            "id": 7180,
+            "name": "系统审计员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2085,
+        "mark": "Q02085",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN使用的非对称密码算法主要用于（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "GM/T0025—2014：4.1算法要求——非对称密码算法用于认证、数字签名和数字信封等；非对称密码算法用于认证、数字签名和数字信封等；对称密码算法使用分组密码算法，用于密钥交换数据的加密保护和报文数据的加密保护，算法的工作模式使用CBC模式;密码杂凑算法用于对称密钥生成和完整性校验；",
+        "options": "A: 认证\nB: 数据加密\nC: 数字签名\nD: 数字信封",
+        "answer": "ACD",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7181,
+            "name": "认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 7182,
+            "name": "数据加密",
+            "isAnswer": 0
+          },
+          {
+            "id": 7183,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 7184,
+            "name": "数字信封",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2086,
+        "mark": "Q02086",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关应具有信息传递功能，用户访问 HTTP 应用时， 系统在完成相应的身份鉴别后，把验证结果、用户的基本信息插入到 HTTP请求中传送给后台的应用系统，应用系统通过标准的 HTTP 操作即可获取信息，并基于该信息作相应的访问控制以及进行相应的业务审计。获取的信息包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN网关应具有信息传递功能，用户访问HTTP应用时，系统在完成相应的身份监别后，把验证结果、用户的基本信息插入到HTTP请求中传送给后台的应用系统，应用系统通过标准的HTTP操作即可获取信息，并基于该信息作相应的访问控制以及进行相应的业务审计。获取的信息包括：用户IP地址，用户证书的关键信息。",
+        "options": "A: 用户 IP地址\nB: 用户证书的关键信息\nC: 用户MAC地址\nD: 终端信息",
+        "answer": "AB",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7185,
+            "name": "用户 IP地址",
+            "isAnswer": 1
+          },
+          {
+            "id": 7186,
+            "name": "用户证书的关键信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 7187,
+            "name": "用户MAC地址",
+            "isAnswer": 0
+          },
+          {
+            "id": 7188,
+            "name": "终端信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2087,
+        "mark": "Q02087",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品应提供日志记录、查看和导出功能，日志内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN网关产品应提供日志记录、查看和导出功能。SSLVPN网关产品的客户端不要求日志管理。日志内容包括：·管理员操作行为，包括用户管理、登录认证、系统配置、密钥管理等操作；·用户访间行为，包括用户、时间、访问资源、结果等；·异常事件，包括认证失败、非法访问等异常事件的记录。",
+        "options": "A: 管理员操作行为，包括用户管理、登录认证、系统配置、密钥管理操作\nB: 用户访问行为，包括用户、时间、访问资源、结果\nC: 异常事件，包括认证失败、非法访问异常事件的记录\nD: 系统运行期间的输出，包括数据接收、数据处理、数据回执的处理信息",
+        "answer": "ABC",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7189,
+            "name": "管理员操作行为，包括用户管理、登录认证、系统配置、密钥管理操作",
+            "isAnswer": 1
+          },
+          {
+            "id": 7190,
+            "name": "用户访问行为，包括用户、时间、访问资源、结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 7191,
+            "name": "异常事件，包括认证失败、非法访问异常事件的记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 7192,
+            "name": "系统运行期间的输出，包括数据接收、数据处理、数据回执的处理信息",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2088,
+        "mark": "Q02088",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品应具有实体鉴别的功能，鉴别方式采用数字证书或账号口令的鉴别机制。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SSLVPN网关产品应具有实体鉴别的功能，鉴别方式采用数字证书。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7193,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7194,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2089,
+        "mark": "Q02089",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关对于网关-网关模式，工作密钥最长时间更新周期不超过 8小时。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SSLVPN网关产品应具有根据时间周期或报文流量进行工作密钥更新的功能。其中，根据时间周期进行更新为必备功能，根据报文流量进行更新为可选功能。根据时间周期进行更新的情况下，客户端-服务端模式最长时间不超过8h,网关-网关模式最长时间不超过1h。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7195,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7196,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2090,
+        "mark": "Q02090",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN产品的加密密钥对由外部密钥管理机构产生并由外部认证机构签发签名证书。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "服务端签名密钥对由SSLVPN网关产品自身产生，其公钥应能被导出，由外部认证机构签发签名证书。服务端加密密钥对由外部密钥管理机构产生并由外部认证机构签发加密证书。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7197,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7198,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2091,
+        "mark": "Q02091",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品硬件应符合 GM/T 0028《密码模块安全技术要求》对硬件模块物理安全的规定。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7199,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7200,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2092,
+        "mark": "Q02092",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN网关产品管理员应通过数字证书认证进行鉴别，并通过加密通道对SSL VPN 网关进行管理配置。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "管理员采用数字证书认证，并通过加密通道对SSLVPN网关进行管理配置，管理员只能通过被授权的终端登录到SSLVPN网关进行相应的配置操作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7201,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7202,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2093,
+        "mark": "Q02093",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN 网关产品的初始化过程中涉及的系统配置、密钥的生成和管理、管理员的产生均应由厂家完成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "SSLVPN网关产品的初始化，除必须由厂商进行的操作外，系统配置、密钥的生成和管理、管理员的产生等均应由用户完成。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7203,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7204,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2094,
+        "mark": "Q02094",
+        "name": "根据GM/T 0025《SSL VPN网关产品规范》，SSLVPN网关应具有（）功能，通过协商产生工作密钥。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSLVPN网关产品应具有密钥交换功能，通过协商产生工作密钥。",
+        "options": "A: 密钥交换\nB: 安全报文传输\nC: 数据压缩\nD: 身份鉴别",
+        "answer": "A",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7205,
+            "name": "密钥交换",
+            "isAnswer": 1
+          },
+          {
+            "id": 7206,
+            "name": "安全报文传输",
+            "isAnswer": 0
+          },
+          {
+            "id": 7207,
+            "name": "数据压缩",
+            "isAnswer": 0
+          },
+          {
+            "id": 7208,
+            "name": "身份鉴别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2095,
+        "mark": "Q02095",
+        "name": "根据GM/T 0025《SSL VPN网关产品规范》，SSLVPN网关产品设备密钥的签名密钥对应由（）产生。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "服务端签名密钥对由SSLVPN网关产品自身产生，其公钥应能被导出，由外部认证机构签发签名证书。服务端加密密钥对由外部密钥管理机构产生并由外部认证机构签发加密证书。",
+        "options": "A: 外部产生\nB: 产品自身产生\nC: 外部或产品自身产生\nD: 以上都不对",
+        "answer": "B",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7209,
+            "name": "外部产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 7210,
+            "name": "产品自身产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 7211,
+            "name": "外部或产品自身产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 7212,
+            "name": "以上都不对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2096,
+        "mark": "Q02096",
+        "name": "在GM/T 0025《SSL VPN网关产品规范》中，SSL VPN网关产品的日志管理功能包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "SSLVPN网关产品应提供日志记录、查看和导出功能。",
+        "options": "A: 记录\nB: 查看\nC: 修改\nD: 导出",
+        "answer": "ABD",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7213,
+            "name": "记录",
+            "isAnswer": 1
+          },
+          {
+            "id": 7214,
+            "name": "查看",
+            "isAnswer": 1
+          },
+          {
+            "id": 7215,
+            "name": "修改",
+            "isAnswer": 0
+          },
+          {
+            "id": 7216,
+            "name": "导出",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2097,
+        "mark": "Q02097",
+        "name": "在GM/T 0025《SSL VPN网关产品规范》中，SSL VPN网关产品的日志管理功能不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "SSLVPN网关产品应提供日志记录、查看和导出功能。",
+        "options": "A: 记录\nB: 查看\nC: 修改\nD: 导出",
+        "answer": "C",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7217,
+            "name": "记录",
+            "isAnswer": 0
+          },
+          {
+            "id": 7218,
+            "name": "查看",
+            "isAnswer": 0
+          },
+          {
+            "id": 7219,
+            "name": "修改",
+            "isAnswer": 1
+          },
+          {
+            "id": 7220,
+            "name": "导出",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2098,
+        "mark": "Q02098",
+        "name": "在GM/T 0025《SSL VPN网关产品规范》中，SSL VPN网关产品自检的必选项包括（） 。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "应对密码运算部件等关键部件进行正确性检查;应对存储的密钥等敏感信息进行完整性检查;应对硬件随机数产生部件进行检查;应对身份鉴别介质及其接口进行检查.",
+        "options": "A: 算法正确性\nB: 密钥完整性\nC: 随机数可靠性\nD: 软件功能模块",
+        "answer": "ABC",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7221,
+            "name": "算法正确性",
+            "isAnswer": 1
+          },
+          {
+            "id": 7222,
+            "name": "密钥完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 7223,
+            "name": "随机数可靠性",
+            "isAnswer": 1
+          },
+          {
+            "id": 7224,
+            "name": "软件功能模块",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2099,
+        "mark": "Q02099",
+        "name": "根据GM/T 0025-2014 《SSL VPN 网关产品规范》，SSL VPN网关与客户端握手过程中如何鉴别对方身份（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "客户端hello和服务端hello用于在客户端和服务端进行基于RSA、ECC或IBC的密码算法协商，以及确定安全传输能力，包括协议版本，会话标识，密码套件等属性，并且产生和交换随机数。这些密码算法属于非对称密码算法。",
+        "options": "A: 通过非对称密码算法\nB: 通过对称密码算法\nC: 通过密码杂凑算法\nD: 通过MAC算法",
+        "answer": "A",
+        "categoryId": 57,
+        "category": "GM-T 0025-2014 SSL VPN 网关产品规范",
+        "optionsList": [
+          {
+            "id": 7225,
+            "name": "通过非对称密码算法",
+            "isAnswer": 1
+          },
+          {
+            "id": 7226,
+            "name": "通过对称密码算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 7227,
+            "name": "通过密码杂凑算法",
+            "isAnswer": 0
+          },
+          {
+            "id": 7228,
+            "name": "通过MAC算法",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2100,
+        "mark": "Q02100",
+        "name": "在GM/T 0026-2014 《安全认证网关产品规范》中，虚拟专用网络是以下哪个选项的缩写（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "虚拟专用网络virtualprivatenetwork;VPN使用密码技术在通信网络中构建安全通道的技术。",
+        "options": "A: SSL\nB: NAT\nC: VPN\nD: IPSec",
+        "answer": "C",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7229,
+            "name": "SSL",
+            "isAnswer": 0
+          },
+          {
+            "id": 7230,
+            "name": "NAT",
+            "isAnswer": 0
+          },
+          {
+            "id": 7231,
+            "name": "VPN",
+            "isAnswer": 1
+          },
+          {
+            "id": 7232,
+            "name": "IPSec",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2101,
+        "mark": "Q02101",
+        "name": "在GM/T 0026-2014 《安全认证网关产品规范》中，安全认证网关是采用（）技术对用户进行身份鉴别。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 数字签名\nB: 用户名口令\nC: 指纹\nD: 人脸识别",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7233,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 7234,
+            "name": "用户名口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 7235,
+            "name": "指纹",
+            "isAnswer": 0
+          },
+          {
+            "id": 7236,
+            "name": "人脸识别",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2102,
+        "mark": "Q02102",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，安全认证网关的部署模式分为串联和（）两种方式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全认证网关的部署模式分为物理串联和物理并联两种方式：·物理串联：指从物理网络拓扑上，用户必须经过网关才能访问到受保护的应用；·物理并联：指从物理网络拓扑上，用户可以不经过网关就访问到受保护的应用，可以由应用或防火墙上进行某种逻辑判断，来识别出未经网关访问的用户（比如通过来源1P），以达到逻辑上串联的效果。",
+        "options": "A: 门卫式\nB: 交叉\nC: 云部署\nD: 并联",
+        "answer": "D",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7237,
+            "name": "门卫式",
+            "isAnswer": 0
+          },
+          {
+            "id": 7238,
+            "name": "交叉",
+            "isAnswer": 0
+          },
+          {
+            "id": 7239,
+            "name": "云部署",
+            "isAnswer": 0
+          },
+          {
+            "id": 7240,
+            "name": "并联",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2103,
+        "mark": "Q02103",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，密钥交换产生的工作密钥及会话密钥在安全认证网关每次启动时均应（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "7．3．1．2工作密钥安全安全认证网关产品的工作密钥在密钥交换的第一阶段产生，工作密钥产生后应保存在易失性存储器中，达到其更新条件后应立即更换，在连接断开、设备断电时应销毁。7．3．1．3会话密钥安全安全认证网关产品的会话密钥在密钥交换的第二阶段产生，产生后应保存在易失性存储器中，达到其更新条件后应立即更换，在连接断开、设备断电时应销毁。",
+        "options": "A: 置零\nB: 加载\nC: 加密存储\nD: 读取至内存",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7241,
+            "name": "置零",
+            "isAnswer": 1
+          },
+          {
+            "id": 7242,
+            "name": "加载",
+            "isAnswer": 0
+          },
+          {
+            "id": 7243,
+            "name": "加密存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 7244,
+            "name": "读取至内存",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2104,
+        "mark": "Q02104",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，遵循 IPSec 协议的安全认证网关产品性能参数包括加解密吞吐量、加解密时延、加解密丢包率、（）和最大并发隧道数。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "7．2．1．2加解密时延加解密时延是指分别在64字节以太帧长和1428(IPv4)/1408(IPv6)字节以太帧长时,IPSecVPN网关产品在丢包率为0的条件下,一个明文数据流经加密变为密文,再由密文解密还原为明文所消耗的平均时间。产品应满足用户网络环境对网络数据加解密时延性能的要求。7．2．1．3加解密丢包率加解密丢包率是指分别在64字节以太帧长和1428(IPv4)/1408(IPv6)字节以太帧长时,在IPSecVPN网关产品内网口处于线速情况下,单位时间内错误或丢失的数据包占总发数据包数量的百分比。产品应满足用户网络环境对网络数据加解密丢包率性能的要求。7．2．1．4每秒新建隧道数每秒新建隧道数是指IPSecVPN网关产品在一秒钟的时间单位内能够新建立隧道数目的最大值。产品应满足用户网络环境对每秒新建隧道数性能的要求。7．2．1．5最大并发隧道数最大并发隧道数是指IPSecVPN网关产品同时并存的隧道数目的最大值。产品应满足用户网络环境对最大并发隧道数性能的要求。",
+        "options": "A: 每秒新建连接数\nB: 每秒丢包率\nC: 每秒新建隧道数\nD: 每秒销毁隧道数",
+        "answer": "C",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7245,
+            "name": "每秒新建连接数",
+            "isAnswer": 0
+          },
+          {
+            "id": 7246,
+            "name": "每秒丢包率",
+            "isAnswer": 0
+          },
+          {
+            "id": 7247,
+            "name": "每秒新建隧道数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7248,
+            "name": "每秒销毁隧道数",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2105,
+        "mark": "Q02105",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，所有的配置数据应保证其在设备中的（）、可靠性。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "7．3．2配置数据安全所有的配置数据应保证其在设备中的完整性、可靠性。应有管理界面对配置数据进行配置和管理，管理员进人管理界面应通过身份鉴别。",
+        "options": "A: 完整性\nB: 机密性\nC: 不可否认性\nD: 可追溯性",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7249,
+            "name": "完整性",
+            "isAnswer": 1
+          },
+          {
+            "id": 7250,
+            "name": "机密性",
+            "isAnswer": 0
+          },
+          {
+            "id": 7251,
+            "name": "不可否认性",
+            "isAnswer": 0
+          },
+          {
+            "id": 7252,
+            "name": "可追溯性",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2106,
+        "mark": "Q02106",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，管理员通过（）进行鉴别，登录到安全认证网关进行管理配置，管理员通过被授权的终端登录到安全认证网关进行相应的配置操作。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "7．3．3．2管理员登录安全管理员采用数字证书认证，并通过加密通道对集中认证网关进行管理配置，管理员只能通过被授权的终端登录到集中认证网关进行相应的配置操作。",
+        "options": "A: 生物识别\nB: 数字签名\nC: 动态口令\nD: 扫码",
+        "answer": "B",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7253,
+            "name": "生物识别",
+            "isAnswer": 0
+          },
+          {
+            "id": 7254,
+            "name": "数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 7255,
+            "name": "动态口令",
+            "isAnswer": 0
+          },
+          {
+            "id": 7256,
+            "name": "扫码",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2107,
+        "mark": "Q02107",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，安全认证网关应确保设备密钥得到安全保护，工作密钥和会话密钥不存放在（）中。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "7．3．1．2工作密钥安全安全认证网关产品的工作密钥在密钥交换的第一阶段产生，工作密钥产生后应保存在易失性存储器中，达到其更新条件后应立即更换，在连接断开、设备断电时应销毁。7．3．1．3会话密钥安全安全认证网关产品的会话密钥在密钥交换的第二阶段产生，产生后应保存在易失性存储器中，达到其更新条件后应立即更换，在连接断开、设备断电时应销毁。",
+        "options": "A: 硬盘\nB: 内存\nC: 易失性存储介质\nD: 非易失性存储介质",
+        "answer": "AD",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7257,
+            "name": "硬盘",
+            "isAnswer": 1
+          },
+          {
+            "id": 7258,
+            "name": "内存",
+            "isAnswer": 0
+          },
+          {
+            "id": 7259,
+            "name": "易失性存储介质",
+            "isAnswer": 0
+          },
+          {
+            "id": 7260,
+            "name": "非易失性存储介质",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2108,
+        "mark": "Q02108",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，安全认证网关产品应提供日志记录、查看和导出功能。日志内容包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "安全认证网关产品应提供日志记录、查看和导出功能。日志内容包括：.操作行为，包括登录认证、参数配置、系统配置、策略配置、密钥管理等操作。.用户访问行为，包括用户、时间、访问资源、结果等。.安全事件，密钥交换成功及失败、密钥过期、隧道建立及删除等事件。.异常事件，解密失败、完整性校验失败、认证失败、非法访问等异常事件的统计。",
+        "options": "A: 操作行为\nB: 加解密内容\nC: 用户访问行为\nD: 安全事件",
+        "answer": "ACD",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7261,
+            "name": "操作行为",
+            "isAnswer": 1
+          },
+          {
+            "id": 7262,
+            "name": "加解密内容",
+            "isAnswer": 0
+          },
+          {
+            "id": 7263,
+            "name": "用户访问行为",
+            "isAnswer": 1
+          },
+          {
+            "id": 7264,
+            "name": "安全事件",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2109,
+        "mark": "Q02109",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，在安全认证网关中，非对称密码算法用于认证、数字签名和数据加密。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "·非对称密码算法用于认证、数字签名和数字信封等；·对称密码算法使用分组密码算法，用于密钥交换数据的加密保护和报文数据的加密保护，算法的工作模式使用CBC模式，应符合GB／T17964的要求；·密码杂凑算法用于对称密钥生成和完整性校验；",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7265,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7266,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2110,
+        "mark": "Q02110",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，对于遵循 SSL VPN协议的安全认证网关，应在每次SSL握手时， 鉴别最终用户的证书及签名，并进行证书黑名单（CRL）的检查。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对于遵循SSL协议的安全认证网关，在每次SSL握手时，鉴别最终用户的证书及签名，并进行证书黑名单（CRL）的检查。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7267,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7268,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2111,
+        "mark": "Q02111",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，用户访问同一台网关保护的多个应用时，应只存在一次身份鉴别过程。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "7·1·5单点登录用户访问同一台网关保护的多个应用时,应只存在一次身份鉴别过程。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7269,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7270,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2112,
+        "mark": "Q02112",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，对于遵循 SSL VPN协议的安全认证网关，对于客户端-服务端模式，工作密钥的最长更新周期不超过1天。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对于遵循SSL协议的安全认证网关,在根据时间周期进行更新的情况下,客户端-服务端模式最长时间不超过8h,网关-网关模式最长时间不超过1h。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7271,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7272,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2113,
+        "mark": "Q02113",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，对于遵循 IPSec 协议的安全认证网关产品来说，NAT 穿越是必备功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "对于遵循IPSeC协议的安全认证网关产品来说,NAT穿越是必备检测。测试过程为:将待检测设备放在NAT下,与检测中心设备进行隧道测试,建立ESP协议的隧道模式的IPSeCVPN,测其功能是否完成。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7273,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7274,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2114,
+        "mark": "Q02114",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，安全认证网关在安全报文传输阶段应具有对抗重放攻击的功能。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "利用测试设备或网络报文截获工具重放报文传输阶段的安全报文,在被测设备的内网口应不能检测到重放的数据报文。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7275,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7276,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2115,
+        "mark": "Q02115",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，为方便设备上线后的调试和问题排查，安全认证网关在产品定型后，应提供可供调试、跟踪的外部接口。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "除必需的通信接口和管理接口以外，不提供任何可供调试、跟踪的外部接口。内部的调试、检测接口应在产品定型后封闭。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7277,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7278,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2116,
+        "mark": "Q02116",
+        "name": "根据GM/T 0026-2014 《安全认证网关产品规范》，安全认证网关产品的初始化，系统配置、参数的配置、安全策略的配置、密钥的生成和管理、管理员的产生均应由生产厂商完成。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "安全认证网关产品的初始化，除必须由厂商进行的操作外，系统配置、参数的配置、安全策略的配置、密钥的生成和管理、管理员的产生等均应由用户完成。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7279,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7280,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2117,
+        "mark": "Q02117",
+        "name": "在GM/T 0026 《安全认证网关产品规范》中，NAT穿越对于（）产品是必备检测。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对于遵循IPSeC协议的安全认证网关产品来说,NAT穿越是必备检测。",
+        "options": "A: IPSec协议的安全认证网关\nB: SSL协议的安全认证网关\nC: A和B都是必备的\nD: A和B都不是必备的",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7281,
+            "name": "IPSec协议的安全认证网关",
+            "isAnswer": 1
+          },
+          {
+            "id": 7282,
+            "name": "SSL协议的安全认证网关",
+            "isAnswer": 0
+          },
+          {
+            "id": 7283,
+            "name": "A和B都是必备的",
+            "isAnswer": 0
+          },
+          {
+            "id": 7284,
+            "name": "A和B都不是必备的",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2118,
+        "mark": "Q02118",
+        "name": "在GM/T 0026《安全认证网关产品规范》中，安全认证网关的（）应在产品定型后封闭。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "除必需的通信接口和管理接口以外，不提供任何可供调试、跟踪的外部接口。内部的调试、检测接口应在产品定型后封闭。",
+        "options": "A: 通信接口\nB: 管理接口\nC: 调试接口\nD: 以上都可以不封闭",
+        "answer": "C",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7285,
+            "name": "通信接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7286,
+            "name": "管理接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7287,
+            "name": "调试接口",
+            "isAnswer": 1
+          },
+          {
+            "id": 7288,
+            "name": "以上都可以不封闭",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2119,
+        "mark": "Q02119",
+        "name": "在GM/T 0026《安全认证网关产品规范》中，采用SSL协议的安全认证网关产品的性能检测主要包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "对于遵循SSL协议的安全认证网关产品来说，产品的性能检测主要包括：.最大并发用户数；.最大并发连接数；.每秒新建连接数；.吞吐率。",
+        "options": "A: 最大并发用户数\nB: 最大并发连接数\nC: 每秒新建连接数\nD: 吞吐率",
+        "answer": "ABCD",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7289,
+            "name": "最大并发用户数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7290,
+            "name": "最大并发连接数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7291,
+            "name": "每秒新建连接数",
+            "isAnswer": 1
+          },
+          {
+            "id": 7292,
+            "name": "吞吐率",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2120,
+        "mark": "Q02120",
+        "name": "在GM/T 0026《安全认证网关产品规范》中，采用IPSec协议的安全认证网关产品的性能检测主要包括（）等方面。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "对于遵循IPSec协议的安全认证网关产品来说，需要检测的产品性能主要包括以下五个指标：.加解密吞吐率；.加解密时延；.加解密丢包率；.每秒新建隧道数；.最大并发隧道数。",
+        "options": "A: 加解密吞吐率\nB: 加解密时延\nC: 加解密丢包率\nD: 最大并发隧道数",
+        "answer": "ABCD",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7293,
+            "name": "加解密吞吐率",
+            "isAnswer": 1
+          },
+          {
+            "id": 7294,
+            "name": "加解密时延",
+            "isAnswer": 1
+          },
+          {
+            "id": 7295,
+            "name": "加解密丢包率",
+            "isAnswer": 1
+          },
+          {
+            "id": 7296,
+            "name": "最大并发隧道数",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2121,
+        "mark": "Q02121",
+        "name": "在GM/T 0026《安全认证网关产品规范》中，安全认证网关的哪些初始化操作应由用户完成。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "安全认证网关产品的初始化，除必须由厂商进行的操作外，系统配置、参数的配置、安全策略的配置、密钥的生成和管理、管理员的产生等均应由用户完成。",
+        "options": "A: 安全策略的配置\nB: 密钥的生成\nC: 管理员的产生\nD: 设备零部件的组装",
+        "answer": "ABC",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7297,
+            "name": "安全策略的配置",
+            "isAnswer": 1
+          },
+          {
+            "id": 7298,
+            "name": "密钥的生成",
+            "isAnswer": 1
+          },
+          {
+            "id": 7299,
+            "name": "管理员的产生",
+            "isAnswer": 1
+          },
+          {
+            "id": 7300,
+            "name": "设备零部件的组装",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2122,
+        "mark": "Q02122",
+        "name": "在GM/T 0026《安全认证网关产品规范》中，安全认证网关的部署模式分为物理串联和物理并联两种方式。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "安全认证网关的部署模式分为物理串联和物理并联两种方式：·物理串联：指从物理网络拓扑上，用户必须经过网关才能访问到受保护的应用；·物理并联：指从物理网络拓扑上，用户可以不经过网关就访问到受保护的应用，可以由应用或防火墙上进行某种逻辑判断，来识别出未经网关访问的用户（比如通过来源1P），以达到逻辑上串联的效果。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7301,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7302,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2123,
+        "mark": "Q02123",
+        "name": "在GM/T 0026《安全认证网关产品规范》规定的物理串联部署方式中，用户可以不经过网关访问受保护的应用。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 58,
+        "category": "GM-T 0026-2014 安全认证网关产品规范",
+        "optionsList": [
+          {
+            "id": 7303,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7304,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2124,
+        "mark": "Q02124",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘安全等级共分为几级（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码键盘的安全等级代表了其所具有的安全能力的高低。本标准规定了密码键盘的依次递增的４个安全等级。其中安全１级最低，安全４级最高。",
+        "options": "A: 4级\nB: 3级\nC: 5级\nD: 2级",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7305,
+            "name": "4级",
+            "isAnswer": 1
+          },
+          {
+            "id": 7306,
+            "name": "3级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7307,
+            "name": "5级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7308,
+            "name": "2级",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2125,
+        "mark": "Q02125",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘对称算法检测不包括以下哪项内容（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 加密检测\nB: 解密检测\nC: 签名检测\nD: MAC检测",
+        "answer": "C",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7309,
+            "name": "加密检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7310,
+            "name": "解密检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7311,
+            "name": "签名检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7312,
+            "name": "MAC检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2126,
+        "mark": "Q02126",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘非对称算法检测不包括以下哪项内容（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "非对称密码算法检测包括：非对称密钥对生成检测、非对称密码算法加密和解密检测、非对称密码算法签名和验签检测、密钥协商检测",
+        "options": "A: 签名检测\nB: 验签检测\nC: MAC检测\nD: 加密检测",
+        "answer": "C",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7313,
+            "name": "签名检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7314,
+            "name": "验签检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7315,
+            "name": "MAC检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7316,
+            "name": "加密检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2127,
+        "mark": "Q02127",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘上电自检必须包括以下哪些项（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "６．１．２．１上电自检检测６．１．２．１．１软件／固件完整性检测过。６．１．２．１．２随机数自检检测过。６．１．２．１．３关键功能自检检测",
+        "options": "A: 软件/固件完整性检测\nB: 随机数自检检测\nC: 非对称算法自检检测\nD: 关键功能自检检测",
+        "answer": "ABD",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7317,
+            "name": "软件/固件完整性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7318,
+            "name": "随机数自检检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7319,
+            "name": "非对称算法自检检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7320,
+            "name": "关键功能自检检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2128,
+        "mark": "Q02128",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，PIN正确情况检测中，哪些数据是无需提供的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "参考GM/T0012《可信计算可信密码模块接口规范》图1可信计算平台功能架构",
+        "options": "A: PIN数据块加密密钥\nB: PIN码\nC: 主账号\nD: MAC密钥",
+        "answer": "D",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7321,
+            "name": "PIN数据块加密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7322,
+            "name": "PIN码",
+            "isAnswer": 0
+          },
+          {
+            "id": 7323,
+            "name": "主账号",
+            "isAnswer": 0
+          },
+          {
+            "id": 7324,
+            "name": "MAC密钥",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2129,
+        "mark": "Q02129",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘PIN数据块异常检测异常条件不包括哪一项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "检测步骤如下：ａ）从检测平台上导入错误的ＰＩＮ数据块加密密钥到密码键盘；ｂ）从密码键盘输入正确的ＰＩＮ码；ｃ）在检测平台（能按本标准对密码键盘进行测试的上位机软件）上设定正确的主账号；ｄ）从密码键盘获取密文的ＰＩＮ数据块，将密码键盘返回的密文ＰＩＮ数据块和预期密文ＰＩＮ数据块比对；ｅ）如果比对结果一致，则异常情况检测不通过；如果比对结果不一致，继续进行以下检测；ｆ）从检测平台上导入正确的ＰＩＮ数据块加密密钥到密码键盘；ｇ）从密码键盘输入错误的ＰＩＮ码；ｈ）重复步骤ｃ）～ｄ）；ｉ）如果比对结果一致，则异常情况检测不通过；如果比对结果不一致，继续进行以下检测；ｊ）从检测平台上导入正确的ＰＩＮ数据块加密密钥到密码键盘；ｋ）从密码键盘输入正确的ＰＩＮ码；ｌ）设定错误的主账号；ｍ）重复ｄ）步骤；ｎ）如果比对结果不一致，则异常情况检测通过。如果正确情况测试和异常情况测试通过，则ＰＩＮ数据块测试通过。",
+        "options": "A: 错误的PIN数据块加密密钥\nB: 错误误的PIN码\nC: 错误的主账号\nD: 错误的密码算法",
+        "answer": "D",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7325,
+            "name": "错误的PIN数据块加密密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7326,
+            "name": "错误误的PIN码",
+            "isAnswer": 0
+          },
+          {
+            "id": 7327,
+            "name": "错误的主账号",
+            "isAnswer": 0
+          },
+          {
+            "id": 7328,
+            "name": "错误的密码算法",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2130,
+        "mark": "Q02130",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘检测内容不包括下列哪项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 密码算法检测\nB: 运行环境检测\nC: 算法性能检测\nD: 设备安全性检测",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7329,
+            "name": "密码算法检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7330,
+            "name": "运行环境检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7331,
+            "name": "算法性能检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7332,
+            "name": "设备安全性检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2131,
+        "mark": "Q02131",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘哪个安全等级最高（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码键盘的安全等级代表了其所具有的安全能力的高低。本标准规定了密码键盘的依次递增的４个安全等级。其中安全１级最低，安全４级最高。",
+        "options": "A: 1级\nB: 2级\nC: 3级\nD: 4级",
+        "answer": "D",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7333,
+            "name": "1级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7334,
+            "name": "2级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7335,
+            "name": "3级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7336,
+            "name": "4级",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2132,
+        "mark": "Q02132",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，已知结果检测，检测机构需提供指定的至少多少组明文与密文的测试数据对（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "ａ）固定密钥和初始向量，检测机构提供指定的N（N≥100）组明文与密文的测试数据对",
+        "options": "A: 1000\nB: 100\nC: 10\nD: 1",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7337,
+            "name": "1000",
+            "isAnswer": 0
+          },
+          {
+            "id": 7338,
+            "name": "100",
+            "isAnswer": 1
+          },
+          {
+            "id": 7339,
+            "name": "10",
+            "isAnswer": 0
+          },
+          {
+            "id": 7340,
+            "name": "1",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2133,
+        "mark": "Q02133",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，下列哪项不是密码键盘对称算法稳定性检测方法（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "６．６．１．１已知结果检测６．６．１．２多数据块检测。６．６．１．３蒙特卡洛检测",
+        "options": "A: 已知结果检测\nB: 多数据块检测\nC: 蒙特卡洛检测\nD: 单数据块检测",
+        "answer": "D",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7341,
+            "name": "已知结果检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7342,
+            "name": "多数据块检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7343,
+            "name": "蒙特卡洛检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7344,
+            "name": "单数据块检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2134,
+        "mark": "Q02134",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘的外部认证指的是以下哪一个（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密码键盘的身份认证。认证方法可以为基于随机数的单向认证或基于随机数的公钥认证。基于随机数的单向认证方法采用对称算法，基于随机数的公钥认证采用非对称算法",
+        "options": "A: 密码键盘的身份认证\nB: 公钥认证\nC: 私钥认证\nD: 证书认证",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7345,
+            "name": "密码键盘的身份认证",
+            "isAnswer": 1
+          },
+          {
+            "id": 7346,
+            "name": "公钥认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 7347,
+            "name": "私钥认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 7348,
+            "name": "证书认证",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2135,
+        "mark": "Q02135",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，密码键盘运行前条件自检检测是指下面哪一项（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "运行前条件自检检测在密码键盘运行之前，当规定的检测条件出现时，由密码键盘执行的功能正确性检测。６．１．２．２运行前条件自检检测６．１．２．２．１对称密码算法自检检测６．１．２．２．２非对称密码算法自检检测（可选）过。６．１．２．２．３杂凑密码算法自检检测（可选）",
+        "options": "A: 对密码键盘软件和固件的完整性进行的检测\nB: 在密码键盘运行之前，当规定的检测条件出现时，由密码键盘执行的功能正确性检测\nC: 对密码键对密码键盘生成的PIN数据块正确性进行的检测\nD: 对密码键对密码键盘中对称密码算法加密和解密进行的功能正确性检测",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7349,
+            "name": "对密码键盘软件和固件的完整性进行的检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7350,
+            "name": "在密码键盘运行之前，当规定的检测条件出现时，由密码键盘执行的功能正确性检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7351,
+            "name": "对密码键对密码键盘生成的PIN数据块正确性进行的检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7352,
+            "name": "对密码键对密码键盘中对称密码算法加密和解密进行的功能正确性检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2136,
+        "mark": "Q02136",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，软件/固件完整性检测，密码键盘可以采用哪些方法进行（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "检测内容如下：ａ）如果采用ＭＡC进行软件／固件的完整性测试，则检测步骤如下：ｂ）如果采用核准的数字签名进行软件／固件的完整性测试，：",
+        "options": "A: 采用MAC\nB: 采用核准的数字签名\nC: 采用文档和源代码的审查\nD: 没有方法检测",
+        "answer": "AB",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7353,
+            "name": "采用MAC",
+            "isAnswer": 1
+          },
+          {
+            "id": 7354,
+            "name": "采用核准的数字签名",
+            "isAnswer": 1
+          },
+          {
+            "id": 7355,
+            "name": "采用文档和源代码的审查",
+            "isAnswer": 0
+          },
+          {
+            "id": 7356,
+            "name": "没有方法检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2137,
+        "mark": "Q02137",
+        "name": "根据GM/T  0049 《密码键盘密码检测规范》，MAC算法检测的步骤包括以下哪些内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "算法检测检测步骤如下：ａ）检测机构将测试数据发送给密码键盘；ｂ）密码键盘利用检测机构提供的ＭＡＣ参数对接收到的数据进行加密运算；ｃ）将密码键盘生成的ＭＡＣ与检测机构的ＭＡＣ进行比对；ｄ）如果一致，则ＭＡＣ算法检测通过。",
+        "options": "A: 检测机构将测试数据发送给密码键盘\nB: 密码键盘利用检测机构提供的MAC参数对接收到的数据进行加密运算\nC: 将密码键盘生成的 MAC与检测机构的 MAC进行比对\nD: 用指定的密钥对测试数据进行解密运算，密码键盘返回运算结果",
+        "answer": "ABC",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7357,
+            "name": "检测机构将测试数据发送给密码键盘",
+            "isAnswer": 1
+          },
+          {
+            "id": 7358,
+            "name": "密码键盘利用检测机构提供的MAC参数对接收到的数据进行加密运算",
+            "isAnswer": 1
+          },
+          {
+            "id": 7359,
+            "name": "将密码键盘生成的 MAC与检测机构的 MAC进行比对",
+            "isAnswer": 1
+          },
+          {
+            "id": 7360,
+            "name": "用指定的密钥对测试数据进行解密运算，密码键盘返回运算结果",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2138,
+        "mark": "Q02138",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，随机数质量检测的检测步骤包括哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "检测步骤如下：ａ）用密码键盘产生随机数，直至采集够128ＭＢ；ｂ）用ＧＢ／Ｔ３２９１５—２０１６规定的方法对随机数进行检测，并判定是否通过检测。",
+        "options": "A: 输入测试数据（明文/密文，密钥，以及模式所需的初始向量IV）\nB: 输出加密结果/解密结果；\nC: 用密码键盘产生随机数，直至采集够 128MB\nD: 用GB/T 32915-2016规定的方法对随机数进行检测，并判定是否通过检测",
+        "answer": "CD",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7361,
+            "name": "输入测试数据（明文/密文，密钥，以及模式所需的初始向量IV）",
+            "isAnswer": 0
+          },
+          {
+            "id": 7362,
+            "name": "输出加密结果/解密结果；",
+            "isAnswer": 0
+          },
+          {
+            "id": 7363,
+            "name": "用密码键盘产生随机数，直至采集够 128MB",
+            "isAnswer": 1
+          },
+          {
+            "id": 7364,
+            "name": "用GB/T 32915-2016规定的方法对随机数进行检测，并判定是否通过检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2139,
+        "mark": "Q02139",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，环境失效保护检测的通用要求有哪些（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "环境失效保护通用要求如下：ａ）对于安全１级、安全２级的密码键盘，不要求具有环境失效保护（ＥＦＰ）特性或者经过环境失效检测（ＥＦＴ）；ｂ）安全３级的密码键盘应具有ＥＦＰ特性或经过ＥＦＴ，安全４级的密码键盘应具有ＥＦＰ特性；ｃ）如果温度或电压超出密码键盘的正常运行范围，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息。",
+        "options": "A: 对于安全1级、2级的密码键盘，不要求具有环境失效保护（EFP）特性或者经过环境失效检测（EFT）\nB: 如果温度或电压超出密码键盘的正常运行范围，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息\nC: 安全3级的密码键盘应具有EFP特性或经过EFT，安全4级的密码键盘应具有EFP特性\nD: 密码键盘加密一组已知的数据，把得到的密文送给检测平台",
+        "answer": "ABC",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7365,
+            "name": "对于安全1级、2级的密码键盘，不要求具有环境失效保护（EFP）特性或者经过环境失效检测（EFT）",
+            "isAnswer": 1
+          },
+          {
+            "id": 7366,
+            "name": "如果温度或电压超出密码键盘的正常运行范围，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 7367,
+            "name": "安全3级的密码键盘应具有EFP特性或经过EFT，安全4级的密码键盘应具有EFP特性",
+            "isAnswer": 1
+          },
+          {
+            "id": 7368,
+            "name": "密码键盘加密一组已知的数据，把得到的密文送给检测平台",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2140,
+        "mark": "Q02140",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，对称密码算法稳定性检测主要包括哪些检测内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "\"６．６．１．１已知结果检测６．６．１．２多数据块检测。６．６．１．３蒙特卡洛检测\"",
+        "options": "A: 密钥生成检测\nB: 已知结果检测\nC: 多数据块检测\nD: 蒙特卡洛检测",
+        "answer": "BCD",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7369,
+            "name": "密钥生成检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7370,
+            "name": "已知结果检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7371,
+            "name": "多数据块检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7372,
+            "name": "蒙特卡洛检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2141,
+        "mark": "Q02141",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，非对称密码算法验签检测的检测步骤包括以下哪些内容（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "６．６．２．６．１正确情况检测步骤如下：ａ）由检测机构提供N（N≥100）组正确的测试数据（如：正确的签名结果、签名者信息、待签名消息和密钥对）；ｂ）输入测试数据，密码键盘对输入的数据进行验签；ｃ）如果密码键盘返回N组正确的验签结果，则正确情况检测通过。６．６．２．６．２异常情况检测步骤如下：ａ）由检测机构提供N（N≥１００）组异常的测试数据（如：异常的签名结果、签名者信息、待签名消息和密钥对）；１０ｂ）输入测试数据，密码键盘用输入的数据进行验签；ｃ）如果密码键盘返回N组错误的验签结果，则异常情况检测通过",
+        "options": "A: 由检测机构提供200组正确的测试数据（如：正确的签名结果、签名者信息、待签名消息和密钥对）\nB: 输入测试数据，密码键盘对输入的数据进行验签\nC: 密码键盘返回200组正确的验签结果\nD: 将输出的杂凑值与检测机构的数据进行比对",
+        "answer": "ABC",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7373,
+            "name": "由检测机构提供200组正确的测试数据（如：正确的签名结果、签名者信息、待签名消息和密钥对）",
+            "isAnswer": 1
+          },
+          {
+            "id": 7374,
+            "name": "输入测试数据，密码键盘对输入的数据进行验签",
+            "isAnswer": 1
+          },
+          {
+            "id": 7375,
+            "name": "密码键盘返回200组正确的验签结果",
+            "isAnswer": 1
+          },
+          {
+            "id": 7376,
+            "name": "将输出的杂凑值与检测机构的数据进行比对",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2142,
+        "mark": "Q02142",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，安全功能检测中安全1级包括哪些检测（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "检测步骤如下：ａ）检测密码键盘部件是否由产品级部件组成以及部件是否采用了标准化技术。如果是则继续以下检测，否则检测不通过。ｂ）检测密码键盘在运行维护功能运行时密码键盘是否能被操作员按规定程序置零，或由密码键盘自动置零。如果是则继续以下检测，否则检测不通过。ｃ）检测密码键盘的外壳是否为金属或硬质塑料的产品级外壳。如果是则检测通过",
+        "options": "A: 检测密码键盘部件是否由产品级部件组成以及部件是否采用了标准钝化技术\nB: 检测密码键盘在运行维护功能运行 时，密码键盘是否能被操作员按规定程序置零，或由密码键盘自动置零\nC: 检测密码键盘的外壳是否为金属或硬质塑料的产品级外壳\nD: 检测密码键盘是否能防止错误注入攻击",
+        "answer": "ABC",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7377,
+            "name": "检测密码键盘部件是否由产品级部件组成以及部件是否采用了标准钝化技术",
+            "isAnswer": 1
+          },
+          {
+            "id": 7378,
+            "name": "检测密码键盘在运行维护功能运行 时，密码键盘是否能被操作员按规定程序置零，或由密码键盘自动置零",
+            "isAnswer": 1
+          },
+          {
+            "id": 7379,
+            "name": "检测密码键盘的外壳是否为金属或硬质塑料的产品级外壳",
+            "isAnswer": 1
+          },
+          {
+            "id": 7380,
+            "name": "检测密码键盘是否能防止错误注入攻击",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2143,
+        "mark": "Q02143",
+        "name": "在GM/T 0049《密码键盘密码检测规范》规定的安全功能检测中，下面哪些检测项目是安全3级的检测要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "除了通过安全１级的检测，安全２级的密码键盘还需通过以下检测：ａ）检测密码键盘在封盖、外壳或封条上是否提供了显式的拆卸证据。如果是则继续以下检测，否则检测不通过。ｂ）检测密码键盘的外壳是否在可见光谱内无法对密码键盘关键区域的内部操作进行信息收集。如果是则继续以下检测，否则检测不通过。ｃ）检测密码键盘是否存在通风孔或缝，若不存在则继续以下检测。若存在通风孔或缝则检测该孔或缝是否具有特殊构造，保证无法直接观察密码键盘内部的构造或从部件进行信息收集。如果是则继续以下检测，否则检测不通过。ｄ）检测密码键盘在受到移除外壳的行为后，是否变成不可工作。如果是则继续以下检测，否则检测不通过。ｅ）检测密码键盘是否包含拆卸响应和置零电路，且一旦检测到拆卸行为则置零所有敏感信息。如果是则检测通过。除了通过安全２级的检测，安全３级的密码键盘还需通过以下检测：ａ）检测密码键盘是否具有ＥＦＰ特性或经过ＥＦＴ。如果是则继续以下检测，否则检测不通过。ｂ）检测密码键盘在温度超出运行，存放和分发的预期温度范围时，外壳是否维持强度或硬度特征。如果是则继续以下检测，否则检测不通过。ｃ）检测密码键盘是否存在封盖或者访问接口，若不存在则继续以下检测。若存在则检测密码键盘在拆卸外壳或维护访问接口时，是否立即置零敏感信息。如果是则继续以下检测，否则检测不通过。ｄ）检测密码键盘是否存在通风孔或缝，若不存在则继续以下检测。若存在则检测通风孔或缝是否具有特殊的构造，保证键盘内部不被物理探测。如果是则继续以下检测，否则检测不通过。ｅ）检测密码键盘是否存在封条，若不存在则检测完成。若存在则检测密码键盘的封条是否具有唯一性和可识别性。如果是则检测通过",
+        "options": "A: 检测密码键盘是否存在通风孔或缝，若不存在则继续检测\nB: 通过安全2级的检测\nC: 检测密码键盘是否具有EFP特性或经过 EFT。如果是则继续检测\nD: 检测密码键盘在温度超出运行，存放和分发的预期温度范围时，外壳是否维持强度或硬度特征。如果是则继续检测",
+        "answer": "ABCD",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7381,
+            "name": "检测密码键盘是否存在通风孔或缝，若不存在则继续检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7382,
+            "name": "通过安全2级的检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7383,
+            "name": "检测密码键盘是否具有EFP特性或经过 EFT。如果是则继续检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7384,
+            "name": "检测密码键盘在温度超出运行，存放和分发的预期温度范围时，外壳是否维持强度或硬度特征。如果是则继续检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2144,
+        "mark": "Q02144",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，下面哪些是需要提交送检的技术文档（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "ａ）密码键盘产品规格说明书；ｂ）密码键盘接口说明；ｃ）产品函数接口与接口示例代码（若送检单位不提供“产品函数接口与接口示例代码”，则必须提供产品通讯协议、测试工具及测试方法）；ｄ）系统框架结构说明；ｅ）密码子系统框架结构及功能流程说明；ｆ）与密码实现和使用相关的硬件说明；ｇ）送检产品所采用的密码算法清单；ｈ）密码自检测或自评估报告；ｉ）产品技术手册及使用说明书；ｊ）生命周期保障说明；ｋ）产品总体设计说明；ｌ）产品安全性设计报告；ｍ）对其他攻击的缓解说明；ｎ）源代码及说明；ｏ）产品的清晰彩照（整体照片及前后面板照，照片上要清晰显示出生产厂商的标牌、设备型号及序列号）、与密码实现和使用相关的硬件部分彩色照片（能清晰识别芯片或部件的名称、型号等标注）。",
+        "options": "A: 密码键盘产品规格说明书\nB: 密码自检测或自评估报告\nC: 与密码实现和使用相关的硬件说明\nD: 密码键盘接口说明",
+        "answer": "ABCD",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7385,
+            "name": "密码键盘产品规格说明书",
+            "isAnswer": 1
+          },
+          {
+            "id": 7386,
+            "name": "密码自检测或自评估报告",
+            "isAnswer": 1
+          },
+          {
+            "id": 7387,
+            "name": "与密码实现和使用相关的硬件说明",
+            "isAnswer": 1
+          },
+          {
+            "id": 7388,
+            "name": "密码键盘接口说明",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2145,
+        "mark": "Q02145",
+        "name": "在GM/T 0049《密码键盘密码检测规范》的随机数自检检测中，送检单位应提交随机数自检的自检文档和随机数自检源代码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "检测步骤如下：ａ）检测人员确认送检单位提交了随机数自检的自检文档和随机数自检源代码；ｂ）通过文档和源代码的审查，检测人员确认源代码实现的随机数自检检测和文档描述是否一致；ｃ）如果一致且随机数检测方法为ＧＢ／Ｔ３２９１５—２０１６中规定的方法，则随机数自检检测通过。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7389,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7390,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2146,
+        "mark": "Q02146",
+        "name": "在GM/T 0049《密码键盘密码检测规范》的关键功能自检测试中，送检单位应提交关键功能自检测试的源代码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "ａ）检测人员应确认送检单位提交了所有关键功能描述文档和检测关键功能（包括密码算法引擎和安全状态）的自检测试文档；ｂ）检测人员应确认送检单位提交了关键功能自检测试的源代码；ｃ）通过文档和源代码的审查，检测人员确认源代码实现的关键功能自检测试和文档描述是否一致；ｄ）如果一致，则关键功能自检测试通过。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7391,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7392,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2147,
+        "mark": "Q02147",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，对称密码算法自检检测是可选测试项。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7393,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7394,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2148,
+        "mark": "Q02148",
+        "name": "在GM/T 0049《密码键盘密码检测规范》周期自检检测中，检测人员通过文档和源代码的审查，确认源代码实现的周期自检测试和文档描述是否一致。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7395,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7396,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2149,
+        "mark": "Q02149",
+        "name": "在GM/T 0049《密码键盘密码检测规范》中，密码键盘支持其他PIN数据块填充格式，送检单位不需提供PIN数据块填充格式说明文档。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7397,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7398,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2150,
+        "mark": "Q02150",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，如果密码键盘同时还支持其他MAC算法，送检单位必须提供MAC算法具体计算的说明文档。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "送检的密码键盘要求至少支持ＣＢＣＭＡＣ算法，ＣＢＣＭＡＣ计算方法参见附录Ｂ。如果密码键盘同时还支持其他ＭＡＣ算法，送检单位需提供ＭＡＣ算法具体计算的说明文档",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7399,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7400,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2151,
+        "mark": "Q02151",
+        "name": "在GM/T 0049《密码键盘密码检测规范》MAC算法检测中，密码键盘利用送检单位提供的MAC参数对接收到的数据进行加密运算。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7401,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7402,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2152,
+        "mark": "Q02152",
+        "name": "在GM/T 0049《密码键盘密码检测规范》MAC计算性能检测中，检测人员操作密码键盘用密钥对分好的每组数据依次进行一次MAC运算，记录运算完成的总时间T，只需要检测一次，根据公式就可以计算出用来评估性能的运算速率。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "3次检测步骤如下：ａ）由检测机构确定测试数据的字节总数（字节总数≥２０４８０），一组初始化向量和一组对称算法密钥；ｂ）将字节总数平均分组（分组长度可以是６４字节、１２８字节或者送检单位建议的长度），总组数为N；ｃ）检测人员操作密码键盘用密钥对分好的每组数据依次进行ＭＡＣ运算，记录运算完成的总时间犜；ｄ）用式（１）求出运算速率S，S１＝S；ｅ）重复步骤ａ）～ｄ）两次，得出S２、S３；ｆ）将S１、S２、S３求平均值得出S′；ｇ）如果S′符合《产品规格说明书》中厂商申明的参数，则对称密码算法ＭＡＣ计算性能检测通过。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7403,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7404,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2153,
+        "mark": "Q02153",
+        "name": "根据GM/T 0049《密码键盘密码检测规范》，安全1级密码键盘部件由产品级部件组成以及部件采用了标准钝化技术。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "检测密码键盘部件是否由产品级部件组成以及部件是否采用了标准钝化技术。如果是则继续以下检测，否则检测不通过",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7405,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7406,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2154,
+        "mark": "Q02154",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，有一款键盘通过了基本检测项目的全部测试，其安全要求检测的结果为：安全功能检测2级\\ 密钥安全2级\\ 安全状态3级\\  密码算法4级，该键盘的最终评级是几级（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "",
+        "options": "A: 1级\nB: 2级\nC: 3级\nD: 4级",
+        "answer": "B",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7407,
+            "name": "1级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7408,
+            "name": "2级",
+            "isAnswer": 1
+          },
+          {
+            "id": 7409,
+            "name": "3级",
+            "isAnswer": 0
+          },
+          {
+            "id": 7410,
+            "name": "4级",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2155,
+        "mark": "Q02155",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，在对称密码算法稳定性检测时，以下哪一项是错误的（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "６．６．１．１已知结果检测６．６．１．２多数据块检测。６．６．１．３蒙特卡洛检测",
+        "options": "A: 已知结果检测\nB: 多数据块检测\nC: 蒙特卡洛检测\nD: 算法正确性检测",
+        "answer": "D",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7411,
+            "name": "已知结果检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7412,
+            "name": "多数据块检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7413,
+            "name": "蒙特卡洛检测",
+            "isAnswer": 0
+          },
+          {
+            "id": 7414,
+            "name": "算法正确性检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2156,
+        "mark": "Q02156",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，关于密钥置零，以下错误的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "安全２级的密码键盘需通过以下检测：ａ）检测密码键盘未受保护的密钥和使用完毕的临时密钥是否置零，且输出完成状态指示。如果是则继续以下检测，否则检测不通过。ｂ）对密码键盘进行非法操作，检测密钥是否置零。如果是则检测通过。除了通过安全２级的检测，安全３级的密码键盘还需通过以下检测：ａ）检测密码键盘的置零操作是否可中断。如果是则检测不通过，否则继续以下检测。ｂ）检测密码键盘在置零操作过程中，是否可恢复已被置零数据。如果是则检测不通过，否则检测通过",
+        "options": "A: 安全2级的密码键盘，未受保护的密钥和使用完毕的临时密钥会置零，且输出完成状态指示\nB: 对安全2级的密码键盘进行非法操作，密钥会置零\nC: 安全2级的密码键盘，键盘的置零操作不可中断\nD: 安全3级的密码键盘，置零操作过程中，不可恢复已被置零数据。",
+        "answer": "C",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7415,
+            "name": "安全2级的密码键盘，未受保护的密钥和使用完毕的临时密钥会置零，且输出完成状态指示",
+            "isAnswer": 0
+          },
+          {
+            "id": 7416,
+            "name": "对安全2级的密码键盘进行非法操作，密钥会置零",
+            "isAnswer": 0
+          },
+          {
+            "id": 7417,
+            "name": "安全2级的密码键盘，键盘的置零操作不可中断",
+            "isAnswer": 1
+          },
+          {
+            "id": 7418,
+            "name": "安全3级的密码键盘，置零操作过程中，不可恢复已被置零数据。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2157,
+        "mark": "Q02157",
+        "name": "在GM/T 0049-2016 《密码键盘密码检测规范》中，环境失效保护要求（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "环境失效保护通用要求如下：ａ）对于安全１级、安全２级的密码键盘，不要求具有环境失效保护（ＥＦＰ）特性或者经过环境失效检测（ＥＦＴ）；ｂ）安全３级的密码键盘应具有ＥＦＰ特性或经过ＥＦＴ，安全４级的密码键盘应具有ＥＦＰ特性；ｃ）如果温度或电压超出密码键盘的正常运行范围，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息",
+        "options": "A: 对于安全1级、2级的密码键盘，不要求具有环境失效保护（EFP）特性或者经过环境失效检测（EFT）\nB: 安全3级的密码键盘应具有EFP特性或经过EFT，安全4级的密码键盘应具有EFP特性\nC: 如果温度或电压超出密码键盘的正常运行范围，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息\nD: 如果键盘检测到外部暴力拆解、强力振动、强电磁干 扰，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息。",
+        "answer": "ABC",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7419,
+            "name": "对于安全1级、2级的密码键盘，不要求具有环境失效保护（EFP）特性或者经过环境失效检测（EFT）",
+            "isAnswer": 1
+          },
+          {
+            "id": 7420,
+            "name": "安全3级的密码键盘应具有EFP特性或经过EFT，安全4级的密码键盘应具有EFP特性",
+            "isAnswer": 1
+          },
+          {
+            "id": 7421,
+            "name": "如果温度或电压超出密码键盘的正常运行范围，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息",
+            "isAnswer": 1
+          },
+          {
+            "id": 7422,
+            "name": "如果键盘检测到外部暴力拆解、强力振动、强电磁干 扰，则保护电路应关闭键盘，防止继续运行或立即置零所有敏感信息。",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2158,
+        "mark": "Q02158",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，密钥安全检测包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "６．９．２．１密钥存储６．９．２．２密钥输入与输出６．９．２．３密钥置零",
+        "options": "A: 生成密钥\nB: 密钥存储\nC: 密钥输入与输出\nD: 密钥置零",
+        "answer": "BCD",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7423,
+            "name": "生成密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7424,
+            "name": "密钥存储",
+            "isAnswer": 1
+          },
+          {
+            "id": 7425,
+            "name": "密钥输入与输出",
+            "isAnswer": 1
+          },
+          {
+            "id": 7426,
+            "name": "密钥置零",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2159,
+        "mark": "Q02159",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，能达到安全4级，最低的要求应包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "在产品进行完所有的检测项目后，进行合格判定。只有基本检测项目（基本检测项目见表１）全部通过，才会进入安全等级判定检测。产品通过相应安全等级要求的全部项目（见表２）的检测，判定为该产品达到相应的安全等级",
+        "options": "A: 基本测试项目全部通过\nB: 基本测试项目没有通过（某些可选测试项可以不测）\nC: 安全要求检测项目全部通过4级检测。\nD: 安全要求中的非关键要求可不通过4级检测",
+        "answer": "AC",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7427,
+            "name": "基本测试项目全部通过",
+            "isAnswer": 1
+          },
+          {
+            "id": 7428,
+            "name": "基本测试项目没有通过（某些可选测试项可以不测）",
+            "isAnswer": 0
+          },
+          {
+            "id": 7429,
+            "name": "安全要求检测项目全部通过4级检测。",
+            "isAnswer": 1
+          },
+          {
+            "id": 7430,
+            "name": "安全要求中的非关键要求可不通过4级检测",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2160,
+        "mark": "Q02160",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，密码键盘的安全等级代表了其所具有的安全能力的高低。其中安全1级最低，安全4级最高。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "本标准规定了密码键盘的依次递增的４个安全等级。其中安全１级最低，安全４级最高。安全等级１～４级的密码键盘均应通过基本检测项目（６．１～６．８、６．１０），以及安全要求相应项目（６．９）的检测",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7431,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7432,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2161,
+        "mark": "Q02161",
+        "name": "根据GM/T 0049-2016 《密码键盘密码检测规范》，对称密码算法加密和解密检测，包括两个测试内容：加密检测和解密检测。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 59,
+        "category": "GM-T 0049-2016 密码键盘密码检测规范",
+        "optionsList": [
+          {
+            "id": 7433,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7434,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2162,
+        "mark": "Q02162",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中在业务功能中，针对密钥和 PIN的计算，算法工作模式均采用（）模式。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在业务功能中，针对密钥和PIN的计算，其算法工作模式均采用ECB模式。",
+        "options": "A: ECB\nB: CBC\nC: CFB\nD: OFB",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7435,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 7436,
+            "name": "CBC",
+            "isAnswer": 0
+          },
+          {
+            "id": 7437,
+            "name": "CFB",
+            "isAnswer": 0
+          },
+          {
+            "id": 7438,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2163,
+        "mark": "Q02163",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中对称密码算法的工作模式应至少包括哪两种（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对称密码算法的工作模式应遵循GB/T17964，至少应包括ECB和CBC两种模式。",
+        "options": "A: ECB和OFB模式\nB: ECB和CBC模式\nC: CBC和OFB模式\nD: CBC和CFB模式",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7439,
+            "name": "ECB和OFB模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 7440,
+            "name": "ECB和CBC模式",
+            "isAnswer": 1
+          },
+          {
+            "id": 7441,
+            "name": "CBC和OFB模式",
+            "isAnswer": 0
+          },
+          {
+            "id": 7442,
+            "name": "CBC和CFB模式",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2164,
+        "mark": "Q02164",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，公钥算法在金融数据密码机中的作用不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "对称密钥算法主要用于数字签名和验签、密码信封、密钥分发。",
+        "options": "A: 签名验签\nB: 密码信封\nC: 密钥分发\nD: 数据摘要",
+        "answer": "D",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7443,
+            "name": "签名验签",
+            "isAnswer": 0
+          },
+          {
+            "id": 7444,
+            "name": "密码信封",
+            "isAnswer": 0
+          },
+          {
+            "id": 7445,
+            "name": "密钥分发",
+            "isAnswer": 0
+          },
+          {
+            "id": 7446,
+            "name": "数据摘要",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2165,
+        "mark": "Q02165",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机产生并导出SM2密钥对时，公钥以明文形式导出，私钥经哪一类密钥加密后导出（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "随机产生基于s密码算法的密钥对，密钥对包括SM2密码算法的公钥和私钥。私钥采用本地主密钥加密，公钥明文输出。",
+        "options": "A: 本地主密钥LMK\nB: 终端主密钥TMK\nC: 终端PIN加密密钥TPK\nD: 终端MAC计算密钥TAK",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7447,
+            "name": "本地主密钥LMK",
+            "isAnswer": 1
+          },
+          {
+            "id": 7448,
+            "name": "终端主密钥TMK",
+            "isAnswer": 0
+          },
+          {
+            "id": 7449,
+            "name": "终端PIN加密密钥TPK",
+            "isAnswer": 0
+          },
+          {
+            "id": 7450,
+            "name": "终端MAC计算密钥TAK",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2166,
+        "mark": "Q02166",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中随机产生SM2密钥对，密钥可以保存在密码机中，保存在密码机中的密钥以（）方式访问。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥可以保存在密码机中，保存在密码机中的密钥访问采用索引方式。",
+        "options": "A: 句柄\nB: 接口\nC: 索引\nD: 设备",
+        "answer": "C",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7451,
+            "name": "句柄",
+            "isAnswer": 0
+          },
+          {
+            "id": 7452,
+            "name": "接口",
+            "isAnswer": 0
+          },
+          {
+            "id": 7453,
+            "name": "索引",
+            "isAnswer": 1
+          },
+          {
+            "id": 7454,
+            "name": "设备",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2167,
+        "mark": "Q02167",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的最顶层密钥是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主密钥LMK于层次化密钥结构中的最顶层，用于其下层密钥的保护。标准直说了主密钥",
+        "options": "A: 本地主密钥LMK\nB: PIN加密密钥PIK\nC: 区域主密钥ZMK\nD: 区域PIN加密密钥ZPK",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7455,
+            "name": "本地主密钥LMK",
+            "isAnswer": 1
+          },
+          {
+            "id": 7456,
+            "name": "PIN加密密钥PIK",
+            "isAnswer": 0
+          },
+          {
+            "id": 7457,
+            "name": "区域主密钥ZMK",
+            "isAnswer": 0
+          },
+          {
+            "id": 7458,
+            "name": "区域PIN加密密钥ZPK",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2168,
+        "mark": "Q02168",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机提供设备自检功能，自检项不包括（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机应提供设备自检功能，设备自检包括密码算法正确性检查、随机数发生器检查、存储密钥，数据完整性",
+        "options": "A: 算法正确性\nB: 随机数\nC: 密钥存储\nD: 用户状态",
+        "answer": "D",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7459,
+            "name": "算法正确性",
+            "isAnswer": 0
+          },
+          {
+            "id": 7460,
+            "name": "随机数",
+            "isAnswer": 0
+          },
+          {
+            "id": 7461,
+            "name": "密钥存储",
+            "isAnswer": 0
+          },
+          {
+            "id": 7462,
+            "name": "用户状态",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2169,
+        "mark": "Q02169",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机应采用不少于几个硬件物理噪声源产生随机数（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机应采用不少于2个硬件物理噪声源的产生随机数。",
+        "options": "A: 1个\nB: 2个\nC: 3个\nD: 4个",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7463,
+            "name": "1个",
+            "isAnswer": 0
+          },
+          {
+            "id": 7464,
+            "name": "2个",
+            "isAnswer": 1
+          },
+          {
+            "id": 7465,
+            "name": "3个",
+            "isAnswer": 0
+          },
+          {
+            "id": 7466,
+            "name": "4个",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2170,
+        "mark": "Q02170",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的密钥机制为（）层。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机采用三层密钥机制，分别为主密钥、次主密钥和数据密钥等三层。",
+        "options": "A: 二层\nB: 三层\nC: 四层\nD: 根据应用需求确定",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7467,
+            "name": "二层",
+            "isAnswer": 0
+          },
+          {
+            "id": 7468,
+            "name": "三层",
+            "isAnswer": 1
+          },
+          {
+            "id": 7469,
+            "name": "四层",
+            "isAnswer": 0
+          },
+          {
+            "id": 7470,
+            "name": "根据应用需求确定",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2171,
+        "mark": "Q02171",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的平均无故障工作时间应不低于（）小时。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机的平均无故障工作时间应不低于10000h",
+        "options": "A: 1000\nB: 5000\nC: 10000\nD: 50000",
+        "answer": "C",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7471,
+            "name": "1000",
+            "isAnswer": 0
+          },
+          {
+            "id": 7472,
+            "name": "5000",
+            "isAnswer": 0
+          },
+          {
+            "id": 7473,
+            "name": "10000",
+            "isAnswer": 1
+          },
+          {
+            "id": 7474,
+            "name": "50000",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2172,
+        "mark": "Q02172",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机在出厂检测时，有（）项不通过检测标准，则告警检测不合格。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "检测中如果有一项不通过检测标准，则告警检测不合格。",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7475,
+            "name": "1",
+            "isAnswer": 1
+          },
+          {
+            "id": 7476,
+            "name": "2",
+            "isAnswer": 0
+          },
+          {
+            "id": 7477,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 7478,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2173,
+        "mark": "Q02173",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中的主密钥只能在（）时才能导出密码机。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "主密钥只能在系统备份时才能导出密码机，备份介质中存储的主密钥应遵循多段、多人方式，每段分人、分别保存的原则。",
+        "options": "A: 系统备份\nB: 密钥交换\nC: 设备认证\nD: 数据加密",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7479,
+            "name": "系统备份",
+            "isAnswer": 1
+          },
+          {
+            "id": 7480,
+            "name": "密钥交换",
+            "isAnswer": 0
+          },
+          {
+            "id": 7481,
+            "name": "设备认证",
+            "isAnswer": 0
+          },
+          {
+            "id": 7482,
+            "name": "数据加密",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2174,
+        "mark": "Q02174",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中保护数据密钥的安全传输、分发的是（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "次主密钥是一种密钥加密密钥，其主要作用是保护数据密钥的安全传输、分发和存储。",
+        "options": "A: 主密钥\nB: 次主密钥\nC: 工作密钥\nD: 共享密钥",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7483,
+            "name": "主密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7484,
+            "name": "次主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7485,
+            "name": "工作密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7486,
+            "name": "共享密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2175,
+        "mark": "Q02175",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的主密钥和次主密钥在注入密码机时，应至少由（）名以上的授权管理员在注入现场共同完成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "在注入密钥时，应至少由2名以上的授权管理员在注入现场共同完成。",
+        "options": "A: 1\nB: 2\nC: 3\nD: 4",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7487,
+            "name": "1",
+            "isAnswer": 0
+          },
+          {
+            "id": 7488,
+            "name": "2",
+            "isAnswer": 1
+          },
+          {
+            "id": 7489,
+            "name": "3",
+            "isAnswer": 0
+          },
+          {
+            "id": 7490,
+            "name": "4",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2176,
+        "mark": "Q02176",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机支应持以下哪些密钥类型（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 区域主密钥ZMK\nB: PIN加密密钥PIK\nC: 终端PIN加密密钥TPK\nD: 区域PIN加密密钥ZPK",
+        "answer": "ABCD",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7491,
+            "name": "区域主密钥ZMK",
+            "isAnswer": 1
+          },
+          {
+            "id": 7492,
+            "name": "PIN加密密钥PIK",
+            "isAnswer": 1
+          },
+          {
+            "id": 7493,
+            "name": "终端PIN加密密钥TPK",
+            "isAnswer": 1
+          },
+          {
+            "id": 7494,
+            "name": "区域PIN加密密钥ZPK",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2177,
+        "mark": "Q02177",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机采用分层密码机制，分别为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "金融数据密码机采用三层密钥机制，分别为主密钥、次主密钥和数据密钥等三层。",
+        "options": "A: 主密钥\nB: 次主密钥\nC: 数据密钥\nD: 设备密钥",
+        "answer": "ABC",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7495,
+            "name": "主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7496,
+            "name": "次主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7497,
+            "name": "数据密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7498,
+            "name": "设备密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2178,
+        "mark": "Q02178",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机对称密码算法的工作模式至少应包括哪两种工作模式（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "对称密码算法的工作模式应遵循GB/T17964，至少应包括ECB和CBC两种模式。",
+        "options": "A: ECB\nB: CBC\nC: CRT\nD: OFB",
+        "answer": "AB",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7499,
+            "name": "ECB",
+            "isAnswer": 1
+          },
+          {
+            "id": 7500,
+            "name": "CBC",
+            "isAnswer": 1
+          },
+          {
+            "id": 7501,
+            "name": "CRT",
+            "isAnswer": 0
+          },
+          {
+            "id": 7502,
+            "name": "OFB",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2179,
+        "mark": "Q02179",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机应提供设备自检功能，设备自检项包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "金融数据密码机应提供设备自检功能，设备自检包括密码算法正确性检查、随机数发生器检查、存储密钥和数据完整性",
+        "options": "A: 算法正确性检查\nB: 随机数发生器检查\nC: 存储密钥完整性检查\nD: 敏感数据完整性检查",
+        "answer": "ABCD",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7503,
+            "name": "算法正确性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7504,
+            "name": "随机数发生器检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7505,
+            "name": "存储密钥完整性检查",
+            "isAnswer": 1
+          },
+          {
+            "id": 7506,
+            "name": "敏感数据完整性检查",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2180,
+        "mark": "Q02180",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机应具备（）的备份/恢复功能。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "金融数据密码机应具各主密钥、次主密钥的各份/恢复功能。",
+        "options": "A: 主密钥\nB: 次主密钥\nC: 数据密钥\nD: 会话密钥",
+        "answer": "AB",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7507,
+            "name": "主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7508,
+            "name": "次主密钥",
+            "isAnswer": 1
+          },
+          {
+            "id": 7509,
+            "name": "数据密钥",
+            "isAnswer": 0
+          },
+          {
+            "id": 7510,
+            "name": "会话密钥",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2181,
+        "mark": "Q02181",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机中，主密钥在备份介质中存储应遵循（）的原则。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "主密钥只能在系统各份时才能导出密码机，备份介质中存储的主密钥应遵循多段、多人方式，每段分人、分别保存的原则。",
+        "options": "A: 多段保存\nB: 多人方式保存\nC: 每段分人保存\nD: 分别保存",
+        "answer": "ABCD",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7511,
+            "name": "多段保存",
+            "isAnswer": 1
+          },
+          {
+            "id": 7512,
+            "name": "多人方式保存",
+            "isAnswer": 1
+          },
+          {
+            "id": 7513,
+            "name": "每段分人保存",
+            "isAnswer": 1
+          },
+          {
+            "id": 7514,
+            "name": "分别保存",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2182,
+        "mark": "Q02182",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机提供的日志包括（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "操作、管理、运行",
+        "options": "A: 操作日志\nB: 交易日志\nC: 管理日志\nD: 运行日志",
+        "answer": "ACD",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7515,
+            "name": "操作日志",
+            "isAnswer": 1
+          },
+          {
+            "id": 7516,
+            "name": "交易日志",
+            "isAnswer": 0
+          },
+          {
+            "id": 7517,
+            "name": "管理日志",
+            "isAnswer": 1
+          },
+          {
+            "id": 7518,
+            "name": "运行日志",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2183,
+        "mark": "Q02183",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机根据应用的不同，应用编程接口可划分为（）。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "根据应用的不同，应用编程接口可划分为磁条卡应用，IC卡应用和基础密码运算服务。“",
+        "options": "A: 磁条卡应用\nB: IC卡应用\nC: 基础密码运算服务\nD: 设备管理服务",
+        "answer": "ABC",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7519,
+            "name": "磁条卡应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 7520,
+            "name": "IC卡应用",
+            "isAnswer": 1
+          },
+          {
+            "id": 7521,
+            "name": "基础密码运算服务",
+            "isAnswer": 1
+          },
+          {
+            "id": 7522,
+            "name": "设备管理服务",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2184,
+        "mark": "Q02184",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，（）属于金融数据密码机功能检测中的强制检测项目。",
+        "sectionId": 0,
+        "typeStr": "多选",
+        "type": 2,
+        "desc": "",
+        "options": "A: 初始化检测\nB: 随机数检测\nC: 访问控制检测\nD: 设备管理检测",
+        "answer": "ABCD",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7523,
+            "name": "初始化检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7524,
+            "name": "随机数检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7525,
+            "name": "访问控制检测",
+            "isAnswer": 1
+          },
+          {
+            "id": 7526,
+            "name": "设备管理检测",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2185,
+        "mark": "Q02185",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，数据密钥是实际金融业务中使用的工作密钥，。可以以明文的形式出现在密码机外",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "数据密钥是实际，保护业务数据的密钥，居密钥应加密密保护后才能出现在密码机外",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7527,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7528,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2186,
+        "mark": "Q02186",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的初始化可以由厂商进行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "设备的初始化不能由厂商进行。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7529,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7530,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2187,
+        "mark": "Q02187",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机应具有自检功能，自检项不通过不能继续进行工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "不通过时应报警并停止工作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7531,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7532,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2188,
+        "mark": "Q02188",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的启动、停止和配置可以由任何人员进行操作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密码机的启动、停止和配置只能由授权管理员完成罗",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7533,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7534,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2189,
+        "mark": "Q02189",
+        "name": "金融数据密码机采用三层密钥机制，分别为主密钥、次主密钥和数据密钥三层。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7535,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7536,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2190,
+        "mark": "Q02190",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机设备主密钥明文存储时，应采用微电保护方式存储。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "应加密存储，可采用加储或微电保护存储方式。不知道他写明文存储算不算错的",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7537,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7538,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2191,
+        "mark": "Q02191",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机设备自检不通过时应报警但可以继续工作。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "不通过时应报警并停止工作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7539,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7540,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2192,
+        "mark": "Q02192",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机在判定随机数发生器失效后，还可以对外提供服务。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数密码机在判定随机数发生器失效后，不能对外提供任何操作。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7541,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7542,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2193,
+        "mark": "Q02193",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，备份后的密钥恢复操作只能在金融数据密码机能进行。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "密钥恢复只能在密码机里面",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7543,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7544,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2194,
+        "mark": "Q02194",
+        "name": "GM/T 0045《金融数据密码机技术规范》标准规定了同厂家的不同型号的金融数据密码机之间应能够互相备份恢复。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "同厂家的不同型号的金融数据密码机之间应能够互相备份恢复。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7545,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7546,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2195,
+        "mark": "Q02195",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的厂商可任意定义错误码。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "通用错误码，各厂商可以添加自定义错误码，但不能和下表冲突。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7547,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7548,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2196,
+        "mark": "Q02196",
+        "name": "GM/T 0045《金融数据密码机技术规范》标准规定密码运算检测方法是将密码机的密码运算结果与已知的正确结果进行比较，如果相同，则测试通过；否则，测试失败。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "金融数据密码机的密码运算测试程序由国家密码管理主管部门认可的检测机构设计提供。检测方法是将金融数据密码机的密码运算结果与己知的正确结果进行比较，如果计算结果和正确结果相同，则测试结果：失败。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "A",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7549,
+            "name": "正确",
+            "isAnswer": 1
+          },
+          {
+            "id": 7550,
+            "name": "错误",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2197,
+        "mark": "Q02197",
+        "name": "GM/T 0045《金融数据密码机技术规范》标准规定密码运算检测时针对对称密码算法的检测只需检测一种工作模式即可。",
+        "sectionId": 0,
+        "typeStr": "判断",
+        "type": 3,
+        "desc": "支持对称算法的多种工作模式，只需测试所支持的各种工作模式性能最高的模式的测试。",
+        "options": "A: 正确\nB: 错误",
+        "answer": "B",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7551,
+            "name": "正确",
+            "isAnswer": 0
+          },
+          {
+            "id": 7552,
+            "name": "错误",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2198,
+        "mark": "Q02198",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，为保证访问控制的安全性，金融数据密码机的启动、停止和配置只能由（）完成。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机的启动、停止和配置只能由授权管理员完成",
+        "options": "A: 维护员\nB: 审计员\nC: 操作员\nD: 授权管理员",
+        "answer": "D",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7553,
+            "name": "维护员",
+            "isAnswer": 0
+          },
+          {
+            "id": 7554,
+            "name": "审计员",
+            "isAnswer": 0
+          },
+          {
+            "id": 7555,
+            "name": "操作员",
+            "isAnswer": 0
+          },
+          {
+            "id": 7556,
+            "name": "授权管理员",
+            "isAnswer": 1
+          }
+        ]
+      },
+      {
+        "id": 2199,
+        "mark": "Q02199",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，金融数据密码机的安全性设计应符合规范（）。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "金融数据密码机的安全性应符合GM/T0028的要求。",
+        "options": "A: GM/T 0050《 密码设备管理 设备管理技术规范》\nB: GM/T 0046《金融数据密码机检测规范》\nC: GM/T 0028《密码模块安全技术要求》\nD: GM/T 0039 《密码模块安全检测要求》",
+        "answer": "C",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7557,
+            "name": "GM/T 0050《 密码设备管理 设备管理技术规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7558,
+            "name": "GM/T 0046《金融数据密码机检测规范》",
+            "isAnswer": 0
+          },
+          {
+            "id": 7559,
+            "name": "GM/T 0028《密码模块安全技术要求》",
+            "isAnswer": 1
+          },
+          {
+            "id": 7560,
+            "name": "GM/T 0039 《密码模块安全检测要求》",
+            "isAnswer": 0
+          }
+        ]
+      },
+      {
+        "id": 2200,
+        "mark": "Q02200",
+        "name": "根据GM/T 0045《金融数据密码机技术规范》，（）是金融数据密码机的核心功能，保护密钥在产生、安装、存储、使用、备份、恢复整个生命周期安全。",
+        "sectionId": 0,
+        "typeStr": "单选",
+        "type": 1,
+        "desc": "密钥管理是金融数据密码机的核心功能，",
+        "options": "A: 设备管理\nB: 随机数产生\nC: 密钥管理\nD: 访问控制",
+        "answer": "C",
+        "categoryId": 60,
+        "category": "GM-T 0045-2016 金融数据密码机技术规范",
+        "optionsList": [
+          {
+            "id": 7561,
+            "name": "设备管理",
+            "isAnswer": 0
+          },
+          {
+            "id": 7562,
+            "name": "随机数产生",
+            "isAnswer": 0
+          },
+          {
+            "id": 7563,
+            "name": "密钥管理",
+            "isAnswer": 1
+          },
+          {
+            "id": 7564,
+            "name": "访问控制",
+            "isAnswer": 0
+          }
+        ]
+      }
+    ]
+  }
+}
